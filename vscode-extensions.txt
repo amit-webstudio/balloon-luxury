@@ -1,0 +1,11 @@
+bradlc.vscode-tailwindcss
+christian-kohler.path-intellisense
+continue.continue
+dsznajder.es7-react-js-snippets
+eamodio.gitlens
+esbenp.prettier-vscode
+formulahendry.auto-rename-tag
+openai.chatgpt
+rangav.vscode-thunder-client
+saoudrizwan.claude-dev
+usernamehw.errorlens

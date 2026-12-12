@@ -10,6 +10,7 @@ export default function FAQ({
   faqs?: Array<{ question: string; answer: string }>;
 }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const isHomepage = !city;
 
   const defaultFaqs = [
     {
@@ -77,11 +78,13 @@ export default function FAQ({
 
       <section
         id="faq"
-        className="bg-gradient-to-b from-white via-purple-50 to-white px-4 py-12 sm:px-6 md:py-16 lg:py-20"
+        className={`bg-gradient-to-b from-white via-purple-50 to-white px-4 sm:px-6 ${
+          isHomepage ? "py-10 md:py-12 lg:py-14" : "py-12 md:py-16 lg:py-20"
+        }`}
       >
         <div className="mx-auto max-w-4xl">
           {/* TOP */}
-          <div className="mb-8 text-center sm:mb-10">
+          <div className={`text-center ${isHomepage ? "mb-6 sm:mb-8" : "mb-8 sm:mb-10"}`}>
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-purple-600">
               FAQ
             </p>
@@ -119,7 +122,9 @@ export default function FAQ({
                     onClick={() =>
                       setOpenIndex(isOpen ? null : index)
                     }
-                    className="flex w-full items-center justify-between px-5 py-4 text-left transition hover:bg-gray-50 sm:px-6 sm:py-5"
+                    className={`flex w-full items-center justify-between text-left transition hover:bg-gray-50 ${
+                      isHomepage ? "px-4 py-3.5 sm:px-5 sm:py-4" : "px-5 py-4 sm:px-6 sm:py-5"
+                    }`}
                   >
                     <h3 className="pr-4 text-base font-semibold text-gray-800 sm:text-lg">
                       {faq.question}
@@ -127,7 +132,7 @@ export default function FAQ({
 
                     {/* Animated Plus Icon */}
                     <span
-                      className={`flex h-9 w-9 items-center justify-center rounded-full bg-yellow-100 text-2xl font-bold text-yellow-600 transition-transform duration-300 ${
+                      className={`${isHomepage ? "h-8 w-8 text-xl" : "h-9 w-9 text-2xl"} flex items-center justify-center rounded-full bg-yellow-100 font-bold text-yellow-600 transition-transform duration-300 ${
                         isOpen ? "rotate-45" : ""
                       }`}
                     >
@@ -143,7 +148,7 @@ export default function FAQ({
                         : "max-h-0 opacity-0"
                     }`}
                   >
-                    <div className="border-t border-gray-100 px-6 py-5">
+                    <div className={`${isHomepage ? "px-5 py-4" : "px-6 py-5"} border-t border-gray-100`}>
                       <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
                         {faq.answer}
                       </p>

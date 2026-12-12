@@ -12,6 +12,10 @@ import {
 } from "../../lib/cityMedia";
 import BabyShowerGallery from "./BabyShowerGallery";
 import BabyShowerQuoteForm from "./BabyShowerQuoteForm";
+import {
+  ServiceHeroBenefitChips,
+  ServiceHeroTrustStats,
+} from "./ServiceHeroPills";
 
 type BabyShowerDecorationPageProps = {
   cityName?: string;
@@ -168,6 +172,13 @@ export default function BabyShowerDecorationPage({
   const areaLine =
     (cityName && cityAreaHighlights[cityName]) ||
     "We plan each setup around the home, venue and family flow so the celebration feels calm, warm and photo-ready.";
+  const heroHeadingClassName =
+    "mt-6 max-w-5xl bg-gradient-to-r from-[#ffd21f] via-[#f4b63d] to-[#fff0a8] bg-clip-text text-4xl font-black leading-tight text-transparent drop-shadow-[0_10px_30px_rgba(0,0,0,0.78)] sm:text-6xl md:text-7xl";
+  const heroFeatures = [
+    "Pastel and customised themes",
+    "Baby shower and welcome baby setups",
+    "Home, terrace and venue decoration",
+  ];
 
   return (
     <main className="bg-[#fffaf7] text-gray-950">
@@ -188,32 +199,20 @@ export default function BabyShowerDecorationPage({
           <p className="w-fit rounded-full border border-yellow-300/25 bg-yellow-300/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.28em] text-yellow-200 backdrop-blur-md">
             BEAUTIFUL BEGINNINGS
           </p>
-          <h1 className="mt-6 max-w-5xl text-4xl font-black leading-tight sm:text-6xl md:text-7xl">
+          <h1 className={heroHeadingClassName}>
             {cityOrGeneral(
               cityName,
               "Baby Shower & Welcome Baby Decoration in {city}",
               "Baby Shower & Welcome Baby Decoration",
             )}
           </h1>
+          <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             Elegant pastel balloon decoration for baby showers, welcome baby
             celebrations, naming ceremonies and newborn homecoming surprises.
           </p>
 
-          <div className="mt-6 grid max-w-3xl gap-3 text-sm font-semibold text-white/88 sm:grid-cols-3">
-            {[
-              "Pastel and customised themes",
-              "Baby shower and welcome baby setups",
-              "Home, terrace and venue decoration",
-            ].map((item) => (
-              <div
-                key={item}
-                className="rounded-2xl border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-md"
-              >
-                {item}
-              </div>
-            ))}
-          </div>
+          <ServiceHeroBenefitChips items={heroFeatures} />
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <TrackedBookLink
@@ -251,7 +250,7 @@ export default function BabyShowerDecorationPage({
             &ldquo;A new beginning deserves a space filled with softness,
             happiness and the people waiting to say welcome.&rdquo;
           </blockquote>
-          <h2 className="mt-8 text-2xl font-black leading-tight text-gray-950 sm:text-4xl">
+          <h2 className="mt-8 text-2xl font-black leading-tight gradient-heading sm:text-4xl">
             {cityOrGeneral(
               cityName,
               "Baby shower decoration in {city}, created for a beautiful new beginning",
@@ -289,7 +288,7 @@ export default function BabyShowerDecorationPage({
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               Decoration Notes
             </p>
-            <h2 className="mt-3 max-w-md text-3xl font-black leading-tight sm:text-5xl">
+            <h2 className="mt-3 max-w-md text-3xl font-black leading-tight gradient-heading sm:text-5xl">
               Gentle styling for family celebrations and newborn welcomes.
             </h2>
           </div>
@@ -369,7 +368,7 @@ export default function BabyShowerDecorationPage({
               <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
                 Pricing
               </p>
-              <h2 className="mt-3 font-serif text-4xl italic leading-tight text-[#2f2038] sm:text-6xl">
+              <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Pricing starts from{" "}
                 <span className="whitespace-nowrap">&#8377;2,999</span>
               </h2>
@@ -419,7 +418,7 @@ export default function BabyShowerDecorationPage({
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               FAQs
             </p>
-            <h2 className="mt-3 text-3xl font-black sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
               Baby shower decoration questions
             </h2>
           </div>
@@ -447,7 +446,7 @@ export default function BabyShowerDecorationPage({
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               You Might Also Love
             </p>
-            <h2 className="mt-3 text-3xl font-black sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
               More celebration ideas
             </h2>
           </div>
@@ -490,7 +489,7 @@ export default function BabyShowerDecorationPage({
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-yellow-300">
               Booking
             </p>
-            <h2 className="mt-3 text-3xl font-black leading-tight sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-black leading-tight gradient-heading sm:text-5xl">
               Plan your baby shower or welcome baby decoration with Event Wala
               Dost.
             </h2>

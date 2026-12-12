@@ -1,18 +1,21 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "../lib/blog";
 import { getServiceMedia } from "../lib/cityMedia";
-import { siteUrl, supportedCities } from "../lib/seo";
+import { supportedCities } from "../lib/seo";
 
+export const dynamic = "force-static";
+
+const baseUrl = "https://eventwaladost.com";
 const serviceSlugs = getServiceMedia().map((service) => service.slug);
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const lastModified = new Date();
   const routes: Array<{
     path: string;
     priority: number;
-    lastModified?: Date;
   }> = [
     { path: "/", priority: 1 },
+    { path: "/services", priority: 0.85 },
     { path: "/city", priority: 0.8 },
     { path: "/blog", priority: 0.75 },
     { path: "/privacy-policy", priority: 0.7 },
@@ -36,13 +39,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...blogPosts.map((post) => ({
       path: `/blog/${post.slug}`,
       priority: 0.7,
-      lastModified: new Date(post.updatedDate),
     })),
   ];
 
   return routes.map((route) => ({
-    url: new URL(route.path, siteUrl).toString(),
-    lastModified: "lastModified" in route ? route.lastModified : now,
+    url: new URL(route.path, baseUrl).toString(),
+    lastModified,
     changeFrequency: "weekly",
     priority: route.priority,
   }));

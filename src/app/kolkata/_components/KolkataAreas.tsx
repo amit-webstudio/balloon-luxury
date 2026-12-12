@@ -114,7 +114,7 @@ export default function KolkataAreas() {
               Kolkata Coverage
             </p>
 
-            <h2 className="mt-3 text-2xl font-black text-gray-950 sm:text-4xl md:text-5xl">
+            <h2 className="mt-3 text-2xl font-black text-gray-950 gradient-heading sm:text-4xl md:text-5xl">
               Service Areas In Kolkata
             </h2>
 

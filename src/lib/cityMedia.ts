@@ -39,6 +39,50 @@ export type CityMediaConfig = {
   serviceGalleries?: readonly ServiceGalleryOverride[];
 };
 
+const HOME_HERO_IMAGE =
+  "/images/hero/home-hero-premium-balloon-decoration-desktop.webp";
+const HOME_HERO_MOBILE_IMAGE =
+  "/images/hero/home-hero-premium-balloon-decoration-mobile.webp";
+
+const cityCardImages: Partial<Record<CitySlug, string>> = {
+  jaipur: "/images/cities/jaipur-balloon-decoration.webp",
+  ahmedabad: "/images/cities/ahmedabad-balloon-decoration.webp",
+  chandigarh: "/images/cities/Chandigarh-balloon-decoration.webp",
+  sikar: "/images/cities/sikar-balloon-decoration.webp",
+  "delhi-ncr": "/images/cities/delhi-ncr-balloon-decoration.webp",
+  gurgaon: "/images/cities/gurgaon-balloon-decoration.webp",
+  mumbai: "/images/cities/mumbai-balloon-decoration.webp",
+  bangalore: "/images/cities/bangalore-balloon-decoration.webp",
+  hyderabad: "/images/cities/hydrabad-balloon-decoration.webp",
+  pune: "/images/cities/pune-balloon-decoration.webp",
+  chennai: "/images/cities/chennai-balloon-decoration.webp",
+  kolkata: "/images/cities/kolkata-balloon-decoration.webp",
+  noida: "/images/cities/noida-balloon-decoration.webp",
+  udaipur: "/images/cities/udaipur-balloon-decoration.webp",
+};
+
+const serviceCardImages: Record<string, string> = {
+  "birthday-decoration":
+    "/images/services/home/birthday-decoration-card.webp",
+  "anniversary-decoration":
+    "/images/services/home/anniversary-decoration-card.webp",
+  "baby-shower-decoration":
+    "/images/services/home/baby-shower-decoration-card.webp",
+  "room-decoration": "/images/services/home/room-decoration-card.webp",
+  "wedding-decoration": "/images/services/home/wedding-decoration-card.webp",
+  "car-decoration": "/images/services/home/car-decoration-card.webp",
+  "corporate-events": "/images/services/home/corporate-events-card.webp",
+  "custom-theme-decoration":
+    "/images/services/home/custom-theme-decoration-card.webp",
+};
+
+const birthdayServiceFallback =
+  serviceCardImages["birthday-decoration"] ?? HOME_HERO_IMAGE;
+
+function getServiceImagePath(serviceSlug: string) {
+  return serviceCardImages[serviceSlug] ?? birthdayServiceFallback;
+}
+
 const defaultServiceCards = [
   {
     slug: "birthday-decoration",
@@ -46,8 +90,7 @@ const defaultServiceCards = [
     cityTitle: "Birthday Decoration",
     description:
       "Beautiful balloon decoration for kids birthdays, first birthdays, surprise birthdays, terrace parties and home celebrations.",
-    image:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=1200&auto=format&fit=crop",
+    image: getServiceImagePath("birthday-decoration"),
     alt: "Premium birthday balloon decoration setup",
   },
   {
@@ -56,8 +99,7 @@ const defaultServiceCards = [
     cityTitle: "Anniversary Decoration",
     description:
       "Romantic balloon setups with candles, flowers, lights and soft themes for anniversaries, proposals and couple surprises.",
-    image:
-      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop",
+    image: getServiceImagePath("anniversary-decoration"),
     alt: "Romantic anniversary balloon decoration setup",
   },
   {
@@ -66,8 +108,7 @@ const defaultServiceCards = [
     cityTitle: "Baby Shower Decoration",
     description:
       "Cute pastel balloon decorations for baby shower, welcome baby, naming ceremony and family celebrations.",
-    image:
-      "https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=1200&auto=format&fit=crop",
+    image: getServiceImagePath("baby-shower-decoration"),
     alt: "Pastel baby shower balloon decoration setup",
   },
   {
@@ -76,8 +117,7 @@ const defaultServiceCards = [
     cityTitle: "Wedding Decoration",
     description:
       "Premium stage, entrance and backdrop decoration for engagement, haldi, mehndi, sangeet and wedding celebrations.",
-    image:
-      "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=1200&auto=format&fit=crop",
+    image: getServiceImagePath("wedding-decoration"),
     alt: "Wedding and engagement decoration setup",
   },
   {
@@ -86,8 +126,7 @@ const defaultServiceCards = [
     cityTitle: "Car Decoration",
     description:
       "Surprise car boot and car decoration with balloons, lights, flowers and theme props for birthdays, anniversaries and proposals.",
-    image:
-      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop",
+    image: getServiceImagePath("car-decoration"),
     alt: "Car boot surprise decoration with balloons",
   },
   {
@@ -96,8 +135,7 @@ const defaultServiceCards = [
     cityTitle: "Room Decoration",
     description:
       "Romantic room and hotel decoration with balloons, rose petals, candles and fairy lights for special surprises.",
-    image:
-      "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200&auto=format&fit=crop",
+    image: getServiceImagePath("room-decoration"),
     alt: "Room and hotel decoration setup",
   },
   {
@@ -106,8 +144,7 @@ const defaultServiceCards = [
     cityTitle: "Corporate Event Decoration",
     description:
       "Clean and classy decoration for office parties, product launches, farewell parties, annual days and brand events.",
-    image:
-      "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1200&auto=format&fit=crop",
+    image: getServiceImagePath("corporate-events"),
     alt: "Corporate event decoration setup",
   },
   {
@@ -116,107 +153,37 @@ const defaultServiceCards = [
     cityTitle: "Custom Theme Decoration",
     description:
       "Share your Pinterest or reference photo on WhatsApp and we will create a custom decoration theme according to your budget.",
-    image:
-      "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=1200&auto=format&fit=crop",
+    image: getServiceImagePath("custom-theme-decoration"),
     alt: "Custom theme balloon decoration setup",
   },
 ] as const satisfies readonly ServiceMediaItem[];
 
 const homeGallery = [
+  ...defaultServiceCards.map((service) => ({
+    src: service.image,
+    alt: service.alt,
+  })),
+  ...Object.entries(cityCardImages).map(([citySlug, src]) => ({
+    src: src ?? HOME_HERO_IMAGE,
+    alt: `Balloon decoration services in ${citySlug
+      .replace(/-/g, " ")
+      .replace(/\b\w/g, (letter) => letter.toUpperCase())}`,
+  })),
   {
-    src: "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=1200&auto=format&fit=crop",
-    alt: "Premium birthday balloon decoration setup",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=1201&auto=format&fit=crop",
-    alt: "Birthday balloons arranged for an event celebration",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=1201&auto=format&fit=crop",
-    alt: "Anniversary balloon decoration with celebration styling",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=1201&auto=format&fit=crop",
-    alt: "Baby shower balloon decoration for a family celebration",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1201&auto=format&fit=crop",
-    alt: "Party balloon decor setup for a luxury celebration",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1201&auto=format&fit=crop",
-    alt: "Wedding event decor with lights and celebration styling",
+    src: HOME_HERO_IMAGE,
+    alt: "Luxury balloon decoration for birthday and anniversary events by Event Wala Dost",
   },
 ] as const satisfies readonly GalleryMediaItem[];
 
-const defaultServiceHeroes = [
-  {
-    slug: "birthday-decoration",
-    image: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
-      alt: "Event Wala Dost balloon decoration setup for birthday celebrations",
-    },
+const defaultServiceHeroes = defaultServiceCards.map((service) => ({
+  slug: service.slug,
+  image: {
+    src: service.image,
+    alt: service.alt,
   },
-  {
-    slug: "anniversary-decoration",
-    image: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
-      alt: "Event Wala Dost balloon decoration setup for anniversary celebrations",
-    },
-  },
-  {
-    slug: "baby-shower-decoration",
-    image: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
-      alt: "Event Wala Dost balloon decoration setup for baby shower celebrations",
-    },
-  },
-  {
-    slug: "wedding-decoration",
-    image: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
-      alt: "Event Wala Dost balloon decoration setup for wedding and engagement events",
-    },
-  },
-  {
-    slug: "car-decoration",
-    image: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
-      alt: "Event Wala Dost balloon decoration setup for car surprise celebrations",
-    },
-  },
-  {
-    slug: "room-decoration",
-    image: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
-      alt: "Event Wala Dost balloon decoration setup for room and hotel celebrations",
-    },
-  },
-  {
-    slug: "corporate-events",
-    image: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
-      alt: "Event Wala Dost balloon decoration setup for corporate events",
-    },
-  },
-  {
-    slug: "custom-theme-decoration",
-    image: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
-      alt: "Event Wala Dost balloon decoration setup for custom theme events",
-    },
-  },
-] as const satisfies readonly ServiceImageOverride[];
+})) as readonly ServiceImageOverride[];
 
-const defaultServiceGalleries = [
+export const legacyRemoteServiceGalleries = [
   {
     slug: "birthday-decoration",
     images: [
@@ -451,10 +418,27 @@ const defaultServiceGalleries = [
   },
 ] as const satisfies readonly ServiceGalleryOverride[];
 
+const defaultServiceGalleries = defaultServiceCards.map((service) => ({
+  slug: service.slug,
+  images: [
+    {
+      src: service.image,
+      alt: service.alt,
+    },
+    ...defaultServiceCards
+      .filter((galleryService) => galleryService.slug !== service.slug)
+      .slice(0, 5)
+      .map((galleryService) => ({
+        src: galleryService.image,
+        alt: galleryService.alt,
+      })),
+  ],
+})) as readonly ServiceGalleryOverride[];
+
 export const defaultMedia = {
   hero: {
-    src: "/images/hero/home-hero-balloon-decoration.webp",
-    mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
+    src: HOME_HERO_IMAGE,
+    mobileSrc: HOME_HERO_MOBILE_IMAGE,
     alt: "Luxury balloon decoration for birthday and anniversary events by Event Wala Dost",
   },
   serviceCards: defaultServiceCards,
@@ -469,99 +453,99 @@ export const defaultMedia = {
 export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
   jaipur: {
     hero: {
-      src: "/images/city-hero/jaipur-hero-balloon-decoration.webp",
-      mobileSrc: "/images/city-hero/jaipur-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Jaipur",
     },
   },
   sikar: {
     hero: {
-      src: "/images/hero/home-hero-balloon-decoration.webp",
-      mobileSrc: "/images/hero/home-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services available in Sikar",
     },
   },
   ahmedabad: {
     hero: {
-      src: "/images/city-hero/ahmedabad-hero-balloon-decoration.webp",
-      mobileSrc:
-        "/images/city-hero/ahmedabad-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Ahmedabad",
     },
   },
   chandigarh: {
-    // Uses default media until real Chandigarh photos are added.
+    hero: {
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
+      alt: "Balloon decoration services in Chandigarh",
+    },
   },
   bangalore: {
     hero: {
-      src: "/images/city-hero/bangalore-hero-balloon-decoration.webp",
-      mobileSrc:
-        "/images/city-hero/bangalore-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Bangalore",
     },
   },
   chennai: {
     hero: {
-      src: "/images/cities/chennai-balloon-decoration.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Chennai",
     },
   },
   "delhi-ncr": {
     hero: {
-      src: "/images/city-hero/delhi-ncr-hero-balloon-decoration.webp",
-      mobileSrc:
-        "/images/city-hero/delhi-ncr-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Delhi NCR",
     },
   },
   gurgaon: {
     hero: {
-      src: "/images/city-hero/gurgaon-hero-balloon-decoration.webp",
-      mobileSrc:
-        "/images/city-hero/gurgaon-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Gurgaon",
     },
   },
   hyderabad: {
     hero: {
-      src: "/images/city-hero/hyderabad-hero-balloon-decoration.webp",
-      mobileSrc:
-        "/images/city-hero/hyderabad-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Hyderabad",
     },
   },
   kolkata: {
     hero: {
-      src: "/images/cities/kolkata-balloon-decoration.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Kolkata",
     },
   },
   mumbai: {
     hero: {
-      src: "/images/city-hero/mumbai-hero-balloon-decoration.webp",
-      mobileSrc: "/images/city-hero/mumbai-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Mumbai",
     },
   },
   noida: {
     hero: {
-      src: "/images/city-hero/noida-hero-balloon-decoration.webp",
-      mobileSrc: "/images/city-hero/noida-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Noida",
     },
   },
   pune: {
     hero: {
-      src: "/images/city-hero/pune-hero-balloon-decoration.webp",
-      mobileSrc: "/images/city-hero/pune-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Pune",
     },
   },
   udaipur: {
     hero: {
-      src: "/images/city-hero/udaipur-hero-balloon-decoration.webp",
-      mobileSrc:
-        "/images/city-hero/udaipur-hero-balloon-decoration-mobile.webp",
+      src: HOME_HERO_IMAGE,
+      mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Udaipur",
     },
   },
@@ -587,6 +571,10 @@ export function getHomeHero(): MediaImage {
 
 export function getCityHero(citySlug?: string): MediaImage {
   return getCityConfig(citySlug)?.hero ?? getHomeHero();
+}
+
+export function getCityCardImage(citySlug: string): string {
+  return cityCardImages[citySlug as CitySlug] ?? HOME_HERO_IMAGE;
 }
 
 export function getServiceMedia(citySlug?: string): ServiceMediaItem[] {

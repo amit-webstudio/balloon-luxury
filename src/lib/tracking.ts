@@ -62,6 +62,61 @@ function currentPagePath() {
   return window.location.pathname;
 }
 
+function trackGoogleEvent(
+  eventName: string,
+  eventParams: TrackingParams,
+) {
+  const hasGtmConsent = hasAnalyticsConsent() || hasMarketingConsent();
+
+  if (
+    hasGtmConsent &&
+    window.__ewdGtmLoaded &&
+    Array.isArray(window.dataLayer)
+  ) {
+    window.dataLayer.push({ event: eventName, ...eventParams });
+    return true;
+  }
+
+  if (hasAnalyticsConsent() && typeof window.gtag === "function") {
+    window.gtag("event", eventName, eventParams);
+    return true;
+  }
+
+  return false;
+}
+
+export function trackGooglePageView(params: TrackingParams = {}) {
+  if (typeof window === "undefined") return false;
+
+  return trackGoogleEvent(
+    "page_view",
+    cleanParams({
+      page_path: currentPagePath(),
+      ...params,
+    }),
+  );
+}
+
+export function trackMetaPageView(params: TrackingParams = {}) {
+  if (
+    typeof window === "undefined" ||
+    !hasMarketingConsent() ||
+    typeof window.fbq !== "function"
+  ) {
+    return false;
+  }
+
+  window.fbq(
+    "track",
+    "PageView",
+    cleanParams({
+      page_path: currentPagePath(),
+      ...params,
+    }),
+  );
+  return true;
+}
+
 export function trackEvent(
   eventName: TrackingEventName,
   params: TrackingParams = {},
@@ -73,15 +128,7 @@ export function trackEvent(
     ...params,
   });
 
-  if (hasAnalyticsConsent()) {
-    if (window.__ewdGtmLoaded && Array.isArray(window.dataLayer)) {
-      window.dataLayer.push({ event: eventName, ...eventParams });
-    }
-
-    if (typeof window.gtag === "function") {
-      window.gtag("event", eventName, eventParams);
-    }
-  }
+  trackGoogleEvent(eventName, eventParams);
 
   if (hasMarketingConsent() && typeof window.fbq === "function") {
     const metaEventName = metaStandardEvents[eventName];
@@ -96,26 +143,8 @@ export function trackEvent(
 }
 
 export function trackPageView(params: TrackingParams = {}) {
-  if (typeof window === "undefined") return;
-
-  const eventParams = cleanParams({
-    page_path: currentPagePath(),
-    ...params,
-  });
-
-  if (hasAnalyticsConsent()) {
-    if (window.__ewdGtmLoaded && Array.isArray(window.dataLayer)) {
-      window.dataLayer.push({ event: "page_view", ...eventParams });
-    }
-
-    if (typeof window.gtag === "function") {
-      window.gtag("event", "page_view", eventParams);
-    }
-  }
-
-  if (hasMarketingConsent() && typeof window.fbq === "function") {
-    window.fbq("track", "PageView", eventParams);
-  }
+  trackGooglePageView(params);
+  trackMetaPageView(params);
 }
 
 export const trackWhatsAppClick = (

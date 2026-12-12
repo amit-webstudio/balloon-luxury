@@ -11,7 +11,11 @@ import {
 } from "../../lib/consent";
 import { getServiceMedia } from "../../lib/cityMedia";
 import { supportedCities } from "../../lib/seo";
-import { trackPageView, trackServiceView } from "../../lib/tracking";
+import {
+  trackGooglePageView,
+  trackMetaPageView,
+  trackServiceView,
+} from "../../lib/tracking";
 
 function isGaId(value: string | undefined) {
   return Boolean(value && /^G-[A-Z0-9]+$/i.test(value));
@@ -77,12 +81,18 @@ export default function AnalyticsManager() {
   const [consent, setConsent] = useState<ConsentPreferences | null>(() =>
     getSavedConsent(),
   );
-  const lastPageViewPathRef = useRef<string | null>(null);
+  const [gaReady, setGaReady] = useState(false);
+  const [gtmReady, setGtmReady] = useState(false);
+  const [metaReady, setMetaReady] = useState(false);
+  const lastGooglePageViewPathRef = useRef<string | null>(null);
+  const lastMetaPageViewPathRef = useRef<string | null>(null);
   const serviceViewPathsRef = useRef(new Set<string>());
   const { gaId, gtmId, metaPixelId } = businessConfig.analytics;
-  const canLoadGa = isGaId(gaId) && consent?.analytics === true;
+  const hasValidGtmId = isGtmId(gtmId);
+  const canLoadGa =
+    isGaId(gaId) && !hasValidGtmId && consent?.analytics === true;
   const canLoadGtm =
-    isGtmId(gtmId) &&
+    hasValidGtmId &&
     (consent?.analytics === true || consent?.marketing === true);
   const canLoadMeta = isMetaPixelId(metaPixelId) && consent?.marketing === true;
   const context = useMemo(() => pageContext(pathname), [pathname]);
@@ -120,20 +130,49 @@ export default function AnalyticsManager() {
 
   useEffect(() => {
     if (!consent) return;
-    if (lastPageViewPathRef.current === pathname) return;
-    if (!consent.analytics && !consent.marketing) return;
 
-    lastPageViewPathRef.current = pathname;
-    trackPageView(context);
+    const googleReady = canLoadGtm ? gtmReady : canLoadGa ? gaReady : false;
+    const shouldTrackGoogle = canLoadGtm || canLoadGa;
+    const shouldTrackMeta = canLoadMeta;
+
+    if (
+      shouldTrackGoogle &&
+      googleReady &&
+      lastGooglePageViewPathRef.current !== pathname &&
+      trackGooglePageView(context)
+    ) {
+      lastGooglePageViewPathRef.current = pathname;
+    }
+
+    if (
+      shouldTrackMeta &&
+      metaReady &&
+      lastMetaPageViewPathRef.current !== pathname &&
+      trackMetaPageView(context)
+    ) {
+      lastMetaPageViewPathRef.current = pathname;
+    }
 
     if (
       context.service_slug &&
+      (!shouldTrackGoogle || googleReady) &&
+      (!shouldTrackMeta || metaReady) &&
       !serviceViewPathsRef.current.has(pathname)
     ) {
       serviceViewPathsRef.current.add(pathname);
       trackServiceView(context.service_slug, context);
     }
-  }, [consent, context, pathname]);
+  }, [
+    canLoadGa,
+    canLoadGtm,
+    canLoadMeta,
+    consent,
+    context,
+    gaReady,
+    gtmReady,
+    metaReady,
+    pathname,
+  ]);
 
   return (
     <>
@@ -143,26 +182,35 @@ export default function AnalyticsManager() {
             id="ewd-ga4"
             src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
             strategy="afterInteractive"
-          />
-          <Script id="ewd-ga4-init" strategy="afterInteractive">
-            {`
+            onReady={() => {
+              if (!gaId) return;
+
               window.dataLayer = window.dataLayer || [];
-              window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
-              window.gtag('consent', 'default', {
-                analytics_storage: 'granted',
-                ad_storage: '${consent?.marketing ? "granted" : "denied"}',
-                ad_user_data: '${consent?.marketing ? "granted" : "denied"}',
-                ad_personalization: '${consent?.marketing ? "granted" : "denied"}'
+              window.gtag =
+                window.gtag ||
+                function gtag(...args) {
+                  window.dataLayer?.push(args);
+                };
+              window.gtag("consent", "default", {
+                analytics_storage: "granted",
+                ad_storage: consent?.marketing ? "granted" : "denied",
+                ad_user_data: consent?.marketing ? "granted" : "denied",
+                ad_personalization: consent?.marketing ? "granted" : "denied",
               });
-              window.gtag('js', new Date());
-              window.gtag('config', '${gaId}', { send_page_view: false });
-            `}
-          </Script>
+              window.gtag("js", new Date());
+              window.gtag("config", gaId, { send_page_view: false });
+              setGaReady(true);
+            }}
+          />
         </>
       ) : null}
 
       {canLoadGtm ? (
-        <Script id="ewd-gtm" strategy="afterInteractive">
+        <Script
+          id="ewd-gtm"
+          strategy="afterInteractive"
+          onReady={() => setGtmReady(true)}
+        >
           {`
             window.dataLayer = window.dataLayer || [];
             if (!window.__ewdGtmLoaded) {
@@ -184,7 +232,11 @@ export default function AnalyticsManager() {
 
       {canLoadMeta ? (
         <>
-          <Script id="ewd-meta-init" strategy="afterInteractive">
+          <Script
+            id="ewd-meta-init"
+            strategy="afterInteractive"
+            onReady={() => setMetaReady(true)}
+          >
             {`
               !function(f,b,e,v,n,t,s)
               {if(f.fbq)return;n=f.fbq=function(){n.callMethod?

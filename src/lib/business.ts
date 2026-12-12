@@ -38,14 +38,8 @@ export const businessConfig = {
     process.env.NEXT_PUBLIC_AVAILABILITY_LABEL,
     "Available 24x7 For Bookings"
   ),
-  instagramUrl: withFallback(
-    process.env.NEXT_PUBLIC_INSTAGRAM_URL,
-    "https://www.instagram.com/eventwaladost"
-  ),
-  facebookUrl: withFallback(
-    process.env.NEXT_PUBLIC_FACEBOOK_URL,
-    "https://www.facebook.com/eventwaladost"
-  ),
+  instagramUrl: optionalPublicValue(process.env.NEXT_PUBLIC_INSTAGRAM_URL),
+  facebookUrl: optionalPublicValue(process.env.NEXT_PUBLIC_FACEBOOK_URL),
   analytics: {
     gaId: optionalPublicValue(process.env.NEXT_PUBLIC_GA_ID),
     gtmId: optionalPublicValue(process.env.NEXT_PUBLIC_GTM_ID),

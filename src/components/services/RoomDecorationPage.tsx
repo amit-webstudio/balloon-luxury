@@ -12,6 +12,10 @@ import {
 } from "../../lib/cityMedia";
 import RoomDecorationGallery from "./RoomDecorationGallery";
 import RoomDecorationQuoteForm from "./RoomDecorationQuoteForm";
+import {
+  ServiceHeroBenefitChips,
+  ServiceHeroTrustStats,
+} from "./ServiceHeroPills";
 
 type RoomDecorationPageProps = {
   cityName?: string;
@@ -174,6 +178,13 @@ export default function RoomDecorationPage({
   const areaLine =
     (cityName && cityAreaHighlights[cityName]) ||
     "We plan each setup around access, room rules, available time and the way the surprise should feel when the door opens.";
+  const heroHeadingClassName =
+    "mt-6 max-w-5xl bg-gradient-to-r from-[#ffd21f] via-[#f4b63d] to-[#fff0a8] bg-clip-text text-4xl font-black leading-tight text-transparent drop-shadow-[0_10px_30px_rgba(0,0,0,0.78)] sm:text-6xl md:text-7xl";
+  const heroFeatures = [
+    "Home, bedroom and hotel room setups",
+    "Birthday, anniversary and proposal themes",
+    "Balloons, flowers, lights and personalised details",
+  ];
 
   return (
     <main className="bg-[#fffaf7] text-gray-950">
@@ -194,33 +205,21 @@ export default function RoomDecorationPage({
           <p className="w-fit rounded-full border border-yellow-300/25 bg-yellow-300/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.28em] text-yellow-200 backdrop-blur-md">
             BEAUTIFUL SURPRISES IN PRIVATE SPACES
           </p>
-          <h1 className="mt-6 max-w-5xl text-4xl font-black leading-tight sm:text-6xl md:text-7xl">
+          <h1 className={heroHeadingClassName}>
             {cityOrGeneral(
               cityName,
               "Room & Hotel Decoration in {city}",
               "Room & Hotel Decoration",
             )}
           </h1>
+          <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             Elegant balloon, flower, candle and fairy-light decoration for
             birthdays, anniversaries, proposals, honeymoon stays and romantic
             room surprises.
           </p>
 
-          <div className="mt-6 grid max-w-3xl gap-3 text-sm font-semibold text-white/88 sm:grid-cols-3">
-            {[
-              "Home, bedroom and hotel room setups",
-              "Birthday, anniversary and proposal themes",
-              "Balloons, flowers, lights and personalised details",
-            ].map((item) => (
-              <div
-                key={item}
-                className="rounded-2xl border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-md"
-              >
-                {item}
-              </div>
-            ))}
-          </div>
+          <ServiceHeroBenefitChips items={heroFeatures} />
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <TrackedBookLink
@@ -258,7 +257,7 @@ export default function RoomDecorationPage({
             &ldquo;A room becomes part of the memory when every light, flower
             and balloon is placed for the moment someone opens the door.&rdquo;
           </blockquote>
-          <h2 className="mt-8 text-2xl font-black leading-tight text-gray-950 sm:text-4xl">
+          <h2 className="mt-8 text-2xl font-black leading-tight gradient-heading sm:text-4xl">
             {cityOrGeneral(
               cityName,
               "Room decoration in {city}, designed around the surprise moment",
@@ -297,7 +296,7 @@ export default function RoomDecorationPage({
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               Decoration Notes
             </p>
-            <h2 className="mt-3 max-w-md text-3xl font-black leading-tight sm:text-5xl">
+            <h2 className="mt-3 max-w-md text-3xl font-black leading-tight gradient-heading sm:text-5xl">
               Private-space styling that feels warm, organised and easy to enjoy.
             </h2>
           </div>
@@ -390,7 +389,7 @@ export default function RoomDecorationPage({
               <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
                 Pricing
               </p>
-              <h2 className="mt-3 font-serif text-4xl italic leading-tight text-[#2f2038] sm:text-6xl">
+              <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Pricing starts from{" "}
                 <span className="whitespace-nowrap">&#8377;2,499</span>
               </h2>
@@ -440,7 +439,7 @@ export default function RoomDecorationPage({
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               FAQs
             </p>
-            <h2 className="mt-3 text-3xl font-black sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
               Room and hotel decoration questions
             </h2>
           </div>
@@ -468,7 +467,7 @@ export default function RoomDecorationPage({
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               You Might Also Love
             </p>
-            <h2 className="mt-3 text-3xl font-black sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
               More celebration ideas
             </h2>
           </div>
@@ -511,7 +510,7 @@ export default function RoomDecorationPage({
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-yellow-300">
               Booking
             </p>
-            <h2 className="mt-3 text-3xl font-black leading-tight sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-black leading-tight gradient-heading sm:text-5xl">
               Plan your room or hotel decoration with Event Wala Dost.
             </h2>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/72">

@@ -5,6 +5,10 @@ export const siteUrl = businessConfig.siteUrl;
 export const siteName = businessConfig.siteName;
 export const phoneNumber = businessConfig.phoneNumber;
 export const ogImage = businessConfig.ogImage;
+export const socialProfileUrls = [
+  businessConfig.instagramUrl,
+  businessConfig.facebookUrl,
+].filter((url): url is string => Boolean(url));
 
 export const cities = [
   { slug: "jaipur", name: "Jaipur" },
@@ -111,4 +115,5 @@ export const localBusinessSchema = {
     "@type": "City",
     name: city.name,
   })),
+  ...(socialProfileUrls.length > 0 ? { sameAs: socialProfileUrls } : {}),
 };

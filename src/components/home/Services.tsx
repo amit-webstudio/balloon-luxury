@@ -34,6 +34,7 @@ export default function Services({
   city?: string;
   cityImages?: ServiceCityImages;
 }) {
+  const isHomepage = !city;
   const citySlug = getCitySlug(city);
   const services = getServiceMedia(citySlug).map((service, index) => {
     const defaultHref = `/services/${service.slug}` as ServiceImageKey;
@@ -60,18 +61,20 @@ export default function Services({
   return (
     <section
       id="services"
-      className="bg-gradient-to-b from-white via-blue-50 to-white px-4 py-12 sm:px-6 md:py-16 lg:py-20"
+      className={`bg-gradient-to-b from-white via-blue-50 to-white px-4 sm:px-6 ${
+        isHomepage ? "py-10 md:py-12 lg:py-14" : "py-12 md:py-16 lg:py-20"
+      }`}
     >
       <div className="mx-auto max-w-7xl">
 
         {/* TOP */}
-        <div className="mb-8 text-center sm:mb-10 md:mb-12">
+        <div className={`text-center ${isHomepage ? "mb-6 sm:mb-8" : "mb-8 sm:mb-10 md:mb-12"}`}>
 
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-purple-600">
             Decoration Categories
           </p>
 
-          <h2 className="mt-3 text-2xl font-black sm:text-4xl md:text-5xl gradient-heading-secondary">
+          <h2 className="mt-3 text-2xl font-black sm:text-4xl md:text-5xl gradient-heading">
             {city ? `Decoration Services in ${city}` : "Our Decoration Services"}
           </h2>
 
@@ -84,7 +87,9 @@ export default function Services({
         </div>
 
         {/* GRID */}
-        <div className="grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5 xl:grid-cols-4">
+        <div className={`grid items-stretch sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 ${
+          isHomepage ? "gap-3 lg:gap-4" : "gap-4 lg:gap-5"
+        }`}>
 
           {services.map((service) => (
 
@@ -104,9 +109,11 @@ export default function Services({
                     city_slug: citySlug || undefined,
                   })
                 }
-                className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-white/80 bg-white shadow-md shadow-purple-950/5 ring-1 ring-black/5 transition duration-300 hover:-translate-y-1.5 hover:border-purple-200 hover:shadow-xl hover:shadow-purple-950/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-500"
+                className={`group flex h-full flex-col overflow-hidden border border-white/80 bg-white shadow-md shadow-purple-950/5 ring-1 ring-black/5 transition duration-300 hover:-translate-y-1.5 hover:border-purple-200 hover:shadow-xl hover:shadow-purple-950/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 ${
+                  isHomepage ? "rounded-[22px]" : "rounded-[28px]"
+                }`}
               >
-                <div className="relative h-48 overflow-hidden sm:h-56">
+                <div className={`relative overflow-hidden ${isHomepage ? "h-40 sm:h-44" : "h-48 sm:h-56"}`}>
 
                   <FallbackImage
                     src={service.image}
@@ -121,15 +128,15 @@ export default function Services({
 
                 </div>
 
-                <div className="flex flex-1 flex-col p-5 sm:p-6">
-                  <div className="flex items-start justify-between gap-4">
-                    <h3 className="text-lg font-bold leading-snug text-gray-900 sm:text-xl">
+                <div className={`flex flex-1 flex-col ${isHomepage ? "p-4 sm:p-5" : "p-5 sm:p-6"}`}>
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className={`${isHomepage ? "text-base sm:text-lg" : "text-lg sm:text-xl"} font-bold leading-snug text-gray-900`}>
                       {service.title}
                     </h3>
 
                     <span
                       aria-hidden="true"
-                      className="mt-1 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-purple-50 text-purple-700 transition duration-300 group-hover:bg-purple-600 group-hover:text-white"
+                      className={`${isHomepage ? "h-8 w-8" : "h-9 w-9"} mt-1 inline-flex shrink-0 items-center justify-center rounded-full bg-purple-50 text-purple-700 transition duration-300 group-hover:bg-purple-600 group-hover:text-white`}
                     >
                       <svg
                         viewBox="0 0 24 24"
@@ -146,7 +153,7 @@ export default function Services({
                     </span>
                   </div>
 
-                  <p className="mt-3 text-sm leading-relaxed text-gray-600">
+                  <p className={`${isHomepage ? "mt-2 leading-6" : "mt-3 leading-relaxed"} text-sm text-gray-600`}>
                     {service.description}
                   </p>
                 </div>

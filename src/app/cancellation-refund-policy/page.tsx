@@ -129,7 +129,7 @@ export default function CancellationRefundPolicyPage() {
               <h2 className="text-lg font-black text-gray-950">Need to discuss a booking?</h2>
               <div className="mt-4 space-y-3 text-sm leading-7 text-gray-700">
                 <p>
-                  Contact us on <a href={`tel:${phoneNumber}`} className="font-semibold text-purple-700">{phoneNumber}</a> or send a WhatsApp message for booking support.
+                  Contact us on <a href={`tel:${phoneNumber}`} data-gtm-event="call_click" className="font-semibold text-purple-700">{phoneNumber}</a> or send a WhatsApp message for booking support.
                 </p>
                 <p>
                   Please share your booking details, event date and any written confirmation so the request can be assessed accurately.

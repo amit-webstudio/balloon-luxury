@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   CONSENT_SETTINGS_EVENT,
   getSavedConsent,
@@ -17,6 +17,8 @@ export default function CookieConsent() {
   const [view, setView] = useState<ConsentView>("banner");
   const [analytics, setAnalytics] = useState(() => savedConsent?.analytics ?? false);
   const [marketing, setMarketing] = useState(() => savedConsent?.marketing ?? false);
+  const panelRef = useRef<HTMLElement>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     const openSettings = () => {
@@ -35,6 +37,43 @@ export default function CookieConsent() {
     };
   }, []);
 
+  useEffect(() => {
+    if (!visible) return;
+
+    document.body.dataset.cookieConsentOpen = "true";
+
+    return () => {
+      delete document.body.dataset.cookieConsentOpen;
+    };
+  }, [visible]);
+
+  useEffect(() => {
+    if (!visible || view !== "preferences") return;
+
+    previousFocusRef.current =
+      document.activeElement instanceof HTMLElement
+        ? document.activeElement
+        : null;
+
+    const firstFocusable = panelRef.current?.querySelector<HTMLElement>(
+      "button, input, a",
+    );
+    firstFocusable?.focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setView("banner");
+        previousFocusRef.current?.focus();
+      }
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [visible, view]);
+
   const applyConsent = (preferences: Pick<ConsentPreferences, "analytics" | "marketing">) => {
     saveConsent(preferences);
     setAnalytics(preferences.analytics);
@@ -47,6 +86,7 @@ export default function CookieConsent() {
 
   return (
     <section
+      ref={panelRef}
       role={view === "preferences" ? "dialog" : "region"}
       aria-modal={view === "preferences" ? "true" : undefined}
       aria-labelledby="cookie-consent-title"

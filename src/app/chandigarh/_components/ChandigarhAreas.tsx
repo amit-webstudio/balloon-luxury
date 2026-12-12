@@ -15,7 +15,7 @@ export default function ChandigarhAreas() {
             <p className="text-sm font-semibold uppercase tracking-[0.35em] text-rose-500">
               CHANDIGARH TRICITY COVERAGE
             </p>
-            <h2 className="mt-4 text-3xl font-bold tracking-tight text-gray-950 sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-bold tracking-tight text-gray-950 gradient-heading sm:text-4xl">
               Service Areas In Chandigarh
             </h2>
             <p className="mt-5 text-base leading-8 text-gray-600 sm:text-lg">

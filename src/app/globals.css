@@ -64,6 +64,30 @@ body {
   background-clip: text;
 }
 
+/* Premium hero-only heading treatment */
+.hero-heading-gradient {
+  background: linear-gradient(100deg,
+    #fff8d6 0%,
+    #facc15 48%,
+    #fff8d6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 7px 22px rgba(0, 0, 0, 0.72);
+}
+
+/* Blog/light-background main heading treatment */
+.hero-heading-light {
+  background: linear-gradient(100deg,
+    #17110a 0%,
+    #5b3a0c 38%,
+    #b87912 68%,
+    #24170a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
 @keyframes slider {
   0% {
     transform: translateX(0);
@@ -92,21 +116,38 @@ body {
   animation: gallery 40s linear infinite;
 }
 
-.review-slider {
-  overflow: hidden;
-  position: relative;
-  width: 100%;
+@keyframes reviewsMarquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
 }
 
-.review-track {
+.reviews-marquee-track {
   display: flex;
-  gap: 20px;
+  flex-wrap: nowrap;
   width: max-content;
-  animation: reviewscroll 30s linear infinite;
+  will-change: transform;
+  animation: reviewsMarquee 140s linear infinite !important;
+  animation-play-state: running !important;
 }
 
-.review-slider:hover .review-track {
-  animation-play-state: paused;
+.reviews-marquee-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.reviews-marquee-track.is-touch-paused {
+  animation-play-state: paused !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .reviews-marquee-viewport:hover .reviews-marquee-track {
+    animation-play-state: paused !important;
+  }
 }
 
 .floating-whatsapp-button {
@@ -114,16 +155,6 @@ body {
   bottom: 6rem;
   left: 1.25rem;
   z-index: 9999;
-}
-
-@keyframes reviewscroll {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(-50%);
-  }
 }
 
 body {

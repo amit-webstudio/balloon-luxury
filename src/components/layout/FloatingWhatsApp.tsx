@@ -7,6 +7,7 @@ export default function FloatingWhatsApp() {
   return (
     <a
       href={createWhatsAppUrl(buildPageWhatsAppMessage({ page: "home" }))}
+      data-gtm-event="whatsapp_click"
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackWhatsAppClick("floating_whatsapp")}

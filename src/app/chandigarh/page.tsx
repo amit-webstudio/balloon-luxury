@@ -7,10 +7,10 @@ import {
   createCityMetadata,
   ogImage,
   phoneNumber,
+  socialProfileUrls,
   siteName,
   siteUrl,
 } from "../../lib/seo";
-import { businessConfig } from "../../lib/business";
 import { chandigarhAreas } from "./areas";
 
 const Services = dynamic(() => import("../../components/home/Services"));
@@ -41,7 +41,7 @@ export default function ChandigarhPage() {
       "@type": "Place",
       name: area,
     })),
-    sameAs: [businessConfig.instagramUrl, businessConfig.facebookUrl],
+    ...(socialProfileUrls.length > 0 ? { sameAs: socialProfileUrls } : {}),
   };
 
   return (

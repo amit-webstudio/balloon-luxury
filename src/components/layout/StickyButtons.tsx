@@ -15,6 +15,7 @@ export default function StickyButtons() {
         <div className="flex gap-1.5">
           <a
             href={businessConfig.telHref}
+            data-gtm-event="call_click"
             onClick={() => trackCallClick("sticky_buttons_call")}
             className="group flex min-h-12 min-w-0 flex-1 basis-0 items-center justify-center gap-1 rounded-2xl border border-white/10 bg-neutral-950 px-1.5 py-3 text-[11px] font-bold text-white shadow-[0_8px_20px_rgba(0,0,0,0.18)] transition duration-200 hover:-translate-y-0.5 active:scale-[0.97] active:bg-neutral-800 sm:text-sm"
           >
@@ -26,6 +27,7 @@ export default function StickyButtons() {
 
           <a
             href={createWhatsAppUrl(buildPageWhatsAppMessage({ page: "home" }))}
+            data-gtm-event="whatsapp_click"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackWhatsAppClick("sticky_buttons_whatsapp")}
@@ -44,6 +46,7 @@ export default function StickyButtons() {
                 message: "I want to book decoration for an upcoming event.",
               }),
             )}
+            data-gtm-event="whatsapp_click"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => {

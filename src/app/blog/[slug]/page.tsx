@@ -163,7 +163,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
             <p className="mt-8 text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               {post.category}
             </p>
-            <h1 className="mt-4 text-4xl font-black leading-tight sm:text-6xl">
+            <h1 className="mt-4 text-4xl font-black leading-tight hero-heading-light sm:text-6xl">
               {post.title}
             </h1>
             <p className="mt-5 max-w-3xl text-base leading-8 text-gray-600 sm:text-lg">
@@ -223,7 +223,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                       <HeadingTag
                         className={
                           section.level === 2
-                            ? "font-serif text-3xl italic leading-tight text-[#2f2038] sm:text-4xl"
+                            ? "font-serif text-3xl italic leading-tight gradient-heading sm:text-4xl"
                             : "text-2xl font-black leading-tight text-gray-950"
                         }
                       >
@@ -247,7 +247,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               FAQs
             </p>
-            <h2 className="mt-3 text-3xl font-black sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
               Common questions
             </h2>
             <div className="mt-8 grid gap-4 md:grid-cols-2">
@@ -273,7 +273,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
               Relevant Services
             </p>
-            <h2 className="mt-3 text-3xl font-black sm:text-5xl">
+            <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
               Plan the decoration
             </h2>
             <div className="mt-8 grid gap-4 md:grid-cols-3">
@@ -299,7 +299,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
               <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
                 Related Blogs
               </p>
-              <h2 className="mt-3 text-3xl font-black sm:text-5xl">
+              <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
                 Keep reading
               </h2>
               <div className="mt-8 grid gap-4 md:grid-cols-3">
@@ -331,7 +331,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
               <p className="text-xs font-semibold uppercase tracking-[0.34em] text-yellow-300">
                 Booking
               </p>
-              <h2 className="mt-3 text-3xl font-black leading-tight sm:text-5xl">
+              <h2 className="mt-3 text-3xl font-black leading-tight gradient-heading sm:text-5xl">
                 Want help planning your decoration?
               </h2>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-white/72">

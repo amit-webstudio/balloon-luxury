@@ -21,6 +21,28 @@ const footerServices = [
   },
 ];
 
+function isConfiguredUrl(value: string | undefined) {
+  if (!value || value === "#") return false;
+
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" || url.protocol === "http:";
+  } catch {
+    return false;
+  }
+}
+
+const socialLinks = [
+  {
+    label: "Instagram",
+    href: businessConfig.instagramUrl,
+  },
+  {
+    label: "Facebook",
+    href: businessConfig.facebookUrl,
+  },
+].filter((link) => isConfiguredUrl(link.href));
+
 export default function Footer() {
   return (
     <footer className="bg-neutral-950 px-4 py-12 pb-24 text-white sm:px-6 md:py-16 md:pb-16 lg:py-20">
@@ -53,7 +75,7 @@ export default function Footer() {
             <Link href="/blog">Blog</Link>
             <Link href="/city">Select City</Link>
             <Link href="/#gallery">Gallery</Link>
-            <Link href="/#reviews">Reviews</Link>
+            <Link href="/#trust">Trust</Link>
             <Link href="/contact-us">Contact Us</Link>
           </div>
         </div>
@@ -77,6 +99,7 @@ export default function Footer() {
         <div className="mt-5 flex flex-col gap-3 text-gray-400 sm:flex-row sm:items-center sm:gap-6">
           <a
             href={businessConfig.telHref}
+            data-gtm-event="call_click"
             onClick={() => trackCallClick("footer_call")}
           >
             {businessConfig.phoneDisplay}
@@ -84,6 +107,7 @@ export default function Footer() {
 
           <a
             href={createWhatsAppUrl(buildPageWhatsAppMessage({ page: "contact" }))}
+            data-gtm-event="whatsapp_click"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackWhatsAppClick("footer_whatsapp")}
@@ -93,6 +117,23 @@ export default function Footer() {
 
           <p>{businessConfig.availabilityLabel}</p>
         </div>
+
+        {socialLinks.length > 0 ? (
+          <div className="mt-5 flex flex-wrap gap-3">
+            {socialLinks.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Visit Event Wala Dost on ${link.label}`}
+                className="rounded-full border border-white/10 px-4 py-2 text-sm font-semibold text-gray-300 transition hover:border-white/30 hover:text-white focus:outline-none focus:ring-2 focus:ring-white/50"
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
+        ) : null}
       </div>
 
       <div className="mx-auto mt-10 max-w-7xl border-t border-white/10 pt-6">

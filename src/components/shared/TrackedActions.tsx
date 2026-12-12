@@ -38,6 +38,7 @@ export function TrackedWhatsAppLink({
   return (
     <a
       href={href}
+      data-gtm-event="whatsapp_click"
       target={target}
       rel={rel}
       onClick={() => {
@@ -69,6 +70,7 @@ export function TrackedCallLink({
   return (
     <a
       href={href}
+      data-gtm-event="call_click"
       onClick={() => trackCallClick(location, params)}
       className={className}
     >

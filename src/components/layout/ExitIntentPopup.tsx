@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { trackExitOfferClaim, trackWhatsAppClick } from "../../lib/tracking";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
+import { getSavedConsent } from "../../lib/consent";
 
 const whatsappUrl = createWhatsAppUrl(
   buildPageWhatsAppMessage({
@@ -57,10 +58,19 @@ export default function ExitIntentPopup() {
   const lastScrollYRef = useRef(0);
   const lastScrollTimeRef = useRef(0);
   const maxScrollYRef = useRef(0);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
+
+  const closePopup = useCallback(() => {
+    hasShownRef.current = true;
+    setOpen(false);
+  }, []);
 
   useEffect(() => {
     const showPopup = () => {
       if (hasShownRef.current) return;
+      if (!getSavedConsent()) return;
+      if (document.body.dataset.cookieConsentOpen === "true") return;
       if (document.body.dataset.bookingPopupOpen === "true") return;
       hasShownRef.current = true;
       setOpen(true);
@@ -115,23 +125,40 @@ export default function ExitIntentPopup() {
   useEffect(() => {
     if (!open) return;
 
+    previousFocusRef.current =
+      document.activeElement instanceof HTMLElement
+        ? document.activeElement
+        : null;
+
     document.body.dataset.exitIntentPopupOpen = "true";
+    const originalOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeButtonRef.current?.focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        closePopup();
+      }
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
 
     return () => {
       delete document.body.dataset.exitIntentPopupOpen;
+      document.body.style.overflow = originalOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+      previousFocusRef.current?.focus();
     };
-  }, [open]);
-
-  const closePopup = () => {
-    hasShownRef.current = true;
-    setOpen(false);
-  };
+  }, [closePopup, open]);
 
   return (
     <AnimatePresence>
       {open && (
         <motion.div
           className="fixed inset-0 z-[10000] flex items-center justify-center bg-black/40 px-4 py-6 backdrop-blur-md"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget) closePopup();
+          }}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -150,6 +177,7 @@ export default function ExitIntentPopup() {
             <div className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-pink-300 to-transparent" />
 
             <button
+              ref={closeButtonRef}
               type="button"
               onClick={closePopup}
               className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-xl leading-none text-gray-500 shadow-sm transition hover:border-gray-300 hover:text-gray-950 active:scale-95"
@@ -189,6 +217,7 @@ export default function ExitIntentPopup() {
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <a
                 href={whatsappUrl}
+                data-gtm-event="whatsapp_click"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {

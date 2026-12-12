@@ -22,6 +22,28 @@ export const metadata: Metadata = createPageMetadata({
   ],
 });
 
+function isConfiguredUrl(value: string | undefined) {
+  if (!value || value === "#") return false;
+
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" || url.protocol === "http:";
+  } catch {
+    return false;
+  }
+}
+
+const socialLinks = [
+  {
+    label: "Instagram",
+    href: businessConfig.instagramUrl,
+  },
+  {
+    label: "Facebook",
+    href: businessConfig.facebookUrl,
+  },
+].filter((link) => isConfiguredUrl(link.href));
+
 export default function ContactUsPage() {
   return (
     <main className="min-h-screen bg-[#fffaf7] text-gray-950">
@@ -97,6 +119,26 @@ export default function ContactUsPage() {
                   ))}
                 </ul>
               </div>
+
+              {socialLinks.length > 0 ? (
+                <div className="mt-8 rounded-[28px] border border-gray-100 bg-white p-6 shadow-sm">
+                  <h2 className="text-lg font-black text-gray-950">Social links</h2>
+                  <div className="mt-4 flex flex-wrap gap-3">
+                    {socialLinks.map((link) => (
+                      <a
+                        key={link.label}
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Visit Event Wala Dost on ${link.label}`}
+                        className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 text-sm font-semibold text-purple-700 transition hover:border-purple-400 hover:bg-purple-100 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                      >
+                        {link.label}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
 
               <div className="mt-8 rounded-[28px] border border-gray-100 bg-white p-6 shadow-sm">
                 <h2 className="text-lg font-black text-gray-950">Booking guidance</h2>

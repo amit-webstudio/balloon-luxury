@@ -1,23 +1,7 @@
 import Image from "next/image";
 
+import { getCityCardImage } from "../../lib/cityMedia";
 import { cities } from "../../lib/seo";
-
-const cityImages: Record<(typeof cities)[number]["slug"], string> = {
-  jaipur: "/images/cities/jaipur-balloon-decoration.webp",
-  sikar: "/images/hero/home-hero-balloon-decoration.webp",
-  "delhi-ncr": "/images/cities/delhi-ncr-balloon-decoration.webp",
-  gurgaon: "/images/cities/gurgaon-balloon-decoration.webp",
-  mumbai: "/images/cities/mumbai-balloon-decoration.webp",
-  ahmedabad: "/images/cities/ahemdabad-balloon-decoration.webp",
-  chandigarh: "/images/hero/home-hero-balloon-decoration.webp",
-  bangalore: "/images/cities/bangalore-balloon-decoration.webp",
-  hyderabad: "/images/cities/hydrabad-balloon-decoration.webp",
-  udaipur: "/images/cities/udaipur-balloon-decoration.webp",
-  noida: "/images/cities/noida-balloon-decoration.webp",
-  pune: "/images/cities/pune-balloon-decoration.webp",
-  chennai: "/images/cities/chennai-balloon-decoration.webp",
-  kolkata: "/images/cities/kolkata-balloon-decoration.webp",
-};
 
 const cityImageAlts: Record<(typeof cities)[number]["slug"], string> = {
   jaipur: "Balloon decoration services in Jaipur",
@@ -36,16 +20,31 @@ const cityImageAlts: Record<(typeof cities)[number]["slug"], string> = {
   kolkata: "Balloon decoration services in Kolkata",
 };
 
+const homepageCitySlugs = new Set([
+  "jaipur",
+  "delhi-ncr",
+  "gurgaon",
+  "mumbai",
+  "ahmedabad",
+  "chandigarh",
+  "bangalore",
+  "hyderabad",
+  "chennai",
+  "kolkata",
+]);
+
+const homepageCities = cities.filter((city) => homepageCitySlugs.has(city.slug));
+
 export default function Cities() {
   return (
     <section
       id="cities"
-      className="overflow-hidden bg-gradient-to-b from-white via-blue-50 to-white px-4 py-12 sm:px-6 md:py-16 lg:py-20"
+      className="overflow-hidden bg-gradient-to-b from-white via-blue-50 to-white px-4 py-10 sm:px-6 md:py-12 lg:py-14"
     >
       <div className="mx-auto max-w-7xl">
 
         {/* TOP */}
-        <div className="mb-8 text-center sm:mb-10 md:mb-12 px-4 sm:px-6">
+        <div className="mb-6 px-4 text-center sm:mb-8 sm:px-6">
 
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-blue-600">
             Our Cities
@@ -69,17 +68,17 @@ export default function Cities() {
         {/* SLIDER */}
         <div className="relative">
 
-          <div className="flex animate-slider gap-4 sm:gap-5 md:gap-6 w-max px-4">
+          <div className="flex w-max animate-slider gap-3 px-3 sm:gap-4">
 
-            {[...cities, ...cities].map((city, index) => (
+            {[...homepageCities, ...homepageCities].map((city, index) => (
               <a
                 key={index}
                 href={`/${city.slug}`}
-                className="group relative aspect-[4/3] w-56 flex-shrink-0 overflow-hidden rounded-[28px] sm:w-64 md:w-72"
+                className="group relative aspect-[4/3] w-44 flex-shrink-0 overflow-hidden rounded-[22px] sm:w-52 md:w-60"
               >
 
                 <Image
-                  src={cityImages[city.slug]}
+                  src={getCityCardImage(city.slug)}
                   alt={cityImageAlts[city.slug]}
                   width={1200}
                   height={900}
@@ -90,9 +89,9 @@ export default function Cities() {
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
-                <div className="absolute bottom-0 left-0 p-5 text-white">
-                  <h3 className="text-2xl font-black">{city.name}</h3>
-                  <p className="mt-2 text-sm text-white/80">
+                <div className="absolute bottom-0 left-0 p-4 text-white">
+                  <h3 className="text-xl font-black sm:text-2xl">{city.name}</h3>
+                  <p className="mt-1 text-xs text-white/80 sm:text-sm">
                     Luxury Balloon Decoration
                   </p>
                 </div>

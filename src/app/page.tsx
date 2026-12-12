@@ -7,6 +7,7 @@ const Cities = dynamic(() => import("../components/home/Cities"));
 const Services = dynamic(() => import("../components/home/Services"));
 const Gallery = dynamic(() => import("../components/home/Gallery"));
 const Pricing = dynamic(() => import("../components/home/Pricing"));
+const HowItWorks = dynamic(() => import("../components/home/HowItWorks"));
 const Reviews = dynamic(() => import("../components/home/Reviews"));
 const FAQ = dynamic(() => import("../components/home/FAQ"));
 const CTA = dynamic(() => import("../components/home/CTA"));
@@ -39,6 +40,8 @@ export default function Home() {
       <Gallery />
 
       <Pricing />
+
+      <HowItWorks />
 
       <Reviews />
       

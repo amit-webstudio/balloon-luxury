@@ -84,7 +84,7 @@ export default function BlogPage() {
           <p className="text-xs font-semibold uppercase tracking-[0.34em] text-purple-600">
             Event Wala Dost Blog
           </p>
-          <h1 className="mt-4 max-w-4xl text-4xl font-black leading-tight sm:text-6xl">
+          <h1 className="mt-4 max-w-4xl text-4xl font-black leading-tight hero-heading-light sm:text-6xl">
             Decoration ideas, planning notes and event styling guides.
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-8 text-gray-600 sm:text-lg">
@@ -113,7 +113,7 @@ export default function BlogPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-purple-600">
                 Coming Soon
               </p>
-              <h2 className="mt-4 text-3xl font-black sm:text-5xl">
+              <h2 className="mt-4 text-3xl font-black gradient-heading sm:text-5xl">
                 Blog articles are being prepared.
               </h2>
               <p className="mt-4 max-w-2xl text-base leading-8 text-gray-600">

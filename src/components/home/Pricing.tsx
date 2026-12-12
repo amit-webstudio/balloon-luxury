@@ -12,7 +12,7 @@ const packages = [
       "Basic balloon decoration",
       "Happy birthday foil",
       "Ceiling balloons",
-      "Best for small rooms",
+      "Suitable for small rooms",
     ],
     cta: "Book on WhatsApp",
     featured: false,
@@ -45,14 +45,14 @@ const packages = [
 
 export default function Pricing() {
   return (
-    <section className="bg-gradient-to-b from-white to-purple-50 px-4 py-12 sm:px-6 md:py-16 lg:py-20">
+    <section className="bg-gradient-to-b from-white to-purple-50 px-4 py-10 sm:px-6 md:py-12 lg:py-14">
       <div className="mx-auto max-w-7xl">
         <div className="text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-purple-600">
             Pricing
           </p>
 
-          <h2 className="mt-3 text-2xl font-black text-black sm:text-4xl md:text-5xl">
+          <h2 className="mt-3 text-2xl font-black gradient-heading sm:text-4xl md:text-5xl">
             Balloon Decoration Packages
           </h2>
 
@@ -61,7 +61,7 @@ export default function Pricing() {
           </p>
         </div>
 
-        <div className="mt-8 grid items-stretch gap-4 sm:mt-10 md:grid-cols-3 md:gap-5">
+        <div className="mt-6 grid items-stretch gap-4 sm:mt-8 md:grid-cols-3">
           {packages.map((item) => (
             <motion.div
               key={item.name}
@@ -69,7 +69,7 @@ export default function Pricing() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className={`relative flex h-full flex-col rounded-[28px] border bg-white p-6 shadow-md transition duration-300 hover:-translate-y-1.5 hover:shadow-xl md:p-7 ${
+              className={`relative flex h-full flex-col rounded-[22px] border bg-white p-5 shadow-md transition duration-300 hover:-translate-y-1.5 hover:shadow-xl md:p-6 ${
                 item.featured
                   ? "border-purple-500 shadow-xl"
                   : "border-black/10"
@@ -81,11 +81,11 @@ export default function Pricing() {
                 </div>
               )}
 
-              <h3 className="text-2xl font-bold">{item.name}</h3>
+              <h3 className="text-xl font-bold">{item.name}</h3>
 
-              <p className="mt-4 text-4xl font-black">{item.price}</p>
+              <p className="mt-3 text-3xl font-black">{item.price}</p>
 
-              <ul className="mt-5 flex-1 space-y-3 text-sm text-gray-600">
+              <ul className="mt-4 flex-1 space-y-2.5 text-sm text-gray-600">
                 {item.features.map((feature) => (
                   <li key={feature}>{feature}</li>
                 ))}
@@ -98,13 +98,14 @@ export default function Pricing() {
                     message: `I want to enquire about the ${item.name} decoration package.`,
                   }),
                 )}
+                data-gtm-event="whatsapp_click"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
                   trackWhatsAppClick(`pricing_${item.name}`);
                   trackBookingClick(`pricing_${item.name}`);
                 }}
-                className={`mt-8 block rounded-full px-6 py-4 text-center text-sm font-semibold transition hover:scale-105 ${
+                className={`mt-6 block rounded-full px-6 py-3 text-center text-sm font-semibold transition hover:scale-105 ${
                   item.featured
                     ? "bg-gradient-to-r from-purple-600 to-pink-600 text-white"
                     : "bg-black text-white"

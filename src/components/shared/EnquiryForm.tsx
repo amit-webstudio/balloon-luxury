@@ -160,6 +160,7 @@ export default function EnquiryForm({
   const [isOpening, setIsOpening] = useState(false);
   const [status, setStatus] = useState("");
   const cooldownUntilRef = useRef(0);
+  const formRef = useRef<HTMLFormElement>(null);
 
   const updateField = (
     event: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>,
@@ -196,7 +197,15 @@ export default function EnquiryForm({
     const nextErrors = validateForm(formData);
     setErrors(nextErrors);
 
-    if (Object.keys(nextErrors).length > 0) return;
+    if (Object.keys(nextErrors).length > 0) {
+      window.setTimeout(() => {
+        const firstInvalid = formRef.current?.querySelector<HTMLElement>(
+          '[aria-invalid="true"]',
+        );
+        firstInvalid?.focus();
+      }, 0);
+      return;
+    }
 
     const messageData: EnquiryMessageData = {
       name: formData.name.trim(),
@@ -216,6 +225,7 @@ export default function EnquiryForm({
       return;
     }
 
+    setStatus("Opening WhatsApp...");
     const opened = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 
     if (!opened) {
@@ -240,7 +250,7 @@ export default function EnquiryForm({
   };
 
   return (
-    <form className={className} onSubmit={handleSubmit} noValidate>
+    <form ref={formRef} className={className} onSubmit={handleSubmit} noValidate>
       <div className="hidden" aria-hidden="true">
         <label htmlFor="website">Website</label>
         <input

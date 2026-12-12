@@ -126,7 +126,11 @@ export default function PrivacyPolicyPage() {
               <h2 className="text-lg font-black text-gray-950">Contact</h2>
               <div className="mt-4 space-y-3 text-sm leading-7 text-gray-700">
                 <p>
-                  <a href={`tel:${phoneNumber}`} className="font-semibold text-purple-700">
+                  <a
+                    href={`tel:${phoneNumber}`}
+                    data-gtm-event="call_click"
+                    className="font-semibold text-purple-700"
+                  >
                     {phoneNumber}
                   </a>
                 </p>
@@ -135,6 +139,7 @@ export default function PrivacyPolicyPage() {
                     href={createWhatsAppUrl(
                       buildPageWhatsAppMessage({ page: "contact" }),
                     )}
+                    data-gtm-event="whatsapp_click"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-semibold text-purple-700"

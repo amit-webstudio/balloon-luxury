@@ -136,7 +136,7 @@ export default function TermsAndConditionsPage() {
               <h2 className="text-lg font-black text-gray-950">Need help?</h2>
               <div className="mt-4 space-y-3 text-sm leading-7 text-gray-700">
                 <p>
-                  Contact us on <a href={`tel:${phoneNumber}`} className="font-semibold text-purple-700">{phoneNumber}</a> or via WhatsApp for booking-related questions.
+                  Contact us on <a href={`tel:${phoneNumber}`} data-gtm-event="call_click" className="font-semibold text-purple-700">{phoneNumber}</a> or via WhatsApp for booking-related questions.
                 </p>
                 <p>
                   Please review our <Link href="/cancellation-refund-policy" className="font-semibold text-purple-700">Cancellation and Refund Policy</Link> for booking-specific terms.
