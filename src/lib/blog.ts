@@ -9425,7 +9425,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Explore balloon decoration services across Ahmedabad for birthdays, anniversaries, baby showers, room surprises, weddings, corporate events and customised celebrations.",
     category: "Ahmedabad Decoration Guides",
-    featuredImage: "/images/cities/ahemdabad-balloon-decoration.webp",
+    featuredImage: "/images/cities/ahmedabad-balloon-decoration.webp",
     imageAlt:
       "Balloon decoration services available across Ahmedabad for homes and event venues",
     author: "Event Wala Dost",
@@ -19766,7 +19766,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Understand balloon decoration prices in Sikar, including starting package ranges, inclusions and the factors that affect birthday, anniversary and venue decoration costs.",
     category: "Sikar Decoration Guides",
-    featuredImage: "/images/hero/home-hero-balloon-decoration.webp",
+    featuredImage: "/images/hero/home-hero-premium-balloon-decoration-desktop.webp",
     imageAlt: "Balloon decoration setup for a celebration in Sikar",
     author: "Event Wala Dost",
     publishedDate: "2026-06-26",
@@ -19905,7 +19905,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Need urgent balloon decoration in Sikar? Learn what same-day setups may be possible, what details to share and how availability is confirmed.",
     category: "Sikar Decoration Guides",
-    featuredImage: "/images/hero/home-hero-balloon-decoration.webp",
+    featuredImage: "/images/hero/home-hero-premium-balloon-decoration-desktop.webp",
     imageAlt: "Same-day balloon decoration setup for a celebration in Sikar",
     author: "Event Wala Dost",
     publishedDate: "2026-06-26",
@@ -20044,7 +20044,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Learn how to compare balloon decorators in Sikar based on design quality, venue planning, package clarity, budget fit and booking reliability.",
     category: "Sikar Decoration Guides",
-    featuredImage: "/images/hero/home-hero-balloon-decoration.webp",
+    featuredImage: "/images/hero/home-hero-premium-balloon-decoration-desktop.webp",
     imageAlt: "Choosing a balloon decorator for a celebration in Sikar",
     author: "Event Wala Dost",
     publishedDate: "2026-06-26",
@@ -20179,7 +20179,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Explore balloon decoration service areas in Sikar for home setups, office décor, birthday parties, anniversaries and custom event celebrations.",
     category: "Sikar Decoration Guides",
-    featuredImage: "/images/hero/home-hero-balloon-decoration.webp",
+    featuredImage: "/images/hero/home-hero-premium-balloon-decoration-desktop.webp",
     imageAlt: "Balloon decoration service coverage guide for Sikar",
     author: "Event Wala Dost",
     publishedDate: "2026-06-26",
@@ -20305,7 +20305,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Plan birthday decoration at home in Sikar with easy balloon, backdrop, cake-table and photo-corner ideas that work well in smaller spaces.",
     category: "Sikar Birthday Decoration",
-    featuredImage: "/images/hero/home-hero-balloon-decoration.webp",
+    featuredImage: "/images/hero/home-hero-premium-balloon-decoration-desktop.webp",
     imageAlt: "Birthday decoration at home setup in Sikar",
     author: "Event Wala Dost",
     publishedDate: "2026-06-26",
