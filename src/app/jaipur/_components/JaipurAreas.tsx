@@ -22,14 +22,15 @@ export default function JaipurAreas() {
             </h2>
 
             <p className="mx-auto mt-4 max-w-4xl text-sm leading-relaxed text-gray-600 sm:text-base">
-              Event Wala Dost provides premium balloon decoration services in
-              Jaipur for birthdays, anniversaries, baby showers, proposal
-              setups, romantic room decorations, hotel room decoration, baby
-              welcome celebrations and surprise events. We serve major Jaipur
-              areas including Vaishali Nagar, Mansarovar, Malviya Nagar,
-              Jagatpura, Ajmer Road, Tonk Road, Pratap Nagar, Jhotwara,
-              Sanganer, C-Scheme, Raja Park and nearby locations with same day
-              decoration availability.
+              Hum Jaipur ke kai ilaakon mein decoration karte hain: Malviya
+              Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme,
+              Tonk Road, Ajmer Road, Pratap Nagar, Jhotwara, Sodala, Sanganer,
+              Durgapura, Vidhyadhar Nagar, Bani Park aur Sitapura. Ghar ho, flat
+              ho, hotel ya party hall — aapka function jahan bhi ho, hum wahin
+              sajawat kar dete hain. Agar aapka ilaaka is list mein nahi hai, to
+              bhi ek baar pooch lijiye. Booking ke time bas apna poora address
+              aur function ka time bata dijiye, taaki hum aapko sahi jaankari
+              de saken.
             </p>
 
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
