@@ -251,7 +251,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
               Common questions
             </h2>
             <div className="mt-8 grid gap-4 md:grid-cols-2">
-              {post.faq.slice(0, 4).map((faq) => (
+              {post.faq.map((faq) => (
                 <article
                   key={faq.question}
                   className="rounded-[24px] border border-gray-100 bg-white p-5 shadow-md shadow-purple-950/5"
