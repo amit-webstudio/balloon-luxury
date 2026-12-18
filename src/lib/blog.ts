@@ -23407,6 +23407,2047 @@ export const blogPosts: BlogPost[] = [
       "balloon-decoration-price-in-jaipur"
     ]
   },
+  {
+    "slug": "birthday-room-decoration-in-jaipur",
+    "title": "Birthday Room Decoration in Jaipur",
+    "excerpt": "Plan birthday room decoration in Jaipur with balloon setups for home, hotel or venue. Explore ideas, package costs and booking details with Event Wala Dost.",
+    "category": "Jaipur Birthday Ideas",
+    "featuredImage": "/images/blog/room-balloon-decoration-jaipur.webp",
+    "imageAlt": "Birthday room balloon decoration setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Birthday Room Decoration in Jaipur | Event Wala Dost",
+    "metaDescription": "Plan birthday room decoration in Jaipur with balloon setups for home, hotel or venue. Explore ideas, package costs and booking details with Event Wala Dost.",
+    "keywords": [
+      "birthday room decoration in Jaipur",
+      "birthday room balloon decoration Jaipur",
+      "surprise birthday room setup Jaipur",
+      "hotel room birthday decoration Jaipur",
+      "birthday decoration cost Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "A birthday feels more personal when the room is ready before the birthday person walks in. If you are planning a surprise for a family member, partner, child or friend, birthday room decoration in Jaipur can make the celebration feel planned without making the arrangements difficult for you. Event Wala Dost provides balloon decoration for birthdays and the team comes to the home, hotel or venue where you want the setup. You do not need a large party hall for a nice birthday setup. A bedroom, living room or a suitable corner at a venue can work. The decoration can be kept simple or made fuller depending on the space and the package you choose. Before booking, think about who the celebration is for, where the setup will go and what kind of look you have in mind.",
+    "contentSections": [
+      {
+        "id": "birthday-room-decoration-ideas-in-jaipur",
+        "heading": "Birthday Room Decoration Ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "Here are some ideas you can consider. Choose the one that suits the room and the person celebrating.",
+          "1. Simple balloon wall: A balloon arrangement on one wall gives the room a clear birthday corner. It works well when you want a neat setup without filling the whole room with decoration.",
+          "2. Bedside birthday setup: The decoration can be arranged around the bed or on the wall behind it. Keep enough open space so that people can move around and the room remains comfortable.",
+          "3. Birthday photo corner: Choose one suitable wall or corner for balloons and birthday pictures. It gives everyone a common place to take photos without needing a separate party area.",
+          "4. Surprise room entry: Plan the decoration in the room before the birthday person arrives. When they enter, the balloons and birthday arrangement are the first things they notice.",
+          "5. Decoration for a child: Use a cheerful balloon arrangement in a part of the room where the child can enjoy the celebration. Keep the setup away from walkways and anything that could be easily pulled down.",
+          "6. Decoration for a partner: A room setup can be kept calm and personal, with balloons arranged around a selected wall or bed area. It is a useful choice when you want to celebrate privately.",
+          "7. Hotel room birthday setup: If you are celebrating in a hotel, first confirm that decoration is allowed and check the room access rules. Share the room details and preferred setup area while discussing the booking.",
+          "8. Small family celebration: A simple room arrangement can make a family birthday feel special without needing a large gathering. Leave space for seating, food and movement."
+        ]
+      },
+      {
+        "id": "choosing-the-right-birthday-room-setup",
+        "heading": "Choosing the Right Birthday Room Setup",
+        "level": 2,
+        "paragraphs": [
+          "Start with the room size. A small bedroom may need decoration on just one wall, while a larger room may have space for a wider arrangement. Trying to cover every wall is not necessary. One well-planned area is often enough for the cake, pictures and family photos.",
+          "Next, consider the birthday person’s age and taste. A child may enjoy bright colours, while an adult may prefer a more restrained colour combination. If you are not sure, share a reference picture or explain the colours you like when discussing the setup. A reference helps communicate the general look, but the final arrangement should also suit the available room.",
+          "Think about the time of the surprise too. If the birthday person will be away from the room, decide who can give the team access. For a hotel or another venue, confirm the permitted entry time with the property before fixing the decoration schedule."
+        ]
+      },
+      {
+        "id": "birthday-room-decoration-cost-in-jaipur",
+        "heading": "Birthday Room Decoration Cost in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "The package options are:",
+          "Silver – ₹1,999",
+          "Gold – ₹4,999",
+          "Luxury – ₹9,999+",
+          "Choose a package according to the kind of setup you want and the space available. If you have a fixed budget, mention it while enquiring so the options can be discussed clearly. Do not assume that every room or reference photo will need the same arrangement. The final choice should be based on the setup being planned."
+        ]
+      },
+      {
+        "id": "setup-time-and-booking-details",
+        "heading": "Setup Time and Booking Details",
+        "level": 2,
+        "paragraphs": [
+          "The usual setup time is 30 to 90 minutes. The time can depend on the size and arrangement of the decoration, so keep a little room in your schedule rather than planning the surprise at the exact minute the team is expected to finish.",
+          "A 50% advance is required at the time of booking. The remaining 50% is paid after the work is completed. Share the date, preferred time and location while enquiring. If the setup is at a hotel or venue, confirm that the team will be allowed to enter and decorate."
+        ]
+      },
+      {
+        "id": "birthday-room-decoration-in-jaipur-areas-we-cover",
+        "heading": "Birthday Room Decoration in Jaipur: Areas We Cover",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost provides service in these Jaipur areas:",
+          "Malviya Nagar",
+          "Vaishali Nagar",
+          "Mansarovar",
+          "Jagatpura",
+          "Raja Park",
+          "C-Scheme",
+          "Tonk Road",
+          "Ajmer Road",
+          "When you contact the team, mention the exact area and whether the decoration is at home, a hotel or another venue. This helps discuss the setup location and timing before the booking is confirmed."
+        ]
+      },
+      {
+        "id": "a-few-things-to-plan-before-the-birthday",
+        "heading": "A Few Things to Plan Before the Birthday",
+        "level": 2,
+        "paragraphs": [
+          "Choose the wall or room area where you want the decoration. Move fragile items away from the setup space and keep the route to that area clear. If you are arranging a cake or gifts separately, decide where they will be placed so that the decorated corner does not become crowded.",
+          "If the room belongs to someone else, such as a hotel room or booked venue, check the decoration rules first. Also make sure the person coordinating with the team can answer calls and provide access at the agreed time. These small checks can prevent last-minute confusion.",
+          "A good birthday room setup does not have to cover the entire room. It should suit the person, fit the available space and leave enough room to enjoy the celebration. Share your plan with Event Wala Dost and discuss the package that matches the setup you want."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I book birthday room decoration at home in Jaipur?",
+        "answer": "Yes. Event Wala Dost provides birthday balloon decoration at homes. Share your area, date and the room where you want the setup."
+      },
+      {
+        "question": "Can the team decorate a hotel room?",
+        "answer": "The team can come to a hotel or venue for the setup. Please confirm with the hotel that decoration and team entry are allowed before booking."
+      },
+      {
+        "question": "What are the birthday room decoration packages?",
+        "answer": "The listed packages are Silver at ₹1,999, Gold at ₹4,999 and Luxury at ₹9,999+."
+      },
+      {
+        "question": "How much time does the decoration take?",
+        "answer": "The setup time is generally 30 to 90 minutes. Keep the schedule flexible according to the arrangement and room."
+      },
+      {
+        "question": "How much advance payment is needed?",
+        "answer": "A 50% advance is required when booking. The remaining amount is paid after the work is completed."
+      },
+      {
+        "question": "Which Jaipur areas are covered?",
+        "answer": "The service areas listed are Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "room-decoration-for-birthday-surprise-in-jaipur",
+      "hotel-room-decoration-for-birthday-in-jaipur",
+      "birthday-decoration-at-home-in-jaipur",
+      "room-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "anniversary-decoration-in-jaipur",
+    "title": "Anniversary Decoration in Jaipur",
+    "excerpt": "Plan anniversary decoration in Jaipur with balloon setups at home, a hotel or a venue. Check decoration ideas, package prices, setup time and booking details.",
+    "category": "Jaipur Romantic Decoration",
+    "featuredImage": "/images/blog/anniversary-balloon-decoration-jaipur.webp",
+    "imageAlt": "Anniversary balloon decoration ring backdrop setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Anniversary Decoration in Jaipur | Event Wala Dost",
+    "metaDescription": "Plan anniversary decoration in Jaipur with balloon setups at home, a hotel or a venue. Check decoration ideas, package prices, setup time and booking details.",
+    "keywords": [
+      "anniversary decoration in Jaipur",
+      "anniversary balloon decoration Jaipur",
+      "couple surprise decoration Jaipur",
+      "hotel room anniversary decoration Jaipur",
+      "anniversary decoration cost Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "An anniversary is a good reason to pause your usual routine and spend time together. You might be planning a surprise for your spouse, celebrating a parents’ anniversary or arranging a small gathering with family. Anniversary decoration in Jaipur can help set up a special corner for the occasion without requiring you to organise the decoration yourself. Event Wala Dost provides balloon decoration, with the team coming to your home, hotel or venue for the setup. Before choosing a design, think about how you want to celebrate. A private room surprise needs a different arrangement from a family gathering in a living room or at a venue. You should also consider the room size, the number of people and the time when the decorated area needs to be ready. A clear plan makes it easier to discuss the setup and select a package.",
+    "contentSections": [
+      {
+        "id": "anniversary-decoration-ideas-in-jaipur",
+        "heading": "Anniversary Decoration Ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "Here are some balloon decoration ideas to consider for your celebration.",
+          "1. Bedroom surprise: Choose a suitable wall or bed area for the balloon arrangement. Keep the room comfortable and leave enough space to move around after the setup is complete.",
+          "2. Living room celebration: A decorated corner in the living room works well when family members will join you. It gives the gathering one main place for photographs and anniversary wishes.",
+          "3. Simple couple setup: Keep the decoration focused on one part of the room rather than covering every wall. This can suit a quiet celebration with just the two of you.",
+          "4. Hotel room arrangement: If you are staying at a hotel, ask the property about decoration rules and team entry first. Once access is confirmed, share the room and timing details while booking.",
+          "5. Family anniversary gathering: Use a wall or corner that can be seen by everyone. Make sure chairs and the cake area do not block the decoration or the walking space.",
+          "6. Photo corner: Set aside one clear area for pictures. A balloon arrangement on a suitable wall gives family members a common place to take photographs.",
+          "7. Surprise before dinner: If you are planning to return home together, arrange access so the decoration can be completed beforehand. Keep the timing flexible enough for the setup to finish.",
+          "8. Small venue setup: A selected wall or corner at a venue can be decorated for a small anniversary gathering. Confirm the venue’s rules and the available setup space before booking."
+        ]
+      },
+      {
+        "id": "choose-a-setup-that-suits-the-couple",
+        "heading": "Choose a Setup That Suits the Couple",
+        "level": 2,
+        "paragraphs": [
+          "The best place to begin is the couple’s preference. Some people like a simple room arrangement, while others may want a more noticeable decoration area for family photographs. Think about the colours and general look they would enjoy. If you have a reference picture, share it while discussing the booking and explain which parts you want to use as inspiration.",
+          "The room itself matters. A bedroom may have limited wall space, while a living room or venue may offer a wider area. Check where the light falls and whether furniture can stay in place without blocking the setup. You do not need to empty the room; just make the selected area accessible.",
+          "If the anniversary is a surprise, keep the plan between the people who need to coordinate it. Decide who will open the home or room for the team. For a hotel or venue, confirm permission before the booking so there is no confusion on the day."
+        ]
+      },
+      {
+        "id": "anniversary-decoration-cost-in-jaipur",
+        "heading": "Anniversary Decoration Cost in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "The package prices are:",
+          "Silver – ₹1,999",
+          "Gold – ₹4,999",
+          "Luxury – ₹9,999+",
+          "You can discuss the package according to the kind of setup you want and the area available. A compact room arrangement and a wider venue arrangement may have different requirements. Share your preferred look and budget before confirming which option is suitable."
+        ]
+      },
+      {
+        "id": "setup-time-and-booking-process",
+        "heading": "Setup Time and Booking Process",
+        "level": 2,
+        "paragraphs": [
+          "The usual decoration setup takes 30 to 90 minutes. Keep the room or venue ready during this period. If you have planned a cake cutting, dinner or a surprise entry, allow enough time for the team to finish before that moment.",
+          "Booking requires 50% advance payment. The remaining 50% is paid after the work is completed. Share the celebration date, preferred time, location and whether the setup is at home, a hotel or another venue. For hotel and venue bookings, check entry permission and decoration rules in advance."
+        ]
+      },
+      {
+        "id": "anniversary-decoration-in-jaipur-areas-covered",
+        "heading": "Anniversary Decoration in Jaipur: Areas Covered",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost lists service in these Jaipur areas:",
+          "Malviya Nagar",
+          "Vaishali Nagar",
+          "Mansarovar",
+          "Jagatpura",
+          "Raja Park",
+          "C-Scheme",
+          "Tonk Road",
+          "Ajmer Road",
+          "When you enquire, mention the exact area and type of location. If the venue has a particular entry gate, visitor process or time restriction, share that information before the booking is finalised. It helps everyone plan the setup window."
+        ]
+      },
+      {
+        "id": "simple-planning-tips-for-the-day",
+        "heading": "Simple Planning Tips for the Day",
+        "level": 2,
+        "paragraphs": [
+          "Keep the decoration area free from bags, extra furniture and fragile items. If you are placing a cake or gifts nearby, decide where they will go before the team starts. This avoids moving things around after the decoration is complete.",
+          "For a surprise, confirm who will coordinate with the team and who will keep the birthday or anniversary person away from the room, if needed. Do not plan the reveal at the same minute the setup is expected to finish. A little extra time gives you space to place the cake, check the room and get ready.",
+          "If other family members are attending, think about where they will sit and how they will enter the room. The decoration should be part of the celebration, not an obstacle in the way. Keep the main path open and choose a spot that people can see.",
+          "An anniversary does not need a large event to feel meaningful. A room or a small corner prepared with care can be enough for a quiet celebration or a family get-together. Event Wala Dost can arrange balloon decoration at your home, hotel or venue in the listed Jaipur areas. Share your plan and discuss the package that fits your celebration."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I arrange anniversary decoration as a surprise?",
+        "answer": "Yes. You can plan the setup in advance and arrange access to the room before the person arrives. Share the timing details while booking."
+      },
+      {
+        "question": "Is anniversary decoration available at hotels?",
+        "answer": "The team can come to a hotel or venue. Confirm that the property allows decoration and team entry before fixing the booking."
+      },
+      {
+        "question": "What are the package prices?",
+        "answer": "Silver is ₹1,999, Gold is ₹4,999 and Luxury is ₹9,999+."
+      },
+      {
+        "question": "How long does anniversary decoration take?",
+        "answer": "The usual setup time is 30 to 90 minutes. Allow extra time before your planned surprise or celebration."
+      },
+      {
+        "question": "How is the payment divided?",
+        "answer": "A 50% advance is required at booking. The remaining 50% is paid after the work is completed."
+      },
+      {
+        "question": "Which locations in Jaipur are covered?",
+        "answer": "The listed areas are Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "anniversary-room-decoration-ideas-in-jaipur",
+      "anniversary-decoration-ideas-at-home-in-jaipur",
+      "balloon-decoration-for-anniversary-at-home-in-jaipur",
+      "room-decoration-for-anniversary-in-jaipur"
+    ]
+  },
+  {
+    "slug": "baby-shower-decoration-in-jaipur",
+    "title": "Baby Shower Decoration in Jaipur",
+    "excerpt": "Explore baby shower decoration in Jaipur with balloon setups for home, hotel or venue celebrations. See ideas, package costs, setup time and booking details.",
+    "category": "Jaipur Baby Celebrations",
+    "featuredImage": "/images/blog/baby-shower-balloon-decoration-jaipur.webp",
+    "imageAlt": "Baby shower pastel balloon decoration arch setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Baby Shower Decoration in Jaipur | Event Wala Dost",
+    "metaDescription": "Explore baby shower decoration in Jaipur with balloon setups for home, hotel or venue celebrations. See ideas, package costs, setup time and booking details.",
+    "keywords": [
+      "baby shower decoration in Jaipur",
+      "baby shower balloon decoration Jaipur",
+      "baby shower decoration at home Jaipur",
+      "baby shower decoration cost Jaipur",
+      "baby shower setup Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "A baby shower is a happy family occasion, and many people like to prepare a decorated space for the gathering and photographs. If you are planning one at home, a hotel or another venue, baby shower decoration in Jaipur can help you get the balloon setup ready before guests arrive. Event Wala Dost provides balloon decoration, and the team comes to the location for the setup. Start by deciding where the main gathering will take place. It may be a living room, a larger room at home or a selected area at a venue. The decoration should suit the available space and leave room for guests, seating and movement. It is better to choose one clear area for the main setup than to crowd the entire room.",
+    "contentSections": [
+      {
+        "id": "baby-shower-decoration-ideas-in-jaipur",
+        "heading": "Baby Shower Decoration Ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "Here are some ideas you can discuss when planning the decoration.",
+          "1. Main photo backdrop area: Select one wall as the main place for the balloon arrangement. Guests can use the same spot for family photographs during the celebration.",
+          "2. Living room decoration: If the function is at home, use a suitable living room wall or corner. Keep enough open space for seating and for guests to move comfortably.",
+          "3. Small family gathering setup: For a close gathering, a compact balloon arrangement may be enough. It gives the room a prepared look without taking up too much space.",
+          "4. Hotel or venue setup: Choose an area that is easy for guests to find and use for pictures. Confirm the venue’s decoration rules and team entry process before booking.",
+          "5. Soft colour arrangement: If you have a preferred colour combination, share it while discussing the setup. A reference image can help explain the general look you have in mind.",
+          "6. Cake and photo corner: Plan the decoration near the area where the cake will be placed, if the room allows it. Keep the cake table and the path around it clear.",
+          "7. Family photograph spot: Choose a wall with enough room for a few people to stand in front of it. This makes it easier for family members to take pictures together.",
+          "8. Decoration in a larger room: If the gathering is in a spacious room, discuss a wider arrangement that can be seen from the seating area. Keep doors and walkways clear."
+        ]
+      },
+      {
+        "id": "planning-the-baby-shower-space",
+        "heading": "Planning the Baby Shower Space",
+        "level": 2,
+        "paragraphs": [
+          "The guest list can help you decide how much room to leave open. If many family members are attending, avoid placing the decoration where people need to walk through regularly. Pick a wall or corner that can be seen from the main seating area. If the function is small, a more compact setup may suit the room better.",
+          "Think about the order of the event. You may want guests to arrive, take photographs and then gather for the rest of the celebration. Keep the decorated area accessible during that time. If a cake or gifts will be placed nearby, decide their position before the setup begins.",
+          "Share your preferred colours or a reference photo during the enquiry. Explain what you like about the example, such as the overall arrangement or colour mix. The final setup should be discussed according to the actual room, available space and selected package. Do not assume that a reference photo will look exactly the same in every location."
+        ]
+      },
+      {
+        "id": "baby-shower-decoration-cost-in-jaipur",
+        "heading": "Baby Shower Decoration Cost in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "The available package prices are:",
+          "Silver – ₹1,999",
+          "Gold – ₹4,999",
+          "Luxury – ₹9,999+",
+          "The package you choose should suit the kind of decoration you want and the space at your location. Share your budget and preferred arrangement while enquiring so the options can be discussed before confirmation."
+        ]
+      },
+      {
+        "id": "setup-time-and-booking-details",
+        "heading": "Setup Time and Booking Details",
+        "level": 2,
+        "paragraphs": [
+          "The usual setup time is 30 to 90 minutes. Keep the selected area available during this time and plan for the decoration to be completed before guests begin arriving. It is sensible to leave a little extra time for any final room preparation.",
+          "A 50% advance payment is required at booking. The remaining 50% is paid after the work is completed. To discuss the booking, share the date, preferred time, Jaipur area and whether the function is at home, a hotel or another venue.",
+          "If the event is at a hotel or venue, confirm that the team is allowed to enter and decorate. Ask about any timing rules or access process before the event day. For a home function in an apartment or society, check visitor entry requirements if they apply."
+        ]
+      },
+      {
+        "id": "baby-shower-decoration-in-jaipur-service-areas",
+        "heading": "Baby Shower Decoration in Jaipur: Service Areas",
+        "level": 2,
+        "paragraphs": [
+          "The listed service areas in Jaipur are:",
+          "Malviya Nagar",
+          "Vaishali Nagar",
+          "Mansarovar",
+          "Jagatpura",
+          "Raja Park",
+          "C-Scheme",
+          "Tonk Road",
+          "Ajmer Road",
+          "Mention your area when you contact Event Wala Dost. Also share whether the setup is indoors and which room or corner you have selected. These details help you discuss the location and timing clearly."
+        ]
+      },
+      {
+        "id": "getting-ready-before-guests-arrive",
+        "heading": "Getting Ready Before Guests Arrive",
+        "level": 2,
+        "paragraphs": [
+          "Keep the selected wall or corner free from extra furniture and fragile objects. If there are decorations or furniture already in the room, decide what should remain and what needs to be moved before the team starts. Leave a clear path to the setup area so the team can work without disturbing the rest of the gathering.",
+          "If elderly family members or children will be attending, keep the main walking routes open. Avoid placing the setup where it blocks a door, passage or seating area. Once the decoration is complete, keep small balloon pieces and other loose items away from young children.",
+          "It can also help to choose one person in the family to coordinate with the team. That person can provide access, answer location questions and check that the selected area is ready. This is useful when the hosts are busy with food, guests or other event arrangements.",
+          "A baby shower can be a simple family gathering or a larger function. In either case, the decoration should fit the room and make it easy for everyone to enjoy the occasion. Event Wala Dost provides balloon decoration at homes, hotels and venues in the listed Jaipur areas. Share your date and plan to discuss the right package."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can baby shower decoration be arranged at home?",
+        "answer": "Yes. Event Wala Dost provides balloon decoration at home. Share your Jaipur area, date and the room you want to use."
+      },
+      {
+        "question": "Can you set up decoration at a hotel or venue?",
+        "answer": "The team can come to a hotel or venue. Please confirm that decoration and team entry are permitted by the property."
+      },
+      {
+        "question": "What are the baby shower decoration prices?",
+        "answer": "Silver costs ₹1,999, Gold costs ₹4,999 and Luxury costs ₹9,999+."
+      },
+      {
+        "question": "How early should I plan the setup?",
+        "answer": "The setup itself usually takes 30 to 90 minutes. Plan the booking so the decoration is ready before guests arrive, with some extra time in your schedule."
+      },
+      {
+        "question": "What advance payment is required?",
+        "answer": "A 50% advance is required at booking. The remaining 50% is paid after the work is completed."
+      },
+      {
+        "question": "Which Jaipur areas are included?",
+        "answer": "The listed areas are Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-jaipur",
+      "baby-shower-decoration-ideas-at-home-in-jaipur",
+      "baby-shower-decoration-price-in-jaipur",
+      "welcome-baby-decoration-at-home-in-jaipur"
+    ]
+  },
+  {
+    "slug": "room-decoration-in-jaipur",
+    "title": "Room Decoration in Jaipur",
+    "excerpt": "Need room decoration in Jaipur for a birthday, anniversary or special occasion? Explore balloon decoration ideas, package prices, setup time and booking details.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/room-balloon-decoration-jaipur.webp",
+    "imageAlt": "Room balloon decoration setup for home and hotel surprises in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Room Decoration in Jaipur | Event Wala Dost",
+    "metaDescription": "Need room decoration in Jaipur for a birthday, anniversary or special occasion? Explore balloon decoration ideas, package prices, setup time and booking details.",
+    "keywords": [
+      "room decoration in Jaipur",
+      "room balloon decoration Jaipur",
+      "hotel room decoration Jaipur",
+      "birthday room decoration Jaipur",
+      "anniversary room decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "A decorated room can make a personal celebration feel ready without arranging a large event. You may want to prepare a room for a birthday, anniversary, baby shower or another special moment. Room decoration in Jaipur is a useful option when you want a balloon setup at home, a hotel or a venue. Event Wala Dost provides balloon decoration, and the team comes to the selected location to complete the setup. The first decision is where you want the decoration. It could be a bedroom, living room or another suitable room. Look at the available wall space and think about how people will use the room during the celebration. A good setup should leave enough room for walking, seating and other arrangements.",
+    "contentSections": [
+      {
+        "id": "room-decoration-ideas-in-jaipur",
+        "heading": "Room Decoration Ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "You can consider these ideas according to the occasion and the room you have.",
+          "1. Bedroom wall decoration: Select one wall for the balloon arrangement. This keeps the setup focused and leaves the rest of the bedroom available for normal use.",
+          "2. Living room corner: A decorated corner can work well for a family celebration. It gives guests a place to gather for photographs without blocking the main seating area.",
+          "3. Birthday room setup: If the room is being prepared for a birthday, choose a visible area where the birthday person can see the decoration on arrival. Keep the cake and gifts nearby only if there is enough space.",
+          "4. Anniversary room setup: For an anniversary, a selected wall or bed area can be decorated for a private celebration. Discuss the preferred look and room layout before confirming the arrangement.",
+          "5. Baby shower room corner: If the function is taking place at home, use a suitable room corner for the balloon decoration and family photographs. Keep enough space for guests and seating.",
+          "6. Hotel room decoration: Check the hotel’s permission and entry rules before arranging the team visit. Share the room details and available setup time while enquiring.",
+          "7. Photo area in a large room: If the room has a wide wall, you can discuss using it as the main photo spot. Make sure furniture does not cover the arrangement or restrict the space in front.",
+          "8. Simple room arrangement: A small balloon setup in one part of the room may be all you need. This can suit a quiet celebration where you do not want the room to feel crowded."
+        ]
+      },
+      {
+        "id": "how-to-select-the-right-room",
+        "heading": "How to Select the Right Room",
+        "level": 2,
+        "paragraphs": [
+          "Start by checking the room size and the number of people who will use it. A bedroom for two people may need a compact arrangement, while a living room for a family gathering needs enough open space for everyone. Select a wall that is easy to see and does not block doors, cupboards or regular movement.",
+          "Next, think about the occasion. Birthday decoration, anniversary decoration and baby shower decoration can have different looks. Share the occasion and your preferred colour combination when discussing the setup. If you have a reference picture, send it as an example of the general style you like. The actual arrangement should be planned around the available room and selected package.",
+          "Lighting and furniture are worth checking too. A wall that is hidden behind a large cupboard may not be the best choice. Move fragile objects away from the work area and decide where the cake, gifts or seating will go. These small decisions help keep the room organised."
+        ]
+      },
+      {
+        "id": "room-decoration-cost-in-jaipur",
+        "heading": "Room Decoration Cost in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "The package prices offered are:",
+          "Silver – ₹1,999",
+          "Gold – ₹4,999",
+          "Luxury – ₹9,999+",
+          "Think about the size of the room and the type of arrangement you want before choosing a package. Share your budget and reference with the team so you can discuss the available option. The package should be selected after considering the actual setup area rather than the room name alone."
+        ]
+      },
+      {
+        "id": "setup-time-and-payment-details",
+        "heading": "Setup Time and Payment Details",
+        "level": 2,
+        "paragraphs": [
+          "The usual setup time is 30 to 90 minutes. Keep the selected room available during this period. If you are planning a surprise entry, cake cutting or a family gathering, allow enough time for the decoration to be completed before the event begins.",
+          "Booking requires a 50% advance payment. The remaining 50% is paid after the work is completed. Share your date, preferred time and location when you enquire. Also mention whether the setup is at home, a hotel or another venue.",
+          "For a hotel or venue, check decoration permission and team entry rules in advance. If the room is in an apartment or society, confirm any visitor process that may apply. It is helpful to have one person available to coordinate access when the team arrives."
+        ]
+      },
+      {
+        "id": "room-decoration-in-jaipur-areas-covered",
+        "heading": "Room Decoration in Jaipur: Areas Covered",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost lists these Jaipur areas for service:",
+          "Malviya Nagar",
+          "Vaishali Nagar",
+          "Mansarovar",
+          "Jagatpura",
+          "Raja Park",
+          "C-Scheme",
+          "Tonk Road",
+          "Ajmer Road",
+          "Mention your area and the type of location when enquiring. Also tell the team which room you have selected and whether there are any entry or timing restrictions. This makes it easier to discuss the arrangement before confirming the booking."
+        ]
+      },
+      {
+        "id": "a-simple-checklist-before-the-team-arrives",
+        "heading": "A Simple Checklist Before the Team Arrives",
+        "level": 2,
+        "paragraphs": [
+          "Choose the room and mark the wall or corner where you want the decoration. Clear the floor and move fragile objects away from the work area. If you want a cake table, gifts or chairs nearby, decide their positions first. This will help avoid shifting things after the setup is complete.",
+          "Make sure the team can reach the room at the agreed time. At a home, keep someone available to open the door and guide them to the selected area. At a hotel or venue, arrange permission and entry details beforehand. If the celebration is a surprise, coordinate with the person who will manage access so the plan remains on schedule.",
+          "After the setup is complete, check that the room still has enough space for guests to move around. Keep walkways and doors clear. If children are present, keep small balloon pieces away from them and supervise them around the decoration.",
+          "Room decoration should suit the occasion, the room and the people celebrating. You do not need to fill every corner. A well-chosen area can be enough for a private surprise or a family event. Event Wala Dost provides balloon decoration at homes, hotels and venues in the listed Jaipur areas. Share your requirements and discuss the package that fits your plan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What occasions can I plan room decoration for?",
+        "answer": "You can discuss room decoration for birthdays, anniversaries, baby showers and other special occasions covered by the balloon decoration service."
+      },
+      {
+        "question": "Do you provide room decoration at hotels?",
+        "answer": "The team can come to a hotel or venue. Confirm the property’s permission and entry rules before booking."
+      },
+      {
+        "question": "What are the room decoration packages?",
+        "answer": "Silver is ₹1,999, Gold is ₹4,999 and Luxury is ₹9,999+."
+      },
+      {
+        "question": "How much time is needed for the setup?",
+        "answer": "The usual setup time is 30 to 90 minutes. Keep the room available and allow extra time before the celebration."
+      },
+      {
+        "question": "What is the advance payment amount?",
+        "answer": "A 50% advance is required at booking. The remaining 50% is paid after the work is completed."
+      },
+      {
+        "question": "Which areas of Jaipur do you cover?",
+        "answer": "The listed areas are Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-room-decoration-in-jaipur",
+      "hotel-room-decoration-for-birthday-in-jaipur",
+      "room-decoration-for-birthday-surprise-in-jaipur",
+      "room-decoration-for-anniversary-in-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-mansarovar-jaipur",
+    "title": "Balloon Decoration in Mansarovar, Jaipur",
+    "excerpt": "Mansarovar, Jaipur mein birthday, anniversary aur baby shower ke liye balloon decoration. Silver ₹1,999 se shuru. Call ya WhatsApp se booking karein.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-decoration-jaipur.webp",
+    "imageAlt": "Balloon decoration setup in Mansarovar, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Mansarovar Jaipur | Event Wala Dost",
+    "metaDescription": "Mansarovar, Jaipur mein birthday, anniversary aur baby shower ke liye balloon decoration. Silver ₹1,999 se shuru. Call ya WhatsApp se booking karein.",
+    "keywords": [
+      "balloon decoration in Mansarovar Jaipur",
+      "birthday decoration Mansarovar Jaipur",
+      "anniversary decoration Mansarovar Jaipur",
+      "baby shower decoration Mansarovar Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Ghar mein birthday ho, anniversary ka dinner ho ya baby shower ki taiyari chal rahi ho, ek sawal sabse pehle aata hai — decoration kaun karega aur time par poori hogi ya nahi. Mansarovar mein zyada tar functions ghar, flat, terrace ya society ke hall mein hote hain. Hall dhoondhne ya bazaar se saaman laane-le jaane ki zaroorat nahi hai; Event Wala Dost ki team seedha aapke address par aakar poora setup kar deti hai. Hum birthday, anniversary, baby shower, welcome baby, room decoration aur car decoration karte hain. Neeche balloon decoration in Mansarovar Jaipur ke un 13 design ki list hai jo hamari team banati hai, saath mein cost, setup time aur booking ka tareeka bhi diya hai.",
+    "contentSections": [
+      {
+        "id": "ideas-13-design-jo-hamari-team-banati-hai",
+        "heading": "Ideas: 13 design jo hamari team banati hai",
+        "level": 2,
+        "paragraphs": [
+          "1. Balloon arch: Ghar ya society ke darwaze par, ya cake table ke peeche. Mehmaan andar aate hi sabse pehle ise dekhte hain. Birthday, baby shower aur welcome baby, sab mein ye chalti hai.",
+          "2. Balloon ring backdrop: Cake table ya sofa ke peeche ek gol frame. Chhoti diwar mein bhi bina jagah ghere lag jaata hai, isliye flats ke liye achha rehta hai.",
+          "3. Foil naam wala setup: Jiska function hai, uska naam foil letters mein diwar par lagaya jaata hai. Birthday, baby shower aur anniversary, sabke photos mein naam saaf dikhta hai.",
+          "4. Foil number wala setup: Umar ya shaadi ke saal ka bada number. 1st birthday ho, 18th, 25th ya 25th anniversary — number lagte hi look poora lagta hai.",
+          "5. Heart wala room decor: Bed ya diwar par balloon se dil ki shape. Anniversary ya partner ke birthday surprise ke liye log ise aksar chunte hain.",
+          "6. LED fairy light setup: Shaam ya raat ke function mein halki roshni achhi lagti hai. Terrace par ya band kamre mein, photos bhi saaf aati hain.",
+          "7. Photo backdrop: Zyada log aa rahe hon to cake table aur photo corner alag rakhna samajhdari hai. Isse ek jagah bheed nahi hoti.",
+          "8. Car boot decoration: Gaadi ki diggi mein birthday surprise dena ho ya baby ko gaadi se ghar la rahe hon, ise ghar ke setup ke saath bhi karwa sakte hain.",
+          "9. Pastel theme: Light pink, blue aur peach jaise halke rang. Chhote bachchon ke birthday aur baby shower mein parivaar inhi rangon ko pasand karte hain.",
+          "10. Black-gold theme: Seedha aur gehra look jo bade logon ke birthday aur anniversary mein kaafi dekha jaata hai.",
+          "11. Cartoon theme, cutout ke saath: Chhote bachche ki party mein uska pasandida cartoon samne dikhta hai, to bachche ko party apni lagti hai.",
+          "12. Arch + foil naam: Jab bada backdrop chahiye aur naam bhi saaf dikhna ho, to arch ke beech mein foil naam lagwana theek rehta hai.",
+          "13. Ring backdrop + foil number: Gol ring ke beech mein umar ya saal ka number. Ek hi chhoti diwar par poora look nikal aata hai."
+        ]
+      },
+      {
+        "id": "kaunsa-design-kab-chunein",
+        "heading": "Kaunsa design kab chunein",
+        "level": 2,
+        "paragraphs": [
+          "Har ghar ki jagah alag hoti hai, isliye chunav function ke hisaab se karein:",
+          "Flat ya chhota hall ho: ring backdrop, foil naam ya foil number sahi rehte hain.",
+          "Society ka bada hall ya terrace ho: balloon arch aur alag photo backdrop lein.",
+          "Function shaam ya raat ko ho: LED fairy light ka option zaroor dekhein.",
+          "Bachche ka birthday ho: cartoon cutout ya pastel theme zyada pasand ki jaati hai.",
+          "Bade ka birthday ya anniversary ho: black-gold ya pastel ke saath foil number chunein.",
+          "Phone karne se pehle apna budget aur lagbhag mehmaanon ki ginti tay kar lein, phir sahi design chunna aasaan padta hai."
+        ]
+      },
+      {
+        "id": "cost",
+        "heading": "Cost",
+        "level": 2,
+        "paragraphs": [
+          "Silver: ₹1,999",
+          "Gold: ₹4,999",
+          "Luxury: ₹9,999+",
+          "Final kharcha design, setup ke size aur saath mein chahiye cheezon (arch, naam, lights, backdrop) par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki setup bada ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aata hai, ye booking se pehle call ya WhatsApp par pooch lein. Isse baad mein koi confusion nahi rehta."
+        ]
+      },
+      {
+        "id": "mansarovar-mein-kaise-hoga",
+        "heading": "Mansarovar mein kaise hoga",
+        "level": 2,
+        "paragraphs": [
+          "1. Call ya WhatsApp par date, time, Mansarovar ka poora address, design aur budget bata dein. Pasand ki photo ho to bhej dein.",
+          "2. Same-day booking us din ke kaam par depend karti hai. Ho sake to 1-2 din pehle bata dein.",
+          "3. Booking pakki karne ke liye 50% advance jama karein.",
+          "4. Team ke aane se pehle decoration wali jagah khaali rakhein.",
+          "5. Team aapke ghar aakar 30 se 90 minute mein setup kar deti hai. Party se pehle ka time rakhein.",
+          "6. Kaam poora dekhne ke baad hi baaki payment karein.",
+          "Society ya apartment mein entry, lift aur parking ke rules pehle society office se pooch lein, taaki setup mein deri na ho."
+        ]
+      },
+      {
+        "id": "mansarovar-aur-jaipur-ke-baaki-ilaake",
+        "heading": "Mansarovar aur Jaipur ke baaki ilaake",
+        "level": 2,
+        "paragraphs": [
+          "Mansarovar mein hum ghar, flat, terrace aur hall, har jagah decoration karte hain. Saath hi Malviya Nagar, Vaishali Nagar, Jagatpura, Raja Park, C-Scheme, Tonk Road aur Ajmer Road mein bhi hamari team jaati hai. Address is list se bahar ho tab bhi ek baar pooch lein. Ilaake ke hisaab se koi alag baat ho to booking ke waqt bata di jaati hai."
+        ]
+      },
+      {
+        "id": "surprise-ke-liye-kaam-ki-baatein",
+        "heading": "Surprise ke liye kaam ki baatein",
+        "level": 2,
+        "paragraphs": [
+          "Setup ke dauran ghar par koi bharosemand member maujood rahe.",
+          "Jis kamre mein kaam hona hai, use saaf aur khaali rakhein.",
+          "Surprise ho to birthday ya anniversary wale ko bahar bhej dein aur time pehle bata dein.",
+          "Hotel ya banquet hall mein setup ho to unse rules aur timing pehle pooch lein."
+        ]
+      },
+      {
+        "id": "booking",
+        "heading": "Booking",
+        "level": 2,
+        "paragraphs": [
+          "Call ya WhatsApp karke Event Wala Dost se baat karein. Date, time, address aur pasand ka design batayein, baaki details hum bata denge."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mansarovar mein balloon decoration ka price kitna hai?",
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+      },
+      {
+        "question": "Kya Mansarovar ke flat mein decoration ho sakti hai?",
+        "answer": "Haan. Chhoti jagah ke liye ring backdrop, foil naam ya foil number theek rehte hain. Jagah ki photo bhej dein to hum design suggest kar denge."
+      },
+      {
+        "question": "Setup mein kitna time lagta hai?",
+        "answer": "Aam taur par 30 se 90 minute. Design bada ho to thoda zyada time lag sakta hai, isliye function se pehle ka time rakhein."
+      },
+      {
+        "question": "Kya same-day booking mil sakti hai?",
+        "answer": "Ye us din ke kaam par depend karta hai. Call ya WhatsApp karke pehle pooch lein."
+      },
+      {
+        "question": "Booking ke liye advance dena padta hai?",
+        "answer": "Haan, 50% advance. Baaki payment kaam dekhne ke baad."
+      },
+      {
+        "question": "Kya car decoration bhi hoti hai?",
+        "answer": "Haan, car boot decoration hoti hai. Birthday surprise ya welcome baby ke liye ghar ke setup ke saath bhi karwa sakte hain."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-malviya-nagar-jaipur",
+      "balloon-decoration-in-vaishali-nagar-jaipur",
+      "balloon-decoration-price-in-jaipur",
+      "balloon-decoration-at-home-in-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-malviya-nagar-jaipur",
+    "title": "Balloon Decoration in Malviya Nagar, Jaipur",
+    "excerpt": "Malviya Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se book karein.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-ring-decoration-jaipur.webp",
+    "imageAlt": "Balloon ring backdrop decoration setup in Malviya Nagar, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Malviya Nagar Jaipur | Event Wala Dost",
+    "metaDescription": "Malviya Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se book karein.",
+    "keywords": [
+      "balloon decoration in Malviya Nagar Jaipur",
+      "birthday decoration Malviya Nagar Jaipur",
+      "anniversary decoration Malviya Nagar Jaipur",
+      "welcome baby decoration Malviya Nagar Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Malviya Nagar mein birthday ki taiyari ho, anniversary ka dinner ho ya ghar mein nayi baby ke aane ki khushi ho, khud saaman laana aur sajana har baar possible nahi hota. Event Wala Dost ki team seedha aapke ghar, flat, terrace ya hall par aakar balloon decoration kar deti hai. Hum birthday, anniversary, baby shower, welcome baby, room decoration aur car decoration karte hain. Is blog mein balloon decoration in Malviya Nagar Jaipur ke 14 design, cost aur booking ki jankari seedhe shabdon mein hai.",
+    "contentSections": [
+      {
+        "id": "ideas-14-design-jo-hamari-team-banati-hai",
+        "heading": "Ideas: 14 design jo hamari team banati hai",
+        "level": 2,
+        "paragraphs": [
+          "1. Balloon arch: Cake table ke peeche ya darwaze par. Har occasion mein ye achha lagta hai aur photos mein saaf dikhta hai.",
+          "2. Balloon ring backdrop: Gol frame jo cake ya baithne ki jagah ke peeche set hota hai. Flat ya chhote kamre mein bhi aasaani se fit baithta hai.",
+          "3. Foil naam wala setup: Birthday wale, nayi baby ya anniversary couple ka naam diwar par. Mehmaan aate hi samajh jaate hain ki aaj ka din kiske liye hai.",
+          "4. Foil number wala setup: Umar ya shaadi ke saal ka bada number. 1st birthday se lekar 50th birthday ya anniversary tak, sab mein ye saaf pehchan deta hai.",
+          "5. Heart wala room decor: Bed ya kamre ki diwar par dil ki shape. Anniversary ya partner ke birthday surprise ke liye log ise chunte hain.",
+          "6. LED fairy light setup: Shaam ya raat ke function mein halki roshni achhi lagti hai. Kamre, hall ya terrace, kahin bhi laga sakte hain.",
+          "7. Photo backdrop: Parivaar aur doston ke saath photo ke liye alag kona, taaki log bina jaldi kiye photos le sakein.",
+          "8. Car boot decoration: Gaadi mein birthday surprise ya baby ko lene jaate waqt. Ghar ke setup ke saath bhi ho sakti hai.",
+          "9. Pastel theme: Light pink, blue aur peach jaise halke rang. Baby shower aur chhote bachchon ke birthday mein ye aam hain.",
+          "10. Black-gold theme: Seedha aur gehra look, jo bade logon ke birthday aur anniversary ke liye log aksar maangte hain.",
+          "11. Cartoon theme, cutout ke saath: Chhote bachche ki party mein uske pasandida cartoon ka cutout lagne se bachcha khush hota hai.",
+          "12. Arch + photo backdrop: Zyada mehmaan aa rahe hon to entry par arch aur andar alag photo corner rakhna bheed sambhal leta hai.",
+          "13. Heart decor + LED fairy lights: Anniversary surprise ke liye ye dono saath jamte hain. Raat mein halki roshni ke saath kamra alag dikhta hai.",
+          "14. Ring backdrop + foil naam: Gol ring ke beech mein naam. Chhote ghar ke birthday ya baby shower mein ek diwar par poora look aa jaata hai."
+        ]
+      },
+      {
+        "id": "occasion-ke-hisaab-se-chunav",
+        "heading": "Occasion ke hisaab se chunav",
+        "level": 2,
+        "paragraphs": [
+          "Itne design dekh kar sochna mushkil lage to occasion ke hisaab se dekh lein:",
+          "Birthday (bachche): cartoon cutout, foil number, pastel arch.",
+          "Birthday (bade): black-gold, foil number, LED fairy light.",
+          "Anniversary: heart decor, foil naam, fairy lights.",
+          "Baby shower: pastel, ring backdrop, photo backdrop.",
+          "Welcome baby: darwaze par arch, andar foil naam, aur chahein to car boot decoration.",
+          "Kisi setup ki photo pasand ho to WhatsApp par bhej dein, usse aapki pasand jaldi samajh aati hai."
+        ]
+      },
+      {
+        "id": "cost",
+        "heading": "Cost",
+        "level": 2,
+        "paragraphs": [
+          "Silver: ₹1,999",
+          "Gold: ₹4,999",
+          "Luxury: ₹9,999+",
+          "Kharcha design, jagah ke size aur saath chahiye cheezon par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein taaki uljhan na rahe."
+        ]
+      },
+      {
+        "id": "malviya-nagar-mein-kaise-hoga",
+        "heading": "Malviya Nagar mein kaise hoga",
+        "level": 2,
+        "paragraphs": [
+          "1. Call ya WhatsApp par date, time, Malviya Nagar ka poora address, design aur budget bata dein.",
+          "2. Hum bata dete hain ki us design ke liye kaunsa package sahi rahega.",
+          "3. Booking pakki karne ke liye 50% advance jama karein.",
+          "4. Decoration wali jagah pehle se khaali rakhein taaki setup mein deri na ho.",
+          "5. Team aakar 30 se 90 minute mein setup kar deti hai.",
+          "6. Kaam dekhne ke baad baaki payment karein.",
+          "Same-day booking us din ke kaam par depend karti hai. Ho sake to 1-2 din pehle bata dein, taaki design aur time dono aaram se mil sakein."
+        ]
+      },
+      {
+        "id": "time-ka-dhyan-kaise-rakhein",
+        "heading": "Time ka dhyan kaise rakhein",
+        "level": 2,
+        "paragraphs": [
+          "Function 6 baje hai to setup 4 ya 5 baje tak shuru karwa dein, taaki 30 se 90 minute ka kaam bina hadbadi poora ho. Bada arch ya backdrop ho to thoda zyada time lag sakta hai. Pehle se time rakhne par mehmaan aane se pehle sab taiyar rehta hai."
+        ]
+      },
+      {
+        "id": "malviya-nagar-aur-aas-paas-ke-ilaake",
+        "heading": "Malviya Nagar aur aas-paas ke ilaake",
+        "level": 2,
+        "paragraphs": [
+          "Malviya Nagar mein hum ghar, flat, terrace aur hall mein decoration karte hain. Saath hi Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road aur Ajmer Road mein bhi hamara kaam hai. Address is list se alag ho to bhi pooch lein. Ilaake ke hisaab se koi alag baat hogi to booking ke waqt bata di jaati hai."
+        ]
+      },
+      {
+        "id": "surprise-decoration-ke-liye",
+        "heading": "Surprise decoration ke liye",
+        "level": 2,
+        "paragraphs": [
+          "Team ke aane se jaane tak ghar par koi bharosemand member rahe.",
+          "Surprise wale ko bahar bhej dein ya kamra band rakhein.",
+          "Aane ka sahi time hume booking par hi bata dein.",
+          "Society ya apartment ke rules (entry, lift, parking) pehle pooch kar rakhein."
+        ]
+      },
+      {
+        "id": "booking",
+        "heading": "Booking",
+        "level": 2,
+        "paragraphs": [
+          "Call ya WhatsApp se Event Wala Dost se baat karein. Date, time, address aur design batayein, hum setup tay kar denge."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Malviya Nagar mein balloon decoration ka price kitna hai?",
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+      },
+      {
+        "question": "Kya flat mein bhi decoration ho sakti hai?",
+        "answer": "Haan. Flat mein ring backdrop, foil naam ya foil number theek rehte hain. Jagah ki photo bhej dein to hum design suggest kar denge."
+      },
+      {
+        "question": "Setup mein kitna time lagta hai?",
+        "answer": "Aam taur par 30 se 90 minute. Bada backdrop ho to pehle ka time rakhein."
+      },
+      {
+        "question": "Kya same-day booking mil sakti hai?",
+        "answer": "Us din ke kaam par depend karta hai. Call ya WhatsApp karke pooch lein."
+      },
+      {
+        "question": "Advance kitna dena hota hai?",
+        "answer": "50% advance booking ke time, baaki payment kaam dekhne ke baad."
+      },
+      {
+        "question": "Kya car decoration aur room decoration bhi hoti hai?",
+        "answer": "Haan, dono hoti hain. Car boot decoration aur room decoration ke liye pasand ka design pehle bata dein."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-mansarovar-jaipur",
+      "balloon-decoration-in-vaishali-nagar-jaipur",
+      "balloon-decoration-price-in-jaipur",
+      "best-balloon-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-vaishali-nagar-jaipur",
+    "title": "Balloon Decoration in Vaishali Nagar, Jaipur",
+    "excerpt": "Vaishali Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se booking.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-arch-decoration-jaipur.webp",
+    "imageAlt": "Balloon arch decoration setup in Vaishali Nagar, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Vaishali Nagar Jaipur | Event Wala Dost",
+    "metaDescription": "Vaishali Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se booking.",
+    "keywords": [
+      "balloon decoration in Vaishali Nagar Jaipur",
+      "birthday decoration Vaishali Nagar Jaipur",
+      "anniversary decoration Vaishali Nagar Jaipur",
+      "baby shower decoration Vaishali Nagar Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Vaishali Nagar mein ghar ke andar koi chhota celebration ho ya khule terrace par parivaar ikattha ho raha ho, Event Wala Dost ki team seedha aapke address par aakar balloon decoration kar deti hai. Hum birthday, anniversary, baby shower, welcome baby, room decoration aur car decoration ka kaam karte hain. Is blog mein balloon decoration in Vaishali Nagar Jaipur ke 13 design, chhote aur bade function ka fark, cost aur booking ki poori jaankari seedhe shabdon mein hai.",
+    "contentSections": [
+      {
+        "id": "ideas-13-design-jo-hamari-team-banati-hai",
+        "heading": "Ideas: 13 design jo hamari team banati hai",
+        "level": 2,
+        "paragraphs": [
+          "1. Balloon arch: Cake table ke peeche ya entry par laga sakte hain. Birthday, baby shower aur anniversary, sabhi functions mein ye kaam aati hai.",
+          "2. Balloon ring backdrop: Ek gol frame jo cake ya sofa ke peeche set hota hai. Chhote kamre ya flat mein bhi bina rasta roke lag jaata hai.",
+          "3. Foil naam wala setup: Diwar par foil letters mein naam. Birthday aur baby shower mein mehmaan ko turant dikh jaata hai ki celebration kiske liye hai.",
+          "4. Foil number wala setup: Umar ya shaadi ke saal ka bada number. 1st, 18th, 25th ya 10th anniversary, jo bhi number ho, usse look poora lagta hai.",
+          "5. Heart wala room decor: Kamre ke andar dil ki shape. Anniversary ya partner ke birthday surprise ke liye kaafi log ise chunte hain.",
+          "6. LED fairy light setup: Shaam ya raat ke function ke liye halki roshni. Terrace par bhi ye achhi dikhti hai aur kamre mein bhi.",
+          "7. Photo backdrop: Photos lene ke liye alag kona. Ghar mein zyada mehmaan hon to cake table ke paas bheed nahi lagti.",
+          "8. Car boot decoration: Gaadi mein surprise dena ho ya naye baby ko gaadi se ghar lana ho. Ghar ki decoration ke saath bhi karwa sakte hain.",
+          "9. Pastel theme: Light pink, blue aur peach jaise halke rang. Baby shower aur chhote bachchon ke birthday ke liye ye aam pasand hai.",
+          "10. Black-gold theme: Bade logon ke birthday aur anniversary ke liye seedha aur gehra look, bina zyada chamak ke.",
+          "11. Cartoon theme, cutout ke saath: Bachche ka pasandida cartoon. Cake table ke paas cutout lagne se chhote bachche kaafi khush hote hain.",
+          "12. Arch + foil number: Arch ke beech mein umar ka number. Jab bada backdrop bhi chahiye aur number bhi saaf dikhna chahiye, to ye design sahi baithta hai.",
+          "13. Ring backdrop + LED fairy lights: Shaam ke function mein gol ring ke saath halki roshni. Anniversary aur birthday, dono mein ye shant aur saaf look deta hai."
+        ]
+      },
+      {
+        "id": "pehle-ye-tay-kar-lein",
+        "heading": "Pehle ye tay kar lein",
+        "level": 2,
+        "paragraphs": [
+          "Call karne ya design final karne se pehle ghar mein baith kar ye teen baatein tay kar lein:",
+          "Kitne mehmaan aa rahe hain: Kam log hon to chhota setup kaafi hota hai, zyada hon to arch aur alag photo backdrop dono dekh lein.",
+          "Function kis jagah hai: Drawing room, terrace, kamra ya hall. Jagah dekh kar design aur size badalta hai.",
+          "Budget kitna hai: Budget saaf rahe to sahi package aur design pehli baar mein hi tay ho jaate hain.",
+          "Ye teen baatein clear rahein to hum se baat karna aur aasaan ho jaata hai."
+        ]
+      },
+      {
+        "id": "cost",
+        "heading": "Cost",
+        "level": 2,
+        "paragraphs": [
+          "Silver: ₹1,999",
+          "Gold: ₹4,999",
+          "Luxury: ₹9,999+",
+          "Final kharcha design, setup ke size aur saath mein kya-kya chahiye (arch, naam, lights, backdrop), us par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki setup bada hone par kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aata hai, ye booking se pehle hi call ya WhatsApp par pooch lein."
+        ]
+      },
+      {
+        "id": "vaishali-nagar-mein-kaise-hoga",
+        "heading": "Vaishali Nagar mein kaise hoga",
+        "level": 2,
+        "paragraphs": [
+          "1. Call ya WhatsApp par date, time, Vaishali Nagar ka poora address, design aur apna budget bata dein.",
+          "2. Booking confirm karne ke liye 50% advance jama karein.",
+          "3. Team ke aane se pehle decoration wali jagah khaali rakhein.",
+          "4. Hamari team aakar 30 se 90 minute mein setup kar deti hai.",
+          "5. Kaam poora dekhne ke baad hi baaki payment karein.",
+          "Same-day booking us din ke kaam par depend karti hai, isliye zaroorat ho to pehle pooch lein. Ho sake to 1-2 din pehle book karein, taaki design chunne ka poora time mil sake."
+        ]
+      },
+      {
+        "id": "chhote-function-aur-bade-function",
+        "heading": "Chhote function aur bade function",
+        "level": 2,
+        "paragraphs": [
+          "Chhota function (ghar ke 10-15 log): Ek ring backdrop ya foil naam wala setup kaafi rehta hai. Kharcha bhi zyada nahi hota aur jagah bhi bachi rehti hai.",
+          "Bada function (50 ya zyada mehmaan): Entry par arch, andar ring backdrop aur ek alag photo corner. Setup bada hota hai, isliye time bhi thoda zyada lag sakta hai.",
+          "Surprise plan: Kamre ya car boot ki decoration. Isme time ka dhyan rakhna sabse zaroori hai taaki surprise kharab na ho."
+        ]
+      },
+      {
+        "id": "vaishali-nagar-aur-aas-paas-ke-ilaake",
+        "heading": "Vaishali Nagar aur aas-paas ke ilaake",
+        "level": 2,
+        "paragraphs": [
+          "Vaishali Nagar mein hum ghar, flat, terrace aur hall mein decoration karte hain. Isi ke saath Jaipur ke Malviya Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road aur Ajmer Road mein bhi hamara kaam chalta hai. Aapka address list mein nahi hai to bhi ek baar pooch lein. Ilaake ke hisaab se koi alag baat ho to wo booking ke time hi bata di jaayegi."
+        ]
+      },
+      {
+        "id": "kuch-kaam-ki-baatein",
+        "heading": "Kuch kaam ki baatein",
+        "level": 2,
+        "paragraphs": [
+          "Society ya apartment mein rehne walon ko entry, lift aur parking ke rules pehle society office se pooch lene chahiye.",
+          "Setup ke dauran ghar ka koi vyakti maujood rahe jo team ko sahi jagah dikha sake.",
+          "Photo ke liye wo diwar chunein jahan aam taur par roshni achhi padti hai.",
+          "Kisi design ki photo pasand ho to WhatsApp par bhej dein. Isse baat jaldi aur sahi samajh aati hai."
+        ]
+      },
+      {
+        "id": "booking",
+        "heading": "Booking",
+        "level": 2,
+        "paragraphs": [
+          "Call ya WhatsApp se Event Wala Dost se seedha baat karein. Date, time, address aur design bata kar apna setup book kar lein."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vaishali Nagar mein balloon decoration ka price kitna hai?",
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+      },
+      {
+        "question": "Kya Vaishali Nagar mein ghar par birthday decoration ho sakti hai?",
+        "answer": "Haan, hum ghar par birthday decoration karte hain. Apna address, date aur pasand ka design bata dein."
+      },
+      {
+        "question": "Setup mein kitna time lagta hai?",
+        "answer": "Aam taur par 30 se 90 minute. Bada setup ho to function se thoda pehle ka time rakhna achha hai."
+      },
+      {
+        "question": "Kya same-day booking mil sakti hai?",
+        "answer": "Us din ke kaam par depend karta hai. Pehle call ya WhatsApp karke confirm kar lein."
+      },
+      {
+        "question": "Advance kitna dena hota hai?",
+        "answer": "50% advance booking ke waqt, aur baaki payment kaam poora dekhne ke baad."
+      },
+      {
+        "question": "Kya anniversary ya baby shower ki decoration bhi hoti hai?",
+        "answer": "Haan, anniversary, baby shower aur welcome baby, teeno ki decoration hum karte hain."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-mansarovar-jaipur",
+      "balloon-decoration-in-malviya-nagar-jaipur",
+      "balloon-decoration-price-in-jaipur",
+      "home-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "birthday-party-decoration-in-jaipur",
+    "title": "Birthday Party Decoration in Jaipur",
+    "excerpt": "Jaipur mein birthday party decoration: 14 design ideas, price Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+. Ghar, terrace ya hall mein setup. Call se book karein.",
+    "category": "Jaipur Birthday Ideas",
+    "featuredImage": "/images/blog/birthday-balloon-decoration-jaipur.webp",
+    "imageAlt": "Birthday party balloon decoration setup for home, terrace and hall in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Birthday Party Decoration in Jaipur | Event Wala Dost",
+    "metaDescription": "Jaipur mein birthday party decoration: 14 design ideas, price Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+. Ghar, terrace ya hall mein setup. Call se book karein.",
+    "keywords": [
+      "birthday party decoration in Jaipur",
+      "birthday balloon decoration Jaipur",
+      "kids birthday party decoration Jaipur",
+      "terrace birthday decoration Jaipur",
+      "birthday decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Birthday party ki taiyari karte waqt cake aur khane ki list ke saath yehi sawal sabse pehle aata hai — decoration kaisi karwayein aur kharcha kitna aayega. Jaipur mein Event Wala Dost ki team seedha aapke ghar, terrace, hall ya garden mein aakar birthday party ki balloon decoration kar deti hai. Is blog mein birthday party decoration in Jaipur ke 14 design, umar aur jagah ke hisaab se chunav, price aur booking ka seedha tareeka bataya gaya hai.",
+    "contentSections": [
+      {
+        "id": "pehle-ye-4-baatein-tay-kar-lein",
+        "heading": "Pehle ye 4 baatein tay kar lein",
+        "level": 2,
+        "paragraphs": [
+          "1. Kiska birthday hai: chhota bachcha, teenager ya bada.",
+          "2. Kitne mehmaan aa rahe hain: ghar ke 10-15 log ya 50 se zyada.",
+          "3. Party kahan rakhni hai: ghar, terrace, hall ya garden.",
+          "4. Budget kya hai: Silver, Gold ya Luxury mein se kis range mein rehna hai.",
+          "In chaar sawalon ke jawab tay hote hi design aur package chunna bilkul aasaan ho jaata hai."
+        ]
+      },
+      {
+        "id": "ideas-14-birthday-decoration-design",
+        "heading": "Ideas: 14 birthday decoration design",
+        "level": 2,
+        "paragraphs": [
+          "1. Balloon arch: Cake table ke peeche ya entry par. Kisi bhi umar ke birthday mein ye aasaani se jamti hai aur photo mein achhi dikhti hai.",
+          "2. Balloon ring backdrop: Cake cutting ke peeche gol frame. Chhoti jagah ya flat ke kamre ke liye bhi ye theek rehta hai.",
+          "3. Foil naam wala setup: Diwar par foil letters mein birthday wale ka naam. Mehmaan andar aate hi jaan jaate hain ki party kiski hai.",
+          "4. Foil number wala setup: Umar ka bada number. 1st birthday se lekar 50th birthday tak, sab mein ye saaf pehchan deta hai.",
+          "5. Cartoon theme, cutout ke saath: Chhote bachche ka pasandida cartoon cutout. Kids birthday party mein ye sabse zyada chuna jaata hai.",
+          "6. Pastel theme: Light pink, blue aur peach jaise halke rang. Chhote bachchon ke birthday mein parivaar aksar ise pasand karte hain.",
+          "7. Black-gold theme: Bade logon ke birthday ke liye seedha aur gehra look, bina zyada chamak ke.",
+          "8. Photo backdrop: Mehmaan ke saath photos ke liye alag jagah. Cake table ke peeche wali decoration alag rehti hai aur photo corner alag.",
+          "9. LED fairy light setup: Shaam ya raat ki party mein halki roshni. Khaskar terrace par ye kaafi achhi lagti hai.",
+          "10. Arch + foil naam: Arch ke beech mein naam. Jab bada backdrop bhi chahiye aur naam bhi saaf dikhna chahiye, to ye sahi baithta hai.",
+          "11. Ring backdrop + foil number: Gol ring ke beech mein umar ka number. Ek hi diwar par poora aur saaf look mil jaata hai.",
+          "12. Pastel arch + photo backdrop: Zyada mehmaan aane wale hon to cake ke peeche pastel arch aur side mein alag photo corner banwa sakte hain.",
+          "13. Heart wala room decor: Kamre ke andar birthday surprise ke liye, partner ya kisi bade ke liye achha option hai.",
+          "14. Car boot decoration: Gaadi ki diggi mein birthday surprise. Ghar ya kamre ki decoration ke saath bhi karwa sakte hain."
+        ]
+      },
+      {
+        "id": "umar-ke-hisaab-se-chunav",
+        "heading": "Umar ke hisaab se chunav",
+        "level": 2,
+        "paragraphs": [
+          "1 se 6 saal: cartoon cutout, foil number aur pastel arch.",
+          "7 se 14 saal: foil naam ya number, ring backdrop aur photo backdrop.",
+          "Teenager aur bade: black-gold, foil number aur LED fairy light.",
+          "Ye sirf ek disha hai. Rang aur theme aap birthday wale ki apni pasand se kabhi bhi badal sakte hain."
+        ]
+      },
+      {
+        "id": "jagah-ke-hisaab-se-chunav",
+        "heading": "Jagah ke hisaab se chunav",
+        "level": 2,
+        "paragraphs": [
+          "Ghar ka drawing room: ring backdrop, foil naam ya number. Furniture thoda side kar dein to jagah khuli lagti hai.",
+          "Terrace: arch, photo backdrop aur LED fairy lights.",
+          "Hall: arch + ring backdrop ya arch + photo backdrop, taaki badi jagah khaali na dikhe.",
+          "Kamra: heart decor, foil naam aur fairy lights."
+        ]
+      },
+      {
+        "id": "cost",
+        "heading": "Cost",
+        "level": 2,
+        "paragraphs": [
+          "Silver: ₹1,999",
+          "Gold: ₹4,999",
+          "Luxury: ₹9,999+",
+          "Design, setup ka size aur party ki jagah dekh kar final kharcha tay hota hai. Ghar ki chhoti party ke liye chhota setup bhi kaafi rehta hai, bada function ho to setup bhi bada lagta hai. Luxury mein \"+\" ka seedha matlab hai ki bada setup hone par kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, booking se pehle call ya WhatsApp par pooch lein."
+        ]
+      },
+      {
+        "id": "booking-kaise-hogi",
+        "heading": "Booking kaise hogi",
+        "level": 2,
+        "paragraphs": [
+          "1. Call ya WhatsApp par date, time, address, design aur apna budget bata dein. Photo pasand ho to bhej dein.",
+          "2. Hum bata dete hain ki aapke design ke liye kaunsa package theek rahega.",
+          "3. Booking pakki karne ke liye 50% advance jama karein.",
+          "4. Decoration wali jagah pehle se khaali rakhein.",
+          "5. Team aakar 30 se 90 minute mein setup kar deti hai.",
+          "6. Kaam dekhne ke baad hi baaki payment karein.",
+          "Same-day booking us din ke kaam par depend karti hai. Ho sake to 1-2 din pehle book kar lein."
+        ]
+      },
+      {
+        "id": "party-ka-samay-aur-setup-ka-samay",
+        "heading": "Party ka samay aur setup ka samay",
+        "level": 2,
+        "paragraphs": [
+          "Party shaam 6 baje shuru honi ho to setup 4 ya 5 baje tak shuru karwa dena theek rehta hai. Bada arch ya backdrop ho to thoda zyada time lag sakta hai. Pehle se time rakhne par mehmaan aane se pehle decoration poori ho jaati hai. Hotel ya banquet hall mein party ho to wahan ke rules aur timing pehle pooch lein."
+        ]
+      },
+      {
+        "id": "jaipur-ke-ilaake",
+        "heading": "Jaipur ke ilaake",
+        "level": 2,
+        "paragraphs": [
+          "Hum Jaipur ke Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road aur Ajmer Road mein birthday party decoration karte hain. Ghar, flat, terrace, hall ya garden, jahan bhi party ho, address bata dijiye. Aapka ilaaka in naam mein nahi hai to bhi ek baar pooch lein."
+        ]
+      },
+      {
+        "id": "kaam-ki-baatein",
+        "heading": "Kaam ki baatein",
+        "level": 2,
+        "paragraphs": [
+          "Pehle apna budget tay karein, phir design chunein; ulta karne se kharcha achanak badh jaata hai.",
+          "Bachche ki party hai to uska pasandida cartoon ya rang pehle pooch lein.",
+          "Society mein party ho to entry, lift aur parking ke rules pehle pooch kar rakhein.",
+          "Cake table ke saamne thodi khaali jagah chhod dein taaki photo lene mein aasaani rahe."
+        ]
+      },
+      {
+        "id": "booking",
+        "heading": "Booking",
+        "level": 2,
+        "paragraphs": [
+          "Call ya WhatsApp se Event Wala Dost se baat karein. Date, time, address aur design batayein, hum aapka birthday setup time se tay kar denge."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Jaipur mein birthday party decoration ka price kitna hai?",
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+      },
+      {
+        "question": "Kya ghar par birthday decoration hoti hai?",
+        "answer": "Haan, hum ghar par birthday decoration karte hain. Bas date, time aur apna address bata dein."
+      },
+      {
+        "question": "Kya naam ya umar ka number lag sakta hai?",
+        "answer": "Haan, foil naam aur foil number wala setup hum banate hain."
+      },
+      {
+        "question": "Setup mein kitna time lagta hai?",
+        "answer": "Aam taur par 30 se 90 minute. Bada setup ho to thoda pehle ka time rakhein."
+      },
+      {
+        "question": "Kya same-day booking mil sakti hai?",
+        "answer": "Ye us din ke kaam par depend karta hai. Pehle call ya WhatsApp karke pooch lein."
+      },
+      {
+        "question": "Advance kitna dena hota hai?",
+        "answer": "50% advance booking ke time, aur baaki payment kaam dekhne ke baad."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-party-decoration-ideas-in-jaipur",
+      "birthday-decoration-at-home-in-jaipur",
+      "birthday-room-decoration-in-jaipur",
+      "balloon-decoration-price-in-jaipur"
+    ]
+  },
+  {
+    "slug": "best-balloon-decoration-in-jaipur",
+    "title": "Best Balloon Decoration in Jaipur: Kaise Chunein",
+    "excerpt": "Jaipur mein achhi balloon decoration kaise chunein? 8 cheezein dekhein, 13 design ideas, Silver ₹1,999 se Luxury ₹9,999+ price aur booking ki jaankari.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-decoration-jaipur.webp",
+    "imageAlt": "Balloon decoration stage ring backdrop and decorator guide in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Best Balloon Decoration in Jaipur: Kaise Chunein | Event Wala Dost",
+    "metaDescription": "Jaipur mein achhi balloon decoration kaise chunein? 8 cheezein dekhein, 13 design ideas, Silver ₹1,999 se Luxury ₹9,999+ price aur booking ki jaankari.",
+    "keywords": [
+      "best balloon decoration in Jaipur",
+      "balloon decorator in Jaipur",
+      "how to choose balloon decorator Jaipur",
+      "balloon decoration price Jaipur",
+      "birthday anniversary balloon decor Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Phone par \"best balloon decoration in Jaipur\" search karne par kai naam aate hain, aur har koi khud ko achha hi likhta hai. Par aapke function ke liye kaunsa decorator sahi rahega, ye vigyapan dekh kar tay nahi hota. Is blog mein hum seedhe bata rahe hain ki kisi ko book karne se pehle kaunsi 8 baatein dekhein, Event Wala Dost kya karta hai aur hamare 13 design kaunse hain. Aakhiri faisla aapka hai — bas poori jaankari ke saath chunein.",
+    "contentSections": [
+      {
+        "id": "achha-decorator-chunte-waqt-ye-8-cheezein-dekhein",
+        "heading": "Achha decorator chunte waqt ye 8 cheezein dekhein",
+        "level": 2,
+        "paragraphs": [
+          "1. Pehle ke kaam ki photo: Unke pehle kiye kaam ki asli photos maangein. Design aur safai dekh kar sidha andaaza lag jaata hai.",
+          "2. Price saaf batayein: Total kharcha aur package mein kya aayega, ye booking se pehle pooch lein, taaki baad mein uljhan na rahe.",
+          "3. Advance aur payment ka tareeka: Kitna advance aur baaki paisa kab, ye pehle tay karein. Hamare yahan 50% advance hota hai aur baaki kaam dekhne ke baad.",
+          "4. Setup ka time: Setup mein kitna waqt lagega, pehle pooch lein. Hamare yahan aam taur par 30 se 90 minute lagte hain.",
+          "5. Aapka design ban sakta hai ya nahi: Apne design ki photo bhej kar pooch lein ki waisa ban sakta hai ya nahi, taaki aakhir mein badlav na ho.",
+          "6. Aapka ilaaka: Kya decorator aapke ilaake mein jaata hai? Apna address bata kar pehle confirm kar lein.",
+          "7. Same-day booking: Jaldi chahiye to availability pooch lein. Hamare yahan same-day booking us din ke kaam par depend karti hai.",
+          "8. Baat karne ka tareeka: Call ya WhatsApp par jawab kaisa milta hai, ye dekhein. Tay hui baatein WhatsApp par likhit rakhna kaam aata hai."
+        ]
+      },
+      {
+        "id": "event-wala-dost-kya-karta-hai",
+        "heading": "Event Wala Dost kya karta hai",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost Jaipur mein balloon decoration ka kaam karta hai:",
+          "Birthday decoration",
+          "Anniversary decoration",
+          "Baby shower decoration",
+          "Welcome baby decoration",
+          "Room decoration",
+          "Car decoration",
+          "Team aapke ghar, flat, terrace, hall ya garden mein aakar setup karti hai. Hum khud ko \"sabse achha\" hone ka daava nahi karte. Aap apna design, budget aur jagah batayein — hum seedhe bata denge ki kya ho sakta hai aur kitna kharcha aayega. Theek lage tabhi book karein."
+        ]
+      },
+      {
+        "id": "ideas-13-design-jo-hamari-team-banati-hai",
+        "heading": "Ideas: 13 design jo hamari team banati hai",
+        "level": 2,
+        "paragraphs": [
+          "1. Balloon arch: Cake table ke peeche ya darwaze par. Birthday, baby shower, anniversary, kisi mein bhi chalta hai.",
+          "2. Balloon ring backdrop: Gol frame jo cake ya sofa ke peeche lagta hai. Chhoti jagah ya flat ke liye bhi theek.",
+          "3. Foil naam wala setup: Diwar par foil letters mein naam. Group photos mein bhi saaf dikhta hai.",
+          "4. Foil number wala setup: Umar ya shaadi ka saal bade number mein, jisse party ka maksad turant dikhta hai.",
+          "5. Heart wala room decor: Kamre mein dil ki shape. Anniversary ya partner ke birthday surprise ke liye.",
+          "6. LED fairy light setup: Shaam ya raat ke function mein halki roshni, kamre aur terrace dono ke liye.",
+          "7. Photo backdrop: Mehmaan ke saath photo ke liye alag kona, taaki cake table par bheed na ho.",
+          "8. Car boot decoration: Gaadi mein surprise dene ya baby ko gaadi se ghar laane ke liye.",
+          "9. Pastel theme: Light pink, blue aur peach jaise halke rang, baby shower aur bachchon ke birthday ke liye.",
+          "10. Black-gold theme: Seedha aur gehra look, bade logon ke birthday ya anniversary ke liye.",
+          "11. Cartoon theme, cutout ke saath: Chhote bachche ke pasandida cartoon cutout ke saath.",
+          "12. Arch + foil naam: Arch ke beech mein naam, jab bada look aur naam dono chahiye.",
+          "13. Ring backdrop + foil number: Gol ring ke beech mein umar ya saal ka number, chhoti jagah par poora look."
+        ]
+      },
+      {
+        "id": "cost",
+        "heading": "Cost",
+        "level": 2,
+        "paragraphs": [
+          "Silver: ₹1,999",
+          "Gold: ₹4,999",
+          "Luxury: ₹9,999+",
+          "Final kharcha design, setup ke size aur saath chahiye cheezon par depend karta hai. Luxury mein \"+\" ka matlab hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, booking se pehle call ya WhatsApp par pooch lein. Kisi bhi decorator se yehi sawal poochna achha rehta hai."
+        ]
+      },
+      {
+        "id": "booking-kaise-hoti-hai",
+        "heading": "Booking kaise hoti hai",
+        "level": 2,
+        "paragraphs": [
+          "1. Call ya WhatsApp par occasion, date, time, address, design aur budget bata dein.",
+          "2. Hum bata dete hain ki us design ke liye kaunsa package sahi rahega.",
+          "3. 50% advance dekar booking pakki karein.",
+          "4. Decoration wali jagah pehle se khaali rakhein.",
+          "5. Team aakar 30 se 90 minute mein setup kar deti hai.",
+          "6. Kaam dekhne ke baad baaki payment karein.",
+          "Same-day booking us din ke kaam par depend karti hai. Ho sake to 1-2 din pehle bata dein."
+        ]
+      },
+      {
+        "id": "jaipur-ke-ilaake",
+        "heading": "Jaipur ke ilaake",
+        "level": 2,
+        "paragraphs": [
+          "Hum Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road aur Ajmer Road mein kaam karte hain. Aapka ilaaka is list mein nahi hai to bhi ek baar pooch lein."
+        ]
+      },
+      {
+        "id": "kaunse-function-ke-liye-kya",
+        "heading": "Kaunse function ke liye kya",
+        "level": 2,
+        "paragraphs": [
+          "Bachche ka birthday: cartoon cutout, foil number, pastel arch.",
+          "Bade ka birthday: black-gold, foil number, LED fairy light.",
+          "Anniversary: heart decor, foil naam, fairy lights.",
+          "Baby shower: pastel, ring backdrop, photo backdrop.",
+          "Welcome baby: darwaze par arch, andar foil naam, car boot decoration."
+        ]
+      },
+      {
+        "id": "booking",
+        "heading": "Booking",
+        "level": 2,
+        "paragraphs": [
+          "Call ya WhatsApp se Event Wala Dost se baat karein. Date, time, address aur design batayein, hum sab details seedhe bata denge."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Jaipur mein balloon decoration ka price kitna hota hai?",
+        "answer": "Event Wala Dost mein Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+ hai. Final kharcha design aur setup ke size par depend karta hai."
+      },
+      {
+        "question": "Kya aap Jaipur ke sabse achhe decorator hain?",
+        "answer": "Ye aap tay karein. Hum apne design, price aur booking ki baatein saaf batate hain. Design, budget aur jagah bata dein, phir aap khud dekh lein ki hum sahi hain ya nahi."
+      },
+      {
+        "question": "Decoration setup mein kitna time lagta hai?",
+        "answer": "Aam taur par 30 se 90 minute. Bada setup ho to thoda pehle ka time rakhein."
+      },
+      {
+        "question": "Kya same-day booking mil sakti hai?",
+        "answer": "Ye us din ke kaam par depend karta hai. Call ya WhatsApp karke pooch lein."
+      },
+      {
+        "question": "Booking ke liye advance dena padta hai?",
+        "answer": "Haan, 50% advance. Baaki payment kaam dekhne ke baad."
+      },
+      {
+        "question": "Kya car decoration aur room decoration bhi hoti hai?",
+        "answer": "Haan, car boot decoration aur room decoration dono hoti hain."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-price-in-jaipur",
+      "how-to-choose-balloon-decorator-jaipur",
+      "balloon-decoration-in-mansarovar-jaipur",
+      "balloon-decoration-at-home-in-jaipur"
+    ]
+  },
+  {
+    "slug": "home-decoration-in-jaipur",
+    "title": "Home Decoration in Jaipur: Ghar Par Function Ki Balloon Decoration",
+    "excerpt": "Jaipur mein ghar par birthday, anniversary, baby shower ke liye balloon home decoration. 14 design ideas, Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/welcome-baby-balloon-decoration-jaipur.webp",
+    "imageAlt": "Home balloon decoration setup for family functions in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Home Decoration in Jaipur for Birthday & Functions | Event Wala Dost",
+    "metaDescription": "Jaipur mein ghar par birthday, anniversary, baby shower ke liye balloon home decoration. 14 design ideas, Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "keywords": [
+      "home decoration in Jaipur",
+      "balloon home decoration Jaipur",
+      "ghar par birthday decoration Jaipur",
+      "home function balloon decor Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Ek baat shuru mein hi saaf kar dein. Yahan \"home decoration\" ka matlab ghar ke kisi function ki balloon decoration hai — jaise birthday, anniversary, baby shower, welcome baby, room decoration aur car decoration. Ghar ka interior kaam ya permanent sajawat hum nahi karte. Jab ghar mein koi function ho aur aap hall booking ki bhaag-daud ke bina yahin achha setup chahein, to Event Wala Dost ki team seedha aapke address par aakar sab taiyar kar deti hai. Is blog mein home decoration in Jaipur ke 14 design, cost aur booking ka seedha tareeka diya gaya hai.",
+    "contentSections": [
+      {
+        "id": "ghar-ki-kaunsi-jagah-sajai-jaa-sakti-hai",
+        "heading": "Ghar ki kaunsi jagah sajai jaa sakti hai",
+        "level": 2,
+        "paragraphs": [
+          "Ghar mein function rakhte waqt decoration aam taur par in jagahon par hoti hai:",
+          "Ghar ka mukhya darwaza ya gate",
+          "Drawing room ya hall",
+          "Terrace ya balcony",
+          "Band kamra (surprise plan ke liye)",
+          "Gaadi ya car boot",
+          "Sab jagah karwani zaroori nahi hoti. Apne budget aur function ke hisaab se ek ya do jagah chun lena kaafi rehta hai."
+        ]
+      },
+      {
+        "id": "ideas-14-design-jo-hamari-team-banati-hai",
+        "heading": "Ideas: 14 design jo hamari team banati hai",
+        "level": 2,
+        "paragraphs": [
+          "1. Balloon arch: Main door par lagwayein ya cake table ke peeche. Koi bhi mehmaan andar aaye, uski nazar sabse pehle isi par padti hai. Birthday, baby shower aur welcome baby mein sabse aam pasand hai.",
+          "2. Balloon ring backdrop: Cake table, sofa ya baithne wali jagah ke peeche ek gol frame. Flat ya chhote hall mein bhi ye bina rasta roke aasaani se set ho jaata hai.",
+          "3. Foil naam wala setup: Jiska function hai, uska naam foil letters mein diwar par lagaya jaata hai. Bachcha ho, maa ho ya couple — photos mein naam saaf dikhta hai.",
+          "4. Foil number wala setup: Umar ya shaadi ke saal ka bada number. 1st birthday se 25th anniversary tak, function ki pehchan turant ban jaati hai.",
+          "5. Heart wala room decor: Kamre mein bed ya diwar par balloon se dil ki shape. Anniversary ya partner ke birthday surprise ke liye log ise aksar chunte hain.",
+          "6. LED fairy light setup: Shaam ya raat ke function mein halki roshni achhi lagti hai. Terrace aur kamre dono mein mahaul saaf aur achha dikhta hai.",
+          "7. Photo backdrop: Mehmaan ke saath photos ke liye alag corner. Zyada log hon to cake table ke paas bheed nahi lagti.",
+          "8. Car boot decoration: Gaadi ki diggi mein surprise dena ho ya baby ko gaadi se ghar laana ho. Ghar ke setup ke saath bhi karwa sakte hain.",
+          "9. Pastel theme: Light pink, blue aur peach jaise halke rang. Baby shower aur chhote bachchon ke birthday mein parivaar inhi rangon ko pasand karte hain.",
+          "10. Black-gold theme: Seedha aur gehra look, bade logon ke birthday aur anniversary ke liye log ise pasand karte hain.",
+          "11. Cartoon theme, cutout ke saath: Chhote bachche ka pasandida cartoon cutout. Chhoti party mein bhi bachche ko apni party apni lagti hai.",
+          "12. Arch + foil naam: Arch ke beech mein naam. Bada backdrop chahiye aur naam bhi door se dikhna ho, to ye sahi baithta hai.",
+          "13. Ring backdrop + foil number: Gol ring ke beech mein umar ya saal ka number. Ek hi diwar par poora look nikal aata hai.",
+          "14. Heart decor + LED fairy lights: Raat ke room surprise ke liye dil ki shape aur halki fairy lights dono ek saath."
+        ]
+      },
+      {
+        "id": "function-ke-hisaab-se-chunav",
+        "heading": "Function ke hisaab se chunav",
+        "level": 2,
+        "paragraphs": [
+          "Agar option zyada lagein to function dekh kar chunna aasaan hai:",
+          "Birthday (chhote bachche): cartoon cutout, foil number, pastel arch.",
+          "Birthday (bade): black-gold, foil number, LED fairy light.",
+          "Anniversary: heart decor, foil naam, fairy lights, ring backdrop.",
+          "Baby shower: pastel, ring backdrop, photo backdrop.",
+          "Welcome baby: darwaze par arch, andar foil naam, car boot decoration."
+        ]
+      },
+      {
+        "id": "cost",
+        "heading": "Cost",
+        "level": 2,
+        "paragraphs": [
+          "Silver: ₹1,999",
+          "Gold: ₹4,999",
+          "Luxury: ₹9,999+",
+          "Final kharcha design, jagah ke size aur saath chahiye cheezon (arch, naam, lights, backdrop) par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein taaki koi confusion na rahe."
+        ]
+      },
+      {
+        "id": "ghar-par-kaise-hoga",
+        "heading": "Ghar par kaise hoga",
+        "level": 2,
+        "paragraphs": [
+          "1. Call ya WhatsApp par function, date, time, address, design aur budget bata dein. Pasand ki photo ho to bhej dein.",
+          "2. Hum seedhe bata dete hain ki us design ke liye kaunsa package sahi rahega.",
+          "3. Booking pakki karne ke liye 50% advance jama karein.",
+          "4. Decoration wali diwar ya jagah pehle khaali rakhein.",
+          "5. Team ghar aakar 30 se 90 minute mein setup kar deti hai. Function se pehle ka time rakhein.",
+          "6. Kaam poora dekhne ke baad hi baaki payment karein.",
+          "Same-day booking us din ke kaam par depend karti hai. Date pakki ho to ho sake to 1-2 din pehle book kar lein."
+        ]
+      },
+      {
+        "id": "jaipur-ke-ilaake",
+        "heading": "Jaipur ke ilaake",
+        "level": 2,
+        "paragraphs": [
+          "Hum Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road aur Ajmer Road mein ghar par decoration karte hain. Independent ghar, flat, society ya colony — address bata dijiye. Aapka ilaaka list mein nahi hai to bhi ek baar pooch lein. Ilaake ke hisaab se koi alag baat ho to booking ke waqt bata di jaati hai."
+        ]
+      },
+      {
+        "id": "kaam-ki-baatein",
+        "heading": "Kaam ki baatein",
+        "level": 2,
+        "paragraphs": [
+          "Society ya apartment mein entry, lift aur parking ke rules pehle society office se pooch lein.",
+          "Setup ke time ghar ka koi bharosemand member maujood rahe.",
+          "Surprise ho to jiske liye hai, use bahar bhej dein ya kamra band rakhein.",
+          "Cake table aur photo ke saamne thodi khaali jagah zaroor chhod dein.",
+          "Pehle apna budget tay karein, phir design chunein taaki kharcha kabu mein rahe."
+        ]
+      },
+      {
+        "id": "booking",
+        "heading": "Booking",
+        "level": 2,
+        "paragraphs": [
+          "Call ya WhatsApp se Event Wala Dost se baat karein. Date, time, address aur design batayein, baaki baat wahin saaf kar denge."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kya aap ghar ka interior ya permanent sajawat karte hain?",
+        "answer": "Nahi. Hum sirf function ki balloon decoration karte hain — birthday, anniversary, baby shower, welcome baby, room aur car decoration."
+      },
+      {
+        "question": "Kaunse function ke liye ghar par decoration ho sakti hai?",
+        "answer": "Birthday, anniversary, baby shower, welcome baby, kamre ka surprise aur car decoration, ye sabhi ghar par ho sakte hain."
+      },
+      {
+        "question": "Kya ek hi din ghar aur gaadi, dono saja sakte hain?",
+        "answer": "Haan, ek hi din dono ho sakte hain. Booking par dono ka time aur address bata dein."
+      },
+      {
+        "question": "Kam budget mein kya ho sakta hai?",
+        "answer": "Silver package ₹1,999 se shuru hai. Chhote function ke liye ring backdrop ya foil naam kaafi rehta hai. Package mein kya aayega, booking se pehle pooch lein."
+      },
+      {
+        "question": "Kya design ki photo bhejna zaroori hai?",
+        "answer": "Zaroori nahi, par photo hone se pasand jaldi samajh aati hai. Bina photo ke bhi hum design suggest karte hain."
+      },
+      {
+        "question": "Advance kitna dena hota hai?",
+        "answer": "50% advance booking ke time, baaki payment kaam dekhne ke baad."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-at-home-in-jaipur",
+      "birthday-decoration-at-home-in-jaipur",
+      "anniversary-decoration-ideas-at-home-in-jaipur",
+      "baby-shower-decoration-ideas-at-home-in-jaipur"
+    ]
+  },
+  {
+    "slug": "hotel-room-decoration-for-birthday-in-jaipur",
+    "title": "Hotel Room Decoration for Birthday in Jaipur",
+    "excerpt": "Jaipur mein hotel room mein birthday surprise decoration: 13 design ideas, hotel se kya poochhein, price Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "category": "Jaipur Birthday Ideas",
+    "featuredImage": "/images/blog/room-balloon-decoration-jaipur.webp",
+    "imageAlt": "Hotel room balloon decoration for birthday surprise in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Hotel Room Decoration for Birthday in Jaipur | Event Wala Dost",
+    "metaDescription": "Jaipur mein hotel room mein birthday surprise decoration: 13 design ideas, hotel se kya poochhein, price Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "keywords": [
+      "hotel room decoration for birthday in Jaipur",
+      "hotel room surprise decoration Jaipur",
+      "birthday hotel room balloon setup Jaipur",
+      "room decoration price Jaipur",
+      "couple birthday hotel decor Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Partner ya parivaar ke kisi khaas ka birthday hotel mein manana ho, to kamre ki sajawat poori shaam ko alag hi bana deti hai. Event Wala Dost ki team Jaipur mein balloon decoration karti hai, aur hotel room ka setup bhi hum banate hain. Par hotel mein ek zaroori baat alag hoti hai: har hotel ke apne niyam hote hain. Is blog mein hotel room decoration for birthday in Jaipur ke 13 design, hotel se poochne wali 5 zaroori baatein, cost aur booking ka tareeka seedhe shabdon mein bataya gaya hai.",
+    "contentSections": [
+      {
+        "id": "pehle-hotel-se-ye-5-cheezein-pooch-lein",
+        "heading": "Pehle hotel se ye 5 cheezein pooch lein",
+        "level": 2,
+        "paragraphs": [
+          "Hum kisi hotel ke saath tie-up ka daava nahi karte. Decoration karwane se pehle aapko khud hotel se baat karni padegi. Booking karne se pehle ye 5 sawaal zaroor pooch lein:",
+          "1. Kya bahar ka decorator kamre mein setup kar sakta hai?: Kuch hotel allow karte hain, kuch nahi. Pehle confirm kar lena hi theek rehta hai.",
+          "2. Decorator kitne baje kamre mein jaa sakta hai?: Check-in se pehle ya check-in ke baad, jab kamra khaali mile. Hotel se sahi time pakka karwa lein.",
+          "3. Kya kisi permission ya form ki zaroorat hai?: Kai hotels mein reception par team ka naam likhwana padta hai.",
+          "4. Kya hotel koi alag charge leta hai?: Kuch hotel bahar ki decoration par apna charge lete hain. Ye hotel ki policy hai, hamara charge nahi.",
+          "5. Kya decoration baad mein hatana padega, aur kaun hatayega?: Check-out se pehle iska rule hotel se pooch kar booking ke time hume bhi bata dein.",
+          "Jawab mil jaane par call ya WhatsApp karein. Hotel ka naam, kamre ka number ya type aur timing bata dein."
+        ]
+      },
+      {
+        "id": "ideas-13-design-hotel-room-ke-liye",
+        "heading": "Ideas: 13 design hotel room ke liye",
+        "level": 2,
+        "paragraphs": [
+          "1. Heart wala room decor: Bed ya diwar par balloon se dil ki shape. Partner ke birthday surprise mein log sabse pehle isi design ko poochte hain.",
+          "2. LED fairy light setup: Halki roshni jo kamre mein shaant look deti hai. Raat ke surprise ke liye achhi lagti hai.",
+          "3. Foil naam wala setup: Jiska birthday hai, uska naam foil letters mein diwar par. Andar aate hi surprise ka matlab saaf ho jaata hai.",
+          "4. Foil number wala setup: Umar ka bada number — 21st, 25th, 30th ya jo bhi ho, photos mein saaf dikhta hai.",
+          "5. Balloon ring backdrop: Bed ke peeche gol frame. Cake aur photos ke liye badhiya jagah ban jaati hai.",
+          "6. Photo backdrop: Surprise ke baad photos kheenchne ke liye alag corner, agar kamre mein jagah ho.",
+          "7. Pastel theme: Light pink, peach ya blue jaise halke rang, jisse kamra halka aur saaf dikhta hai.",
+          "8. Black-gold theme: Seedha aur gehra look. Husband ya boyfriend ke birthday surprise par log aksar ise chunte hain.",
+          "9. Heart decor + fairy lights: Dil ki shape aur halki lights dono ek saath. Raat ke waqt hotel kamre mein khoob jamte hain.",
+          "10. Heart decor + foil naam: Dil aur naam dono ek hi diwar par — seedha, saaf aur personal.",
+          "11. Ring backdrop + foil number: Ring ke beech mein umar ka number. Chhoti diwar par bhi poora look nikal aata hai.",
+          "12. Balloon arch: Kamre ke darwaze par ya bed ke peeche. Kamra bada ya suite ho to arch lag sakti hai; jagah dekh kar bata dete hain.",
+          "13. Car boot decoration: Hotel pahunchne se pehle ya check-out par gaadi mein surprise. Agar setup hotel parking mein ho, to pehle hotel se pooch lein."
+        ]
+      },
+      {
+        "id": "kamre-ke-size-ke-hisaab-se-chunav",
+        "heading": "Kamre ke size ke hisaab se chunav",
+        "level": 2,
+        "paragraphs": [
+          "Hotel ka kamra aam taur par ghar se chhota hota hai:",
+          "Chhota kamra: foil naam, heart decor ya fairy lights. Bada setup zyada bhara hua dikh sakta hai.",
+          "Medium kamra: heart decor + ring backdrop ya foil number.",
+          "Suite ya bada kamra: arch, ring backdrop aur alag photo backdrop.",
+          "Kamre ki photo ya type bata dein to sahi design suggest karna aasaan rehta hai."
+        ]
+      },
+      {
+        "id": "cost",
+        "heading": "Cost",
+        "level": 2,
+        "paragraphs": [
+          "Silver: ₹1,999",
+          "Gold: ₹4,999",
+          "Luxury: ₹9,999+",
+          "Final kharcha design aur kamre ke size par depend karta hai. Luxury mein \"+\" ka matlab hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Hotel ka koi alag charge ho to wo hamare price mein shamil nahi hota. Kaunsa design kis package mein aayega, booking se pehle pooch lein."
+        ]
+      },
+      {
+        "id": "booking-kaise-hogi",
+        "heading": "Booking kaise hogi",
+        "level": 2,
+        "paragraphs": [
+          "1. Pehle hotel se upar wali 5 baatein confirm karein.",
+          "2. Call ya WhatsApp par date, hotel ka naam, kamre ka type, time aur design bata dein.",
+          "3. Booking pakki karne ke liye 50% advance jama karein.",
+          "4. Tay time par team hotel aakar setup karti hai. Kaam 30 se 90 minute mein poora ho jaata hai.",
+          "5. Setup dekhne ke baad hi baaki payment karein.",
+          "Same-day booking us din ke kaam par depend karti hai. Ho sake to 1-2 din pehle bata dein."
+        ]
+      },
+      {
+        "id": "surprise-ke-liye-kaam-ki-baatein",
+        "heading": "Surprise ke liye kaam ki baatein",
+        "level": 2,
+        "paragraphs": [
+          "Jiska birthday hai, use setup poora hone tak kamre se bahar rakhein.",
+          "Hotel reception ko pehle bata dein ki decoration team aayegi.",
+          "Jiske naam kamra book hai ya jo check-in karega, wo details pehle bata dein.",
+          "Time se kuch der pehle setup karwa lein, taaki decoration taazi dikhe aur surprise ka mauka achhe se mile."
+        ]
+      },
+      {
+        "id": "jaipur-ke-ilaake",
+        "heading": "Jaipur ke ilaake",
+        "level": 2,
+        "paragraphs": [
+          "Hum Jaipur ke Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road aur Ajmer Road mein kaam karte hain. Hotel in ilaakon ya aas-paas ho to bata dijiye. Kisi aur ilaake ka hotel ho to bhi ek baar pooch lein."
+        ]
+      },
+      {
+        "id": "booking",
+        "heading": "Booking",
+        "level": 2,
+        "paragraphs": [
+          "Call ya WhatsApp se Event Wala Dost se baat karein. Date, hotel ka naam, time aur design batayein, hum aapka setup tay kar denge."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kya hotel mein bahar ka decorator kamre mein decoration kar sakta hai?",
+        "answer": "Ye hotel par depend karta hai. Pehle hotel se pooch lein. Hum kisi hotel ke saath tie-up ka daava nahi karte."
+      },
+      {
+        "question": "Hotel ka naam batana zaroori hai?",
+        "answer": "Haan, hotel ka naam aur kamre ka type bata dein, taaki hum sahi design aur setup timing suggest kar sakein."
+      },
+      {
+        "question": "Hotel room ke liye kaunse design theek rehte hain?",
+        "answer": "Chhote kamre ke liye foil naam, heart decor ya fairy lights. Bade kamre ya suite mein ring backdrop ya arch bhi chal jaata hai."
+      },
+      {
+        "question": "Setup kitne baje karwana chahiye?",
+        "answer": "Jab hotel kamre mein entry de. Check-in ke time, usse pehle ya baad — hotel se pooch kar tay karein."
+      },
+      {
+        "question": "Hotel ka alag charge lagega kya?",
+        "answer": "Ye hotel ki policy par depend karta hai. Hamare price mein hotel ka koi alag charge shamil nahi hota."
+      },
+      {
+        "question": "Advance kitna dena padta hai?",
+        "answer": "50% advance booking ke time, aur baaki payment kaam dekhne ke baad."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-room-decoration-in-jaipur",
+      "room-decoration-for-birthday-surprise-in-jaipur",
+      "room-decoration-in-jaipur",
+      "car-decoration-for-birthday-surprise-in-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-at-home-in-jaipur",
+    "title": "Balloon Decoration at Home in Jaipur",
+    "excerpt": "Jaipur mein ghar par balloon decoration: 13 design, kitni jagah chahiye, setup kaise hota hai. Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/first-birthday-balloon-decoration-jaipur.webp",
+    "imageAlt": "Balloon decoration setup at home with pastel arch in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration at Home in Jaipur | Event Wala Dost",
+    "metaDescription": "Jaipur mein ghar par balloon decoration: 13 design, kitni jagah chahiye, setup kaise hota hai. Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "keywords": [
+      "balloon decoration at home in Jaipur",
+      "home balloon decoration Jaipur",
+      "flat balloon decoration Jaipur",
+      "terrace balloon decoration Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Ghar par function rakhne se hall booking, aane-jaane aur bheed ki chinta nahi rehti. Bas ek hi sawal man mein aata hai: ghar mein jagah kitni hai aur yahan kaunsa design theek se lag payega. Event Wala Dost ki team Jaipur mein aapke ghar aakar hi balloon decoration karti hai. Is blog mein balloon decoration at home in Jaipur ke 13 design, jagah ka seedha andaaza, setup ka tareeka aur cost bataya gaya hai.",
+    "contentSections": [
+      {
+        "id": "kitni-jagah-chahiye",
+        "heading": "Kitni jagah chahiye?",
+        "level": 2,
+        "paragraphs": [
+          "Ye sabse aam sawal hai. Alag-alag design ke liye jagah ka ek seedha andaaza ye hai:",
+          "Foil naam ya foil number: sirf ek diwar ka chhota hissa kaafi hai. Chhote flat mein bhi lag jaata hai.",
+          "Ring backdrop: ek khaali diwar aur uske saamne thodi khuli jagah.",
+          "Balloon arch: darwaze ya cake table wali diwar ke aage thodi zyada jagah.",
+          "Arch + photo backdrop: ghar ka bada hall ya khula terrace sahi rehta hai.",
+          "Iska pakka naap pehle se nahi de sakte, kyunki design ke hisaab se size badalta hai. Bas WhatsApp par jagah ki photo bhej dein, hum dekh kar bata dete hain ki wahan kya lag sakta hai."
+        ]
+      },
+      {
+        "id": "ideas-13-design-ghar-par-lagane-ke-liye",
+        "heading": "Ideas: 13 design ghar par lagane ke liye",
+        "level": 2,
+        "paragraphs": [
+          "1. Foil naam wala setup: Chhote flat ya bedroom ke liye sabse aasaan option. Naam seedha diwar par lag jaata hai aur kam jagah gherta hai.",
+          "2. Foil number wala setup: Umar ya shaadi ke saal ka bada number. Bahut kam jagah mein fit ho jaata hai.",
+          "3. Balloon ring backdrop: Cake table ya sofa ke peeche gol frame. Drawing room ya kamre, dono jagah achha dikhta hai.",
+          "4. Balloon arch: Darwaze par ya cake table ke peeche. Drawing room bada ho, hall ho ya terrace — sab jagah sahi rehti hai.",
+          "5. Heart wala room decor: Bed ya kamre ki diwar par dil ki shape. Anniversary ya partner ke birthday surprise ke liye.",
+          "6. LED fairy light setup: Shaam ya raat ke function mein halki roshni. Kamra, balcony ya terrace — har jagah achhi lagti hai.",
+          "7. Photo backdrop: Photos kheenchne ke liye alag corner. Zyada mehmaan hon to cake table ke paas bheed nahi hoti.",
+          "8. Pastel theme: Light pink, blue aur peach jaise halke rang. Baby shower aur chhote bachchon ke birthday mein aam pasand.",
+          "9. Black-gold theme: Bade logon ke function ke liye seedha aur gehra look, bina zyada chamak ke.",
+          "10. Cartoon theme, cutout ke saath: Chhote bachche ka pasandida cartoon cutout. Ghar ki chhoti party mein bhi bachche ko apna setup pasand aata hai.",
+          "11. Car boot decoration: Ghar ke bahar khadi gaadi mein surprise ya baby ko ghar laate waqt. Ghar ke setup ke saath bhi karwa sakte hain.",
+          "12. Arch + foil naam: Arch ke beech mein foil naam. Bada backdrop chahiye aur naam bhi door se dikhna ho, to ye sahi hai.",
+          "13. Ring backdrop + LED fairy lights: Shaam ke function mein gol ring ke saath halki fairy lights. Chhoti diwar par bhi bhara hua look milta hai."
+        ]
+      },
+      {
+        "id": "ghar-ki-jagah-ke-hisaab-se-chunav",
+        "heading": "Ghar ki jagah ke hisaab se chunav",
+        "level": 2,
+        "paragraphs": [
+          "Har ghar ki banawat alag hoti hai, isliye jagah dekh kar chunna aasaan hai:",
+          "Drawing room: ring backdrop, foil naam ya foil number. Sofa thoda hata dein to jagah khuli lagegi.",
+          "Kamra: heart decor, foil naam aur fairy lights surprise ke liye sahi.",
+          "Terrace ya balcony: arch, photo backdrop aur LED fairy lights.",
+          "Gate ya darwaza: arch aur foil naam, taaki andar aate hi function ki pehchan ho.",
+          "Gaadi: car boot decoration."
+        ]
+      },
+      {
+        "id": "cost",
+        "heading": "Cost",
+        "level": 2,
+        "paragraphs": [
+          "Silver: ₹1,999",
+          "Gold: ₹4,999",
+          "Luxury: ₹9,999+",
+          "Final kharcha design, setup ke size aur saath chahiye cheezon par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, booking se pehle call ya WhatsApp par pooch lein taaki baat saaf rahe."
+        ]
+      },
+      {
+        "id": "setup-kaise-hota-hai",
+        "heading": "Setup kaise hota hai",
+        "level": 2,
+        "paragraphs": [
+          "1. Call ya WhatsApp par date, time, address, jagah ki photo aur design bata dein.",
+          "2. Booking pakki karne ke liye 50% advance jama karein.",
+          "3. Team ke aane se pehle decoration wali jagah khaali rakhein.",
+          "4. Team ghar aakar 30 se 90 minute mein setup kar deti hai.",
+          "5. Kaam poora dekhne ke baad baaki payment karein.",
+          "Chhota design jaldi lag jaata hai, jabki arch ya bada backdrop hone par thoda zyada time lag sakta hai. Isliye party se pehle ka time rakhein."
+        ]
+      },
+      {
+        "id": "setup-se-pehle-kya-taiyaar-rakhein",
+        "heading": "Setup se pehle kya taiyaar rakhein",
+        "level": 2,
+        "paragraphs": [
+          "Jis diwar ya jagah par decoration lagni hai, wahan se saaman pehle hata kar saaf rakhein.",
+          "Chhote bachche aur pet ko setup ke time alag kamre mein rakhein taaki kaam aaram se chale.",
+          "Society ya apartment mein hon to entry, lift aur parking ke rules pehle society office se pooch lein.",
+          "Ghar mein koi ek vyakti maujood rahe jo team ko sahi jagah dikha sake.",
+          "Cake table kahan lagegi, ye pehle se tay kar lein."
+        ]
+      },
+      {
+        "id": "jaipur-ke-ilaake",
+        "heading": "Jaipur ke ilaake",
+        "level": 2,
+        "paragraphs": [
+          "Hum Jaipur ke Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road aur Ajmer Road mein ghar par decoration karte hain. Flat, independent ghar, society ya colony — address bata dijiye. Aapka ilaaka in naam mein nahi hai to bhi ek baar pooch lein."
+        ]
+      },
+      {
+        "id": "same-day-booking-aur-jaldi-wala-plan",
+        "heading": "Same-day booking aur jaldi wala plan",
+        "level": 2,
+        "paragraphs": [
+          "Jaldi ho to pehle call ya WhatsApp karke pooch lein. Same-day booking us din ke kaam par depend karti hai. Aise jaldi ke plan mein chhota design chunna sahi rehta hai — jaise foil naam ya ring backdrop — taaki setup jaldi poora ho jaaye. Agar date tay ho to ho sake to 1-2 din pehle bata dein."
+        ]
+      },
+      {
+        "id": "booking",
+        "heading": "Booking",
+        "level": 2,
+        "paragraphs": [
+          "Call ya WhatsApp se Event Wala Dost se baat karein. Date, time, address aur design batayein, hum aapka setup tay kar denge."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ghar ke andar balloon decoration ke liye kitni jagah chahiye?",
+        "answer": "Ye design par depend karta hai. Foil naam ya number kam jagah mein lagta hai, jabki arch aur backdrop ko zyada jagah chahiye. Jagah ki photo bhej dein to hum bata denge."
+      },
+      {
+        "question": "Chhote bachche ya pet ghar mein hon to?",
+        "answer": "Setup ke time unhe alag kamre mein rakhein. Isse team apna kaam aaram se kar paati hai."
+      },
+      {
+        "question": "Society mein koi rules hote hain kya?",
+        "answer": "Kuch societies mein entry, lift ya parking ke apne rules hote hain. Pehle society office se pooch lein."
+      },
+      {
+        "question": "Kya design photo se bata sakte hain?",
+        "answer": "Haan, jo design pasand hai uski photo bhej dein. Hum bata dete hain ki hamari team wo bana sakti hai ya nahi."
+      },
+      {
+        "question": "Setup mein kitna time lagta hai?",
+        "answer": "Aam taur par 30 se 90 minute. Bada setup ho to pehle ka time rakhna achha hai."
+      },
+      {
+        "question": "Advance kitna dena padta hai?",
+        "answer": "50% advance booking ke time, baaki payment kaam dekhne ke baad."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "home-decoration-in-jaipur",
+      "birthday-decoration-at-home-in-jaipur",
+      "balloon-decoration-in-mansarovar-jaipur",
+      "balloon-decoration-price-in-jaipur"
+    ]
+  },
 ];
 
 export function getAllBlogPosts() {
