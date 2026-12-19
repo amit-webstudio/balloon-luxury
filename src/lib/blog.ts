@@ -25448,6 +25448,2394 @@ export const blogPosts: BlogPost[] = [
       "balloon-decoration-price-in-jaipur"
     ]
   },
+  {
+    "slug": "balloon-decoration-in-ajmer-road-jaipur",
+    "title": "Balloon Decoration on Ajmer Road, Jaipur, for Your First Party in a New Home",
+    "excerpt": "Planning your first party in a new home on Ajmer Road, Jaipur? Try 8 practical balloon ideas for bare walls and rented flats, with prices from ₹1,999.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-decoration-jaipur.webp",
+    "imageAlt": "Balloon decoration setup on Ajmer Road, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration on Ajmer Road Jaipur | Event Wala Dost",
+    "metaDescription": "Planning your first party in a new home on Ajmer Road, Jaipur? Try 8 practical balloon ideas for bare walls and rented flats, with prices from ₹1,999.",
+    "keywords": [
+      "balloon decoration on Ajmer Road Jaipur",
+      "balloon decoration in Ajmer Road Jaipur",
+      "new home party decoration Jaipur",
+      "birthday decoration Ajmer Road Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "The curtains are still folded inside a box, the dining chairs arrive next week, and your child’s birthday falls on Sunday. You have just shifted into your new place on Ajmer Road — so which room should you decorate? Start with the spot where people naturally end up sitting. If everyone gathers over tea on floor cushions in the living room, work with that room first. A plain empty wall behind those cushions gives you a clean space for birthday balloons. Event Wala Dost handles balloon decoration on Ajmer Road, Jaipur, with our team visiting your home or hotel to handle setup. When you are still figuring out where furniture will go, here are eight simple ways to celebrate using what is already unpacked.",
+    "contentSections": [
+      {
+        "id": "choosing-between-two-empty-walls",
+        "heading": "Choosing between two empty walls",
+        "level": 2,
+        "paragraphs": [
+          "An unfurnished room often looks far bigger in a photo than it feels in person. Set a familiar object — a chair or a suitcase — against each wall before sending pictures to the team, and jot down a rough width for the spot you want decorated.",
+          "Next, stand where the cake will go and ask somebody to walk past pretending to carry plates from the kitchen. If they have to squeeze sideways, test the second wall instead. Remember to leave a surface nearby where guests can rest their plates after cake cutting.",
+          "Living in a rented flat? Check with the landlord first about what can touch the walls. If the paint is fresh, ask the painter what they recommend before agreeing to any fixing method."
+        ]
+      },
+      {
+        "id": "8-ideas-for-celebrating-while-you-settle-in",
+        "heading": "8 ideas for celebrating while you settle in",
+        "level": 2,
+        "paragraphs": [
+          "1. The first birthday in this house: Write the date along with “Our first birthday here” on a plain card. Hold it up for a family photo against the balloon wall, then tuck that card away with your moving pictures.",
+          "2. A picnic in the living room: Lay a clean sheet on the floor and place cushions in a half circle facing the birthday person. Ask for a low sweep of balloons along the wall behind them so the colour sits right inside photos taken from floor height.",
+          "3. A cake table made from a desk: Put the study desk you have already assembled to work and move the laptop out of sight. Keep balloons above one end of the wall, leaving the rest of the desk free for plates, spoons, and napkins.",
+          "4. A welcome for a new baby: Pick a corner beside the seats where grandparents usually sit. Try peach and white balloons higher up on the wall and keep the baby’s quiet resting space in a separate room.",
+          "5. An anniversary with moving memories: Print the first snapshot you clicked together holding the house keys. Set it next to your wedding photograph and borrow a colour shared by both frames for the balloons behind them.",
+          "6. A colour test for the new room: If your child cannot pick between green and blue for the bedroom wall, bring both colours into the birthday balloons. Seeing them side by side all afternoon helps them pick a favourite.",
+          "7. A gathering around the kitchen counter: When the kitchen opens straight into the living room, dress the wall facing the counter. Guests can turn around for photos while the counter stays uncluttered for serving snacks.",
+          "8. A picture to send back home: Leave an open space in the balloon setup for a hand-drawn picture of your new home. Have everyone sign the sheet and send a photo to relatives who could not make it."
+        ]
+      },
+      {
+        "id": "help-visitors-find-the-right-door",
+        "heading": "Help visitors find the right door",
+        "level": 2,
+        "paragraphs": [
+          "Right after moving in, relatives usually know your society name and not much else. Save one clear set of directions on your phone and send it separately to your guests and to the decoration team.",
+          "Note which entrance off Ajmer Road visitors should take, the tower or house number, and the phone number of someone waiting inside. If the lift opens on two sides, mention which way to turn. For the team, add the earliest time they can enter the room.",
+          "Do one quick test run with a friend who has not visited yet. If they ring from the gate asking a question, add that answer into your message before party day."
+        ]
+      },
+      {
+        "id": "balloon-decoration-prices-on-ajmer-road",
+        "heading": "Balloon decoration prices on Ajmer Road",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost keeps three clear price tiers for balloon decoration:",
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "Jot down what you already have unpacked. One desk, two stools, and a clean bedsheet are often enough to pull the layout together. Hold off buying extra items until the wall plan is settled.",
+          "Ask the team to explain what balloon arrangement fits your chosen price, mention any rules from your landlord, and confirm the final total before paying.",
+          "Our team visits your home or hotel. Keep 30–90 minutes open for setup and tell us when guests will arrive. After details are agreed, pay 50% in advance, with the remaining 50% due once work is complete.",
+          "Alongside Ajmer Road, Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme and Tonk Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we have a birthday party before our furniture arrives?",
+        "answer": "Yes, provided guests have somewhere comfortable to sit. Keep proper chairs available for relatives who need them and pick a steady table for the cake before locking in the balloon spot."
+      },
+      {
+        "question": "How do I estimate wall size without a measuring tape?",
+        "answer": "Stand a piece of furniture with a known width against that wall in your photo. Mention to the team that your measurement is only approximate."
+      },
+      {
+        "question": "What can we do about unpacked cartons in the pictures?",
+        "answer": "Angle your camera away from the stack of boxes. If there is a spare bedroom, shift cartons inside there before guests arrive while keeping the doorway unobstructed."
+      },
+      {
+        "question": "What if a furniture delivery is due on the same day?",
+        "answer": "Check which doorway and hallway the delivery crew will use. Keep that path clear and schedule decoration after large items are placed if timing permits."
+      },
+      {
+        "question": "How can I get a clear photo in a room without curtains?",
+        "answer": "Face the birthday person toward the window with the camera standing between them and the daylight. Check at roughly cake-cutting time for harsh glare or shadows."
+      },
+      {
+        "question": "What should I ask the owner of a rented flat?",
+        "answer": "Confirm which walls can be used, which fixing methods are allowed, and how balloons should come down afterwards. Share their response with the team while planning the setup."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-mansarovar-jaipur",
+      "balloon-decoration-in-vaishali-nagar-jaipur",
+      "balloon-decoration-at-home-in-jaipur",
+      "home-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-c-scheme-jaipur",
+    "title": "Balloon Decoration in C-Scheme, Jaipur, for a Hotel Surprise",
+    "excerpt": "Planning a hotel surprise in C-Scheme, Jaipur? Check 8 balloon ideas for two, timing options around check-in, and prices starting at ₹1,999.",
+    "category": "Jaipur Romantic Decoration",
+    "featuredImage": "/images/blog/room-balloon-decoration-jaipur.webp",
+    "imageAlt": "Hotel room balloon decoration surprise in C-Scheme, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in C-Scheme Jaipur | Event Wala Dost",
+    "metaDescription": "Planning a hotel surprise in C-Scheme, Jaipur? Check 8 balloon ideas for two, timing options around check-in, and prices starting at ₹1,999.",
+    "keywords": [
+      "balloon decoration in C-Scheme Jaipur",
+      "hotel room surprise decoration C-Scheme Jaipur",
+      "anniversary room decoration C-Scheme Jaipur",
+      "proposal decoration C-Scheme Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "You have booked a hotel room in C-Scheme for your anniversary. Your partner assumes the evening is straightforward: check in, freshen up, and head straight out for dinner. What you actually have in mind is opening the door to balloons matching the exact colours you both wore at your wedding. Before picking shades, pause to sort out one practical question: who collects the room key first? Some hotels require the guest who booked to check in personally at reception before letting visitors enter the room. If both of you arrive together, having the setup finished while you step out for dinner is often easier — and lets you inspect the room beforehand so you know what truly fits. Event Wala Dost offers balloon decoration in C-Scheme, Jaipur, at homes and hotels. Here is how to coordinate a quiet surprise for two around your stay.",
+    "contentSections": [
+      {
+        "id": "two-ways-to-time-the-surprise",
+        "heading": "Two ways to time the surprise",
+        "level": 2,
+        "paragraphs": []
+      },
+      {
+        "id": "before-your-partner-arrives",
+        "heading": "Before your partner arrives",
+        "level": 3,
+        "paragraphs": [
+          "When you are able to check in separately, head up first and take a careful look around the room. Spot the stretch of wall visible as soon as the front door opens, tuck your suitcase neatly inside the cupboard, and send the team a wide-angle photo from the doorway.",
+          "Give your partner a meeting time that leaves generous room for setup to finish cleanly. If they turn up early, keep a comfortable cafe or lobby seating spot in mind where you can both sit for a few minutes without feeling rushed."
+        ]
+      },
+      {
+        "id": "while-you-re-out-together",
+        "heading": "While you’re out together",
+        "level": 3,
+        "paragraphs": [
+          "Ask reception who can oversee entry while both of you are away from the room. Settle access details clearly with the hotel desk and with the decoration team before heading out. If hotel rules require one of you to stay inside, pick a different slot when you can remain present.",
+          "Keep your return plan unhurried so you are not glancing at your phone every two minutes over dinner waiting for an update."
+        ]
+      },
+      {
+        "id": "8-balloon-ideas-for-a-room-in-c-scheme",
+        "heading": "8 balloon ideas for a room in C-Scheme",
+        "level": 2,
+        "paragraphs": [
+          "1. Wedding colours revisited: Pull up one wedding photograph and pick one shade from each outfit. Bring those two shades together beside a framed copy of the same picture brought along from home.",
+          "2. A reading chair surprise: If your partner checks out the armchair the moment they reach a hotel room, rest a favourite novel on the seat. Place a neat bunch of balloons behind the chair and tuck your handwritten note inside as a bookmark.",
+          "3. A message in the mirror: Write a short line backwards on a card and test reading its reflection from bed height. Stand the card on the desk with balloons right beside it for a light little puzzle to solve together.",
+          "4. A birthday at midnight: Choose the wall sitting behind you when you share the cake together. Ask for the balloons just above shoulder height so they frame a closer photo of both faces clearly.",
+          "5. A proposal by the window seat: Group balloons neatly along one edge of the window seat, leaving the middle completely open for both of you. Sit there at roughly the time you plan to propose to see whether the light feels comfortable.",
+          "6. A suitcase full of memories: Tuck a handful of old tickets and postcards into a small box to open together at the desk. Borrow your balloon shades from a postcard of somewhere you both want to revisit.",
+          "7. A surprise for a quiet morning: Use white and pale yellow balloons near a small breakfast corner inside the room. Jot down three things you hope to do together this year and read them aloud over morning tea.",
+          "8. A long-distance reunion: Carry along a print of the last photo taken before spending time apart. Match the balloons to its background shade and click your first new photo right beside it."
+        ]
+      },
+      {
+        "id": "what-to-check-in-the-room",
+        "heading": "What to check in the room",
+        "level": 2,
+        "paragraphs": [
+          "Keep an eye out for a luggage rack, folding desk, or wardrobe door swinging into the corner you picked. Open and test each one — if the desk flips down for breakfast, send the team a photo with it open so placement clears it.",
+          "Inspect the room once more with curtains drawn and bedside lamps switched on. A wall looking bright at afternoon check-in may feel quite dark after dinner, so pick a spot where both faces stay easy to see."
+        ]
+      },
+      {
+        "id": "how-much-to-set-aside-for-balloons-in-c-scheme",
+        "heading": "How much to set aside for balloons in C-Scheme",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost has three clear pricing options for balloon decoration:",
+          "Silver costs ₹1,999 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
+          "Silver and Gold sit ₹3,000 apart. Before choosing, ask how each option looks beside the exact same chair or desk in your room photo. If you are covering a hotel bill alongside decoration, keep both figures on separate lines in your budget.",
+          "Confirm the final layout and total cost with the team. Personal items like notes, prints, books, and keepsakes for the ideas above are things you bring yourself.",
+          "For both home and hotel bookings, setup takes 30–90 minutes. Confirm when the room is free before fixing a slot. Payment is split into 50% in advance and the remaining half after setup is complete.",
+          "Alongside C-Scheme, Event Wala Dost covers Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can the team collect my room key from reception?",
+        "answer": "Check the hotel’s exact rule for outside visitors first. Sort out an authorised handover plan with reception before booking a slot or leaving the property."
+      },
+      {
+        "question": "What if we both have to check in together?",
+        "answer": "Consider scheduling the surprise for later that same day when your partner steps out briefly and you can stay inside the room during setup."
+      },
+      {
+        "question": "How do I keep a surprise secret when we share a phone?",
+        "answer": "Name one trusted contact who can handle timing calls quietly. Pass them the booking details and agree on a brief message confirming the room is ready."
+      },
+      {
+        "question": "Will a mirror make the room look too busy?",
+        "answer": "Stand where you plan to take photos and check the reflection closely. If the mirror doubles the balloons and crowds the shot, shift slightly sideways or pick another wall."
+      },
+      {
+        "question": "Should I tell housekeeping about the decoration?",
+        "answer": "Ask reception when room service or cleaning is due so housekeeping does not overlap with the setup window you arranged with the team."
+      },
+      {
+        "question": "What should I ask about before checking out?",
+        "answer": "Confirm how the hotel expects the room returned. Clarify who handles removing the balloons and leave enough spare time before handing back the key."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "hotel-room-decoration-for-birthday-in-jaipur",
+      "proposal-decoration-in-jaipur",
+      "room-decoration-in-jaipur",
+      "balloon-decoration-in-raja-park-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-jagatpura-jaipur",
+    "title": "Balloon Decoration in Jagatpura, Jaipur",
+    "excerpt": "Plan balloon decoration in Jagatpura, Jaipur for a home or hotel. Read 8 room ideas, prices from ₹1,999 and a clear surprise birthday timeline.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-ring-decoration-jaipur.webp",
+    "imageAlt": "Balloon ring backdrop decoration in Jagatpura, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Jagatpura Jaipur | From ₹1,999",
+    "metaDescription": "Plan balloon decoration in Jagatpura, Jaipur for a home or hotel. Read 8 room ideas, prices from ₹1,999 and a clear surprise birthday timeline.",
+    "keywords": [
+      "balloon decoration in Jagatpura Jaipur",
+      "birthday decoration Jagatpura Jaipur",
+      "surprise room decoration Jagatpura Jaipur",
+      "anniversary decoration Jagatpura Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Picture setting up a surprise birthday at your sister’s flat in Jagatpura. The cake is tucked inside the fridge and her friends have kept her busy at lunch. Suddenly your phone rings — the decoration team is waiting at the main gate, and the guard just called your sister for entry approval. When planning a surprise in a gated apartment, the very first person to consider is whoever controls visitor access. Check how outside visitors get approved and confirm who can clear the team’s entry while the birthday person is out. Event Wala Dost provides balloon decoration in Jagatpura, Jaipur for birthdays, anniversaries, proposals, baby showers, and welcome baby gatherings. Our team visits your home or hotel to handle setup. Below is how to prepare for the visit and pick a layout suited to your space.",
+    "contentSections": [
+      {
+        "id": "what-to-check-at-your-jagatpura-address",
+        "heading": "What to check at your Jagatpura address",
+        "level": 2,
+        "paragraphs": [
+          "Living in an apartment complex? Share the society name, tower, floor, and flat number along with which gate visitors should use. If somebody has to come down to the lobby to escort the team upstairs, decide beforehand who takes that job.",
+          "For an independent house, send the house number and a working map pin pointing to the right entrance. If the celebration is upstairs and another family occupies the ground floor, clarify which staircase or side door leads straight up.",
+          "For a hotel room, ask when the room opens for entry, confirm reception rules for outside decorators, and check any restrictions on attaching things to walls. A picture of the real room helps whenever the actual layout looks different from booking-site images."
+        ]
+      },
+      {
+        "id": "8-balloon-ideas-for-your-room-in-jagatpura",
+        "heading": "8 balloon ideas for your room in Jagatpura",
+        "level": 2,
+        "paragraphs": [
+          "1. A birthday wall beside the TV: Work with the plain stretch of wall right next to the TV for a bright group of balloons. Turn the screen off before photos and double-check that the photographer stays out of any glare or reflection.",
+          "2. An anniversary breakfast in the dining nook: Put a compact setup directly above the spot where the two of you normally eat breakfast. Pulling out your wedding cups or a favourite pair of mugs adds a familiar touch to the table.",
+          "3. A proposal in a room with a balcony: Dress the indoor wall right beside the balcony door instead of crowding the doorway. Keeping curtains and the door handle free lets both of you walk outside comfortably after asking the question.",
+          "4. A baby shower in an open living room: Turn one comfortable chair toward your guests and place the balloons on the wall behind it. Keep enough open space alongside the chair for a friend to pull up a seat and chat between photos.",
+          "5. A welcome baby setup near the entrance: Pick a stretch of wall just inside the living room so parents spot the balloons as they walk through. Keep the walkway completely open for whoever is carrying the baby and the bags.",
+          "6. A birthday corner in a shared apartment: Decorate the wall right above a low bookshelf in shades the birthday person likes. Flatmates can line up a few handwritten cards along the shelf ahead of their arrival home.",
+          "7. A family photo beside a staircase: When there is a wide, plain wall at the foot of your stairs, it works nicely behind seated photos. Keep both chairs and balloons tucked neatly to one side so steps and the handrail stay clear.",
+          "8. A hotel room with a large headboard: If hotel rules permit, place two smaller bunches of balloons near the outer edges of the headboard. Make sure reading lamps and bedside switches stay easy to reach, especially for an overnight stay."
+        ]
+      },
+      {
+        "id": "how-much-does-balloon-decoration-in-jagatpura-cost",
+        "heading": "How much does balloon decoration in Jagatpura cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "Send Event Wala Dost a photo of the wall you have in mind along with your rough budget. If the room has built-in cupboards, snap the picture with one door swung open so the team can judge how much clearance it needs.",
+          "Ask plainly what the package covers and confirm the final quote before booking. If you are torn between two corners of the flat, share photos of both — seeing how much floor room a larger setup uses often makes the smaller option an easier pick."
+        ]
+      },
+      {
+        "id": "a-sample-plan-for-a-6-pm-surprise-birthday",
+        "heading": "A sample plan for a 6 pm surprise birthday",
+        "level": 2,
+        "paragraphs": [
+          "Setup typically takes 30–90 minutes. For this example, say the layout needs the full 90 minutes and you want the flat finished by 5:30 pm.",
+          "Before 4 pm, make sure somebody is inside to clear gate entry and show the team which wall to use, and confirm the birthday person is already out. Letting the team start at 4 pm leaves them the full 90 minutes.",
+          "At 5:30 pm, check the finished balloons, set the cake onto the table, and tell friends they can head upstairs. Have one friend text when the birthday person is on the way back so everyone is ready."
+        ]
+      },
+      {
+        "id": "booking-your-visit",
+        "heading": "Booking your visit",
+        "level": 2,
+        "paragraphs": [
+          "Share your date, full address, and preferred finish time to check availability. Half of the agreed price (50%) is paid in advance, and the remaining 50% is due after the work is complete.",
+          "Alongside Jagatpura, Event Wala Dost covers Malviya Nagar, Vaishali Nagar, Mansarovar, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Who should approve visitor entry for a surprise at my flat?",
+        "answer": "Check whether another authorised resident at home can approve gate entries. If notifications only go to the birthday person’s phone, speak with the society office ahead of booking about permitted alternatives."
+      },
+      {
+        "question": "What if our building has set hours for outside workers?",
+        "answer": "Mention those rules right when you first enquire. Make sure the team can enter, finish setup, and leave comfortably inside the permitted hours."
+      },
+      {
+        "question": "Can I plan a surprise for a friend in a rented room in Jagatpura?",
+        "answer": "Get permission from whoever holds the room and double-check any house rules first. Arrange for someone with authorised access to greet the team at entry."
+      },
+      {
+        "question": "How do I show the room layout if I’m still moving in?",
+        "answer": "Send a current photo and mark roughly where the sofa, bed, or moving boxes will sit on the day. Send a quick update if any furniture shifts onto a different wall."
+      },
+      {
+        "question": "What if my family is downstairs and I want the surprise upstairs?",
+        "answer": "Tell the team the exact floor and arrange for somebody to meet them outside. Stand downstairs yourself and check what shows from the entrance before locking in which wall to decorate."
+      },
+      {
+        "question": "Can I use the same idea in a different flat in the same building?",
+        "answer": "Send a fresh photo first. Even across nearly identical floor plans, a tall cupboard or a sofa moved slightly can change how much clear wall space you actually have."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-malviya-nagar-jaipur",
+      "balloon-decoration-in-pratap-nagar-jaipur",
+      "balloon-decoration-in-tonk-road-jaipur",
+      "birthday-room-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-jaipur-near-me",
+    "title": "Balloon Decoration in Jaipur Near Me",
+    "excerpt": "Searching for balloon decoration in Jaipur near me? Check 8 service areas, prices from ₹1,999, 30–90 minute setup and how to book a visit.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-decoration-jaipur.webp",
+    "imageAlt": "Balloon decoration service at home and hotel in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Jaipur Near Me | Event Wala Dost",
+    "metaDescription": "Searching for balloon decoration in Jaipur near me? Check 8 service areas, prices from ₹1,999, 30–90 minute setup and how to book a visit.",
+    "keywords": [
+      "balloon decoration in Jaipur near me",
+      "balloon decorator near me Jaipur",
+      "home balloon decoration Jaipur",
+      "balloon decoration service areas Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "The cake is picked out, friends already know what time to arrive, and you have saved a balloon design you genuinely like. The one remaining question is simple: can a decorator reach your address and finish before the doorbell begins ringing? If you searched for “balloon decoration in Jaipur near me”, open with two quick facts when you enquire. Share your exact locality and the time the room must be finished. A 6 pm party and a 6 pm surprise need different timelines — for a surprise, the room usually has to be cleared by 5:30 pm. Event Wala Dost sends its team directly to homes and hotels for balloon decoration in Jaipur. Here is a straightforward guide to confirming your address, describing your wall clearly, and comparing quotes properly.",
+    "contentSections": [
+      {
+        "id": "where-can-i-book-balloon-decoration-in-jaipur",
+        "heading": "Where can I book balloon decoration in Jaipur?",
+        "level": 2,
+        "paragraphs": [
+          "We cover Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road.",
+          "If you live in an apartment building, mention the society name, block, and entry gate. When map apps send drivers to a locked back gate, write down which entrance visitors actually use. A brief line such as “Take the second gate and ask for Block B” often saves three or four calls.",
+          "For a hotel room, share the full property name and address. Check with reception whether the person who booked the room needs to be there when the decorators arrive, and find out the earliest hour the team can step inside."
+        ]
+      },
+      {
+        "id": "8-balloon-decoration-ideas-you-can-explain-in-a-message",
+        "heading": "8 balloon decoration ideas you can explain in a message",
+        "level": 2,
+        "paragraphs": [
+          "You do not need fancy names for different balloon styles. Copy any description below and swap in the colours you want.",
+          "1. A curve over one corner: “I’d like balloons to start halfway up the left side of the wall and curve across the top.” That keeps the lower section free for a small side table or two chairs.",
+          "2. Two matching bunches: “Can we place one bunch on either side of our sofa at roughly the same height?” Send a straight-on photo of the sofa so the team can gauge how much wall sits at both ends.",
+          "3. A bright strip above a shelf: “I’d like yellow and orange balloons running above the shelf holding our family photos.” Add how far the shelf sticks out and whether those framed pictures will stay there.",
+          "4. A narrow column of colour: “I have a tall, slim stretch of wall between two doors that I’d like decorated.” Take the picture with both doors open so the team can see the actual usable width.",
+          "5. A surprise around the corner: “I’d like the balloons kept out of sight from the main door until we step into the living room.” Snap a photo directly from the entrance so they know what shows up first.",
+          "6. A low background for seated photos: “We’ll sit on floor cushions for photos, so I’d like the balloons lower down behind us.” Take a reference photo while seated on the floor to show how much wall sits behind your heads.",
+          "7. One bold colour against a patterned wall: “Our wallpaper is quite busy, so I want plain balloons in a single solid shade.” Go with a colour that contrasts clearly against the main part of the print.",
+          "8. A small hotel desk setup: “I’d like balloons behind the desk, leaving the desktop open for a cake and two plates.” Check whether the desk rests against plain wall or beneath a mirror before sending the message."
+        ]
+      },
+      {
+        "id": "how-to-compare-prices-for-a-home-or-hotel-visit",
+        "heading": "How to compare prices for a home or hotel visit",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost has three price tiers for balloon decoration in Jaipur:",
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "To compare quotes fairly, share the exact same room photo and message with each decorator. Ask how much wall space the arrangement will cover, which colours are available, and what that quoted figure includes at your address. Confirm the final amount before paying any advance.",
+          "If you saved a picture of a large venue setup but only want balloons in one corner, crop the image down to the part you want. Keep the uncropped photo nearby too, as it helps show how big the setup looks next to real furniture."
+        ]
+      },
+      {
+        "id": "a-booking-message-you-can-copy",
+        "heading": "A booking message you can copy",
+        "level": 2,
+        "paragraphs": [
+          "“Hi Event Wala Dost, I’m planning an anniversary at home in Mansarovar on [date]. The room will be free from 4 pm and I need it ready by 6 pm. I’d like white and peach balloons behind our sofa. My budget is ₹5,000. I’m sharing a photo of the room. Is that slot open, and what would this setup cost?”",
+          "Swap out the occasion, area, and timing to fit your day. Setup takes 30–90 minutes, and it is smart to factor in gate entry or reception check-in too. Once design, price, and time are settled, pay 50% in advance, with the balance due after the work is done."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need to visit a decoration shop to get the balloons set up?",
+        "answer": "No — the Event Wala Dost team visits your home or hotel directly. Share your address and room photos when enquiring so you can sort out what fits beforehand."
+      },
+      {
+        "question": "Does a nearby search result mean the team can come today?",
+        "answer": "Not automatically. Availability depends on the date and time slot you need. Share your earliest entry window and finish time, then wait for confirmation before setting the surprise in motion."
+      },
+      {
+        "question": "What if my map pin drops on the next building?",
+        "answer": "Write out the correct building name, a clear landmark nearby, and short directions from the main gate. Make sure someone at the address can answer the phone around arrival time."
+      },
+      {
+        "question": "Can I book for someone else while I’m away from Jaipur?",
+        "answer": "First confirm who will be there to let the team inside. With their consent, share their phone number and decide beforehand who will inspect the setup and settle the remaining payment."
+      },
+      {
+        "question": "Is a close-up photo of the wall enough?",
+        "answer": "Send a wide shot too. A close-up helps show wall texture, whereas a wider frame reveals switches, doors, furniture, and anything else affecting placement."
+      },
+      {
+        "question": "What should I check if my hotel room number changes?",
+        "answer": "Ask the hotel whether the new room shares the same layout. Update the team with the revised room number and pass along a fresh picture if furniture or wall space is different."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "best-balloon-decoration-in-jaipur",
+      "balloon-decoration-price-in-jaipur",
+      "balloon-decoration-at-home-in-jaipur",
+      "balloon-decoration-service-areas-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-jhotwara-jaipur",
+    "title": "Balloon Decoration in Jhotwara, Jaipur, for a Birthday at Home",
+    "excerpt": "Plan balloon decoration in Jhotwara, Jaipur, for a home birthday. Explore 8 fun ideas for games, cake tables and photos, with prices from ₹1,999.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/birthday-balloon-decoration-jaipur.webp",
+    "imageAlt": "Birthday balloon decoration at home in Jhotwara, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Jhotwara Jaipur | From ₹1,999",
+    "metaDescription": "Plan balloon decoration in Jhotwara, Jaipur, for a home birthday. Explore 8 fun ideas for games, cake tables and photos, with prices from ₹1,999.",
+    "keywords": [
+      "balloon decoration in Jhotwara Jaipur",
+      "birthday decoration Jhotwara Jaipur",
+      "kids birthday decoration Jhotwara Jaipur",
+      "home balloon decoration Jhotwara Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Picture a bus-shaped birthday cake sitting on the kitchen counter. Your son has already decided his best friend is driving, the cousins are riding as passengers, and Grandpa has to buy a paper ticket just like everyone else in the room. Honestly, that gives you the whole theme right away. Pull two colours straight off that bus for the balloons, line a few dining chairs up in a row, and hand the birthday boy a stack of paper tickets to pass out. By the time the cake reaches the table, every guest understands the whole idea. Event Wala Dost provides balloon decoration in Jhotwara, Jaipur, sending our team to your home or hotel to put the balloons up. If you are hosting a birthday at home, here is a simple way to make one living room handle games, cake cutting, and family time comfortably.",
+    "contentSections": [
+      {
+        "id": "where-should-the-birthday-table-go",
+        "heading": "Where should the birthday table go?",
+        "level": 2,
+        "paragraphs": [
+          "Crouch down and view the room from your child’s height. Behind a tall dining table, sometimes only their eyes and forehead peek above the cake box. Set a lower, steady table against the wall and snap a quick test picture with an empty box on top, leaving enough room for an adult to stand alongside.",
+          "Next, inspect the wall directly behind that spot. If a wall calendar or framed portrait sits right behind your child’s head, decide early whether to leave it in place or shift it aside. Send a wide photo of that wall to the decoration team so you can sort out where the balloons begin and finish.",
+          "Before locking the layout, pull out the chairs you plan to use. Check that children can walk straight to their seats without squeezing awkwardly behind the cake table."
+        ]
+      },
+      {
+        "id": "8-balloon-decoration-ideas-for-a-birthday-in-jhotwara",
+        "heading": "8 balloon decoration ideas for a birthday in Jhotwara",
+        "level": 2,
+        "paragraphs": [
+          "1. A birthday bus stop: Place yellow and blue balloons above a tidy row of chairs and help your child draw a cardboard bus stop sign. Name each stop after family jokes — Grandpa’s Tea Shop or Mum’s Missing Slipper Lane is an easy way to get everyone laughing.",
+          "2. A room full of favourite snacks: Borrow colours straight from the wrappers of two snacks your child loves eating most. Let arriving friends guess which snacks inspired the wall colours before setting the bowls out on the table.",
+          "3. A picture for every birthday: Turning five? Pull out one snapshot from each of the four previous birthdays. Stand those prints along a shelf directly under the balloons, leaving one empty space ready for this year’s picture.",
+          "4. A little artist’s gallery: Ask your child to choose three drawings they made and pick one balloon shade from each page. Display the artwork together and let the young artist walk the grandparents through every picture.",
+          "5. A family games corner: Put two bunches of balloons in separate colours behind the chairs meant for two teams. When everyone gathers for a quiz, each team picks a funny team name based on its balloon colour.",
+          "6. A garden party indoors: Pair green balloons with small clusters of pink or orange along one plain wall. Ahead of the party, invite children to draw flowers on paper and write one birthday wish onto each petal.",
+          "7. A birthday for a budding cook: Pick colours taken from your child’s favourite ice cream for the wall behind the dessert table. Sit down together to sketch a paper menu and let the birthday child invent silly names for every flavour.",
+          "8. A birthday broadcast: Set two chairs before a blue and white balloon corner to double as a pretend news desk. Have a cousin interview the birthday child on the year’s biggest updates, missing teeth included."
+        ]
+      },
+      {
+        "id": "how-to-fit-two-gatherings-into-one-afternoon",
+        "heading": "How to fit two gatherings into one afternoon",
+        "level": 2,
+        "paragraphs": [
+          "Say school friends turn up at 4 pm while relatives drop by for dinner at 7 pm. One decorated wall comfortably handles both rounds once you shuffle a few seats between them.",
+          "During the afternoon, keep the middle of the floor open for games. Slide the cake table into position once active play wraps up, gather everyone for the birthday song, and snap a group shot with friends before pickup starts.",
+          "Later on, tuck the play table aside and roll two comfortable chairs forward for the grandparents. Rest your child’s drawings or birthday cards along a nearby shelf so relatives who missed the games can hear all the stories while browsing."
+        ]
+      },
+      {
+        "id": "what-does-balloon-decoration-in-jhotwara-cost",
+        "heading": "What does balloon decoration in Jhotwara cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "Let Event Wala Dost know which idea caught your eye and what spending limit feels comfortable. Ask plainly what the chosen package covers on your wall and confirm the final total before booking. Personal extras such as games, drawings, paper tickets, and snacks are things you arrange at home.",
+          "Setup takes 30–90 minutes. For a 4 pm party, having the room open at 2 pm gives a relaxed finish around 3:30 pm. Share your Jhotwara address, date, and preferred balloon shades when you book. Payment splits evenly: 50% in advance, with the remaining 50% due once the work is complete.",
+          "Alongside Jhotwara, we cover Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I order the cake before choosing balloon colours?",
+        "answer": "If your child already picked a specific cake design, start from that cake. Ask the baker for a quick picture or colour sample and borrow one or two shades from it for the balloons."
+      },
+      {
+        "question": "How do I keep the party theme a surprise for my child?",
+        "answer": "Let them choose the party game beforehand while keeping the wall layout quiet. The moment they step inside and spot the balloons, they will immediately recognise hints from their game."
+      },
+      {
+        "question": "Can we take birthday photos before the cake arrives?",
+        "answer": "Yes. Let your child hold a favourite toy or one of their drawings while snapping solo portraits first, saving the wider group photo for cake cutting."
+      },
+      {
+        "question": "Where can we put return gifts in a small living room?",
+        "answer": "Stack the labelled bags neatly inside a cupboard close to the main door. Have one adult hand them out as friends leave so nothing crowds the play area."
+      },
+      {
+        "question": "How do we include a younger sibling in the birthday game?",
+        "answer": "Offer them a brief helper role alongside an adult — like calling out the next bus stop — and let the birthday child pick who takes over next round."
+      },
+      {
+        "question": "What if my child wants to keep the homemade decorations?",
+        "answer": "Slip the paper signs, bus tickets, and drawings straight into a simple folder. Add one photo of the decorated room and jot down the funniest line your child said all afternoon."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-in-jaipur",
+      "kids-birthday-decoration-in-jaipur",
+      "balloon-decoration-in-vaishali-nagar-jaipur",
+      "balloon-decoration-at-home-in-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-pratap-nagar-jaipur",
+    "title": "Balloon Decoration in Pratap Nagar, Jaipur, for a Surprise Planned Together",
+    "excerpt": "Book balloon decoration in Pratap Nagar, Jaipur, from ₹1,999. See 8 sibling surprise ideas, sample costs and tips for coordinating setup at home.",
+    "category": "Jaipur Romantic Decoration",
+    "featuredImage": "/images/blog/anniversary-balloon-decoration-jaipur.webp",
+    "imageAlt": "Anniversary balloon decoration setup in Pratap Nagar, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Pratap Nagar Jaipur | Event Wala Dost",
+    "metaDescription": "Book balloon decoration in Pratap Nagar, Jaipur, from ₹1,999. See 8 sibling surprise ideas, sample costs and tips for coordinating setup at home.",
+    "keywords": [
+      "balloon decoration in Pratap Nagar Jaipur",
+      "anniversary decoration Pratap Nagar Jaipur",
+      "birthday decoration Pratap Nagar Jaipur",
+      "family surprise decoration Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Three siblings are planning their parents’ anniversary in Pratap Nagar. One sends a photo of gold balloons, another orders a pink cake, and the youngest reminds Mum to wear her favourite purple sari. Suddenly the family group chat is busy, and nobody agrees on which colour belongs behind the sofa. Start with the sari — it is the one piece Mum picked out herself. Pair cream balloons with light touches of gold on the wall, and let the pink cake have its own clear spot on the table. When several people organise one celebration from different homes or cities, a few early decisions cut down dozens of confusing messages. Event Wala Dost handles balloon decoration in Pratap Nagar, Jaipur, visiting your home or hotel to set up the balloons cleanly for your gathering.",
+    "contentSections": [
+      {
+        "id": "how-to-plan-a-family-surprise-from-different-places",
+        "heading": "How to plan a family surprise from different places",
+        "level": 2,
+        "paragraphs": [
+          "Hand the very first job to whichever sibling lives nearest the parents’ house. Ask them for three straightforward photos: one shot from the doorway, one from the opposite corner of the room, and one clearly showing the furniture staying in place. That way everyone discusses the exact same wall instead of guessing.",
+          "Next, ask whoever looks after the family photo albums to pull out a small handful of prints with real stories behind them. A candid snapshot of your parents on their first scooter often draws warmer laughs than a stiff studio portrait.",
+          "Choose one single coordinator to gather everyone’s preferences and speak directly with the decoration team. If someone floats a new colour idea in the group chat halfway through the week, make sure that coordinator confirms which choice everyone actually settled on before setup day."
+        ]
+      },
+      {
+        "id": "8-balloon-decoration-ideas-for-a-pratap-nagar-celebration",
+        "heading": "8 balloon decoration ideas for a Pratap Nagar celebration",
+        "level": 2,
+        "paragraphs": [
+          "1. A family quiz wall: Pin up three childhood photos of the birthday person and write one short question right beneath each print. Place balloons along the top edge and watch who still remembers their first school friend’s name.",
+          "2. A surprise from siblings abroad: Have each sibling living away send a photo holding up one word of a birthday wish. Print those photos in order across the wall and place matching balloons at both ends of the message.",
+          "3. A wedding sari anniversary: Borrow a shade straight from the border of the original wedding sari. Rest a copy of the wedding photograph on a nearby table so relatives notice that thoughtful link right away.",
+          "4. A birthday for the family storyteller: Set one comfortable chair beside a cheerful corner of balloons. Give each grandchild one question to ask about an old neighbour, a favourite family trip, or a childhood game they loved playing.",
+          "5. A welcome from the grandparents: Ask both sets of grandparents to write a few warm lines for the new baby. Rest those sealed envelopes on a shelf below soft green balloons so the parents can save and read them together years later.",
+          "6. A surprise for a cricket fan: Go with balloons in the shades of the team your brother or sister follows closely. Set out an old bat nearby for visiting friends to sign, provided the birthday person is happy letting everyone use it.",
+          "7. A proposal with family wishes for later: Keep the proposal corner private with two calm balloon colours. Gather written wishes from relatives inside a small box to open together once the two of you feel ready to share the news.",
+          "8. A birthday wall of family nicknames: Pass every cousin a card to write down the pet name they still use for the birthday person. Line the cards between two clusters of balloons and let the birthday person try guessing whose handwriting belongs to whom."
+        ]
+      },
+      {
+        "id": "a-booking-message-for-your-pratap-nagar-address",
+        "heading": "A booking message for your Pratap Nagar address",
+        "level": 2,
+        "paragraphs": [
+          "“Hi Event Wala Dost, we’re celebrating our parents’ anniversary at home in Pratap Nagar on [date]. We’d like cream and gold balloons behind a three-seater sofa. The room will be free from 2 pm and we need the decoration ready by 4 pm. I’m sending a picture of the wall and our budget.”",
+          "Include your house number, the closest turn, and the name of whoever will greet the team at the door. If celebrating at a hotel, share the full property name and entry instructions once you have checked outside decorator rules with reception."
+        ]
+      },
+      {
+        "id": "jaipur-prices-to-use-as-a-guide",
+        "heading": "Jaipur prices to use as a guide",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three price options for balloon decoration:",
+          "Silver costs ₹1,999 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
+          "Work out upfront what each sibling plans to pitch in before choosing colours or wall size. Three siblings putting in ₹2,000 each gives ₹6,000 total — picking Gold leaves ₹1,001 remaining for other celebration plans.",
+          "Ask clearly what the quoted price covers on your chosen wall. Put the agreed colours, date, and final total into one short message you can forward to the whole family, and keep family prints or handwritten cards ready at home ahead of setup.",
+          "Setup at homes and hotels takes 30–90 minutes. Confirm when the room is free before locking a slot. Payment is split evenly: 50% in advance, with the remaining half due once setup finishes.",
+          "Alongside Pratap Nagar, Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we arrange the decoration while our parents visit relatives?",
+        "answer": "Yes. Leave enough buffer for setup to finish cleanly before they return, and ask someone trusted to remain home to explain placement and check the completed wall."
+      },
+      {
+        "question": "How many family pictures should we display?",
+        "answer": "Stick to a small set people can see comfortably from their seats. Keep extra prints inside an album nearby for anyone wanting to flip through more."
+      },
+      {
+        "question": "What if the siblings want completely different colours?",
+        "answer": "Anchor everything around one shade the guest of honour regularly wears. Ask each sibling to suggest one partner colour and hold them against a photo of the room."
+      },
+      {
+        "question": "How do we include a relative who can only join for ten minutes?",
+        "answer": "Fix a call time beforehand and keep the phone charged a few minutes early. Let that relative share their wishes first before passing the phone around."
+      },
+      {
+        "question": "Where should we hide the cards before the surprise?",
+        "answer": "Keep them inside one envelope with whoever is opening the door for the team. Set them out on display once the guest of honour steps out."
+      },
+      {
+        "question": "How can we give our parents a keepsake after the party?",
+        "answer": "Gather the signed cards into a small album alongside one photo from the celebration, leaving a few blank pages where your parents can add memories of their own."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-jagatpura-jaipur",
+      "balloon-decoration-in-tonk-road-jaipur",
+      "anniversary-decoration-in-jaipur",
+      "balloon-decoration-in-malviya-nagar-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-raja-park-jaipur",
+    "title": "Balloon Decoration in Raja Park, Jaipur, for a Family Get-Together",
+    "excerpt": "Hosting a family lunch or birthday in Raja Park, Jaipur? Try 8 balloon ideas for shared living rooms, seated photo tips, and prices from ₹1,999.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-arch-decoration-jaipur.webp",
+    "imageAlt": "Balloon arch decoration for family get-together in Raja Park, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Raja Park Jaipur | Event Wala Dost",
+    "metaDescription": "Hosting a family lunch or birthday in Raja Park, Jaipur? Try 8 balloon ideas for shared living rooms, seated photo tips, and prices from ₹1,999.",
+    "keywords": [
+      "balloon decoration in Raja Park Jaipur",
+      "birthday decoration Raja Park Jaipur",
+      "family party balloon decoration Jaipur",
+      "home balloon decoration Raja Park Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "At almost every family birthday, one person ends up missing from the group photos — usually the host who spent the whole afternoon refilling snack bowls, pulling out spare chairs, and nudging everyone else to smile at the camera. When planning a gathering at home in Raja Park, build the decoration around one photo that actually includes the host. Pick a slot before lunch starts, map out seating early, hand the phone to somebody comfortable using the timer, and place the balloons right behind that spot. Event Wala Dost sets up balloon decoration in Raja Park, Jaipur, for birthdays, anniversaries, baby showers, and other family occasions. Here is how to shape a shared living room so relatives across different ages fit comfortably in one frame.",
+    "contentSections": [
+      {
+        "id": "start-with-the-family-photograph",
+        "heading": "Start with the family photograph",
+        "level": 2,
+        "paragraphs": [
+          "Suppose twelve relatives are joining an anniversary lunch, and you have a three-seater sofa, two dining chairs, and one low centre table. Place one dining chair at each side of the sofa and test how many people fit comfortably behind the seated row.",
+          "Take a test shot of just the furniture first. Look closely at both outer edges — if the frame clips the side chairs, step back toward the doorway and take another shot. That single step back often gives all the extra width you need.",
+          "Next, check the wall space sitting directly above the standing row. Balloons that look balanced behind an empty sofa can vanish quickly behind taller cousins, so ask one relative to stand centrally while taking a second photo for the decorator."
+        ]
+      },
+      {
+        "id": "8-ideas-for-a-celebration-in-raja-park",
+        "heading": "8 ideas for a celebration in Raja Park",
+        "level": 2,
+        "paragraphs": [
+          "1. The family album corner: Pull out an old photograph of the couple and ask them to sit in the very same order for a fresh photo today. Match the balloon shade to something visible in the older print, such as the colour of a wedding sari border.",
+          "2. A birthday lunch for grandparents: Shift a favourite armchair next to one end of the sofa and keep a neat cluster of balloons right alongside it. Grandchildren can rotate up in pairs for relaxed photos while other relatives settle comfortably for lunch.",
+          "3. A row of family recipes: Ask relatives to jot down dishes the birthday person taught them how to cook. Stand those handwritten cards along a shelf underneath a band of balloons and watch who remembers learning each recipe first.",
+          "4. A colour for each generation: Give grandparents, parents, and children one balloon colour each to pick themselves. Combine all three shades on one shared wall and invite the youngest guest to explain who chose which colour.",
+          "5. A welcome for a new cousin: Let older children draw themselves welcoming the new baby and pin those sketches onto a family noticeboard. Placing a small group of balloons above the board leaves the main sofa free for the new parents.",
+          "6. An anniversary by the dining bench: When the dining bench rests against a wall, seat the couple centrally with balloons arranged above both ends. Click the early family pictures before serving bowls crowd the tabletop.",
+          "7. A birthday for someone who loves music: Prop a handful of old cassette covers or record sleeves against a plain wall behind a side table. Pick balloons in a shade borrowed from their favourite cover and let guests pick the first song.",
+          "8. An evening tea reunion: Set two comfortable chairs angled slightly together with a sweep of balloons behind them. Visitors can rotate in for a relaxed chat with the guest of honour while someone captures casual photos."
+        ]
+      },
+      {
+        "id": "a-plan-for-the-hour-before-lunch",
+        "heading": "A plan for the hour before lunch",
+        "level": 2,
+        "paragraphs": [
+          "Bring relatives who need to leave early into the very first photo. Immediately follow with the full family picture while all chairs are still in place. If older family members prefer staying seated throughout, let younger groups rearrange around them.",
+          "Decide ahead of time where those dining chairs head once photos wrap up. If they are needed around the lunch table, ask one helper to carry them back while drinks are served. Leave the balloons up so anyone arriving late can still snap a picture with the hosts."
+        ]
+      },
+      {
+        "id": "prices-for-balloon-decoration-in-raja-park",
+        "heading": "Prices for balloon decoration in Raja Park",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three clear pricing options for balloon decoration:",
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "Working within a fixed amount for the whole lunch? Total up food and cake first, then share what remains for balloons so the team can explain plainly how much of the wall fits within that budget.",
+          "Pass along both test photos you clicked of the seating corner. Double-check colour availability and confirm what the final quote includes before paying. Gather family prints, recipe cards, and keepsakes from relatives a couple of days early so nothing goes missing on lunch morning.",
+          "Our team visits your home or hotel. Keep 30–90 minutes open for setup and share when guests are expected. After details are confirmed, pay 50% in advance, with the remaining 50% due after setup finishes.",
+          "Alongside Raja Park, Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I get everyone looking at the same camera?",
+        "answer": "Ask relatives to lower their own phones for the very first photo. Choose one person to count down loudly, then share that photo into the family group so everyone gets a copy."
+      },
+      {
+        "question": "What if the sofa sits directly against the wall?",
+        "answer": "Stand taller guests along the outer sides and arrange seated relatives in front. Check the doorway angle before trying to pull heavy sofas forward."
+      },
+      {
+        "question": "Can I use black and white family photos with colourful balloons?",
+        "answer": "Yes — one deep shade like maroon or dark green stands out well. Keep a clean white border around each print so faces remain sharp and easy to spot."
+      },
+      {
+        "question": "Where can we keep the birthday cake during lunch?",
+        "answer": "Pick a side surface well clear of hot serving dishes and follow your baker’s storage guidance. Bring the cake out right once the table clears for pictures."
+      },
+      {
+        "question": "How do I decorate for relatives arriving in two batches?",
+        "answer": "Pick a wall nobody needs to bump into during lunch. Keep a couple of spare chairs close by so you can match the first group’s photo setup for latecomers."
+      },
+      {
+        "question": "What if the guest of honour doesn’t want a formal photograph?",
+        "answer": "Let them relax and enjoy the meal without fuss. If casual photos are welcome, click one quietly while they open a card or laugh over lunch with someone they missed."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-malviya-nagar-jaipur",
+      "balloon-decoration-in-c-scheme-jaipur",
+      "party-decoration-in-jaipur",
+      "birthday-party-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-sodala-jaipur",
+    "title": "Balloon Decoration in Sodala, Jaipur, for an Anniversary Surprise",
+    "excerpt": "Plan an anniversary in Sodala, Jaipur, with 8 balloon ideas for homes or hotels. Check prices from ₹1,999, setup time and practical surprise timing.",
+    "category": "Jaipur Romantic Decoration",
+    "featuredImage": "/images/blog/anniversary-balloon-decoration-jaipur.webp",
+    "imageAlt": "Anniversary balloon decoration surprise in Sodala, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Sodala Jaipur | Event Wala Dost",
+    "metaDescription": "Plan an anniversary in Sodala, Jaipur, with 8 balloon ideas for homes or hotels. Check prices from ₹1,999, setup time and practical surprise timing.",
+    "keywords": [
+      "balloon decoration in Sodala Jaipur",
+      "anniversary decoration Sodala Jaipur",
+      "surprise room decoration Sodala Jaipur",
+      "hotel room decoration Sodala Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "What sticks in your mind from your very first home together? Perhaps you ate dinner sitting on the floor for a week waiting for a table to arrive, or maybe the only cups inside the kitchen were two bright orange ones gifted at your wedding. If those cups still sit at the back of the shelf, wash them off for your anniversary. Set them beside your regular evening tea with a handful of orange balloons behind the table, and watch how quickly your partner spots the joke. Event Wala Dost handles balloon decoration in Sodala, Jaipur, for anniversaries, birthdays, proposals, and family celebrations. Our team visits your home or hotel to set up the balloons. Here are eight simple ways to build an anniversary corner around real stories you both share.",
+    "contentSections": [
+      {
+        "id": "choose-the-part-of-the-day-you-want-together",
+        "heading": "Choose the part of the day you want together",
+        "level": 2,
+        "paragraphs": [
+          "Early risers sometimes prefer celebrating during the calm hour before work. If a breakfast surprise appeals, think carefully about when the team can step inside without tipping off the plan, and sort out timing before fixing the date.",
+          "For an evening at home, inspect the dining area under the exact lamps you switch on after dusk. Sit directly opposite your partner’s chair and notice what sits behind it — that is the exact view you will catch when you lift your phone for a picture.",
+          "Booking a hotel in Sodala instead? Check when you can collect the room key and ask reception what rules cover putting anything on the walls. Choosing a room with a modest sitting corner lets both of you talk and open cards comfortably without shifting suitcases off the bed."
+        ]
+      },
+      {
+        "id": "8-balloon-decoration-ideas-for-an-anniversary-in-sodala",
+        "heading": "8 balloon decoration ideas for an anniversary in Sodala",
+        "level": 2,
+        "paragraphs": [
+          "1. The first meal you cooked together: Cook that very same dish again, even if attempt number one turned into a running family joke. Match balloon shades to the plates used back then and rest a short handwritten menu beside each seat.",
+          "2. A wall of ordinary Sundays: Gather casual snapshots of everyday routines — buying vegetables together or wrestling with a leaky kitchen tap. Line those prints underneath a soft band of balloons and add a funny caption beneath each frame.",
+          "3. A favourite song from each year: Jot down song titles onto cards and slip each one inside an envelope marked with the year. Place those envelopes beneath a cluster of balloons and take turns guessing each track before hitting play.",
+          "4. An anniversary in your wedding colours: Pick a small detail you both wore — maybe a deep red border or a faint touch of gold. Repeat that shade in the balloons behind your chairs and keep the wedding album close at hand.",
+          "5. A promise for next year: Lay two blank postcards across a desk framed by a pair of balloon bunches behind it. Each of you writes down one plan you hope to share before the next anniversary rolls around.",
+          "6. A hotel room treasure hunt: Tuck one clue inside a book and another inside a jacket pocket packed in your bag. Put a bright group of balloons at the final stop where your partner discovers their gift.",
+          "7. An anniversary planned by the children: Invite the children to draw how they picture your wedding day happening. Hang those drawings next to the actual photographs underneath colourful balloons and let them explain why extra guests showed up.",
+          "8. A second first date: Recall the colour of the chairs or tablecloth from the spot where you first met. Repeat that colour behind a table for two and order one dish you remember sharing that day."
+        ]
+      },
+      {
+        "id": "a-sample-plan-for-dinner-at-home",
+        "heading": "A sample plan for dinner at home",
+        "level": 2,
+        "paragraphs": [
+          "Say your partner gets home at 8 pm. If you want thirty minutes to get ready and place the cards on the table, plan to wrap setup by 7:30 pm.",
+          "Keep 30–90 minutes open for setup. For a layout taking the full 90 minutes, the team needs room access at 6 pm. If you will still be out commuting then, arrange for a trusted family member to open the door and point out the chosen wall.",
+          "Leave ten spare minutes afterwards to check the view from both chairs. Slide tall bottles or serving bowls toward one side of the table so nothing blocks your view of each other during dinner."
+        ]
+      },
+      {
+        "id": "anniversary-balloon-decoration-prices-in-sodala",
+        "heading": "Anniversary balloon decoration prices in Sodala",
+        "level": 2,
+        "paragraphs": [
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "Share a clear photo of your room and explain which part of your plan you want the team to set up. Ask plainly what balloon layout fits your spending limit and confirm the final total before booking. Personal keepsakes, handwritten notes, and gifts are items you bring yourself.",
+          "To book with Event Wala Dost, share your date, Sodala address, and preferred finish time. Payment splits evenly: 50% in advance, with the balance due after the work is complete.",
+          "Alongside Sodala, our team serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I pick an anniversary idea if we have very few photos together?",
+        "answer": "Build around one shared routine instead — a weekend breakfast, a game you both enjoy, or a song you know by heart — and click a fresh anniversary photo right there."
+      },
+      {
+        "question": "Can we plan the decoration together and still have a surprise?",
+        "answer": "Pick the balloon shades and wall together, then let each partner prepare one quiet extra, like a handwritten letter or favourite dessert, to bring out during dinner."
+      },
+      {
+        "question": "What if our dining table is round?",
+        "answer": "Sit side by side along one curve facing the camera, with balloons arranged on the wall right behind both of you. Snap one test photo before dishes hit the table."
+      },
+      {
+        "question": "How can I bring my wedding album into a hotel surprise without packing it?",
+        "answer": "Pick out a handful of favourite shots and print smaller copies instead. Jot a short memory across the back of each print so your partner has something warm to read too."
+      },
+      {
+        "question": "Should I invite our parents for the whole anniversary evening?",
+        "answer": "Decide upfront how much quiet time the two of you want. Inviting parents over first for tea and photos keeps dinner free for just the couple afterwards."
+      },
+      {
+        "question": "What can we do with our anniversary postcards afterwards?",
+        "answer": "Tuck both postcards inside one sealed envelope with next year’s date written on the front. Store it alongside your wedding photographs so you find it easily next year."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "anniversary-decoration-in-jaipur",
+      "anniversary-room-decoration-ideas-in-jaipur",
+      "balloon-decoration-in-ajmer-road-jaipur",
+      "balloon-decoration-in-c-scheme-jaipur"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-tonk-road-jaipur",
+    "title": "Balloon Decoration on Tonk Road, Jaipur, for an Evening Surprise",
+    "excerpt": "Planning an after-work birthday or anniversary on Tonk Road, Jaipur? Try 8 evening balloon ideas, a sample timeline, and prices starting at ₹1,999.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-ring-decoration-jaipur.webp",
+    "imageAlt": "Evening balloon decoration setup on Tonk Road, Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Tonk Road Jaipur | Event Wala Dost",
+    "metaDescription": "Planning an after-work birthday or anniversary on Tonk Road, Jaipur? Try 8 evening balloon ideas, a sample timeline, and prices starting at ₹1,999.",
+    "keywords": [
+      "balloon decoration on Tonk Road Jaipur",
+      "balloon decoration in Tonk Road Jaipur",
+      "evening birthday surprise Jaipur",
+      "anniversary decoration Tonk Road Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "When someone texts “I’ll be home by eight,” that could mean eight on the dot — or a surprise call at seven saying traffic cleared early and they are ten minutes down the road. Planning an after-work surprise on Tonk Road works far better with a real cushion built in. Figure out the earliest possible minute the birthday person might walk in, and anchor the decoration timeline around that earlier hour. Dinner stays warm easily if they happen to run slightly late. Event Wala Dost sets up balloon decoration on Tonk Road, Jaipur, at homes and hotels. Whether planning a weekday birthday surprise or a quiet anniversary after children fall asleep, start by deciding what your partner spots first.",
+    "contentSections": [
+      {
+        "id": "try-the-walk-from-the-front-door",
+        "heading": "Try the walk from the front door",
+        "level": 2,
+        "paragraphs": [
+          "Step inside the way you normally do carrying work bags and keys. If the back of the sofa sits directly in view, balloons behind it create an immediate surprise the moment the latch opens. If a narrow passage runs past the living room, you can tuck the balloons out of sight until both of you walk further inside.",
+          "Repeat that same walk with only evening lamps switched on, snapping one phone picture without flash. Check for a wall where both faces look clear and bright ceiling bulbs stay outside the photo frame."
+        ]
+      },
+      {
+        "id": "8-ideas-for-an-evening-celebration",
+        "heading": "8 ideas for an evening celebration",
+        "level": 2,
+        "paragraphs": [
+          "1. A birthday beside the key bowl: Set a small envelope right beside where your partner drops their keys, with a bright bunch of balloons placed right above it. Inside that envelope goes clue one leading straight to where you hid their gift.",
+          "2. A late dinner for two: Pair cream and deep red balloons along the wall beside the dining table. Set both plates beside each other rather than opposite so you can grab a quick photo together before starting dinner.",
+          "3. A welcome from the children: Have the children draw portraits of the birthday parent earlier before bedtime. Pin their drawings underneath a neat row of balloons and jot down the exact funny lines each child said about their picture.",
+          "4. An anniversary in the TV corner: Angle two chairs slightly toward each other with balloons framing the wall between them. Queue up the first song you danced to together while you sit back and open your anniversary cards.",
+          "5. A surprise at the end of the passage: Use a wall that only appears right as you turn toward the bedroom. One clear, bright shade stands out particularly well against a plain white passage wall after sunset.",
+          "6. A birthday for a night owl: Work with the wall right behind the corner where you usually stay up talking late. Pull out a favourite late-night snack and enjoy a quiet catch-up once birthday phone calls wrap up.",
+          "7. A small welcome from friends: Ask close friends to wear a shirt or top matching the balloon colour. Click a group shot the second the birthday person spots everyone dressed alike around the living room.",
+          "8. A second chance at a missed celebration: If work travel kept you apart on the actual date, write both dates down on a handwritten card. Go with your partner’s favourite balloon shades and let them pick the evening’s first plan."
+        ]
+      },
+      {
+        "id": "a-sample-schedule-for-an-8-pm-birthday",
+        "heading": "A sample schedule for an 8 pm birthday",
+        "level": 2,
+        "paragraphs": [
+          "Say the earliest expected arrival home is 7:30 pm. Aim to have the room finished by 7 pm so you still have half an hour spare. If the chosen layout takes a full 90 minutes, open the room for setup by 5:30 pm so nothing runs close.",
+          "Before the team turns up, clear the dining table and tuck bags and shoes neatly aside. Make sure whoever greets them holds the correct house number or hotel room details. Along Tonk Road, include exact entrance details and any side turn visitors need to reach the building smoothly.",
+          "Once balloons are up, click a quick test shot under evening light. Set out handwritten cards, have one friend quietly check in with the birthday person, and keep the cake stored as advised by your baker until cutting time.",
+          "If traffic or late meetings delay your partner, update guests right away — a calmer surprise with a few friends already seated feels much nicer after a long workday."
+        ]
+      },
+      {
+        "id": "checking-the-cost-for-your-tonk-road-address",
+        "heading": "Checking the cost for your Tonk Road address",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost has three clear pricing options for balloon decoration:",
+          "Silver at ₹1,999",
+          "Gold at ₹4,999",
+          "Luxury at ₹9,999+",
+          "If friends are splitting costs, lock a shared limit before forwarding design photos. Five friends contributing ₹1,000 each pool ₹5,000 — Gold fits right inside with ₹1 to spare.",
+          "Ask clearly what the selected package covers on your chosen wall. Send a photo taken after dark and confirm the layout, colours, and final price together before booking. Keep handwritten notes or drawings ready at home before setup starts.",
+          "Setup at homes and hotels takes 30–90 minutes. Share your finish deadline so the team knows when to arrive. Payment splits evenly: 50% in advance, with the balance due after work completes.",
+          "Alongside Tonk Road, Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I plan if my partner works different shifts?",
+        "answer": "Choose a day when you are sure of their earliest finish hour. When shifts change unpredictably, consider a relaxed breakfast celebration on their day off when neither of you feels hurried."
+      },
+      {
+        "question": "Which balloons will show up against dark curtains at night?",
+        "answer": "Lighter shades — cream, white, or pale pink — usually stand out best. Send the team a photo with curtains pulled shut and usual evening lamps switched on."
+      },
+      {
+        "question": "Can I use a hallway if there’s very little floor space?",
+        "answer": "Stick to a clear stretch of wall well away from door handles. Leave the full passage width free for people passing through with bags or plates of food."
+      },
+      {
+        "question": "What if a guest reaches home before I do?",
+        "answer": "With permission, share the phone number of whoever is welcoming the team. Also pick a nearby waiting spot if nobody is home to open the door yet."
+      },
+      {
+        "question": "Should we turn off all the lights for the surprise?",
+        "answer": "Keep the main entrance and walkway clearly lit so nobody trips. You can still conceal the decorated corner behind a closed door until everyone is ready."
+      },
+      {
+        "question": "How do I include friends who need to leave early?",
+        "answer": "Invite them to leave a short video wish or handwritten note before heading out. Watch or read them together once the birthday person has settled down."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-malviya-nagar-jaipur",
+      "balloon-decoration-in-jagatpura-jaipur",
+      "balloon-decoration-in-pratap-nagar-jaipur",
+      "party-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-in-jaipur",
+    "title": "Birthday Decoration in Jaipur for Kids, Friends and Family",
+    "excerpt": "Explore 8 simple birthday balloon ideas for kids and adults in Jaipur. Home or hotel setup from ₹1,999, finished in 30–90 minutes.",
+    "category": "Jaipur Birthday Ideas",
+    "featuredImage": "/images/blog/birthday-balloon-decoration-jaipur.webp",
+    "imageAlt": "Birthday balloon decoration setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Birthday Decoration in Jaipur from ₹1,999 | Event Wala Dost",
+    "metaDescription": "Explore 8 simple birthday balloon ideas for kids and adults in Jaipur. Home or hotel setup from ₹1,999, finished in 30–90 minutes.",
+    "keywords": [
+      "birthday decoration in Jaipur",
+      "birthday balloon decoration Jaipur",
+      "birthday decoration at home Jaipur",
+      "hotel birthday decoration Jaipur",
+      "birthday decoration cost Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Your dad might shake his head and say, “Why did you go to all this fuss?” Ten minutes later, he is usually the one asking to get a photo taken with every guest in the room. If that sounds familiar, planning the day becomes much easier. Set out a comfortable chair, put a bright wall of balloons right behind it, and leave enough open space so family members can pull up a seat beside him. A five-year-old often needs the middle of the floor kept clear for running around and playing games. For a friend turning thirty, an old school picture nobody has seen in years can mean far more than extra decorations. Event Wala Dost handles birthday decoration in Jaipur for both homes and hotels. Our team comes to your address and puts the balloons in place. Here are eight simple ways to build the setup around the person you are celebrating.",
+    "contentSections": [
+      {
+        "id": "8-birthday-decoration-ideas-to-try-this-year",
+        "heading": "8 birthday decoration ideas to try this year",
+        "level": 2,
+        "paragraphs": [
+          "1. A birthday breakfast: Arrange a bunch of balloons behind the birthday person’s regular dining chair before they wake up. Lay out the breakfast they love best and slide a handwritten card underneath their plate for a quiet morning surprise.",
+          "2. A wall of birthday wishes: Invite each guest to bring along a short handwritten note, leaving open wall space between two groups of balloons to pin them up. By cake-cutting time, the birthday person has a whole wall of messages to read through.",
+          "3. Colours from a favourite game: When a child wears the same team jersey every weekend, borrow those two colours for the balloon setup. Draping that jersey over the back of their chair finishes the spot nicely for photos.",
+          "4. A photo from every decade: Planning a 60th birthday? Gather one family snapshot from each decade of their life. Line the prints up in order along a shelf with balloons running above, and let guests guess the year each photo was taken.",
+          "5. A cake corner for a small family: Push a side table against a plain wall and place a neat sweep of balloons above one end. Keeping the opposite side clear leaves room for a parent to stand beside a young child while cutting the cake.",
+          "6. A birthday shared by siblings: Give each child their own side of the wall in a shade they picked themselves. Blend both colours together directly above the table where the whole family will gather for pictures.",
+          "7. A surprise after work: Pick the corner of the living room where your partner normally puts down their bag. A tidy cluster of balloons paired with a short handwritten note becomes the first thing they spot after stepping through the door.",
+          "8. A birthday sleepover: Keep floor space clear for mattresses and arrange the balloons along the wall where everyone will sit together for photos. Let the birthday child pick balloon colours that go with the cushions laid out for friends."
+        ]
+      },
+      {
+        "id": "how-to-make-room-for-the-cake-and-the-guests",
+        "heading": "How to make room for the cake and the guests",
+        "level": 2,
+        "paragraphs": [
+          "Do a quick dry run with an empty plate before the day arrives. Set it where the cake will sit, ask someone at home to stand behind it, and snap a photo from the spot where guests will likely gather.",
+          "Check whether the person’s face shows up clearly or if a high chair back is blocking half the table. If a young child is cutting the cake, take a second test photo down at their eye level; you may realise the balloons belong slightly lower than planned.",
+          "For a hotel birthday, ask for a photo of the actual room you booked. Note where the desk stands, check whether furniture can be shifted, and confirm the hotel’s rules on outside decorators and fixing balloons to walls."
+        ]
+      },
+      {
+        "id": "birthday-decoration-prices-in-jaipur",
+        "heading": "Birthday decoration prices in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "When speaking with Event Wala Dost, mention which moment of the birthday matters most to you. Some families only want the cake corner dressed cleanly for photographs and prefer to leave the rest of the room plain.",
+          "Send a photo of your room and ask what the team can put together within your budget. Confirm the colours, how much wall space the setup will cover, and the final price before booking. Personal items like notes, prints, and keepsakes in the ideas above are things you bring from home."
+        ]
+      },
+      {
+        "id": "when-should-the-decoration-start",
+        "heading": "When should the decoration start?",
+        "level": 2,
+        "paragraphs": [
+          "Setup typically takes 30–90 minutes. If guests are expected at 5 pm, aim to have everything finished by 4:30 pm so you have breathing room. If a layout needs the full 90 minutes, the room should be free for the team by 3 pm.",
+          "When planning a surprise, decide beforehand who will take the birthday person out and who will let the team inside. Leave enough gap afterwards to place the cake on the table and get ready before guests knock.",
+          "Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road. Share your date and full address to check availability. Half of the agreed amount (50%) is paid in advance, and the remaining 50% is due after the work is done."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I choose colours if the birthday person says they like everything?",
+        "answer": "Check what colours they wear most often or have chosen for their bedroom. Pick one familiar shade and pair it with something lighter so it shows clearly against the wall."
+      },
+      {
+        "question": "Can I plan a birthday surprise in a shared flat?",
+        "answer": "Yes. Ask your flatmates first before taking over the living room. Keeping a compact arrangement beside the birthday person’s regular seat leaves the dining space usable for everyone else."
+      },
+      {
+        "question": "What if my child dislikes the sound of balloons popping?",
+        "answer": "Check with your child beforehand about how they feel having balloons in the room. If they would rather avoid them completely, skip balloon decoration and hang up their favourite drawings instead."
+      },
+      {
+        "question": "How do I fit a large family into a birthday photo?",
+        "answer": "Line up chairs for the front row and have everyone else stand behind them. Do a quick test arrangement before the party starts so you know how wide the frame needs to be."
+      },
+      {
+        "question": "Should I match the balloons to the birthday cake?",
+        "answer": "Sharing just one colour is plenty. If the cake already has several bright shades, pick one of them for the balloons and balance it with white or cream."
+      },
+      {
+        "question": "How can I keep a milestone birthday age private?",
+        "answer": "Simply leave numbers out of the wall setup. Ask friends to jot down a memory of a day spent together and slip those notes into an envelope for the birthday person to read later."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-in-jaipur-price-list",
+      "birthday-party-decoration-in-jaipur",
+      "birthday-room-decoration-in-jaipur",
+      "kids-birthday-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-in-jaipur-price-list",
+    "title": "Birthday Decoration in Jaipur Price List",
+    "excerpt": "Check the birthday decoration in Jaipur price list: Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+, 50% advance splits, budgets and 8 room ideas.",
+    "category": "Jaipur Birthday Ideas",
+    "featuredImage": "/images/blog/balloon-decoration-jaipur.webp",
+    "imageAlt": "Birthday balloon decoration packages and setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Birthday Decoration in Jaipur Price List | From ₹1,999",
+    "metaDescription": "Check the birthday decoration in Jaipur price list: Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+, 50% advance splits, budgets and 8 room ideas.",
+    "keywords": [
+      "birthday decoration in Jaipur price list",
+      "birthday decoration cost Jaipur",
+      "Silver Gold Luxury birthday decoration Jaipur",
+      "balloon decoration price in Jaipur",
+      "birthday package advance payment Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "How much should you keep aside for birthday balloons when you are also paying for cake and snacks? A practical place to begin is the decoration price itself — once that is fixed, you know what remains for the rest of the day. At Event Wala Dost, birthday decoration in Jaipur starts at ₹1,999. Our team visits your home or hotel to put the balloons up. Below is the complete birthday decoration in Jaipur price list, what the 50% advance works out to, sample budgets, and eight ways to stay comfortable with your spending.",
+    "contentSections": [
+      {
+        "id": "birthday-decoration-prices-and-advance-payments",
+        "heading": "Birthday decoration prices and advance payments",
+        "level": 2,
+        "paragraphs": [
+          "Silver — ₹1,999: Half of this price is ₹999.50, paid in advance to hold the booking. The remaining ₹999.50 is due once the setup is complete.",
+          "Gold — ₹4,999: The 50% advance here comes to ₹2,499.50. You pay that amount to confirm and the other ₹2,499.50 after the work is finished.",
+          "Luxury — ₹9,999+: At the starting price of ₹9,999, each half equals ₹4,999.50. If your agreed quote is higher than ₹9,999, work out the 50% advance from that final total."
+        ]
+      },
+      {
+        "id": "what-do-you-get-for-the-price",
+        "heading": "What do you get for the price?",
+        "level": 2,
+        "paragraphs": [
+          "Ask that question first when forwarding a reference photo. Many party photos found online mix balloons with tables, cakes, and items the family already owned at home. Ask the team to spell out which exact pieces from your picture are covered inside the quoted amount.",
+          "Clear questions about size also save guesswork. Asking “Will the balloons stretch across the full width of our sofa?” is much easier to answer than “Will it look big?” Send a photo of the sofa and jot down its width if you already know the measurement.",
+          "When weighing Silver against Gold, ask how the layout changes on that same wall at each rate. Seeing what the extra ₹3,000 changes makes it far easier to choose calmly."
+        ]
+      },
+      {
+        "id": "8-birthday-decoration-ideas-to-discuss-within-your-budget",
+        "heading": "8 birthday decoration ideas to discuss within your budget",
+        "level": 2,
+        "paragraphs": [
+          "1. A single spot for cake cutting and photos: Keep cake cutting and family pictures against the very same decorated wall. Use a light table that is easy to shift aside once everyone has taken a slice.",
+          "2. A colour picked from the birthday outfit: Match one balloon shade loosely to what the birthday person plans to wear. Against a dark blue outfit, pale blue and white balloons usually help the person stand out nicely.",
+          "3. A family photo shelf: Pull out a few favourite photos from older birthdays and stand them on a shelf you already own. Ask for a quote covering balloons down one end while keeping every picture visible.",
+          "4. A small circle of friends: Set two or three chairs close together and put balloons behind the middle seat. Friends can take turns sitting next to the birthday person rather than cramming everyone into one tight row.",
+          "5. A birthday number made at home: Cut out the age from spare cardboard and invite family members to fill it with handwritten wishes. Show its rough size to the team so they can plan where the balloons sit around it.",
+          "6. A bright corner in a rented room: Choose a neat spot beside a desk and ask which arrangements fit the room’s wall rules. Keep the desk clear for cake and pull up the chair for quick seated photos.",
+          "7. A birthday lunch by the window: Put the balloons on the wall beside a window where daylight reaches the birthday table. Snap a quick test photo around midday to check how the chosen shades look in natural light.",
+          "8. A surprise using the birthday person’s favourite things: Gather a few well-loved books, records, or cricket trophies on a side table at home. Pick one colour straight from that display for the balloons behind it."
+        ]
+      },
+      {
+        "id": "three-ways-to-work-out-your-birthday-budget",
+        "heading": "Three ways to work out your birthday budget",
+        "level": 2,
+        "paragraphs": [
+          "Suppose your total birthday budget at home is ₹4,000. Setting aside ₹1,999 for Silver leaves ₹2,001 for food and cake — write down what you expect to spend before locking in your guest count.",
+          "If your budget is ₹8,000, picking Gold at ₹4,999 leaves ₹3,001. Take out a ₹1,200 cake you have already ordered and you still have ₹1,801 remaining for everything else.",
+          "With a ₹15,000 total budget, a Luxury setup quoted at ₹9,999 leaves ₹5,001. If the final agreed quote reaches ₹11,000, the remaining amount drops to ₹4,000. Treat these purely as sample numbers — your actual cake, food, and room costs depend on what you choose to arrange."
+        ]
+      },
+      {
+        "id": "booking-your-birthday-decoration-in-jaipur",
+        "heading": "Booking your birthday decoration in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road.",
+          "Share your date, address, rough budget, and preferred design. Setup takes 30–90 minutes, so confirm when the room will be free. If the birthday is at a hotel, check with reception about team access before fixing your setup slot.",
+          "Go through the final total and setup details together, pay 50% in advance, and settle the remaining half after the team finishes."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is ₹2,000 enough for birthday decoration in Jaipur?",
+        "answer": "Yes. Silver sits at ₹1,999, which fits comfortably inside a ₹2,000 decoration budget. Tell the team your exact limit and double-check that your chosen layout stays within it."
+      },
+      {
+        "question": "What does the plus sign after ₹9,999 mean?",
+        "answer": "It shows that Luxury starts at ₹9,999 and can go higher depending on the final setup. Ask for the agreed total first before calculating how much you need for the advance."
+      },
+      {
+        "question": "Is the advance added to the package price?",
+        "answer": "No. The 50% advance is simply the first half of the agreed total. Once it is paid, only the remaining half is owed after the work is done."
+      },
+      {
+        "question": "How much more does Luxury cost than Gold?",
+        "answer": "Comparing Gold at ₹4,999 with the starting Luxury rate of ₹9,999 gives a difference of ₹5,000. Use your actual quoted Luxury price to check the exact gap for your setup."
+      },
+      {
+        "question": "How do four friends split the price of Gold equally?",
+        "answer": "Divide ₹4,999 by four and each person’s share comes to ₹1,249.75. Having one friend collect the shares and make both payments keeps everything easy to track."
+      },
+      {
+        "question": "What should I do if I change my design after getting a quote?",
+        "answer": "Forward the updated idea and ask for a revised quote straight away. Check whether the setup window needs extra time too, particularly if the balloons will cover more wall space."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-in-jaipur",
+      "balloon-decoration-price-in-jaipur",
+      "birthday-party-decoration-in-jaipur",
+      "kids-birthday-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "corporate-decoration-in-jaipur",
+    "title": "Corporate Decoration in Jaipur for Office Birthdays and Team Celebrations",
+    "excerpt": "Planning an office birthday or company anniversary in Jaipur? Explore 8 team balloon ideas, realistic schedules, and budget checklist questions.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-arch-decoration-jaipur.webp",
+    "imageAlt": "Corporate event balloon decoration setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Corporate Decoration in Jaipur | Office Balloon Ideas",
+    "metaDescription": "Planning an office birthday or company anniversary in Jaipur? Explore 8 team balloon ideas, realistic schedules, and budget checklist questions.",
+    "keywords": [
+      "corporate decoration in Jaipur",
+      "office balloon decoration Jaipur",
+      "corporate event decoration Jaipur",
+      "company anniversary decoration Jaipur",
+      "office birthday decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "The meeting room stays booked until four. The cake lands at half past four. By five, half the team jumps onto another call. Somewhere inside that narrow hour, you want to celebrate a colleague completing ten years with the company. Before picking balloon colours, check whether another corner opens earlier in the afternoon. A plain wall beside the staff seating area might give the team more breathing room to set up — and a far better chance of pulling everyone together into one photo. If you are organising corporate decoration in Jaipur, anchor the plan around the part of the day colleagues can genuinely attend. The eight balloon ideas below work as practical starting points for an office birthday, work anniversary, or small team dinner at a hotel.",
+    "contentSections": [
+      {
+        "id": "write-a-short-brief-your-colleagues-can-agree-on",
+        "heading": "Write a short brief your colleagues can agree on",
+        "level": 2,
+        "paragraphs": [
+          "Tell whoever approves the budget what the team is celebrating, roughly how many colleagues will join, and which exact wall or room you want to use. Add a photo clicked during normal working hours, with consent from anyone sitting inside the frame.",
+          "A clear brief reads like this: “We’re celebrating our fifth year on Friday. About 20 colleagues will join us for tea. We’d like blue and white balloons along the back wall of the staff room and space for a group photo at 4 pm.”",
+          "Send that very same brief to the decorator when you enquire. If the office building requires visitor passes, sets rules on wall fixings, or limits delivery hours, include those notes right away before asking for a price."
+        ]
+      },
+      {
+        "id": "8-corporate-decoration-ideas-for-a-jaipur-team",
+        "heading": "8 corporate decoration ideas for a Jaipur team",
+        "level": 2,
+        "paragraphs": [
+          "1. A company birthday in two colours: Pull two colours straight from the company logo and use them behind the cake table. If the office already displays a wall sign, keep its lettering unobstructed inside group photographs.",
+          "2. A work anniversary in pictures: Collect approved snapshots from colleagues covering different years working together. Line those prints underneath a slim row of balloons and invite teammates to share one quick memory from each year.",
+          "3. A farewell full of familiar sayings: Jot down a few memorable phrases the departing teammate regularly uses on calls or in meetings. Hang the cards between two clusters of balloons and let the guest of honour read them aloud if they enjoy it.",
+          "4. A joint birthday tea: Ask everyone celebrating a birthday that month to name a colour they like. Blend a few of those shades together for one shared photo corner and give each person a signed card from the team.",
+          "5. A welcome for a new group: Place simple first-name cards across a table beneath a bright balloon display. New colleagues can grab their card on the way in and introduce themselves casually over afternoon tea.",
+          "6. A project finish line: Write a short list of milestones on a board the office already owns. Put balloons beside the final line and invite each group to tack on a brief note thanking someone who helped along the way.",
+          "7. A thank-you wall: Spare five minutes for people to write one specific thank-you note to another colleague. Pin the notes below the balloons so teammates can read them on break and carry theirs home afterwards.",
+          "8. A team dinner at a hotel: Check with the hotel which wall close to your seating fits a group photo best. Plan one clean display along that wall and click pictures as guests arrive, before everyone sits down to eat."
+        ]
+      },
+      {
+        "id": "how-to-plan-around-working-hours",
+        "heading": "How to plan around working hours",
+        "level": 2,
+        "paragraphs": [
+          "For a 4 pm gathering, suppose the staff room opens up from 2 pm. A 90-minute setup beginning at two still leaves thirty minutes to check the space and arrange snacks. Add extra buffer beforehand for building security passes, parking rules, and lift entry.",
+          "If the room only becomes free at 3:30 pm, ask plainly whether your planned design fits inside thirty minutes — otherwise, consider using a corner free after lunch and inviting colleagues over at four.",
+          "Have one colleague check what sits inside camera view beforehand. Put away papers showing client details and wipe private meeting notes off whiteboards. If posting pictures outside the office, double-check that everyone photographed feels comfortable first."
+        ]
+      },
+      {
+        "id": "what-to-include-in-your-office-budget-request",
+        "heading": "What to include in your office budget request",
+        "level": 2,
+        "paragraphs": [
+          "For reference, Event Wala Dost lists these prices for balloon decoration at homes and hotels in Jaipur:",
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "For an office or hotel gathering, ask Event Wala Dost whether the team can take on your specific event. Share the exact address, building access rules, and available setup window, and ask for a written quote before sending numbers forward for internal approval.",
+          "If your accounts department requires an invoice in a particular format, share those details early and check what can be provided. Settle who handles each payment and who inspects the finished wall before leaving the site.",
+          "Our team comes to your home or hotel. Keep 30–90 minutes open for setup and mention when guests arrive. Once details are agreed, pay 50% in advance, with the remaining 50% due after the work is complete.",
+          "Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I choose balloons if our brand colours are very specific?",
+        "answer": "Send a clear colour sample and check which shades are actually available. When exact matching matters, let whoever looks after brand visuals sign off before confirming the booking."
+      },
+      {
+        "question": "Can we use a reception area during office hours?",
+        "answer": "Check with both reception staff and the building manager first. Keep guest seating, the sign-in desk, and the main entrance unobstructed throughout the celebration."
+      },
+      {
+        "question": "How can colleagues on another shift join in?",
+        "answer": "Leave handwritten notes displayed for the incoming shift if office rules allow. Set aside a few minutes for those colleagues to add their own notes and take a group picture."
+      },
+      {
+        "question": "What if someone prefers to keep their birthday private?",
+        "answer": "Check first before announcing names or dates. If a colleague prefers skipping the celebration, respect that choice and keep their details off cards and displays."
+      },
+      {
+        "question": "How can remote colleagues contribute to a farewell?",
+        "answer": "Gather short messages ahead of time and ask someone in office to print them for the wall. Save a few minutes for remote teammates wishing to join briefly over video."
+      },
+      {
+        "question": "Who should handle the room after the event?",
+        "answer": "Agree on responsibility for removing decorations before booking. Have one teammate check the furniture layout so the next group can enter and use the room on time."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Corporate Event Decoration in Jaipur",
+        "href": "/jaipur/services/corporate-events"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "corporate-event-decoration-jaipur",
+      "party-decoration-in-jaipur",
+      "balloon-arch-decoration-ideas-in-jaipur",
+      "balloon-decoration-price-in-jaipur"
+    ]
+  },
+  {
+    "slug": "haldi-decoration-in-jaipur",
+    "title": "Haldi Decoration in Jaipur for a Ceremony at Home",
+    "excerpt": "Planning haldi decoration in Jaipur? Explore 8 seating and colour ideas for a home ceremony, photo timing tips, and sample balloon budget guidance.",
+    "category": "Jaipur Wedding & Banquet Decor",
+    "featuredImage": "/images/blog/balloon-arch-decoration-jaipur.webp",
+    "imageAlt": "Haldi ceremony balloon decoration setup at home in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Haldi Decoration in Jaipur | 8 Ideas for a Home Ceremony",
+    "metaDescription": "Planning haldi decoration in Jaipur? Explore 8 seating and colour ideas for a home ceremony, photo timing tips, and sample balloon budget guidance.",
+    "keywords": [
+      "haldi decoration in Jaipur",
+      "haldi decoration at home Jaipur",
+      "yellow balloon decoration haldi Jaipur",
+      "home wedding function decoration Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Which yellow are you imagining? The pale yellow of a cotton dupatta, the bright orange-yellow of marigolds, or the deeper shade of haldi mixed fresh inside a bowl? Place all three next to a yellow kurta and snap a quick photo. You may quickly realise a touch of white or green behind the seat reads far cleaner. That single test photo helps your whole family settle on colours before anyone steps out shopping. When organising haldi decoration in Jaipur, check first with the relatives leading the ceremony about how everyone will sit. Their answer reveals far more about actual wall and floor space than saving a photo from somebody else’s wedding.",
+    "contentSections": [
+      {
+        "id": "where-will-everyone-sit-during-the-haldi",
+        "heading": "Where will everyone sit during the haldi?",
+        "level": 2,
+        "paragraphs": [
+          "Certain families gather tightly around a low seat, while others prefer a regular chair with relatives walking up one at a time. Place the chosen seat in position and have two family members stand or sit on either side. Keep enough space for whoever brings the haldi bowl over and for one relative taking photos.",
+          "Walk straight from that seat toward the room where the bride or groom will change clothes afterwards. If cushions block the route, shift them aside early. Check where guests will wash their hands too, keeping that path clear throughout the morning.",
+          "Once the ceremony flow makes sense, inspect the wall directly behind the seat. Decide carefully whether balloons belong right there or on a separate dry wall dedicated purely to family photos."
+        ]
+      },
+      {
+        "id": "8-haldi-decoration-ideas-to-discuss-with-your-family",
+        "heading": "8 haldi decoration ideas to discuss with your family",
+        "level": 2,
+        "paragraphs": [
+          "1. White behind a yellow outfit: Pair white balloons with a few pale green ones along the outer edge. Hold the actual outfit against that wall in natural daylight so you can see whether embroidery stands out sharply.",
+          "2. A colour from Mum’s sari: Borrow a shade straight from the border of a sari that holds family meaning. Repeat it inside a modest cluster of balloons beside the seat and invite Mum into the very first photograph.",
+          "3. A corner for cousins: Reserve a second wall where cousins can gather comfortably before the ceremony kicks off. Bright orange and pink balloons work nicely there when most guests turn up dressed in shades of yellow.",
+          "4. A low seat with colour on both sides: If your family gathers on the floor, position colours around seated shoulder height. Snap a test photo while sitting opposite the main seat so you see clearly what enters the frame.",
+          "5. Two seats for a joint haldi: When both families hold one combined ceremony together, set two seats apart with breathing room between them. One wider arrangement stretching behind both seats brings everyone comfortably into one family frame.",
+          "6. A wall of childhood summers: Collect prints of school holidays, family trips, and backyard games from relatives. Group those photographs underneath lemon yellow balloons inside a dry corner safely away from any haldi bowls.",
+          "7. A welcome beside the guest book: Set a simple notebook beside the entrance for relatives to jot warm wishes as they walk in. Placing balloons above that table helps guests spot it easily before their hands get busy.",
+          "8. A lunch corner after the ceremony: Pick a plain wall near the dining area echoing colours worn by the family. Once everyone has changed into clean clothes, snap a relaxed family photo there together over lunch."
+        ]
+      },
+      {
+        "id": "a-little-planning-for-the-morning",
+        "heading": "A little planning for the morning",
+        "level": 2,
+        "paragraphs": [
+          "If the ceremony begins at 11 am, find out when early relatives plan to arrive. They may need extra time to set out bowls, bring down family keepsakes, or click clean portraits with the bride or groom before clothes get stained.",
+          "If portraits start at 10 am, aim to finish the room cleanly by 9:30 am. Check with everyone involved on entry timing and confirm who unlocks the house early that morning so nobody waits outside.",
+          "Keep spare towels and a change of clothes where family members can grab them easily. Check with the homeowner or hotel regarding furniture protection and clearing up afterwards. At a hotel, get clear permission for holding the haldi ceremony itself alongside the decoration."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-balloons-at-a-haldi",
+        "heading": "How to budget for balloons at a haldi",
+        "level": 2,
+        "paragraphs": [
+          "For reference, Event Wala Dost lists these prices for balloon decoration at homes and hotels in Jaipur:",
+          "Silver costs ₹1,999 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
+          "Ask whether Event Wala Dost can set up balloons for your haldi at your specific address. Share the seating plan, outfit shades, and a wide photo of the wall, and get a confirmed balloon quote before adding it into your overall ceremony budget.",
+          "Write down any flowers, stools, fabric, bowls, and ceremony items your family plans to arrange separately. Clarify plainly what the balloon quote covers so two relatives do not accidentally purchase the very same item twice.",
+          "For home and hotel bookings, setup takes 30–90 minutes. Confirm when the room is free before fixing your slot. Payment splits evenly: 50% in advance, with the remaining half due once setup finishes.",
+          "Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do all the decorations have to be yellow for a haldi?",
+        "answer": "Pick shades that suit your family’s outfits and morning light. White, green, or pink often stand out comfortably against yellow clothes when several relatives wear similar tones."
+      },
+      {
+        "question": "How can I keep the photo area away from haldi splashes?",
+        "answer": "Set aside a separate wall across the room and click portraits there beforehand. Keep albums, prints, and paper guest books well clear of the haldi bowls."
+      },
+      {
+        "question": "What should we photograph before applying haldi?",
+        "answer": "Consider a close shot of the outfit, one portrait with parents, and one with grandparents. Ask the bride or groom which family moments matter most to them."
+      },
+      {
+        "question": "How do we make space for relatives taking turns?",
+        "answer": "Keep one side of the main seat open for people stepping up and the opposite side free for walking away. Test that path with two relatives beforehand."
+      },
+      {
+        "question": "Should we use the same colours for haldi and the wedding?",
+        "answer": "Repeating one shade from the wedding outfit ties both mornings gently together. If your family already picked a fresh colour plan for haldi, go with what feels right for that morning."
+      },
+      {
+        "question": "Can the haldi and lunch happen in one room?",
+        "answer": "Yes, provided you allow spare time to clear the ceremony area cleanly. Reserve a separate dry surface for serving food and recruit a few relatives to shift chairs before lunch."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Wedding Decoration in Jaipur",
+        "href": "/jaipur/services/wedding-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "mehndi-decoration-in-jaipur",
+      "wedding-engagement-decoration-ideas-jaipur",
+      "terrace-decoration-in-jaipur",
+      "home-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "kids-birthday-decoration-in-jaipur",
+    "title": "Kids Birthday Decoration in Jaipur That Starts With Your Child’s Ideas",
+    "excerpt": "Plan kids birthday decoration in Jaipur with 8 fun balloon ideas built around your child’s drawings and games. Prices from ₹1,999 and 30–90 minute setup.",
+    "category": "Jaipur Birthday Ideas",
+    "featuredImage": "/images/blog/first-birthday-balloon-decoration-jaipur.webp",
+    "imageAlt": "Kids birthday balloon decoration setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Kids Birthday Decoration in Jaipur | From ₹1,999",
+    "metaDescription": "Plan kids birthday decoration in Jaipur with 8 fun balloon ideas built around your child’s drawings and games. Prices from ₹1,999 and 30–90 minute setup.",
+    "keywords": [
+      "kids birthday decoration in Jaipur",
+      "children birthday balloon decoration Jaipur",
+      "kids party decoration at home Jaipur",
+      "themed kids birthday Jaipur",
+      "birthday decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Ask a four-year-old what kind of birthday they want and you might hear, “A purple train that goes to the moon.” Check again after lunch and suddenly that train needs a cricket ground attached too. Keep the purple, cut out paper tickets together, and let the children decide where the train stops during games. That single conversation hands you a balloon colour, a fun craft to share the afternoon before, and a lively game the birthday child gets to lead. Event Wala Dost offers kids birthday decoration in Jaipur at both homes and hotels. Our team sets up the balloons, while drawings, games, and little family projects below are things you prepare together at home before guests knock.",
+    "contentSections": [
+      {
+        "id": "three-questions-to-ask-before-choosing-a-theme",
+        "heading": "Three questions to ask before choosing a theme",
+        "level": 2,
+        "paragraphs": [
+          "What do you want to play with your friends? A child keen on dancing needs wide open floor space. One hoping to draw together needs a steady table, enough chairs, and comfortable elbow room for every guest sitting down.",
+          "What colour would you like behind the cake? Hold up two or three crayons or shirts you already own. Pointing at the right shade of green in person beats trying to describe it over a phone call.",
+          "Who do you want beside you when you blow out the candles? Stand in those exact spots once ahead of time. If the birthday child pictures both parents, a cousin, and a best friend beside them, leave enough open wall width behind the cake table."
+        ]
+      },
+      {
+        "id": "8-balloon-decoration-ideas-for-kids-birthdays",
+        "heading": "8 balloon decoration ideas for kids’ birthdays",
+        "level": 2,
+        "paragraphs": [
+          "1. The purple train: Run purple balloons along the wall behind a row of chairs lined up like train compartments. Let the birthday child draw paper tickets and announce a fresh station each time the music pauses.",
+          "2. A little weather station: Pair blue and white balloons to suggest sky while children draw a smiling sun onto paper. Invite each guest to sketch whatever weather they hope for during the next school holiday.",
+          "3. An underwater birthday: Mix light and dark blue balloons in varied sizes to look loosely like bubbles. Put up paper fish drawn by the birthday child and let guests hunt for the tiniest fish hidden on the wall.",
+          "4. A cricket score corner: Pick two team colours for the balloons and paint the child’s age onto a homemade scoreboard. Let friends invent funny team names on paper slips and vote on their favourite name.",
+          "5. A birthday book club: Let your child pick a favourite storybook and borrow colours straight from its cover for the balloons. Toss cushions onto the corner floor and ask an adult to read one short chapter after active games.",
+          "6. A fruit market: Pick orange, green, and yellow balloons behind a pretend shop table. Children can draw fruit, scribble price tags, and take cheerful turns playing shopkeeper for their friends.",
+          "7. A wall of little inventions: Place bright balloons above an open strip for artwork. Ask each guest to sketch an imaginary machine tackling one household chore and explain how it works to the birthday child.",
+          "8. A rainbow chosen by friends: Ask a handful of close friends beforehand to name one favourite colour each. Put together a mix your child enjoys and let everyone spot their chosen colour among the balloons."
+        ]
+      },
+      {
+        "id": "a-party-plan-for-a-two-hour-visit",
+        "heading": "A party plan for a two-hour visit",
+        "level": 2,
+        "paragraphs": [
+          "Hosting from 4 pm to 6 pm? Finish setup before the very first knock on the door. Designate one corner for school bags and gifts, and keep spare crayons and plain sheets on a low table to occupy early arrivals quietly.",
+          "At 4:20 pm, kick off the game your child chose. Keep comfortable seating nearby for anyone preferring to watch first — a shy guest often prefers handing out tickets rather than leading the whole train of friends.",
+          "Around 5 pm, gather everyone around the cake. Snap the family picture first while the table still looks tidy, then pull friends close for a group shot and birthday song.",
+          "Use the final thirty minutes for snacks and calmer play. Keep balloons well out of younger children’s reach and have adults pick up popped or broken pieces straight away. Leave a clear path to the front door as parents start arriving for pickup."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-birthday-balloons",
+        "heading": "What to budget for birthday balloons",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three price options for balloon decoration:",
+          "Silver at ₹1,999",
+          "Gold at ₹4,999",
+          "Luxury at ₹9,999+",
+          "If you already set ₹5,000 aside for decoration, ask how Gold looks behind your specific cake table. Looking to spend less? Ask how Silver pairs nicely with the drawings your child plans to hang beside it.",
+          "Share your child’s age, guest count, and a wide room photo before deciding. Confirm chosen colours and final pricing before paying anything. At a hotel, double-check visitor policies and ask when the room opens for setup.",
+          "Setup at homes and hotels takes 30–90 minutes. Share your ready-by time so the team schedules arrival properly. Payment splits evenly: 50% in advance, with the balance due after setup completes.",
+          "Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I involve my child without spoiling a surprise party?",
+        "answer": "Have them pick shades for a birthday drawing or card about a week early. Build the balloons around those picks while keeping the guest list a surprise."
+      },
+      {
+        "question": "What if my child changes their favourite theme the day before?",
+        "answer": "Keep the agreed balloon colours and adjust one detail within your control, like the game or cake-table drawing. Check directly with the team before altering the actual setup."
+      },
+      {
+        "question": "How do we plan for children of different ages?",
+        "answer": "Hand older guests a small leadership role, like reading clues aloud to the group. Keep a simpler version of the same game ready for younger children who still want to join in."
+      },
+      {
+        "question": "Can we skip singing if it makes the birthday child nervous?",
+        "answer": "Of course. Ask them how they want to cut the cake — friends can simply wave, hold up drawings, or take turns sharing one short wish each instead."
+      },
+      {
+        "question": "Where should parents sit during the games?",
+        "answer": "Place seating along the outer edge where adults still see every child clearly. Leave open gaps so any child needing a parent can reach them easily."
+      },
+      {
+        "question": "How can I remember what my child loved at this age?",
+        "answer": "Jot down their exact words when asked what birthday theme they dreamed up. Tuck that note inside an envelope alongside a photo of the finished room and one drawing."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-in-jaipur",
+      "1st-birthday-balloon-decoration-ideas-in-jaipur",
+      "birthday-decoration-ideas-for-girls-in-jaipur",
+      "birthday-decoration-ideas-for-boys-in-jaipur"
+    ]
+  },
+  {
+    "slug": "mehndi-decoration-in-jaipur",
+    "title": "Mehndi Decoration in Jaipur for an Evening of Songs and Stories",
+    "excerpt": "Explore mehndi decoration in Jaipur ideas for a home evening, from bride seating to photo corners. Plan lighting, timing, and balloon costs clearly.",
+    "category": "Jaipur Wedding & Banquet Decor",
+    "featuredImage": "/images/blog/balloon-arch-decoration-jaipur.webp",
+    "imageAlt": "Mehndi ceremony balloon decoration setup at home in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Mehndi Decoration in Jaipur | 8 Ideas for a Family Evening",
+    "metaDescription": "Explore mehndi decoration in Jaipur ideas for a home evening, from bride seating to photo corners. Plan lighting, timing, and balloon costs clearly.",
+    "keywords": [
+      "mehndi decoration in Jaipur",
+      "mehndi decoration at home Jaipur",
+      "mehendi balloon decoration Jaipur",
+      "home wedding function decoration Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Five minutes into the mehndi, the bride’s phone starts ringing. Her cousin hunts across sofa cushions for it, somebody asks where to park a water bottle, and three aunties slide chairs closer to watch the pattern take shape. Walk through that exact scene before picking decoration placement. Seat a friend inside the bride’s chair, check where her arms rest comfortably, and test how close relatives can sit around her without nudging her elbow while work is going on. During a home mehndi decoration in Jaipur evening, the bride may stay seated in that same chair for hours. Give her an unobstructed view of relatives singing, dancing, and trading stories, and build the balloon layout right around that seating line.",
+    "contentSections": [
+      {
+        "id": "choose-the-seat-with-the-person-doing-the-mehndi",
+        "heading": "Choose the seat with the person doing the mehndi",
+        "level": 2,
+        "paragraphs": [
+          "Check with the artist about preferred chair height, lighting needs, and where they plan to sit while working on each hand. If mehndi is going onto her feet too, test beforehand how chairs and a footrest fit together without crowding everyone nearby.",
+          "Once seating is placed, switch on the exact lamps you will use that evening. Sit down and hold one hand flat — does a harsh shadow fall across your palm when someone leans forward? Shift the chair slightly before locking which wall gets balloons.",
+          "Tuck a modest side table close enough for a helper to reach easily. Phones, water bottles, tissues, and hair clips crowd surfaces faster than expected once guest handbags start piling up onto the living room sofa."
+        ]
+      },
+      {
+        "id": "8-mehndi-decoration-ideas-for-a-jaipur-home",
+        "heading": "8 mehndi decoration ideas for a Jaipur home",
+        "level": 2,
+        "paragraphs": [
+          "1. Green with a touch of peach: Combine deep green balloons with soft peach near the top edge of a pale wall. When the bride wears green herself, keep the lighter shade sitting directly behind her shoulders so her outfit stands out cleanly in photos.",
+          "2. A corner for family songs: Set chairs in a relaxed half circle facing the bride against a bright wall behind the singers. Grouping balloons at both outer ends leaves everyone in the middle clearly able to read a shared songbook together without blocking faces.",
+          "3. A childhood friendship wall: Invite close friends to bring one photo each from the year they first met the bride. Arrange those prints underneath a cheerful line of balloons and let each friend share the story behind their photograph.",
+          "4. A spot for finished mehndi pictures: Pick a calm corner with a plain surface where guests can hold hands up for close-ups. Keeping balloons toward the outer edges ensures fine mehndi patterns read crisply without distracting shapes right behind them.",
+          "5. A chair for the next guest: Give the next person waiting in line a comfortable seat close to the artist. Using one distinct balloon colour behind that chair lets relatives spot whose turn comes next straight across the room.",
+          "6. A colour from a favourite bangle: Choose one bangle the bride loves and borrow its exact colour for the balloons. Snap a quick photo beside her outfit beforehand, then put the jewellery safely away before mehndi begins.",
+          "7. A family dance corner: Keep one clear patch of floor directly inside the bride’s line of sight. Place balloons against the far wall so every song or dance performed for her gets a colourful background in family videos.",
+          "8. A message from each guest: Set blank cards and pens on a small table so guests jot lines before their turn. Ask them to name one song reminding them of the bride and pin those cards neatly below the balloons."
+        ]
+      },
+      {
+        "id": "planning-the-evening-around-the-bride",
+        "heading": "Planning the evening around the bride",
+        "level": 2,
+        "paragraphs": [
+          "Count backwards from the artist’s starting time. Finish shifting chairs and putting up balloons while the bride is still free to stand up, check the room, and take clean photos with close friends before sitting down for hours.",
+          "Assign one cousin to track whose turn comes next so nobody misses out on the evening. Ask another to hold the bride’s phone and help connect any video call with relatives staying in another city.",
+          "When dinner opens, have someone else invite guests toward the table calmly. Keep snacks and drinks cleanly clear of the artist’s work area and check every so often when the bride wants a quick break."
+        ]
+      },
+      {
+        "id": "planning-the-decoration-budget-for-a-mehndi",
+        "heading": "Planning the decoration budget for a mehndi",
+        "level": 2,
+        "paragraphs": [
+          "For reference, Event Wala Dost lists these prices for balloon decoration at homes and hotels in Jaipur:",
+          "Silver at ₹1,999",
+          "Gold at ₹4,999",
+          "Luxury at ₹9,999+",
+          "Share a wide photo of the main chair and mention clearly that you are organising a mehndi. Ask Event Wala Dost whether the team can decorate your chosen area with balloons. Get a price covering the main seating wall first, then ask separately if considering a second wall.",
+          "Keep the artist’s fee, seating rental, catering, and music costs separate inside your overall budget. Confirm the exact balloon plan and final figure before paying anything upfront.",
+          "Setup at homes and hotels takes 30–90 minutes. Share your ready-by time so arrival is timed accurately. Payment splits evenly: 50% in advance, with the balance due after setup completes.",
+          "Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I make sure the bride sees the performances?",
+        "answer": "Sit inside her chair and glance directly toward the open floor. Have two relatives stand where guests might cluster so you spot any blocked view early."
+      },
+      {
+        "question": "Which background works for close photographs of mehndi?",
+        "answer": "Use a plain, light wall and click a test photo with a hand held up in front. Keep bold patterns and glossy objects outside the tight frame."
+      },
+      {
+        "question": "Where can guests keep handbags while both hands are occupied?",
+        "answer": "Reserve one shelf or spare table visible from the seating area. Ask a family member to help guests retrieve bags safely once hands dry."
+      },
+      {
+        "question": "Can we plan a mehndi afternoon that continues into the evening?",
+        "answer": "Yes. Test the corner both in daylight and again with evening lamps switched on, ensuring the artist approves lighting during both halves of the gathering."
+      },
+      {
+        "question": "How do I include guests who aren’t getting mehndi?",
+        "answer": "Let them choose songs, collect written wishes, or relax with friends. Leave a small cluster of seats together well away from the waiting line."
+      },
+      {
+        "question": "When should the bride take pictures with her jewellery?",
+        "answer": "Click them before the artist starts if bangles or rings must come off. For post-mehndi photos, check with the artist when the design is dry enough for accessories."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Wedding Decoration in Jaipur",
+        "href": "/jaipur/services/wedding-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "haldi-decoration-in-jaipur",
+      "wedding-engagement-decoration-ideas-jaipur",
+      "terrace-decoration-in-jaipur",
+      "party-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "party-decoration-in-jaipur",
+    "title": "Party Decoration in Jaipur for a Get-Together at Home or in a Hotel",
+    "excerpt": "Plan party decoration in Jaipur with 8 balloon ideas for birthdays, anniversaries and baby showers. Prices from ₹1,999 and 30–90 minute setup.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-ring-decoration-jaipur.webp",
+    "imageAlt": "Party balloon decoration backdrop setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Party Decoration in Jaipur for Homes & Hotels | From ₹1,999",
+    "metaDescription": "Plan party decoration in Jaipur with 8 balloon ideas for birthdays, anniversaries and baby showers. Prices from ₹1,999 and 30–90 minute setup.",
+    "keywords": [
+      "party decoration in Jaipur",
+      "home party balloon decoration Jaipur",
+      "hotel party decoration Jaipur",
+      "birthday anniversary party decor Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "The cake sits on the dining table, three friends are squeezing behind it for a selfie, and someone from the kitchen is politely waiting to pass with a tray of tea. Anyone who has hosted at home knows how fast one corner turns into a traffic jam. A simple fix is to walk through the room beforehand like a guest arriving for the first time. Notice where people will sit down, where plates can rest, and where everyone will naturally gather when somebody calls out for a group picture. Once you picture how guests move around, choosing the right wall for balloons becomes much simpler. Event Wala Dost handles party decoration in Jaipur for birthdays, anniversaries, baby showers, and welcome baby gatherings, with our team visiting your home or hotel to set up the balloons.",
+    "contentSections": [
+      {
+        "id": "8-party-decoration-ideas-for-different-kinds-of-gatherings",
+        "heading": "8 party decoration ideas for different kinds of gatherings",
+        "level": 2,
+        "paragraphs": [
+          "1. A birthday party with space for games: Keep the centre of the living room wide open for play and gather the balloons along one clear wall. Put the birthday table right there so children immediately know where to head once games wrap up.",
+          "2. An anniversary with old wedding photos: Pick two shades straight from the couple’s wedding outfits for the balloons. Lay the wedding album out on a nearby side table so guests can flip through old pictures and swap stories throughout the evening.",
+          "3. A baby shower with a seat for the guest of honour: Place one comfortable chair facing the room with open space on both sides for family and friends. Arrange the balloons on the wall behind that chair and keep a small side table within reach for water and snacks.",
+          "4. A welcome baby lunch: Put a cheerful balloon setup on the wall behind the family sofa so everyone can take a relaxed photo together. Leave the bedroom quiet and clear so the new parents can slip away whenever they need rest.",
+          "5. A small party after a proposal: If the couple wants close friends to join after asking the question, pick a separate spot where the group can gather. Repeating one colour from the proposal balloons quietly links both parts of the evening.",
+          "6. A birthday tea with friends: Cluster the balloons near the corner closest to the seating area while keeping the tea table open from both sides. Set cups at one end and snacks at the other so friends can help themselves without queueing.",
+          "7. A family dinner in a long room: Use the short wall at the far end for a wider arrangement of balloons. Everyone seated along the dining table gets a clear view of the display, and it doubles as an easy photo spot before dinner starts.",
+          "8. A hotel room celebration for two: Ask about a neat, compact balloon setup beside two chairs or right behind the desk. Keeping the floor clear between the doorway and the bed makes bringing luggage inside straightforward."
+        ]
+      },
+      {
+        "id": "how-to-arrange-one-room-for-the-whole-party",
+        "heading": "How to arrange one room for the whole party",
+        "level": 2,
+        "paragraphs": [
+          "Begin with the biggest piece of furniture staying put — in most homes, that is the sofa. When the wall directly behind it works for pictures, that single sofa handles family portraits early in the evening and regular seating once food is served.",
+          "Then decide where food and cake will sit. If your dining table has to handle both, get cake cutting done early. Click your photos, clear away plates, and bring dinner straight out; asking one relative or friend to help with that handover lets you stay with your guests.",
+          "Check the room once more from the kitchen doorway. Anyone carrying tea or plates should reach the seating area without crossing through the middle of a group photo. Often, nudging a single chair sideways creates all the walking room needed.",
+          "For a hotel get-together, confirm how many guests the room permits and when visitors can arrive. Check the hotel’s rules on decoration and moving furniture, then share those answers with the team before picking where the balloons go."
+        ]
+      },
+      {
+        "id": "what-does-party-decoration-in-jaipur-cost",
+        "heading": "What does party decoration in Jaipur cost?",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost has three clear pricing options:",
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "Pick the main wall or corner you want dressed first. If you are thinking of placing balloons in two separate areas, ask for a quote that plainly includes both so you can compare it against sticking to just one main wall.",
+          "Forward any reference pictures you like and check exactly what the price covers. Albums, chairs, tables, and refreshments mentioned in the ideas above are items you arrange yourself for the gathering."
+        ]
+      },
+      {
+        "id": "a-simple-timetable-for-an-evening-party",
+        "heading": "A simple timetable for an evening party",
+        "level": 2,
+        "paragraphs": [
+          "When guests are arriving at 7 pm, aiming to finish the setup by 6 pm gives you plenty of calm. Decoration takes 30–90 minutes, meaning a 90-minute setup should begin by 4:30 pm. That still gives you an hour to lay out food, take a few early family photos, and get dressed.",
+          "To book, share the occasion, date, address, and target finish time. Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road. Pay 50% in advance to confirm, with the remaining 50% due after the work is done."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which wall should I decorate if guests will be sitting on three sides?",
+        "answer": "Start by checking the fourth wall from each row of seats to see how clearly everyone views it. If a door breaks that wall up, a tight corner setup often works better."
+      },
+      {
+        "question": "How can I use the same room for games and dinner?",
+        "answer": "Line chairs back along the edges while games are on. When dinner is ready, pull chairs closer to the table and make sure the path back to the kitchen stays open."
+      },
+      {
+        "question": "Where should guests leave gifts during the party?",
+        "answer": "Pick a small shelf or side table near the main door, well away from food. Gifts stay safe and dry, and guests still have room to set plates down."
+      },
+      {
+        "question": "Can we celebrate a birthday and an anniversary together?",
+        "answer": "Yes. Pick one colour each person enjoys and combine both shades in the balloons. Give each occasion a brief moment of its own — maybe an anniversary toast right before cutting the birthday cake."
+      },
+      {
+        "question": "How can we include relatives joining by video call?",
+        "answer": "Find a steady angle where the phone screen captures both the people and the balloons behind them. Check sound ahead of time and put one family member in charge of holding the call."
+      },
+      {
+        "question": "When should we take the main group picture?",
+        "answer": "Usually right before serving dinner, once everyone you expected has arrived. Call guests over while their hands are empty rather than waiting until people scatter with plates."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-party-decoration-in-jaipur",
+      "terrace-decoration-in-jaipur",
+      "balloon-decoration-at-home-in-jaipur",
+      "balloon-decoration-price-in-jaipur"
+    ]
+  },
+  {
+    "slug": "proposal-decoration-in-jaipur",
+    "title": "Proposal Decoration in Jaipur for a Surprise at Home or in a Hotel",
+    "excerpt": "Planning a proposal at home or in a Jaipur hotel? Read 8 simple balloon decoration ideas, check prices from ₹1,999, and time the surprise well.",
+    "category": "Jaipur Romantic Decoration",
+    "featuredImage": "/images/blog/room-balloon-decoration-jaipur.webp",
+    "imageAlt": "Proposal room balloon decoration with red balloons in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Proposal Decoration in Jaipur from ₹1,999 | Event Wala Dost",
+    "metaDescription": "Planning a proposal at home or in a Jaipur hotel? Read 8 simple balloon decoration ideas, check prices from ₹1,999, and time the surprise well.",
+    "keywords": [
+      "proposal decoration in Jaipur",
+      "romantic proposal room decoration Jaipur",
+      "hotel proposal balloon setup Jaipur",
+      "surprise proposal decor Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Imagine your partner stepping into a room packed with red balloons. If you can already hear them laughing and saying, “You know my favourite colour is green,” you already have your first idea for the setup. Start with the spot where the two of you normally slow down and actually talk. It could be the familiar living room sofa where you share evening tea every day, or a hotel room booked so you can have a quiet evening away from the usual rush. Event Wala Dost offers proposal decoration in Jaipur at both homes and hotels. Our team visits your location and sets up the balloons for you. You decide where you want to ask the question, and how much of the setup your partner should spot the moment the door opens.",
+    "contentSections": [
+      {
+        "id": "8-balloon-decoration-ideas-for-your-proposal",
+        "heading": "8 balloon decoration ideas for your proposal",
+        "level": 2,
+        "paragraphs": [
+          "1. A red and white corner: Group red balloons around one corner of a plain wall, with a few white ones placed along the outer edge. Leave enough clear space beside the arrangement so both of you can stand together comfortably without brushing against the wall.",
+          "2. Your first date colours: Think back to the blue shirt or yellow kurta your partner wore on your first date. Use that shade as the starting point for your balloons. When they walk in and ask why you picked it, you already have a natural way to begin the conversation.",
+          "3. A surprise by the sofa: Set a small bunch of balloons on either side of the seats you normally share at home. That keeps the moment relaxed and unhurried—you can sit down together, take a breath, and speak in your own time.",
+          "4. A hotel room with a hidden surprise: Choose a wall that only comes into view once you step past the entrance area. That gives your partner a quiet moment to put their bag down and settle in before catching sight of the balloons.",
+          "5. A frame for a favourite photograph: Place a framed photo you already own on a side table and arrange the balloons behind it. Pick a picture with a genuine story behind it, even if it is a slightly blurry selfie from a trip that still makes both of you laugh.",
+          "6. A dinner table for two: Keep plates, glasses, and food right on the table and place the balloons along the wall behind your chairs. That way nothing blocks your view, and you can see each other clearly throughout dinner.",
+          "7. One colour in three shades: Try light pink, rose, and deep pink grouped together in different sizes. Against a cream wall, each shade stands out clearly and gives the room a soft, balanced look without feeling overly busy.",
+          "8. A handwritten question: Write a few honest lines in the language you usually speak together and leave the note somewhere easy to notice. A small bunch of balloons tucked right beside it will draw your partner’s eye straight to what you wrote."
+        ]
+      },
+      {
+        "id": "how-much-does-proposal-decoration-in-jaipur-cost",
+        "heading": "How much does proposal decoration in Jaipur cost?",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost has three price options for proposal decoration:",
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "Begin with whatever amount feels comfortable to spend. If you have around ₹5,000 in mind, for instance, ask the team what the Gold option looks like on your specific wall. Take a quick photo from the doorway so the team can see the furniture and the floor space around it clearly.",
+          "A reference photo can help too. Mention what draws you to it—perhaps you love the colour pairing, yet want only half the wall covered. Check which details are included in your chosen package and confirm the total amount before paying, especially for Luxury. If you plan to include a framed photo or a handwritten note, keep those ready yourself."
+        ]
+      },
+      {
+        "id": "planning-the-timing-without-giving-away-the-surprise",
+        "heading": "Planning the timing without giving away the surprise",
+        "level": 2,
+        "paragraphs": [
+          "Setup takes 30–90 minutes, so work backwards from the time you expect to walk in together. For a 7 pm proposal, aim to have the room finished by 6:30 pm so nothing feels rushed. If the layout needs the full 90 minutes, the team needs access by 5 pm.",
+          "At home, decide early who will let the team in. If you take your partner out for coffee while setup happens, ask someone you trust to stay back. Agree on a short, casual message they can send once the room is ready.",
+          "At a hotel, confirm when you can enter the room and whether the decoration team needs clearance from reception. If access is allowed only after you check in, build that extra window into your plan. Ask about any rules for attaching decorations to walls before settling on a design."
+        ]
+      },
+      {
+        "id": "where-to-book-in-jaipur",
+        "heading": "Where to book in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road.",
+          "Share your date, location, preferred colours, and the exact time the room needs to be ready. Once the setup and price are agreed, pay 50% in advance, with the remaining 50% due after the work is complete."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I keep the question a surprise if my partner sees the balloons?",
+        "answer": "Go with shades your partner already likes and leave the question out of the decoration itself. You can ask it aloud once you both settle in, or hand over your handwritten note when the moment feels right."
+      },
+      {
+        "question": "What if there’s very little room beside the hotel bed?",
+        "answer": "Check the wall beside the desk or the open space near a chair instead. Send the team a wide photo so you can agree on a spot where both of you fit comfortably."
+      },
+      {
+        "question": "Where should I put my phone to record the proposal?",
+        "answer": "Use a steady shelf across the room. Make a short test clip from where you plan to stand and check that both faces stay visible. It is also worth pausing to think whether your partner would enjoy being recorded."
+      },
+      {
+        "question": "Can I plan the proposal around our anniversary?",
+        "answer": "Yes. Start by talking about a favourite memory from the past year. A photo from that day gives both of you something familiar to look at while you gather your thoughts."
+      },
+      {
+        "question": "Should I invite friends to be in the room?",
+        "answer": "Think honestly about how your partner feels about being the centre of attention. If they prefer privacy, ask the question with just the two of you there and arrange to meet friends afterwards."
+      },
+      {
+        "question": "What if I forget the speech I’ve prepared?",
+        "answer": "Keep one simple sentence in mind about why you want to spend your life together. Say it the way you would talk over breakfast, then ask the question and give your partner time to answer."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "proposal-decoration-jaipur",
+      "balloon-decoration-in-c-scheme-jaipur",
+      "room-decoration-in-jaipur",
+      "anniversary-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "terrace-decoration-in-jaipur",
+    "title": "Terrace Decoration in Jaipur for a Birthday or Anniversary",
+    "excerpt": "Planning terrace decoration in Jaipur? Check 8 birthday and anniversary ideas, weather backup steps, venue permissions, and reference balloon prices.",
+    "category": "Jaipur Decoration Guides",
+    "featuredImage": "/images/blog/balloon-arch-decoration-jaipur.webp",
+    "imageAlt": "Terrace balloon decoration setup in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Terrace Decoration in Jaipur | 8 Balloon Ideas & Costs",
+    "metaDescription": "Planning terrace decoration in Jaipur? Check 8 birthday and anniversary ideas, weather backup steps, venue permissions, and reference balloon prices.",
+    "keywords": [
+      "terrace decoration in Jaipur",
+      "rooftop birthday decoration Jaipur",
+      "terrace anniversary decoration Jaipur",
+      "outdoor balloon decoration Jaipur",
+      "balloon decoration price Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "You click a sunset photo from your terrace and drop it into the family chat. Everyone praises the open sky view. Moments later, somebody asks where the cake goes — and you remember the only table upstairs holds six pots of mint. Bring one chair and one table upstairs at roughly party hour, sit down, and look around properly. You may discover a better angle for group photos, or realise cake cutting works far more smoothly downstairs indoors. When planning terrace decoration in Jaipur, these eight ideas help decide which parts of the evening belong outside. Event Wala Dost provides balloon decoration for homes and hotels, so share your terrace photos and details with the team first to check whether outdoor setup is possible at your venue.",
+    "contentSections": [
+      {
+        "id": "take-a-look-at-the-terrace-at-party-time",
+        "heading": "Take a look at the terrace at party time",
+        "level": 2,
+        "paragraphs": [
+          "A terrace behaves quite differently at midday versus after sunset. Step upstairs around the exact hour guests are expected to arrive. Note where seating fits comfortably, whether faces stay clearly lit, and how strongly the evening breeze moves lightweight items around.",
+          "If your terrace is shared with neighbours or society residents, verify who authorises a private gathering. Confirm permitted hours, guest rules, and what needs to be cleared away afterwards. For a hotel terrace, check directly with the property before planning any balloon setup.",
+          "Pick one indoor room you would happily use as a backup option too. Click clear photos of both spaces so you can discuss both layouts together with the team."
+        ]
+      },
+      {
+        "id": "8-terrace-decoration-ideas-for-a-jaipur-evening",
+        "heading": "8 terrace decoration ideas for a Jaipur evening",
+        "level": 2,
+        "paragraphs": [
+          "1. A sunset portrait: Leave the open sky view clear behind the couple and anchor balloons to one side against a sheltered wall. Snap one picture before sunset and another slightly later to see how the sky changes behind you.",
+          "2. Tea upstairs and cake downstairs: Arrange a small ring of chairs upstairs for evening tea. Keep the cake and balloons inside the living room so the birthday person enjoys a fresh surprise when everyone moves downstairs together afterwards.",
+          "3. A birthday beside the terrace garden: Borrow a balloon shade straight from flowers already blooming in your pots. Pick a solid sheltered wall behind seating and leave potted plants resting untouched right where they already sit.",
+          "4. A dinner table under a covered section: If part of your terrace has a roof overhead, check whether that sheltered wall fits a compact balloon setup. Keep the centre of the dinner table uncluttered for dishes passed around by guests.",
+          "5. An anniversary with two favourite chairs: Carry up the two chairs you normally share over morning tea and angle them side by side. Keep a modest patch of colour behind the seats with one framed wedding photo resting between them.",
+          "6. A surprise through the terrace door: Dress the indoor wall facing straight onto the terrace doorway. The moment your partner steps back inside after watching sunset, they walk straight into the birthday corner ready for them.",
+          "7. A family picture before dinner: Choose a wind-sheltered spot offering room for grandparents seated up front and relatives standing behind. Balloons in one light shade against a darker wall help the whole group stand out clearly after dusk.",
+          "8. A birthday wish under the sky: Have each guest say one wish aloud while everyone sits outside together. Write those wishes onto cards indoors and display them beneath the balloons for the birthday person to read later that night."
+        ]
+      },
+      {
+        "id": "what-happens-if-the-weather-changes",
+        "heading": "What happens if the weather changes?",
+        "level": 2,
+        "paragraphs": [
+          "Pick a fixed cutoff hour to decide whether the gathering moves inside — before decoration setup even begins. Check ahead with the team on how shifting locations changes design, timing, and final cost.",
+          "For instance, snacks might happen upstairs at 6 pm followed by cake indoors at 7 pm. If light rain starts before guests knock, shift snacks downstairs onto the dining table while your main decoration stays right where you originally planned it.",
+          "Keep the terrace doorway, stairs, and walking routes completely unobstructed throughout the evening. Keep loose balloons indoors and decide who clears decorations afterwards, allowing time for that job inside your venue closing hour."
+        ]
+      },
+      {
+        "id": "what-to-ask-before-pricing-a-terrace-setup",
+        "heading": "What to ask before pricing a terrace setup",
+        "level": 2,
+        "paragraphs": [
+          "For reference, Event Wala Dost lists these prices for balloon decoration at homes and hotels in Jaipur:",
+          "Silver — ₹1,999",
+          "Gold — ₹4,999",
+          "Luxury — ₹9,999+",
+          "An outdoor quote depends on what the team can set up safely at your terrace. Send a wide shot of the open terrace, a closer view of the sheltered wall, and one picture of your indoor fallback room. Ask plainly which layout works best and confirm the final total for that choice.",
+          "If booking a separate venue, check its own rental charges directly, and keep a separate budget line for any extra furniture or refreshments you plan to arrange yourself.",
+          "Our team comes to your home or hotel. Keep 30–90 minutes open for setup and mention when guests arrive. After details are agreed, pay 50% in advance, with the remaining 50% due after work completes.",
+          "Event Wala Dost serves Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I decorate a terrace that has no covered area?",
+        "answer": "Share a clear photo with the team before locking plans. When no sheltered spot exists outdoors, decorating the indoor room opening onto the terrace works reliably instead."
+      },
+      {
+        "question": "How do I stop the sunset from making faces look dark?",
+        "answer": "Angle seating slightly so evening light lands across faces rather than straight behind heads. Click test photos from a couple of spots while you still have daylight."
+      },
+      {
+        "question": "Where should I keep the cake until everyone comes upstairs?",
+        "answer": "Follow your baker’s storage advice and carry the cake upstairs right before cutting. Pick a level, steady table leaving room for plates and the knife."
+      },
+      {
+        "question": "What if an older guest would prefer to stay downstairs?",
+        "answer": "Hold main cake cutting and family group photos downstairs. Guests keen on enjoying the view can still step upstairs briefly afterwards for a visit."
+      },
+      {
+        "question": "Can I plan a terrace proposal without guests?",
+        "answer": "Yes. Ask the property whether other visitors share access during your chosen slot. When privacy matters, pick a time and corner where you both feel relaxed talking."
+      },
+      {
+        "question": "How should I tell guests about a last-minute move indoors?",
+        "answer": "Send one clear message with the updated room or floor and position a friend beside the entrance to guide people inside, noting any change to the start time."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Birthday Decoration in Jaipur",
+        "href": "/jaipur/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Jaipur",
+        "href": "/jaipur/services/anniversary-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "party-decoration-in-jaipur",
+      "birthday-party-decoration-in-jaipur",
+      "balloon-decoration-at-home-in-jaipur",
+      "proposal-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "welcome-baby-decoration-in-jaipur",
+    "title": "Welcome Baby Decoration in Jaipur for Your Baby’s First Day Home",
+    "excerpt": "Plan a welcome baby decoration in Jaipur with 8 simple home balloon ideas, prices from ₹1,999, and timing tips around the family’s arrival.",
+    "category": "Jaipur Baby Celebrations",
+    "featuredImage": "/images/blog/welcome-baby-balloon-decoration-jaipur.webp",
+    "imageAlt": "Welcome baby balloon decoration at home in Jaipur by Event Wala Dost",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Welcome Baby Decoration in Jaipur from ₹1,999 | Event Wala Dost",
+    "metaDescription": "Plan a welcome baby decoration in Jaipur with 8 simple home balloon ideas, prices from ₹1,999, and timing tips around the family’s arrival.",
+    "keywords": [
+      "welcome baby decoration in Jaipur",
+      "welcome baby balloon decoration Jaipur",
+      "newborn welcome decoration at home Jaipur",
+      "welcome baby setup cost Jaipur",
+      "baby decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "The family chat has barely gone quiet since morning. Someone keeps asking when the baby is leaving the hospital. Someone else has shared three shades of pink. Meanwhile, the relative waiting at home is looking at the sofa and wondering how everyone will fit into one photo. Before picking balloon colours, ask the new parents what they want when they step through the door. Often, it is just a quick picture with the grandparents and a quiet bedroom ready whenever they need to rest. That gives you an easy plan: dress up one wall in the living room and leave the bedroom calm for them. Event Wala Dost handles welcome baby decoration in Jaipur. Our team visits your home or hotel to set up the balloons. Here are eight straightforward ways to plan the welcome around your family and your space.",
+    "contentSections": [
+      {
+        "id": "8-welcome-baby-decoration-ideas-for-your-home",
+        "heading": "8 welcome baby decoration ideas for your home",
+        "level": 2,
+        "paragraphs": [
+          "1. A welcome wall opposite the entrance: Pick the wall the parents see the moment the front door opens. A curve of yellow and white balloons across the top greets them right away while keeping the doorway completely clear for people carrying the baby and bags.",
+          "2. A spot for three generations: Use the wall behind a wide sofa, placing slightly more colour at each end. Grandparents can sit comfortably while the rest of the family gathers around them for a relaxed picture.",
+          "3. Colours chosen by an older sibling: Let the baby’s big brother or sister pick two colours for the day. Even if they choose an unexpected pair like orange and purple, placing a few balloons of each against a white wall keeps the setup cheerful and balanced.",
+          "4. A family nickname on the wall: If everyone already calls the baby by a pet name, write it neatly on a card yourself. Put the card in the middle of the wall with small groups of balloons on both sides so the setup feels personal.",
+          "5. A corner for a compact flat: Find the corner where two living room walls meet and plan a narrow vertical setup. Running the balloons upwards keeps floor space free for chairs, bags, and visitors moving through the room.",
+          "6. A welcome for twins: Build two clusters of balloons in different colours connected by one shared shade, such as white. Mint and white on one side with peach and white on the other works well together on a single wall.",
+          "7. A drawing from the family: Before the baby comes home, ask older cousins to draw the family with its newest member. Put the drawings up in a neat row and place a line of balloons above them to tie the whole wall together.",
+          "8. A photo you can take again next year: Pick a familiar seat, like the family armchair, and decorate the wall behind it in shades you enjoy. Take a photo there on day one, then repeat it in the same chair on the baby’s first birthday."
+        ]
+      },
+      {
+        "id": "what-does-welcome-baby-decoration-in-jaipur-cost",
+        "heading": "What does welcome baby decoration in Jaipur cost?",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost has three price options: Silver at ₹1,999, Gold at ₹4,999, and Luxury at ₹9,999+.",
+          "To pick the right one, picture the photograph you want to keep. Are you framing just the parents and baby in an armchair, or a wider group with grandparents, siblings, and cousins? A plain photo of the empty room helps the team see how much wall space is actually available.",
+          "Share your budget and colour preferences openly. Ask what each option covers for your room and confirm the final total before booking, particularly if you are considering Luxury. If you want to add family drawings or a nickname card, prepare those yourself ahead of time."
+        ]
+      },
+      {
+        "id": "how-to-plan-when-the-arrival-time-is-uncertain",
+        "heading": "How to plan when the arrival time is uncertain",
+        "level": 2,
+        "paragraphs": [
+          "Hospital timings often shift, so choose one person at home to stay in touch with the decoration team. Parents can then update a single relative when they know they are leaving, and that same person can open the door and check the finished work.",
+          "Keep 30–90 minutes aside for setup. For a 3 pm arrival, aim to finish by 2:30 pm so you have a cushion. A setup needing the full 90 minutes should start at 1 pm. Confirm the exact window with the team before inviting relatives over.",
+          "Walk from the front door to the sofa and then toward the bedroom. Move extra chairs or bags out of the path. Keep balloons and strings out of children’s reach and away from the baby’s sleeping space, and leave one open seat for the parent holding the baby."
+        ]
+      },
+      {
+        "id": "booking-with-event-wala-dost",
+        "heading": "Booking with Event Wala Dost",
+        "level": 2,
+        "paragraphs": [
+          "We offer welcome baby decoration in Malviya Nagar, Vaishali Nagar, Mansarovar, Jagatpura, Raja Park, C-Scheme, Tonk Road and Ajmer Road.",
+          "Share your expected date, address, room photo, and preferred setup time. Once details are confirmed, pay 50% in advance, with the remaining 50% due after the work is complete."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I do if the hospital discharge gets delayed?",
+        "answer": "Reach out to the team as soon as you hear. Share the revised arrival time and ask whether the setup slot can shift before sending a new time to relatives."
+      },
+      {
+        "question": "Can we plan the welcome before the baby’s name is decided?",
+        "answer": "Yes. Keep the setup to balloons in shades your family likes. If you want a card on the wall, “Welcome home, little one” works comfortably on its own."
+      },
+      {
+        "question": "Which colours will show up well against a pink living room wall?",
+        "answer": "White with mint green, or white with a deeper shade of pink, stands out cleanly. Hold a piece of white paper against the wall in daylight to check how the contrast looks."
+      },
+      {
+        "question": "How can relatives who live far away take part?",
+        "answer": "Ask them to send a short message for the baby. A family member can copy those notes into a notebook for the parents to read once they have had time to rest."
+      },
+      {
+        "question": "What if the parents want to go straight to their room?",
+        "answer": "Let them settle in quietly. Snap a photo of the decorated wall so they can see it later, and leave the family photo until they feel ready."
+      },
+      {
+        "question": "How do we include a big sister or brother in the first photo?",
+        "answer": "Give them a small job, like pointing out their drawing to the parents. Take a photo as they explain who is who; you often get a natural smile that is harder to get when everyone poses."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Baby Shower Decoration in Jaipur",
+        "href": "/jaipur/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Jaipur",
+        "href": "/jaipur/services/room-decoration"
+      },
+      {
+        "title": "Car Decoration in Jaipur",
+        "href": "/jaipur/services/car-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "welcome-baby-decoration-at-home-in-jaipur",
+      "welcome-baby-balloon-decoration-ideas-in-jaipur",
+      "baby-shower-decoration-in-jaipur",
+      "balloon-decoration-at-home-in-jaipur"
+    ]
+  },
 ];
 
 export function getAllBlogPosts() {
