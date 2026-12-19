@@ -27836,6 +27836,11676 @@ export const blogPosts: BlogPost[] = [
       "balloon-decoration-at-home-in-jaipur"
     ]
   },
+  {
+    "slug": "1st-birthday-balloon-decoration-ideas-in-ahmedabad",
+    "title": "1st Birthday Balloon Decoration Ideas in Ahmedabad",
+    "excerpt": "See 13 first birthday balloon ideas for Ahmedabad families, with soft colours, space for seated photos and Event Wala Dost package prices.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "1st birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "1st Birthday Balloon Decoration Ideas in Ahmedabad",
+    "metaDescription": "See 13 first birthday balloon ideas for Ahmedabad families, with soft colours, space for seated photos and Event Wala Dost package prices.",
+    "keywords": [
+      "1st birthday balloon decoration ideas in ahmedabad",
+      "1st birthday balloon decoration ideas Ahmedabad",
+      "first birthday decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "When you plan a first birthday at home, it is easy to stand in front of a blank wall and picture the setup from adult height. With a one-year-old, most real photos happen while someone sits down holding the baby. So the best part of your frame actually sits much lower than you expect.",
+    "contentSections": [
+      {
+        "id": "planning-for-seated-family-photos",
+        "heading": "Planning for seated family photos",
+        "level": 2,
+        "paragraphs": [
+          "Before picking colours, sit where you plan to click photos with the baby in your lap. Ask one more person to stand beside you and click a quick phone shot. You will see right away how low faces sit and how much wall stays open above you.",
+          "Two practical checks matter with a toddler around. Keep balloons and any popped pieces well away from little hands. Also leave a clear side path so a parent can step away easily for water or a short break. Pick two designs below that you like and check them both as the person sitting and as the person holding the phone."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-a-first-birthday-portrait",
+        "heading": "13 design ideas for a first birthday portrait",
+        "level": 2,
+        "paragraphs": [
+          "1. Little duck yellow: Two lines meet in a soft point above the parents like a wide letter V. Opening the arms wider frames more of the family without squeezing faces together. Small patches of warm grey break up the yellow so it stays calm in bright photos.",
+          "2. Cloud white: Choose a point above the parents and let short rows of balloons fan outward. Leave a clean patch of wall directly behind the baby's face for sharper close-up photos. Mixing in a paler shade softens the step between larger and smaller balloons.",
+          "3. Peach cheeks: Build a soft bank of clouds above the sofa by tucking smaller bunches beneath one fuller cluster. Check the outline while seated with the baby, not standing. Start with sage green on one edge and ease into peach across the rest.",
+          "4. Baby blue: Repeat shallow U-shaped loops along the upper wall for a gentle scalloped border. Keep every loop about the same depth so the line looks connected from end to end. Tuck ivory slightly behind the blue so the main colour pops clearly in photos.",
+          "5. Teddy brown: Shape a loose half circle over the seating area, letting one end stop higher than the other. A gentle bend leaves comfortable headroom in the middle. Use a deeper brown along the outer balloons so the shape keeps a clean edge against light walls.",
+          "6. Mint garden: A low wave above the chairs adds light movement to a plain flat wall. Raise both ends slightly so they still stay visible inside closer phone shots. Alternate small touches of pale orange with wider runs of mint to keep things warm.",
+          "7. Lilac lullaby: Run a sloping line diagonally across the upper wall, shrinking the balloon sizes as you go. Point the slim end toward whichever side of the room feels livelier. Little pockets of coral highlight where the slope narrows.",
+          "8. Strawberry milk: Try a comet layout along the top wall: a round head connected to a long, thin tail. Curve that tail lightly so it stands out against straight shelves or curtain rods. If the background is similar in shade, add a thin silver outline.",
+          "9. Soft rainbow: Hang two slim lines over the seats, making one roughly twice as long as the other. Sit together as parents first to double-check the width. Group each colour into short solid runs so every shade shows clearly instead of blending into clutter.",
+          "10. Tiny orange suns: Cluster balloons above the parents into one wide cloud sitting between two smaller puffs. That extra span helps keep colour in view when relatives squeeze in shoulder to shoulder. A small grouped spot of soft pink inside adds calm focus.",
+          "11. Pistachio cream: Imagine two upright columns on either side of the seating area, with one ending well before the other. Leave the middle open so angled phone pictures from across the room look clean. Light brown along the top catches room lighting warmly.",
+          "12. Buttercup field: A narrow moon shape tucked down one edge leaves most of your living room wall plain. Turn the curve inward toward the family so it softly frames seated portraits. Repeat a small hint of peach in two spots to tie everything together.",
+          "13. Blue bedtime sky: Leave a clean gap of empty wall between a round cluster and a curved comma bunch. Putting the round bunch slightly higher helps the two shapes feel linked without crowding the corner. Mix in plain white where you want the eye to rest."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Keep these three Event Wala Dost package rates handy when shortlisting ideas. The thirteen designs here are inspiration suggestions, not a fixed list of package inclusions. Ask clearly which parts of your chosen picture fit inside your budget and confirm the total before booking.",
+          "Allow 30-90 minutes for setup, checking both when the room becomes free and when the party begins. Event Wala Dost takes 50% in advance, with the remaining amount due once the work is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your date, exact address, and ready-by time when you enquire."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send the date, full location, your rough budget, and the one detail in the design you definitely want to keep. A plain wide photo of your wall helps avoid guesswork."
+      },
+      {
+        "question": "Will my baby need to sit alone for the picture?",
+        "answer": "No, a parent can easily hold the baby the whole time. Frame the two of you together and let a familiar face wave from behind the camera for natural smiles."
+      },
+      {
+        "question": "How do we choose a colour for the first birthday outfit and balloons?",
+        "answer": "Lay the outfit on a plain surface and look at it in daylight. If the print is bright, pick a quieter tone of one colour from it for the wall behind the family."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Plan for the full 30-90 minutes window. If you want everything ready by 6 pm, make sure the room is free by 4:30 pm and confirm that arrival time early."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Keep the exact location, colours, overall shape, final total, and ready-by time in one message. Having everything confirmed in writing prevents birthday-day confusion."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes, use it to start the chat. Check which parts actually fit your room, agree on any size or colour changes, and lock that in before paying the 50% advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "kids-birthday-decoration-in-ahmedabad",
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "anniversary-decoration-ideas-at-home-in-ahmedabad",
+    "title": "Anniversary Decoration Ideas at Home in Ahmedabad",
+    "excerpt": "Celebrate an anniversary at home in Ahmedabad with 13 balloon ideas for dinner, tea and time together. See package prices and setup time.",
+    "category": "Ahmedabad Romantic Decoration",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Anniversary balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Anniversary Decoration Ideas at Home in Ahmedabad",
+    "metaDescription": "Celebrate an anniversary at home in Ahmedabad with 13 balloon ideas for dinner, tea and time together. See package prices and setup time.",
+    "keywords": [
+      "anniversary decoration ideas at home in ahmedabad",
+      "anniversary decoration Ahmedabad",
+      "anniversary balloon decoration at home Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Not every anniversary calls for a big crowd. If your favourite part of the day is sharing evening tea on the sofa, that spot already carries meaning—and it makes an easy base for your anniversary decoration at home.",
+    "contentSections": [
+      {
+        "id": "building-the-evening-around-a-shared-habit",
+        "heading": "Building the evening around a shared habit",
+        "level": 2,
+        "paragraphs": [
+          "Put two cups right where you usually sit together and look up from each seat. If one person sees only blank wall while the other gets all the colour, shift the design toward the shared middle so both seats look balanced.",
+          "Pick two designs below that feel right for your room. Check each one twice: once from your seats and once from where someone—or a phone propped up—will click the photo."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-anniversary-at-home",
+        "heading": "13 design ideas for your anniversary at home",
+        "level": 2,
+        "paragraphs": [
+          "1. Chai brown: Place a short balloon strip just above a longer row behind your dinner spot. Line up the left ends neatly and keep the right ends slightly uneven for a relaxed feel. If brown blends with furniture, add a thin ivory edge for clean separation.",
+          "2. Marigold yellow: Sweep a narrow tail out from one round cluster high on the wall, like a shooting star. Put the tiniest balloons right at the pointed tip. If your background already has frames or tiles, stick to plain marigold so it stays tidy.",
+          "3. Rose blush: Set three rounded bunches climbing like steps toward one upper corner of the wall. Make the final bunch fullest so the pattern ends with clear weight. Deeper pink along the outer balloons defines the edge nicely under warm room bulbs.",
+          "4. Lake blue: Run a scalloped border of small downward curves along the upper wall behind the table. Wider loops suit a broader space, while smaller curves fit a cosy dinner for two. Use cream lightly along the edge so blue keeps standing out.",
+          "5. Silk cream: Frame your corner with one tall upright border and a shorter vertical strip opposite. Leaving the middle wide open helps angled phone shots feel roomy. Keep most of the setup in soft cream and add a touch of sage green where it narrows.",
+          "6. Rust orange: Arrange evenly spaced round bunches high above your seats, like clean dots across a page. Check the view from both chairs so nothing disappears behind a clock or corner. Repeat tiny touches of mint green in two spots to link the wall.",
+          "7. Olive green: Dip the middle of a wide V gently toward the two of you, using small balloons around the point. Check the lowest spot from your camera angle so it stays clear of heads when standing. Lighter olive at the tip keeps the shape soft.",
+          "8. Ruby red: Run a broad band above the seats with small clusters breaking loose at both ends. Those little air gaps near the tips make the middle look fuller without feeling bulky. Mixing paler red between sizes eases the jump from big to small.",
+          "9. Lilac dusk: Put the largest balloons at the upper left of the wall and taper the row toward the middle. It sits nicely right above the sofa corner where you share evening tea. Add just enough white so the outline reads clearly across the room.",
+          "10. Peach tea: Pull a gentle diagonal across the top third of the wall, shifting gradually down in balloon size. Keep the slope flat enough to fit inside a wide photo. Tucked between bigger balloons, subtle silver gives a soft gleam under evening lights.",
+          "11. Pearl grey: Turn a thin line of balloons downward right as it reaches the right edge of the wall. That neat bend still shows clearly when cropped upright for a phone screen. Use light brown on the smaller balloons so grey carries the whole pattern.",
+          "12. Deep violet: Anchor one spot above the two of you and let short balloon lines open out like a fan. Leave thin wall gaps between rows so the design stays airy. Put plain white behind the violet to help the deep shade stand out clearly.",
+          "13. Gold shimmer: Place a soft egg shape high on the wall, just past one shoulder in your portrait. See if the colour echoes a favourite framed photo nearby. Combine two shades of gold with a little coral tucked right where they meet."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "These are the three standard package rates from Event Wala Dost. Keep in mind that the thirteen ideas above are only suggestions, not a fixed package list. Ask which parts of your chosen layout fit inside your budget and confirm the total before booking.",
+          "Allow 30-90 minutes for setup, counting back from your first photo or arrival time—whichever comes earlier. Payment is 50% in advance, with the rest paid once the setup is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your building name and any gate entry rules when checking your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Measure the open width and height of wall you can actually use. Note any fans, ACs, clocks, or shelves that need to stay clear, and add one straight-on photo."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with one main colour and a light touch of a second shade. Check both against your wall and curtains before deciding whether a third shade is even needed."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Take one quick photo with the flash off first and check for bright glare patches. If reflections wash out the colours, step slightly sideways and shoot again using room lights."
+      },
+      {
+        "question": "Can we keep the dining table clear for dinner?",
+        "answer": "Yes. Keep the decoration on the wall behind the table or behind your chairs so you can pass plates and talk comfortably without leaning around balloons."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Keep your chosen photo, agreed price, exact wall spot, who will provide entry access, and the ready-by time together in one message before paying."
+      },
+      {
+        "question": "What if our anniversary dinner is just for two?",
+        "answer": "Match the design width to your two seats instead of filling the whole wall. Take a frame test from the opposite end of the table so you both fit naturally."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "anniversary-decoration-in-ahmedabad",
+      "balloon-decoration-for-anniversary-at-home-in-ahmedabad",
+      "anniversary-room-decoration-ideas-in-ahmedabad",
+      "room-decoration-for-anniversary-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "anniversary-decoration-in-ahmedabad",
+    "title": "Anniversary Decoration in Ahmedabad",
+    "excerpt": "Explore 13 anniversary decoration ideas in Ahmedabad for couple portraits and wider family photos. See package prices and setup time.",
+    "category": "Ahmedabad Romantic Decoration",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Anniversary balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Anniversary Decoration in Ahmedabad",
+    "metaDescription": "Explore 13 anniversary decoration ideas in Ahmedabad for couple portraits and wider family photos. See package prices and setup time.",
+    "keywords": [
+      "anniversary decoration in ahmedabad",
+      "anniversary decoration Ahmedabad",
+      "anniversary balloon decoration at home Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Some couples prefer a quiet anniversary picture just for two. Others want parents, siblings, and everyone from the wedding day standing in the frame. With a bit of thought around wall width, one balloon setup can cover both comfortably.",
+    "contentSections": [
+      {
+        "id": "from-couple-pictures-to-family-portraits",
+        "heading": "From couple pictures to family portraits",
+        "level": 2,
+        "paragraphs": [
+          "Click one close portrait first, then ask someone to step backwards until a bigger group fits beside you. Notice which patch of wall stays in both shots. Keeping your main colour in that shared upper strip ties both types of pictures together.",
+          "While browsing the ideas below, lock in your shape before picking shades. Once you know where the balloons sit above the seating, narrowing down colours becomes much simpler."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-anniversary-gathering",
+        "heading": "13 design ideas for the anniversary gathering",
+        "level": 2,
+        "paragraphs": [
+          "1. Wine red: Keep a loose cloud hovering high above the couple's seats, tucking a few smaller balloons along the lower rim. Test both a close couple shot and a wide group shot from the same spot. Lighter wine tones soften the smallest edges neatly.",
+          "2. Pearl white: Set a short upper strip above a longer lower row behind the couple's seats. Click your two-person portrait before calling the family over so you capture both looks. Mint green on the smaller balloons keeps pearl white crisp against plain walls.",
+          "3. Rose gold: Pair one tight round cluster with a longer curved bunch high on the backdrop wall. Leave a clear strip of bare wall between them so both shapes stay easy to read. Add a thin warm grey edge if rose gold blends into beige paint.",
+          "4. Emerald green: Sweep a narrow tail out from a round cluster near the top wall, like a shooting star. Set that tail at a gentle angle so it guides the eye across wider photos. Keep most of it emerald with just one small splash of soft pink off centre.",
+          "5. Peach satin: Fan short rows of balloons outward above the family, opening from a point near one side. Change row lengths slightly so each tip shows clearly even in packed group shots. Paler peach softens the shift between larger and smaller balloons.",
+          "6. Silver blue: Arrange one large cloud above the family between two smaller puffs. Keep enough standing gap behind the sofa for a second row of relatives. Small pockets of pale orange tucked through the blue warm up cool evening lighting.",
+          "7. Blush rose: Dip the middle of a wide V lightly toward the family, finished with tiny balloons at the tip. Check that lowest dip through your phone screen so heads stay clear underneath. Alternate short touches of cream with wider runs of blush.",
+          "8. Cream silk: Curve a slim crescent down one side of the backdrop while leaving the top open. Keep both ends fine and fill the colour deepest along the widest bend. Save the middle for cream and place butter yellow lightly on the outside.",
+          "9. Purple orchid: Float a gentle wave above the couple's seating with just one shallow dip near the middle. Leave plenty of space below the curve so taller relatives can stand comfortably. Fade slowly from purple on the left into lilac on the right.",
+          "10. Turquoise sea: Run a slim line across the wall rising into two low humps before tapering away. Space those peaks a bit wider than two shoulders for balanced portraits. If the wall already looks busy, leave the entire line in plain turquoise.",
+          "11. Rust orange: Place two full bunches high on the wall and link them with a light trail of smaller balloons. Lift one bunch slightly higher to give the connecting line an easy slope. Start with white at one end and build into rust across.",
+          "12. Golden yellow: Spill a thick cluster across the top left edge and taper it down toward the centre. Leave the far right corner blank for crisp contrast in smaller rooms. Blend two tones of golden yellow with a little ivory where they meet.",
+          "13. Midnight navy: Begin high on the backdrop with big balloons and slope down smoothly to smaller ones. Even a small drop creates movement across a simple wall. Keep two shades of navy in separate neat blocks for a cleaner, bolder pattern."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three starting packages for Ahmedabad. If you already saved an online photo, mark the single part you like best. Ask what the tier actually includes and get the final price confirmed for your exact setup.",
+          "Allow 30-90 minutes for setup, counting back from the first photo or first guest arriving—whichever comes earlier. Terms stay simple: 50% advance to confirm, and the remaining balance after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost handles balloon decoration in Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your locality along with who will be home to let the team inside."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I narrow down a long list of colours?",
+        "answer": "Pick the one colour you like most first, then pair it with a lighter companion. Check both under the real light you'll have that evening before thinking about a third shade."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Send the occasion, exact area, date, and access time. A plain picture taken from a few steps back saves plenty of back-and-forth about wall space."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Check the brightest spot in your test photo right on your phone. If flash washes out the colour there, turn it off and shoot slightly from the side instead."
+      },
+      {
+        "question": "How can we include relatives who prefer to stay seated?",
+        "answer": "Start with chairs for older relatives first and have the couple stand right beside them. Keep the main balloon shades high enough to show above both seated and standing rows."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Put the date, full address, access time, agreed shape and colours, package tier, and final total together in one clean note so both sides share exact details."
+      },
+      {
+        "question": "Can one design work for two people and a big family?",
+        "answer": "Yes. Leave the middle quiet for couple photos and stretch the colour across the upper width. That upper band remains in frame when extra relatives stand on either side."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-for-anniversary-at-home-in-ahmedabad",
+      "anniversary-decoration-ideas-at-home-in-ahmedabad",
+      "anniversary-room-decoration-ideas-in-ahmedabad",
+      "room-decoration-for-anniversary-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "anniversary-room-decoration-ideas-in-ahmedabad",
+    "title": "Anniversary Room Decoration Ideas in Ahmedabad",
+    "excerpt": "Bring your wedding colours into an anniversary room in Ahmedabad with 13 balloon ideas. Check prices and plan around your evening lights.",
+    "category": "Ahmedabad Romantic Decoration",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Anniversary room balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Anniversary Room Decoration Ideas in Ahmedabad",
+    "metaDescription": "Bring your wedding colours into an anniversary room in Ahmedabad with 13 balloon ideas. Check prices and plan around your evening lights.",
+    "keywords": [
+      "anniversary room decoration ideas in ahmedabad",
+      "anniversary room decoration Ahmedabad",
+      "romantic room decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Remember what you both wore on your wedding day? Even a small touch of that colour can make your regular bedroom feel ready for an anniversary without turning the space loud or cramped.",
+    "contentSections": [
+      {
+        "id": "taking-colour-from-your-wedding-photos",
+        "heading": "Taking colour from your wedding photos",
+        "level": 2,
+        "paragraphs": [
+          "Hold a favourite wedding photo right next to your bedroom curtains under evening lights. If both already carry strong colours, pick one quiet shade for most of the balloons and borrow just a hint from the photo.",
+          "Feel free to mix details too. You might prefer the shade mix of one idea below and the outline of another—just say both plainly when sharing what you have in mind."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-a-quiet-evening-together",
+        "heading": "13 design ideas for a quiet evening together",
+        "level": 2,
+        "paragraphs": [
+          "1. Wedding red: Climb three clusters up the bedroom wall like soft steps, setting each slightly higher than the last. When the wall is wider than it is tall, keep the rise gentle. Group a small spot of pale orange so it pops cleanly beside deep red.",
+          "2. Old gold: Build a soft bank of clouds above your seating area with smaller bunches tucked under a bigger cluster. Check how gold looks next to a swatch of your wedding outfit. Alternating light touches of peach keeps the shade warm.",
+          "3. Rosewater pink: Draw a comet across the upper bedroom wall—one round head leading into a long, thin tail. Test the angle with only the evening lamps you plan to keep on that night. Small pockets of light brown calm pink down nicely.",
+          "4. Ivory silk: Set two upright lines on either side of the seating area, stopping one well before the other. Leave the middle gap wider than two people sitting together comfortably. Keep the inner side plain ivory and add silver lightly along the outside.",
+          "5. Sage leaves: Place a small oval slightly off centre on the bedroom wall. Check how it looks from where you both usually sit before bed—asymmetric layouts suit smaller rooms well. Use a paler green for the tiniest outer balloons.",
+          "6. Plum velvet: Group the balloons above the two of you into one wide cloud between two smaller puffs. Give the centre cloud enough span to appear neatly in close portraits. Keep most of it plum with a little soft pink right at the slimmest pinch.",
+          "7. Peach glow: Let two lines meet in a gentle, wide V above the seats, keeping clean space under the tip. Opening the arms wider fits more of the sofa or bed inside the frame. Lilac on smaller balloons keeps peach fresh and distinct.",
+          "8. Wine red: Start with a narrow strip along the bedroom wall and swell it twice into two rounded peaks. Leave the dip between both peaks wide enough to read from across the room. A paler wine shade softens changes between sizes.",
+          "9. Silver grey: Fan short rows of balloons outward from one upper point like a folding fan. Point the longest ray toward the clearest bare wall away from cupboards. If your room already has busy prints, keep the entire fan simple silver grey.",
+          "10. Lavender dusk: Build two uneven bunches on the wall: one round cluster and one curved comma shape beside it. Leave clear wall between them so each silhouette reads cleanly. Add a thin butter yellow edge if lavender blends into pale paint.",
+          "11. Midnight blue: Run a thin row of tiny balloons between two fuller sections across the upper wall. That open centre stops dark blue from feeling heavy in a compact room. Deeper outer tones give the shape crisp edges under lamps.",
+          "12. Warm caramel: Line the upper wall with small downward scalloped loops of roughly even depth so they read as one connected run. Let caramel ease smoothly into white from left to right so the room stays light and calm.",
+          "13. Jasmine white: Space small round clusters evenly above your sitting corner, like clean dots across a page. Use fewer dots in a narrow room so the open gaps remain visible. Mix in a few quiet mint green balloons where you want the eye to pause."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost offers these three standard options across Ahmedabad. Before picking a package, agree clearly on the colours, wall shape, and roughly how far the balloons will extend, and confirm the total amount for that design.",
+          "Allow 30-90 minutes for setup, counting backwards from your first photo or the moment you want the room ready. You pay 50% in advance and the remaining balance once the work is complete."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Include the date, exact location, and ready-by time when sending your enquiry."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I check what my budget covers?",
+        "answer": "Ask for a clear description of the planned balloon shape, colours, width, and final total. Match both lines against your saved reference photo before paying the advance."
+      },
+      {
+        "question": "What measurements are useful for planning?",
+        "answer": "Note only the clear wall width and available height you can use. Keep room edges like wardrobes, windows, or clocks inside your photo so the team sees the usable limit."
+      },
+      {
+        "question": "Can we use the colour of our wedding invitations?",
+        "answer": "Yes. Pull one detail you both remember—such as the ink or border shade—and repeat it gently in small bunches beside a quieter main wall colour."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Choose one edge as your starting point and anchor the main colour there. Scaling the pattern neatly fits far better than squeezing an oversized layout across half a cupboard."
+      },
+      {
+        "question": "What if our wedding colours feel too strong for the room?",
+        "answer": "Take a quieter hint from the outfit, like a thread shade along a sleeve or border. Using it only at the tips keeps the room comfortable and calm."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with one colour pulled from something already visible in the photo. Pair it with one quieter second shade and skip a third unless the wall still looks bare."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-for-anniversary-at-home-in-ahmedabad",
+      "anniversary-decoration-ideas-at-home-in-ahmedabad",
+      "anniversary-decoration-in-ahmedabad",
+      "room-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "baby-shower-balloon-decoration-themes-in-ahmedabad",
+    "title": "Baby Shower Balloon Decoration Themes in Ahmedabad",
+    "excerpt": "Explore 13 baby shower balloon themes in Ahmedabad, from lemon groves to pink lotus colours. Match the seat and outfit and check package prices.",
+    "category": "Ahmedabad Baby Celebrations",
+    "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
+    "imageAlt": "Baby shower balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Baby Shower Balloon Decoration Themes in Ahmedabad",
+    "metaDescription": "Explore 13 baby shower balloon themes in Ahmedabad, from lemon groves to pink lotus colours. Match the seat and outfit and check package prices.",
+    "keywords": [
+      "baby shower balloon decoration themes in ahmedabad",
+      "baby shower decoration Ahmedabad",
+      "baby shower balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "You don't need a complicated mood board to pick a baby shower theme. Often the easiest starting point is sitting right in the cupboard—the border on a sari, a favourite dupatta, or a cushion cover already in the room. Pull two shades from there and check how they sit beside the chair where the mum-to-be will stay.",
+    "contentSections": [
+      {
+        "id": "matching-a-theme-to-the-outfit",
+        "heading": "Matching a theme to the outfit",
+        "level": 2,
+        "paragraphs": [
+          "Put the outfit beside the chair cover in plain daylight before settling on colours. If both fabrics already carry heavy prints, lift the softest shade from the print for most of the balloons and keep the rest understated.",
+          "Feel free to mix and match across the list too. You might love the colour mood from one theme and the wall shape from another—sharing both clearly makes it easy to plan."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-baby-shower",
+        "heading": "13 design ideas for the baby shower",
+        "level": 2,
+        "paragraphs": [
+          "1. Lemon grove: Begin with a slim stripe across the backdrop and swell it twice into two soft rounded peaks. Lifting one peak slightly higher keeps the shape relaxed rather than stiff. Keep almost everything plain lemon and tuck one small pocket of silver just off centre.",
+          "2. Monsoon blues: Float a dotted row above the guest of honour's seat using separate round bunches of similar size. Leave the same gap of bare wall at each end so the row sits balanced. If the background already looks busy, stay with one solid shade of blue.",
+          "3. Blush garden: Set a single egg shape high on the backdrop, sitting just beyond one shoulder in the group photo. One clean shape stays nicely inside tighter portraits and doesn't crowd the chair. Start with cream along one edge and ease into blush across the rest.",
+          "4. Little peach: Run a soft belt of colour across the seated family, tapering out into smaller loose clusters on either side. Step back and compare it directly with the seat fabric before booking. Combine two shades of peach with a touch of ivory where they meet.",
+          "5. Cloud cream: Climb three clusters upward like soft steps behind the chair, letting each sit slightly higher than the last. Picture it with the guest of honour seated comfortably so nothing covers her face. Deep blue strictly on the smaller balloons gives crisp balance.",
+          "6. Lilac meadow: Repeat shallow U-shaped loops across the top of the backdrop for a gentle scalloped line. Wider loops suit a bigger family frame, while smaller dips fit a close chair shot. Tucking coral lightly behind pushes lilac forward cleanly in phone photos.",
+          "7. Honey yellow: Place a wide wedge of balloons high on the left, pointing inward toward the middle of the wall. Cluster the last few balloons closely for a tidy tip. Use a touch of white along the rim so honey yellow holds its outline clearly.",
+          "8. Mint nursery: Draw a calm diagonal across the upper third of the backdrop, moving gradually from big balloons to tiny ones. Keep the slope gentle if you want the whole line visible in wide shots. Lighter mint on the small end keeps the look breezy.",
+          "9. Coral sunrise: Sweep a narrow crescent moon down one vertical side of the backdrop so most of the wall stays clear. Keep both tips slender and build fullness around the centre bend. Just enough soft pink along the edge makes the curve easy to spot from across the room.",
+          "10. Green orchard: Place a short strip right above a longer row behind the guest of honour's seat. Let the sari border guide your accent shade rather than guessing blindly. Keep most balloons orchard green, adding a hint of white at the slimmest point.",
+          "11. Soft rainbow: Open out a gentle fan of short balloon rows from one upper side across the seated family. Leave thin strips of wall between the rows so the fan reads open and light. Run each colour in short clean groups so every shade actually stands out.",
+          "12. Pink lotus: Set two smaller bunches on either side of one much wider cluster above the seated family. That wider span keeps the pink visible even when relatives sit shoulder to shoulder. Tuck in a few warm grey balloons where you want the eye to pause.",
+          "13. Sand and sea: Leave a wide gap of plain wall between a tight round cluster and a curved comma bunch. That smaller comma balances out the heavier side naturally. Mixing in a paler shade softens the jump between larger and smaller balloons."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "These are the three starting package prices from Event Wala Dost. If you're working off a saved picture, point out the exact part you care about most and confirm what the quoted package covers plus your final total before confirming.",
+          "Setup takes 30-90 minutes, so count backwards from when you need the space completely ready. Payment terms are 50% in advance, with the rest paid after the setup is complete."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "You can book Event Wala Dost across Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your location and let the team know when someone will be there to open up."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Use the actual room light you'll have during the shower. If bright white glare hides the balloon shades on your phone screen, move a couple of steps sideways and compare the two shots."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Keep the single part of the layout you love best and shorten the rest. One bold, clean curve almost always reads better than several tiny ones squeezed together."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with the main shade you love most and pair it with a lighter companion. Check both side by side in the lighting you'll actually use before adding a third."
+      },
+      {
+        "question": "How do I make a garden theme with balloons alone?",
+        "answer": "Use two leafy green shades for most of the outline and tuck small pockets of pink or yellow inside. That colour pattern naturally suggests a garden feel without adding extra props."
+      },
+      {
+        "question": "Can we choose a theme without using pink or blue?",
+        "answer": "Definitely. A lemon grove in yellow and green works nicely, or pull soft cream and brown straight from a favourite home fabric. A theme only needs clear colour and shape."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Point straight to what grabbed your eye—maybe the curve across the top or one pair of shades—and ask honestly how to adapt that cleanly to your actual wall space."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-decoration-ideas-at-home-in-ahmedabad",
+      "baby-shower-decoration-in-ahmedabad",
+      "baby-shower-decoration-price-in-ahmedabad",
+      "welcome-baby-balloon-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "baby-shower-decoration-ideas-at-home-in-ahmedabad",
+    "title": "Baby Shower Decoration Ideas at Home in Ahmedabad",
+    "excerpt": "Hosting a baby shower at home in Ahmedabad? Plan seats for blessings and family pictures with 13 balloon ideas, prices and practical tips.",
+    "category": "Ahmedabad Baby Celebrations",
+    "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
+    "imageAlt": "Baby shower balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Baby Shower Decoration Ideas at Home in Ahmedabad",
+    "metaDescription": "Hosting a baby shower at home in Ahmedabad? Plan seats for blessings and family pictures with 13 balloon ideas, prices and practical tips.",
+    "keywords": [
+      "baby shower decoration ideas at home in ahmedabad",
+      "baby shower decoration Ahmedabad",
+      "baby shower balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Before thinking about colours for a baby shower at home, put one chair where the guest of honour will sit. Now pull a second chair right next to it for a relative leaning in to give blessings. Still enough room to move comfortably? That simple test saves a lot of awkward shifting once guests arrive.",
+    "contentSections": [
+      {
+        "id": "arranging-a-comfortable-family-gathering",
+        "heading": "Arranging a comfortable family gathering",
+        "level": 2,
+        "paragraphs": [
+          "Ask someone to sit, stand up, and swap seats with another family member. If anyone has to squeeze past a side table or brush the wall, keep the balloons high above the seats and leave both sides wide open.",
+          "As you browse the thirteen layouts below, choose the wall shape first. Once you know where the balloons sit behind the chairs, picking colours becomes much simpler."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-family-ceremony",
+        "heading": "13 design ideas for the family ceremony",
+        "level": 2,
+        "paragraphs": [
+          "1. Sage garden: Place two soft hills linked by a thin band of balloons across the family room wall. Lifting one peak slightly higher stops the line from feeling too stiff. Leave most of the setup solid sage with one small warm grey spot slightly off centre.",
+          "2. Pink guava: Sweep a slim tail outward from one round cluster near the top wall, like a shooting star. Put the tiniest balloons at the tip so it finishes cleanly. A light border of cream keeps the pink outline sharp against warm paint.",
+          "3. Ivory cotton: Hang one wide horizontal stripe above the main seat with a thinner stripe running just below it. Leave a neat strip of bare wall between the two rows so they stay crisp in photos. Paler shades ease the jump between sizes.",
+          "4. Blue breeze: Walk three clusters upward across the wall like steps, each sitting slightly higher than the last. Make the highest bunch fullest so the eye lands neatly. Start with pale gold at one end and move into blue across the rest.",
+          "5. Lilac buds: Dip the middle of a wide V lightly toward the seated relatives, placing small balloons around the point. Stretching both arms wider helps frame extra chairs cleanly. Light brown tucked between larger balloons softens the lilac tone.",
+          "6. Peach milk: Gather the largest balloons at the top left of the wall and slowly shrink them toward the centre. A heavy start tapering into a slim tip gives the eye an easy line to follow. Group a few sage green balloons together as one calm spot.",
+          "7. Green vines: Frame the main chair with two upright columns on the wall, keeping one noticeably shorter than the other. Leave the side used by relatives for blessings completely easy to walk into. Small groups of deep blue break up larger runs of green.",
+          "8. Yellow daisies: Run two slim horizontal lines above the main seat, making one roughly twice as long as the other. Check first that a second chair fits cleanly beside the main seat. Save the centre for yellow and add lilac lightly at the outer edges.",
+          "9. Coral petals: Float a fluffy cloud right above the main chair with gentle rounded dips along its lower edge. Tuck a few tiny separate bunches beneath it like drifting drops. Soft pink along the upper rim catches indoor room lights warmly.",
+          "10. White jasmine: Set a narrow crescent moon down one vertical side so most of the wall stays open. Point the hollow curve toward the seated family so it softly frames blessings and portraits. Repeat a touch of butter yellow in two spots to tie it together.",
+          "11. Mauve silk: Pair two uneven bunches on the family room wall: one round cluster and one curved comma shape. Take a quick test frame from the seated guest of honour's eye height. Blend two tones of mauve with a small pocket of mint green where they join.",
+          "12. Teal lagoon: Trace a loose half circle over the main chair, letting one end finish higher than the other. Use the open side to give elders extra space to step in easily. Two shades of teal in separate blocks give a clean, bold finish.",
+          "13. Mango cream: A gentle low wave above the main seat brings easy movement to a flat living room wall. Keep the middle dip high enough so taller relatives standing behind stay clear. Peach tucked slightly behind pushes mango cream forward in photos."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these Event Wala Dost prices as your starting budget guide. Share the shape you like and ask plainly what fits inside that amount—the thirteen ideas here are design inspiration, not a bundled package list.",
+          "Plan on 30-90 minutes for setup, checking both room access time and when the ceremony begins. Payment is 50% in advance, with the rest due after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Send the full address plus the nearest landmark so the team reaches the right entrance."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where can relatives sit during the ceremony?",
+        "answer": "Keep the chair closest to the guest of honour totally clear and easy to pull up. Put the balloons behind the seating row so anyone stepping forward can sit or stand without moving decoration."
+      },
+      {
+        "question": "Can I choose a package just from the pictures?",
+        "answer": "Share your spending limit upfront first. Ask directly which parts of your chosen reference fit inside that price and double-check that the agreed width covers your planned seating spot."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Pick one edge of the wall as your starting point and build the main colour from there. Keeping the layout tight fits far better than forcing an oversized design into a narrow corner."
+      },
+      {
+        "question": "How do we keep the living room comfortable for older guests?",
+        "answer": "Save the easiest chairs to get in and out of for elders first. Once everyone has comfortable seating and room to walk, place the balloon setup neatly behind that layout."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with one main colour and a smaller touch of a second shade. Check both together against your wall and curtains before thinking about a third."
+      },
+      {
+        "question": "What measurements are useful for planning?",
+        "answer": "Give the open wall width you can actually use and the clear height above the chairs. Note switches, frames, or doors that need to remain uncovered."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-decoration-in-ahmedabad",
+      "baby-shower-decoration-price-in-ahmedabad",
+      "baby-shower-balloon-decoration-themes-in-ahmedabad",
+      "welcome-baby-balloon-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "baby-shower-decoration-in-ahmedabad",
+    "title": "Baby Shower Decoration in Ahmedabad",
+    "excerpt": "Plan baby shower decoration in Ahmedabad with room for blessings, visitors and pictures. Explore 13 balloon designs and package prices.",
+    "category": "Ahmedabad Baby Celebrations",
+    "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
+    "imageAlt": "Baby shower balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Baby Shower Decoration in Ahmedabad",
+    "metaDescription": "Plan baby shower decoration in Ahmedabad with room for blessings, visitors and pictures. Explore 13 balloon designs and package prices.",
+    "keywords": [
+      "baby shower decoration in ahmedabad",
+      "baby shower decoration Ahmedabad",
+      "baby shower balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Setting up the main baby shower chair is only half the job. Before booking any decoration, picture who will walk up to it, where elders will pause to give blessings, and which side the family will stand on to click photos.",
+    "contentSections": [
+      {
+        "id": "leaving-space-for-blessings-and-pictures",
+        "heading": "Leaving space for blessings and pictures",
+        "level": 2,
+        "paragraphs": [
+          "Try a quick walkthrough: ask a relative to approach the chair carrying something in both hands and watch where they naturally stop. Keep the balloons cleanly behind that line so nobody feels rushed or worried about bumping the setup.",
+          "Feel free to take a shape from one idea below and pair it with colours from another. Putting those two choices together makes your brief much clearer from the very first message."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-baby-shower",
+        "heading": "13 design ideas for the baby shower",
+        "level": 2,
+        "paragraphs": [
+          "1. Rose garden: Place a wide wedge of balloons high on the left edge of the ceremony wall, pointing gently inward. Leave the far corner open for calm contrast and room to stand. Working tiny ivory balloons between bigger ones softens the look nicely.",
+          "2. Yellow marigold: Pull a slender tail behind a tight round cluster high on the wall, much like a comet. Check the angle from the exact spot where relatives will stand clicking phone shots. Slightly darker outer balloons hold a crisp silhouette.",
+          "3. Mint leaf: Leave a clean stretch of empty wall between a round bunch and a curved comma shape. That smaller bunch balances the fuller side easily without filling up the whole corner. Save the centre for mint and add butter yellow lightly outside.",
+          "4. Blue cotton: Stack one thin lower row just underneath a much fuller upper strip above the main chair. Double-check that a relative leaning forward for blessings won't block the entire pattern. Grouped sage green pockets add calm balance.",
+          "5. Ivory blossom: Start tall on the ceremony wall with the biggest balloons and taper smoothly down to the smallest. Keep the slope relaxed so the entire line stays visible inside wide family shots. A thin silver rim stops ivory disappearing on pale walls.",
+          "6. Peach fruit: Trace a relaxed half circle above the chair, finishing one end noticeably higher than the other. A soft curve keeps ample headroom in the middle when relatives lean close. Tiny coral touches across the top catch room lights cleanly.",
+          "7. Lavender field: Run two slim horizontal rows above the chair, ending the shorter one about halfway along the first. Offset the left starting points too if you prefer a less rigid look. Pale orange highlights make lavender read distinctly from across the room.",
+          "8. Pink lotus: Step three rounded bunches diagonally upward across the wall toward one corner. A gentle climb works best when your room gives more width than ceiling height. Fade slowly from pink on the left into mint green on the right.",
+          "9. Green mango: Build a cloud bank above the chair by tucking smaller clusters under a larger top bunch. Keeping the bottom edge slightly uneven feels far more natural than forcing a stiff straight bar. Light brown behind pushes green forward in photos.",
+          "10. Cloud white: Shape two gentle hills connected by a thin ribbon of balloons along the upper wall. Space the two peaks slightly wider than one person's shoulders so close shots look framed. A tiny pinch of cream sits right at the narrow centre.",
+          "11. Coral bells: Curve a slim moon down one side of the ceremony wall so most of the background stays open. Keep both ends fine and fill out the colour through the middle curve. Stick to plain coral if the room behind already carries patterns.",
+          "12. Golden honey: Send a low wave across the wall above the chair for gentle movement on a flat surface. Leave plenty of vertical gap above the tallest standing guest. Start with soft pink on one edge and build gradually into warm honey gold.",
+          "13. Lilac dusk: Use separate round bunches of similar size in a dotted row above the chair. Keep the side where family walks up for blessings completely open right up to the seat. Add one small pop of rose pink slightly off centre."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost keeps these three standard package rates across Ahmedabad. Share your shortlisted shape and confirm plainly what your quote includes—remember the thirteen layouts above are design ideas, not fixed package bundles.",
+          "Allow 30-90 minutes for setup, counting backwards from your first photo or guest arrival. Booking terms are 50% in advance, with the rest payable after the work is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "You can plan your decoration with Event Wala Dost in Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Send the exact location along with when someone will be there to let the team inside."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Count backwards from the very first moment guests will walk into the room. If you are planning a surprise, make sure someone is home earlier to open up for setup."
+      },
+      {
+        "question": "Which side should stay open for blessings?",
+        "answer": "Check with the family which way elders naturally walk toward the chair. Leave that side completely clear from the nearest seating row right up to the guest of honour."
+      },
+      {
+        "question": "How do I check what my budget covers?",
+        "answer": "Confirm the exact balloon shape, colour mix, and planned width in writing. A tier name like Silver or Gold on its own doesn't confirm every detail inside a saved online photo."
+      },
+      {
+        "question": "What if the family wants pictures from both sides of the chair?",
+        "answer": "Spread balloon colour evenly across the upper wall instead of stuffing it onto one corner. Take a test photo from both left and right sides to check the seat stays nicely framed."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes—just send your saved picture together with a plain photo of your wall. Mark the specific detail you like most so the team knows what matters to you."
+      },
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Share the clear usable width and height where the balloons will sit. Keep corners, door edges, and curtains inside your wide photo so everyone sees the true boundaries."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-decoration-price-in-ahmedabad",
+      "baby-shower-balloon-decoration-themes-in-ahmedabad",
+      "baby-shower-decoration-ideas-at-home-in-ahmedabad",
+      "welcome-baby-balloon-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "baby-shower-decoration-price-in-ahmedabad",
+    "title": "Baby Shower Decoration Price in Ahmedabad",
+    "excerpt": "Compare baby shower decoration prices in Ahmedabad from Rs 1,999. See 13 ways to frame a single seat or a wider family gathering.",
+    "category": "Ahmedabad Baby Celebrations",
+    "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
+    "imageAlt": "Baby shower balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Baby Shower Decoration Price in Ahmedabad",
+    "metaDescription": "Compare baby shower decoration prices in Ahmedabad from Rs 1,999. See 13 ways to frame a single seat or a wider family gathering.",
+    "keywords": [
+      "baby shower decoration price in ahmedabad",
+      "baby shower decoration Ahmedabad",
+      "baby shower balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Before asking for a quote on a baby shower, pause and count who will sit right beside the guest of honour. A single accent chair and a wide family sofa need totally different balloon widths—and that changes how you read every package price.",
+    "contentSections": [
+      {
+        "id": "comparing-baby-shower-layouts",
+        "heading": "Comparing baby shower layouts",
+        "level": 2,
+        "paragraphs": [
+          "Jot down which parts of a saved reference photo actually matter to you. If clean colour right above the chair matters most, say that first before pricing a wider wall spread. Always check the agreed outline against the final written quote.",
+          "Remember, you can borrow the colour mood from one idea below and the wall shape from another. Combining those two details helps you get an accurate quote straight away."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three starting prices for Ahmedabad. Show the team your preferred shape and ask clearly what is covered in the quote—these thirteen designs are inspiration ideas, not fixed package inclusions.",
+          "Setup takes 30-90 minutes, so give yourself the full window before guests arrive. Payment is 50% in advance, with the rest paid once the work is complete."
+        ]
+      },
+      {
+        "id": "13-design-ideas-to-discuss-before-booking-a-baby-shower",
+        "heading": "13 design ideas to discuss before booking a baby shower",
+        "level": 2,
+        "paragraphs": [
+          "1. Blush: Arrange separate round bunches of similar size in a dotted line above the ceremony seat. Leave equal empty wall at each end for neat balance. Keep most of the row plain blush with one small splash of coral just off centre.",
+          "2. Green canopy: Place a compact oval slightly off centre on the proposed backdrop wall. Because size drives planning, ask for your quote based on the actual seat width behind it. One small grouped spot of lilac keeps the green lively.",
+          "3. Cream: Run two slim horizontal lines above the main seat, making one about twice as long as the other. Keep the left ends lined up cleanly and stagger the right side lightly. Leave the middle plain cream with light brown tucked outside.",
+          "4. Peach: Mark the top right corner of your backdrop with a compact curve bending downward at the tip. When requesting pricing, draw a simple mark on your photo showing exactly where the balloons should stop. Alternate tiny pale gold touches with peach.",
+          "5. Lilac: Bridge two fuller clusters across the upper wall with a slim row of smaller balloons. Lift one end slightly higher so the connecting line slopes gently. Place sage green lightly behind to push lilac forward in photos.",
+          "6. Blue: Pull a smooth diagonal across the top third of the backdrop, moving steadily from larger balloons down to smaller ones. Aim the slimmer tip toward where guests walk in. Keeping shades close lets balloon size alone carry the look cleanly.",
+          "7. Rose pink: Anchor one spot above the family and fan short lines of balloons outward. Confirm upfront whether the quote spans the full family row or just the single chair behind the mum-to-be. Warm grey sparingly along the rim keeps it sharp.",
+          "8. Pale yellow: Try a comet layout high on the wall: a fuller round head leading into a narrow thin tail. Keep the tiniest balloons right at the tip for a clean taper. Use pale yellow broadly with a subtle hint of peach at the slimmest section.",
+          "9. White: Run one wide strip over the family seating, finishing both sides with small separate bunches. Keep both side ends short if your family plans mostly upright phone photos. Ivory on the smaller balloons softens white without looking dull.",
+          "10. Mauve: Pair a compact round cluster with one longer curved bunch high on the backdrop. Leave plain wall showing between them so both shapes read clearly from across the hall. Use deep blue as a slim outline if mauve fades on the wall.",
+          "11. Mint: Group balloons above the family row into one wide cloud set between two smaller puffs. Extra horizontal span keeps the colour in frame when relatives gather shoulder to shoulder. Little cream pockets mark the shape shifts neatly.",
+          "12. Coral: Start with a thin strip and widen it twice into two gentle rounded peaks across the backdrop. Space those peaks a little wider than two shoulders so close and wide shots both stay balanced. Sprinkle a few silver balloons where the eye pauses.",
+          "13. Apricot: Dip the middle of a wide V lightly toward the family, using tiny balloons around the tip. Keep that bottom point softly rounded with clear space underneath for portraits. Two shades of apricot in clean separate blocks give a stronger pattern."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "You can plan your decoration with Event Wala Dost in Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If your society or building has multiple gates, mention the right entrance along with your date and time slot."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is Luxury a fixed amount for every baby shower?",
+        "answer": "No—Luxury starts at Rs 9,999+. Final pricing depends on the design and space you have in mind, so share your seating plan and chosen layout first and ask for a confirmed total before deciding."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Choose one end of the design as your anchor point and keep the main colour focused there. Fitting cleanly into your real wall looks much better than crowding half a doorway or window."
+      },
+      {
+        "question": "Does the price tell me how wide the baby shower design will be?",
+        "answer": "Not automatically—always confirm the planned width separately. Send one wide photo showing both the chair and the ends of the wall so everyone agrees where the decoration starts and stops."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Count backwards from the earliest minute you want photos happening or guests stepping in. Keep the full 30-90 minutes setup window clear and confirm when the team can enter."
+      },
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Share the clear usable width and height where the balloons will go. Keep room edges inside your photo so the decorator immediately sees shelves, fans, or switches that need clearing."
+      },
+      {
+        "question": "How do I check what my budget covers?",
+        "answer": "Lead with your rough spending limit upfront. Ask clearly which parts of your preferred reference fit that tier and make sure the answer covers the actual wall area you want decorated."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-ahmedabad",
+      "baby-shower-decoration-ideas-at-home-in-ahmedabad",
+      "baby-shower-decoration-in-ahmedabad",
+      "welcome-baby-balloon-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-arch-decoration-ideas-in-ahmedabad",
+    "title": "Balloon Arch Decoration Ideas in Ahmedabad",
+    "excerpt": "Compare 13 balloon arch ideas for Ahmedabad parties. Choose a curve for a doorway or photo spot and check prices and setup time.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Balloon arch decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Arch Decoration Ideas in Ahmedabad",
+    "metaDescription": "Compare 13 balloon arch ideas for Ahmedabad parties. Choose a curve for a doorway or photo spot and check prices and setup time.",
+    "keywords": [
+      "balloon arch decoration ideas in ahmedabad",
+      "balloon arch decoration ideas Ahmedabad",
+      "balloon arch setup Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A balloon arch feels totally different depending on whether guests walk straight under it or stand in front of it for photos. Before you compare colours or shapes, decide which job your arch actually needs to do—that one choice saves a lot of guesswork.",
+    "contentSections": [
+      {
+        "id": "getting-the-height-and-width-right",
+        "heading": "Getting the height and width right",
+        "level": 2,
+        "paragraphs": [
+          "Snap a quick picture of the doorway or wall, then sketch a rough curve on your phone. Put a dot where the tallest guest's head will pass and mark both left and right edges of the walkway. All three marks should sit cleanly inside that curve without squeezing shoulders.",
+          "Look through the ideas below with shape in mind first. Once the curve fits your entrance or photo spot, picking two shades that work with your wall becomes straightforward."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-arch",
+        "heading": "13 design ideas for the arch",
+        "level": 2,
+        "paragraphs": [
+          "1. White arch: Run one long curve down the right side of the arch and place a shorter matching cluster high on the left. Keep that smaller patch resting just above the widest bend. Start with sage green at one end and move gradually into white across the rest.",
+          "2. Violet arch: Put most of the balloon volume along the upper half of the arch while keeping both lower sides slim. That lifts everyone's eyes toward the curve and stops the walkway from feeling tight. Small pockets of peach tucked between larger violet balloons soften the look nicely.",
+          "3. Coral arch: Give the outer rim of the arch a scalloped edge built from repeated rounded clusters. Keep the inside rim clean and even so faces still sit against a simple outline in portraits. Leave almost everything coral with one small splash of sky blue off centre.",
+          "4. Lemon arch: Line the inside curve with smaller balloons and push larger ones toward the outer edge. Keeping that inner row trim saves precious walking room through narrow doors. Ease smoothly from lemon on the left into deeper blue on the right.",
+          "5. Two shades of green: Keep a slim band wrapping around the arch with one fuller cluster tucked just right of centre at the top. Even viewed from sideways down a hallway, that thick section should start and finish cleanly. A little warm grey helps hold the shape crisp against plain walls.",
+          "6. Peach arch: Split the arch into three fuller sections, placing the widest bunch deliberately off centre. Stand on both sides of the doorway and look straight through before locking the final width. Using two peach tones in clean separate stretches adds depth without extra colours.",
+          "7. Blue arch: Anchor two round clusters right near the upper shoulders of the arch, leaving a clear open gap across the top curve. Your eye still follows the arch line easily while keeping the middle light. Light brown strictly on the smaller balloons grounds the blue nicely.",
+          "8. Rose arch: Start heavy with one large cluster on the left shoulder and trail smaller bunches steadily over the crown. If you're planning a photo arch, stand two people together and check where heads land. Add a thin pale orange rim if rose blends into wall paint.",
+          "9. Orange arch: Build a double curve across the top of the arch, stopping the outer layer slightly shorter than the inner one. That staggered finish gives both ends a neat stepped edge. Break up the brighter orange stretches with little clusters of pale gold.",
+          "10. Lilac arch: Dress the top left quarter of the arch in a thick sweep of balloons tapering cleanly toward the crown. Let the opposite side keep a lighter, cleaner outline from the front view. Add a small hint of ivory at one end and leave the rest plain lilac.",
+          "11. Gold arch: Pack the crown generously right in the middle and taper both sides downward evenly. Double-check that the widest midpoint still leaves comfortable clearance for trays or guests walking through. Repeat two small pops of white to link the whole arch cleanly.",
+          "12. Red arch: Alternate bigger and smaller bunches around the outer rim like neat beads strung in order. Repeating that exact rhythm on both sides keeps the entrance balanced in front-facing photos. Use butter yellow lightly along the edge so the red stands out cleanly.",
+          "13. Turquoise arch: Divide the arch into short, neat bands of equal width wrapping evenly around the bend. Step back a few feet to check that the spacing follows the curve naturally. When keeping shades close together, changing balloon sizes alone gives a calm, tidy finish."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost follows these three starting rates in Ahmedabad. Show the team your preferred shape and ask plainly what fits your quoted tier—these thirteen arch ideas are suggestions, not a fixed list of package inclusions.",
+          "Plan for 30-90 minutes of setup time, checking both when the doorway or space opens and when guests arrive. Payment is 50% in advance, with the remaining balance due after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If your building or society has more than one gate, share the right entrance along with your date and preferred timing."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What measurements are useful for planning?",
+        "answer": "Send a wide straight-on photo with rough measurements written next to it. Clearly mark any part of the frame—like door swings, switches, or walkways—that needs to stay totally open."
+      },
+      {
+        "question": "How do I narrow down a long list of colours?",
+        "answer": "Pick the one shade you genuinely like best, then add a lighter companion. Check both under the actual lighting you'll have that day before considering a third shade."
+      },
+      {
+        "question": "Is a half arch enough for pictures?",
+        "answer": "Yes, a half arch works really well for a couple standing slightly off centre. Place the fuller side right behind them and keep the open side free so friends can step in easily."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Count backwards from the earliest minute you want photos or guests walking through. Leave the full 30-90 minutes window free and confirm upfront when the team gets access."
+      },
+      {
+        "question": "How do I measure an arch for a doorway?",
+        "answer": "Start with the clear gap people need to walk through comfortably. Then note the spare wall space directly above and beside the frame—and check which way the door swings open."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Send the saved reference beside a plain photo of your own entrance or wall. Circle the specific curve or colour bit you like most so the team knows your priority."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-ring-decoration-ideas-in-ahmedabad",
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-at-home-in-ahmedabad",
+    "title": "Balloon Decoration at Home in Ahmedabad",
+    "excerpt": "Try 13 balloon decoration ideas at home in Ahmedabad that follow the lines of your windows, shelves and seating. Check prices and timing.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration at Home in Ahmedabad",
+    "metaDescription": "Try 13 balloon decoration ideas at home in Ahmedabad that follow the lines of your windows, shelves and seating. Check prices and timing.",
+    "keywords": [
+      "balloon decoration at home in ahmedabad",
+      "balloon decoration in Ahmedabad",
+      "balloon decoration price Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A big blank wall is easy to decorate, sure—but it is rarely the only good spot in a real house. Look around your living room for lines that already exist: a curtain edge, a long bookshelf, or the top backrest of your sofa. Working with those shapes makes home balloon setups feel natural instead of forced.",
+    "contentSections": [
+      {
+        "id": "following-the-lines-of-your-home",
+        "heading": "Following the lines of your home",
+        "level": 2,
+        "paragraphs": [
+          "Try one tiny check during the day: open the curtains wide, take a quick look at a corner, then shut them and look again. A line beside a window can feel balanced in daylight and fade out totally once the curtains close.",
+          "Feel free to mix details across the list below. Borrowing the colour mood from one idea and the wall shape from another makes it easy to describe exactly what fits your home."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-home-setup",
+        "heading": "13 design ideas for your home setup",
+        "level": 2,
+        "paragraphs": [
+          "1. Cream contour: Trace the top right corner of the living room wall with a short curve dipping neatly downward at the end. Stop that downward tip comfortably above head height when seated. If your wall already holds frames or busy textures, stick to plain cream throughout.",
+          "2. Mint: Hang one broad horizontal band above the seating area with a thinner strip resting directly beneath it. Leaving a narrow gap of bare wall keeps both stripes distinct inside photos. Mint across the main run with a light hint of pale orange where it narrows stays crisp.",
+          "3. Blue: Create a scalloped border made of small downward curves spanning the upper living room wall. Keep all loops close to the same depth so the line flows evenly. A thin cream backing edge prevents blue from melting into darker painted walls.",
+          "4. Orange: Set a neat oval slightly off centre on the wall instead of forcing it dead middle. Leave clean bare paint around the outside so the entire shape shows nicely inside phone frames. Tiny peach accents tucked between bigger balloons soften bright orange.",
+          "5. Pink: Frame your sofa seating with two upright shapes along the wall, making one clearly shorter than the other. Slide your curtains all the way open first before deciding how close the balloons should sit. Repeat two small sage green hints to link both sides.",
+          "6. Red: Run a gentle diagonal line across the upper living room wall, steadily shrinking balloon sizes toward the far side. Point that slim end toward whichever side of the hall welcomes guests. Deeper outer reds sharpen the outline nicely under tube lights.",
+          "7. Lilac: Pair two uneven bunches on the wall: one tight round cluster alongside a curved comma shape. Use the edge of a nearby shelf or cabinet to decide your total horizontal width. Little pockets of butter yellow stop lilac from looking too quiet.",
+          "8. Teal: Let a thin strip stretch across the wall, rising softly into two low humps before tapering away. Space those peaks a bit wider than one person's shoulders for easy framing. Keeping colours close together lets the changing balloon sizes carry the whole look.",
+          "9. White drift: Drop a balloon line into one gentle shallow dip above your seating before curving it back up. Leave clear space above the tallest standing guest's head so nobody ducks. Add a few soft rose pink balloons right where you want the eye to rest.",
+          "10. Honey yellow: Open out short rows like a folding hand fan high above the family seats. Point the longest ray straight toward the plainest stretch of wall away from switches or clocks. Tucking a compact group of deep blue inside gives sharp focus.",
+          "11. Green: Sweep one smooth curve over the sofa seating, pulling the left side noticeably lower than the right. Look for a horizontal edge in your furniture—like the sofa back—that sits neatly underneath. White balloons behind push green forward clearly.",
+          "12. Peach: Join two soft lines in a wide letter V resting over the family area. Keep that bottom point nicely rounded with clean wall beneath it for portraits. Mint green on the smaller accent balloons keeps peach light and warm.",
+          "13. Purple: Hang two slim rows above the seating spot, finishing the shorter line around halfway along the longer one. Leaving a sliver of bare paint between rows keeps both clear in pictures. A few ivory balloons along the top edge catch room light gently."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these three Event Wala Dost figures as your starting point for budgeting. Before locking a package, agree plainly on the colours, wall shape, and overall width, and confirm the final quoted price for your chosen layout.",
+          "Setup takes 30-90 minutes, so count backwards from the time you want the living room ready and leave the full slot free if possible. Terms are 50% advance, with the rest payable after completion."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If your society has multiple gates, mention the exact entrance alongside your date and timing."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Look straight at the brightest spot in your test photo on your phone. If white shine wipes out the balloon shade, step slightly sideways and shoot from a new angle without flash."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes—just point out the single thing you liked most, whether it's the upper curve or the colour pair, and ask realistically how that fits your wall space."
+      },
+      {
+        "question": "Can a curtain be part of the background?",
+        "answer": "Yes, treat the curtain edge as a visual guide while keeping it totally free to slide. Check first how much painted wall actually shows when the curtains stay fully open."
+      },
+      {
+        "question": "Can we still open the windows during the party?",
+        "answer": "Keep window frames, latches, and handles completely clear. Swing the window all the way open first before deciding how close the balloon setup can safely sit."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send the occasion, exact Ahmedabad locality, preferred date, and the hour you can grant room access. Adding one wide photo from across the hall explains your space faster than measurements alone."
+      },
+      {
+        "question": "What measurements are useful for planning?",
+        "answer": "Note the open usable width and height where the balloons will sit. Keep corners, shelves, and switches visible inside your photo so the team knows where usable space ends."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-ideas-for-birthday-at-home-in-ahmedabad",
+      "balloon-decoration-in-ahmedabad-near-me",
+      "balloon-decoration-in-ahmedabad",
+      "balloon-decoration-price-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-for-anniversary-at-home-in-ahmedabad",
+    "title": "Balloon Decoration for Anniversary at Home in Ahmedabad",
+    "excerpt": "Recreate a favourite couple photo at home in Ahmedabad with 13 anniversary balloon ideas. Check package prices and plan your setup.",
+    "category": "Ahmedabad Romantic Decoration",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Anniversary balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration for Anniversary at Home in Ahmedabad",
+    "metaDescription": "Recreate a favourite couple photo at home in Ahmedabad with 13 anniversary balloon ideas. Check package prices and plan your setup.",
+    "keywords": [
+      "balloon decoration for anniversary at home in ahmedabad",
+      "anniversary decoration Ahmedabad",
+      "anniversary balloon decoration at home Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Open an old favourite photo of the two of you tonight and really look at the background. Notice which side each of you stood on and what colours showed behind your shoulders. Borrowing even one tiny detail from that photo gives this year's anniversary picture a personal link that no generic backdrop can copy.",
+    "contentSections": [
+      {
+        "id": "revisiting-a-favourite-memory",
+        "heading": "Revisiting a favourite memory",
+        "level": 2,
+        "paragraphs": [
+          "Zoom in on that older shot on your phone to check your exact standing spots. Keep that same open patch in the middle of your wall, even if it means shifting most of the balloons slightly toward one edge.",
+          "Pick two ideas below that match your space and memory best. Check both from where the two of you will stand as well as from where the phone camera sits."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-a-couple-portrait",
+        "heading": "13 design ideas for a couple portrait",
+        "level": 2,
+        "paragraphs": [
+          "1. Red wedding: Float two slim horizontal lines over the anniversary corner, making one roughly twice as long as the other. Stand in your old photo positions once to see right where the colour lands. Light touches of pale orange between bigger balloons soften bold red nicely.",
+          "2. Blue holiday sky: Place small round bunches evenly spaced across the upper wall, like clean dots across a sky. On a narrower flat wall, drop a few bunches so the gaps stay clear. Start with crisp white at one end and build smoothly into blue.",
+          "3. Golden afternoon: Set a compact oval slightly off centre on the photo wall rather than directly behind both heads. One clean curved shape fits nicely inside close couple portraits without feeling busy. Two tones of gold split into neat blocks give a richer look.",
+          "4. Pink roses: Run one broad band over the anniversary corner with a slender underline of tiny balloons tucked just beneath it. Align both ends cleanly on one side and stagger them on the other. Fade gradually from pink into gentle sage green across the wall.",
+          "5. Green hillside: Place two vertical lines standing on either side of the corner, ending one noticeably before the other. Put the taller upright side against the plainer half of your wall. Tiny soft pink spots scattered quietly break up solid green.",
+          "6. White wedding flowers: Pull a thin shooting-star tail outward from one round cluster near the top wall. Tilt the tail slightly so it leads the eye naturally across the photo. Blend two white shades with a small pocket of mint green where they meet.",
+          "7. Peach sunset: Run a calm diagonal across the upper third of the wall, shifting gradually from larger balloons to small ones. Even a modest drop between ends suggests gentle movement. Leave almost everything peach and drop one small splash of coral off centre.",
+          "8. Silver memories: Set the first of three round clusters near one side and step the next two steadily upward. Hold up your old photo next to the wall to compare the line against the original backdrop. Keep the middle silver and add ivory lightly outside.",
+          "9. Purple silk: Fan out short rows of balloons above the two of you from one anchor point near the edge. Keeping the centre clear makes it easy to recreate your old pose naturally. A slim light brown edge helps purple show clearly against neutral paint.",
+          "10. Cream stationery: Build a soft, loose cloud high above the anniversary corner with tiny balloons tucked along the lower edge. Letting that bottom rim stay uneven feels far warmer than a stiff ruler-straight bar. Pale gold on the smallest balloons finishes cream softly.",
+          "11. Rust brick: Spill one thick cluster down from the top left edge, tapering cleanly down before reaching the middle. Pull the very last few balloons tight for a crisp point. Lighter rust tones on the smallest pieces smooth the overall taper.",
+          "12. Yellow sunshine: Line the upper wall with small downward scalloped loops for a cheerful border. Close both outer ends with a complete rounded loop so the row finishes neatly. If curtains or frames already fill the wall, keep the whole scalloped run solid yellow.",
+          "13. Turquoise water: Place one broad bunch right above both of you, balanced by a smaller round cluster on either side. Drop the side clusters slightly lower so the centre rises into a soft peak. Just enough deep blue holds the outline clearly from across the room."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Keep these three Event Wala Dost figures as your starting guide. The thirteen layouts here are suggestions—not bundled package inclusions—so point out which details fit your vision and confirm the exact total before booking.",
+          "Allow 30-90 minutes for setup, counting backwards from your first photo or arrival time, whichever comes first. Payment terms stay clear: 50% in advance, with the rest payable after the setup is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers balloon decoration across Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Mention your building name and any gate entry rules when checking availability for your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What measurements are useful for planning?",
+        "answer": "Note the open usable width and height where the balloons will go. Keep room edges—doors, frames, shelves—inside your photo so the decorator sees the true limits clearly."
+      },
+      {
+        "question": "How can we repeat an old photo in a different home?",
+        "answer": "Match how the two of you stood and keep the main shade behind your shoulders close to the original. Those two simple choices make the side-by-side connection unmistakable."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Put the date, exact flat address, access time, agreed shape and colour notes, package tier, and final total together in one clean message so everyone shares the exact same plan."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Pull one main shade from something already inside the frame—an outfit or old photo—then pair it with a quieter second shade so the primary colour reads clearly."
+      },
+      {
+        "question": "How do we include both an old and a new colour?",
+        "answer": "Give the bigger share of wall space to the shade from your older picture and tuck a smaller hint from your current home beside it. That keeps the memory link front and centre."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes—just point straight to what caught your eye, whether the top curve or the colour mix, and ask how closely that fits the actual corner you have at home."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "anniversary-decoration-ideas-at-home-in-ahmedabad",
+      "anniversary-decoration-in-ahmedabad",
+      "room-decoration-for-anniversary-in-ahmedabad",
+      "anniversary-room-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-ideas-for-birthday-at-home-in-ahmedabad",
+    "title": "Balloon Decoration Ideas for Birthday at Home in Ahmedabad",
+    "excerpt": "Find a birthday photo corner at home in Ahmedabad. Try 13 balloon ideas for narrow walls and familiar spaces, with costs and booking details.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration Ideas for Birthday at Home in Ahmedabad",
+    "metaDescription": "Find a birthday photo corner at home in Ahmedabad. Try 13 balloon ideas for narrow walls and familiar spaces, with costs and booking details.",
+    "keywords": [
+      "balloon decoration ideas for birthday at home in ahmedabad",
+      "balloon decoration in Ahmedabad",
+      "balloon decoration price Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Try walking through your house holding your phone upright in camera mode. Almost every home has one narrow strip of wall nobody ever notices—maybe between a window and a bookshelf—that turns out to be ideal for birthday portraits.",
+    "contentSections": [
+      {
+        "id": "finding-an-unexpected-photo-spot",
+        "heading": "Finding an unexpected photo spot",
+        "level": 2,
+        "paragraphs": [
+          "Check where natural daylight falls cleanly on someone's face during the afternoon or evening. If the light hits nicely in that narrow strip, even a short balloon curve above shoulder height covers nearly every birthday photo you need.",
+          "Pick one layout below and picture it directly on your own wall. Feel free to swap in colours from another idea if you like the shape but want a different mood."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-a-birthday-at-home",
+        "heading": "13 design ideas for a birthday at home",
+        "level": 2,
+        "paragraphs": [
+          "1. Lime soda: Float separate round bunches of similar size in a dotted line across your birthday corner. Keep each open wall gap close to the width of one bunch for a clean repeating pattern. Butter yellow lightly along the rim keeps lime crisp.",
+          "2. Orange candy: Place one wide band above the group and cap both ends with smaller separate clusters. Keep those side clusters short if most of your photos will be shot upright on phones. Just enough rose pink sharpens the outline clearly.",
+          "3. Rose icing: Run a slim tail stretching away from one round cluster high on the wall, like a comet. Bending that tail slightly helps it stand out against straight shelves and switchboards. White tucked slightly behind keeps rose pink clear in pictures.",
+          "4. Blue skies: Frame the corner with a tall upright column on one side and a noticeably shorter strip opposite. Check the closest window to put the fuller line where light lands best. Small soft pink touches break up wider stretches of blue.",
+          "5. Mint cooler: Stack one broad stripe above the birthday corner with a thinner stripe tucked directly beneath it. Line up the left edges sharply and stagger the right side lightly. Blend two tones of mint with a tiny hint of sky blue where they meet.",
+          "6. Chocolate chip: Start with a slim strip on the portrait wall and widen it twice into two soft rounded peaks. Leave enough walking clearance in front so nobody has to drag away the main table for photos. A small deep blue spot adds calm focus.",
+          "7. Plum jam: Bring a relaxed curve across the birthday corner, dipping the left end slightly lower than the right. That gentle slope keeps comfortable headroom right across the middle. When shades stay close together, balloon sizing does the talking cleanly.",
+          "8. Pale peach: Open out short rows like a folding hand fan high above the birthday group. Click one quick upright test shot on your phone to confirm the full fan stays inside frame. Lighter peach on the outer tips softens the finish.",
+          "9. Red velvet: Dip the centre of a wide V lightly toward the group, placing smaller balloons right around the tip. Spreading the arms wider frames extra friends without squeezing shoulders. A thin light brown border separates red cleanly from dark furniture.",
+          "10. Sunny yellow: Leave a generous gap of plain wall between a neat round cluster and a curved comma bunch. Showing that blank space keeps both shapes easy to read instead of merging into clutter. Paler yellow tones ease the change between balloon sizes.",
+          "11. Cream biscuit: Set one broad cluster dead centre above the people, flanked by two smaller round bunches. Make sure that middle cluster spans wide enough to look balanced inside closer birthday shots. Ease from soft peach on one edge into cream across the rest.",
+          "12. Lilac sugar: Put a compact oval slightly off centre on the portrait wall instead of right behind heads. Tilting the narrow end slightly upward adds a light playful feel for home birthdays. Fade gently from lilac on the left into silver on the right.",
+          "13. Green grapes: Repeat shallow U-shaped loops along the upper wall to give a clean scalloped border. Pick wider loops if family photos include five or six people, and smaller ones for close solo shots. Keep the whole line solid green against busy walls."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three starting rates for Ahmedabad. Show the team your chosen shape and confirm clearly what the package covers—the thirteen designs here are suggestions, not fixed inclusions.",
+          "Allow 30-90 minutes for setup, counting backwards from your first photo or arrival time. Payment terms are straightforward: 50% advance to confirm, with the remaining balance paid after completion."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers balloon decoration in Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your society or building name plus any entry rules when checking your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Keep your chosen reference picture, agreed price, exact flat address, wall location, who will grant access, and ready-by time together in one clean message."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Use the saved photo simply to kick off the conversation. Check realistically which parts fit inside your flat and agree on any colour or size tweaks before paying the advance."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Try natural room light first without flash. If a bright white patch hides the balloon colours on your screen, shift slightly sideways and compare the two photos."
+      },
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Share the clear usable width and height where the balloons will sit. Keep room edges visible in the photo so the team knows where switches, curtains, or shelves begin."
+      },
+      {
+        "question": "What can I do with a narrow strip of wall?",
+        "answer": "Try a tall upright line that thins out gradually toward the top. Have one person stand next to it for a quick phone photo so you see how much stays inside frame."
+      },
+      {
+        "question": "Will a corner work better than a flat wall?",
+        "answer": "A corner suits one or two people nicely when you shoot diagonally across it. Once a bigger birthday group steps in, a flat wall usually fits everyone much more comfortably."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-ahmedabad-near-me",
+      "balloon-decoration-in-ahmedabad",
+      "balloon-decoration-price-in-ahmedabad",
+      "best-balloon-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-ahmedabad-near-me",
+    "title": "Balloon Decoration in Ahmedabad Near Me",
+    "excerpt": "Looking for balloon decoration near you in Ahmedabad? Check 12 local areas, 13 design ideas, package prices and details to share when booking.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Ahmedabad Near Me",
+    "metaDescription": "Looking for balloon decoration near you in Ahmedabad? Check 12 local areas, 13 design ideas, package prices and details to share when booking.",
+    "keywords": [
+      "balloon decoration in ahmedabad near me",
+      "balloon decoration in Ahmedabad",
+      "balloon decoration price Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Typing \"balloon decoration near me\" into Google gets you started, sure, but your locality name alone doesn't lock in a plan. What actually helps a decorator reach on time and set up properly is the exact gate, the floor, and the hour someone can let them inside.",
+    "contentSections": [
+      {
+        "id": "what-to-share-with-a-local-decorator",
+        "heading": "What to share with a local decorator",
+        "level": 2,
+        "paragraphs": [
+          "Think about giving directions to a friend visiting your flat for the first time. Tell them which gate visitors should use, which block or lift leads up, and where the room sits inside. Add the exact time someone will be home to open up.",
+          "While browsing the thirteen options below, settle on the shape first. Once you pick the layout that fits your room, sorting out colours takes two minutes."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-celebration-nearby",
+        "heading": "13 design ideas for your celebration nearby",
+        "level": 2,
+        "paragraphs": [
+          "1. Blue entrance: Set a compact oval slightly off centre on the venue wall instead of dead middle. One tidy shape fits comfortably inside close phone portraits without looking crowded. Fade smoothly from blue into soft light brown across the width.",
+          "2. Ivory: Place a wide cluster right above the guests, flanked by smaller round bunches sitting a bit lower on each side. That subtle drop gives the middle a gentle peak without taking over the room. White on smaller accents keeps ivory clean.",
+          "3. Peach portrait: Sweep a slim crescent down one vertical side of the wall while keeping the top edge open. Turn the hollow curve inward toward the guests so it softly wraps portraits. Save the centre for peach and add a touch of cream outside.",
+          "4. Green: Pull a narrow comet tail out behind a round head high on the venue wall. Share a plain wide shot of that exact wall when sending your area so proportions stay realistic. A tiny pocket of rose pink off centre keeps green lively.",
+          "5. Rose corner: Arrange evenly spaced round bunches high above your photo spot, like clean dots across a page. Jot down the rough ceiling or wall height in your booking note too. Small grouped touches of sky blue break up rose cleanly.",
+          "6. White arch: Draw a sloping line across the upper wall, steadily shrinking balloon sizes as it moves across. Point the slimmer tail toward whichever side of the room draws people's attention. Work tiny coral accents between bigger balloons for soft warmth.",
+          "7. Violet: Stack a short strip right over a longer balloon row behind your planned photo corner. Keeping a thin wall gap between them stops both rows from blending into one block in pictures. Little butter yellow spots pick out shape changes neatly.",
+          "8. Red accent: Run a thin row of tiny balloons connecting two fuller clusters along the upper wall. Lift one cluster slightly higher to give that centre bridge a relaxed slope. Ivory accents along the upper rim catch warm indoor light softly.",
+          "9. Lemon yellow: Pair one tight round ball of colour with a longer curved bunch high on the wall. Raising the round bunch slightly higher connects both shapes cleanly without touching. Mix in a few pale orange balloons where you want eyes to rest.",
+          "10. Teal: Repeat shallow U-shaped loops across the top of the wall for a clean scalloped finish. Before confirming a scalloped spread across a wider doorway, check entry access rules with your society or venue. Add just enough sage green to hold the outline crisp.",
+          "11. Orange: Cluster the biggest balloons at the top left edge and taper them steadily toward the centre. Pull the last few balloons close together so the tip finishes sharply. A slim deep blue rim keeps orange distinct against pale or warm paint.",
+          "12. Mint: Float a fluffy cloud shape above your photo corner with gentle rounded dips along the bottom rim. Keeping the upper rim smooth and the lower half loose gives a relaxed finish. Deeper mint on the outer edge defines the cloud clearly.",
+          "13. Warm gold: Run a broad band over the guests, finishing both left and right sides with smaller separate bunches. Leaving thin air gaps near those side tips makes the centre look fuller. Split two warm gold tones into neat blocks for richer contrast."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost uses these three standard starting rates across Ahmedabad. Agree plainly on the colours, shape, and wall width before picking a package, and get the final total confirmed for your exact setup.",
+          "Allow 30-90 minutes for setup, checking both room access time and party start time. Payment is 50% in advance, with the rest paid once the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Send your locality together with a quick note on who will let the team inside."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I narrow down a long list of colours?",
+        "answer": "Stick to one main colour you genuinely like plus a modest touch of a second shade. Check both against your real wall paint before thinking about adding a third."
+      },
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Look straight at the brightest spot in a quick test shot on your phone. If shine wipes out the balloon shade, turn flash off and step slightly sideways for the next shot."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send your celebration date, full address, exact ready-by time, one wide photo of your wall, and a quick line noting the shape or colours you prefer."
+      },
+      {
+        "question": "Is the society name enough to check a nearby booking?",
+        "answer": "No—include the exact area, building or tower name, entrance gate, and floor number. If visitors must use a separate back gate, mention that upfront so timing stays realistic."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Hold on to the single part of the layout you like best and shorten the rest. One clean, confident curve usually reads far better than squeezing tiny shapes side by side."
+      },
+      {
+        "question": "How do I check availability near my building?",
+        "answer": "Share your exact Ahmedabad area, date, and entry time window with Event Wala Dost. Wait for clear confirmation for that specific location and slot before locking your plans."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-ahmedabad",
+      "balloon-decoration-price-in-ahmedabad",
+      "best-balloon-decoration-in-ahmedabad",
+      "balloon-decoration-at-home-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-ahmedabad",
+    "title": "Balloon Decoration in Ahmedabad",
+    "excerpt": "Choosing balloons for a family gathering in Ahmedabad? Compare 13 wall and seating designs, Event Wala Dost package prices and setup times.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Ahmedabad",
+    "metaDescription": "Choosing balloons for a family gathering in Ahmedabad? Compare 13 wall and seating designs, Event Wala Dost package prices and setup times.",
+    "keywords": [
+      "balloon decoration in ahmedabad",
+      "balloon decoration in Ahmedabad",
+      "balloon decoration price Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "The smartest place to start planning balloons isn't a colour chart—it is the actual photo you hope to keep afterwards. Are you picturing two people quietly cutting a cake, or three generations squeezing cheerfully into one big living-room frame?",
+    "contentSections": [
+      {
+        "id": "choosing-a-shape-for-your-gathering",
+        "heading": "Choosing a shape for your gathering",
+        "level": 2,
+        "paragraphs": [
+          "Try this quick five-minute test. Ask two relatives or friends to stand right where guests will gather. Click one wide shot from back near the doorway and one closer shot from the nearest sofa. Whichever strip of wall shows inside both pictures is the best spot for your main colour.",
+          "Pick two layouts below that caught your eye. Compare both from where guests sit or stand, and from where whoever holds the phone will actually click."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-main-gathering",
+        "heading": "13 design ideas for the main gathering",
+        "level": 2,
+        "paragraphs": [
+          "1. Garden greens: Run a gentle sloping line across the upper wall, steadily shrinking balloon sizes toward one side. Keep that slope relaxed so the whole line stays inside wide family photos. Use sky blue sparingly along the rim so green remains the star.",
+          "2. Peach welcome: Space small round bunches evenly across the upper wall above your seating area. Keep every bare wall gap roughly matching the width of a bunch for a clean steady pattern. Paler peach tones soften shifts between balloon sizes.",
+          "3. Blue horizon: Pack the biggest balloons at the top left edge and taper neatly down toward the middle. Starting broad and ending slim leads eyes naturally across the shot. Keep the middle solid blue with a light rim of plain white outside.",
+          "4. Cherry red: Float one broad band above the family row with smaller clusters breaking free at both ends. Place it high enough that the colour shows cleanly behind both seated elders and standing cousins. Deeper red outer balloons frame the line cleanly.",
+          "5. Vanilla cream: Trace the top right corner with a soft rounded bend ending in a short downward tail. Check that the bend stays inside frame even when cropped upright for phone statuses. Lighter cream shades on smaller pieces soften the whole corner.",
+          "6. Copper sunset: Shape a relaxed half circle above the guest seats, letting one end finish higher than the other. Point that longer side toward whichever part of the wall looks quieter. Small mint green clusters break up bold copper nicely.",
+          "7. Mango yellow: Carry a slim line across the main wall lifting smoothly into two gentle humps before tapering out. Keep the dip between both peaks wide enough to read from across the room. A hint of lilac sharpens yellow from afar.",
+          "8. Pink petals: Sweep a slender comet tail outward from a tight round cluster near the top wall. Keep the smallest balloons right at the pointed tip for a tidy finish. Add a thin silver outline if pink fades close to warm room paint.",
+          "9. Lilac haze: Dip the middle of a wide V lightly toward the family, using smaller balloons at the centre tip. That simple shape naturally shows guests right where to stand for group photos. Tuck tiny coral accents between larger balloons for gentle warmth.",
+          "10. Coral reef: Hang two slim horizontal rows above the seats, ending the shorter row roughly halfway along the first. Offset the left starting points slightly if you want a looser, relaxed vibe. Add a small peach touch at one end only.",
+          "11. Mint leaves: Place a single egg shape high on the main wall just past one shoulder in your portrait. One clean shape fits easily inside tighter two-person photos too. Alternate little butter yellow touches between wider stretches of calm mint.",
+          "12. Berry red: Stack a narrow lower row directly under a much thicker upper strip over the guest area. Line up both rows cleanly on one side and stagger the opposite end slightly. Two shades of berry split into separate neat blocks look bold and tidy.",
+          "13. Midnight blue: Repeat shallow U-shaped loops along the top wall for a crisp scalloped border. Test it with two people standing first before calling the full group over. Pale orange touches along the upper rim catch evening room light gently."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these three Event Wala Dost figures as your starting guide. Before booking a tier, agree plainly on the colours, wall shape, and width, and confirm the final quoted total for your exact plan.",
+          "Setup takes 30-90 minutes, so count backwards from when you want the room completely ready. Payment terms are 50% in advance, with the rest payable after completion."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Send your locality along with a note stating when someone will be home to open up."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Send the saved picture beside one plain photo of your own wall. Mark or circle the exact part you love most so the team knows your priority straight away."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Keep your exact location, chosen colours, overall wall shape, agreed total amount, and ready-by time together in one message so nothing gets missed on the day."
+      },
+      {
+        "question": "What works when people arrive at different times?",
+        "answer": "Keep one steady wall ready for photos from start to finish. A clean upper band shows nicely behind early two-person arrivals as well as packed late-evening group shots."
+      },
+      {
+        "question": "Should we decorate the entrance or the main wall?",
+        "answer": "Go with the entrance if greeting guests at the door is the big highlight. Pick the main wall if most family photos happen later once everyone settles comfortably inside."
+      },
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Share the clear usable width and height where the balloons will sit. Note doors, frames, clocks, or switches that need to remain completely uncovered."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Pull one main shade from something already inside the frame—like an outfit or curtain—then pair it with one quieter second shade to help it stand out cleanly."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-price-in-ahmedabad",
+      "best-balloon-decoration-in-ahmedabad",
+      "balloon-decoration-at-home-in-ahmedabad",
+      "balloon-decoration-ideas-for-birthday-at-home-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-bodakdev-ahmedabad",
+    "title": "Balloon Decoration in Bodakdev, Ahmedabad",
+    "excerpt": "Planning balloon decoration in Bodakdev, Ahmedabad? Explore 13 designs for rooms with mirrors and shiny surfaces, plus prices and timing.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Bodakdev, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Bodakdev, Ahmedabad",
+    "metaDescription": "Planning balloon decoration in Bodakdev, Ahmedabad? Explore 13 designs for rooms with mirrors and shiny surfaces, plus prices and timing.",
+    "keywords": [
+      "balloon decoration in bodakdev ahmedabad",
+      "balloon decoration in Bodakdev Ahmedabad",
+      "birthday decoration Bodakdev Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "If the feature wall you picked in Bodakdev has a mirror or glossy panel on it, snap a quick test shot before ordering anything. Mirrors bounce everything right back—so you might suddenly see double the balloons plus the person holding the phone standing in the background.",
+    "contentSections": [
+      {
+        "id": "working-with-mirrors-and-glossy-walls",
+        "heading": "Working with mirrors and glossy walls",
+        "level": 2,
+        "paragraphs": [
+          "Try this easy check first: hold one bright cushion near the mirror and check its reflection on your phone screen. If that single pop of colour already fills half the glass, a shorter run of balloons on the opposite edge may be plenty.",
+          "As you scroll through the thirteen ideas below, pick your shape first. Once you see how much shows twice in reflection, narrowing colours gets much simpler."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-bodakdev-venue",
+        "heading": "13 design ideas for your Bodakdev venue",
+        "level": 2,
+        "paragraphs": [
+          "1. Soft white: Curve the top right edge beside the mirror gently downward into a short corner tail. Keep one arm slightly longer so eyes travel smoothly into the portrait. A little lilac along the edge keeps white easy to spot beside bright glass.",
+          "2. Matte blue: Place two vertical lines standing either side of the seats, stopping one well before the other. Leave the middle span wider than your group so faces sit cleanly against matte paint. Keep the centre blue and touch pale gold lightly outside.",
+          "3. Peach reflection: Set a compact oval high beside the mirror, shifted slightly off centre from where guests sit. Tilting the narrow end slightly upward adds light charm in close shots. Repeat silver softly in two spots to echo nearby glossy fittings gently.",
+          "4. Green glass: Run a calm diagonal across the top third beside the mirror, steadily shrinking balloon sizes toward one side. Point the slim end toward the quieter corner of the room. Deeper green outer balloons give sharp separation from shiny reflections.",
+          "5. Rose glow: Place one wide bunch above the guests balanced by smaller round clusters on either side. Extra width keeps rose clearly framed even when relatives stand shoulder to shoulder. A few quiet sage green balloons calm down shiny room light.",
+          "6. Violet shade: Set the first of three bunches beside the mirror and climb the next two steadily upward. Pause and glance directly in the glass to see how much colour doubles behind you. Leave almost all of it violet with one tiny ivory spot off centre.",
+          "7. Cream light: Dip a wide gentle V toward the seating area, finishing the centre tip with smaller balloons. Wider arms hold more guests cleanly without crowding the glass panel behind them. Warm grey sparingly along the rim stops cream washing out.",
+          "8. Teal mirror: Stack one broad stripe over the seating corner with a thinner stripe tucked underneath. Line up both left ends cleanly and stagger the right side slightly. Paler teal tones smooth the step between bigger and smaller balloon sizes.",
+          "9. Red accent: Spill one thick cluster across the top left beside the mirror, tapering down toward the centre. Take a test photo slightly from one side to dodge your own phone reflection in the glass. Little light brown touches balance bright red cleanly.",
+          "10. Pale lemon: Build a cloud bank above the seats with smaller bunches resting under one wider top cluster. Leaving the bottom edge slightly uneven stops the reflection from looking blocky. Small white breaks keep pale lemon light and fresh.",
+          "11. Grey mist: Open short rows outward like a folding fan from one upper side beside the mirror. Aim the longest ray toward plain painted wall instead of straight across shiny glass. Tiny peach touches highlight each change in shape.",
+          "12. Orange warmth: Span one wide strip above the guests, capping both sides with small separate bunches. Before confirming width, check what else behind you ends up reflected in the glass. Keeping shades close together lets changing balloon sizes stay calm.",
+          "13. Mint echo: Drop a relaxed line into one shallow dip above the seating before lifting it back up. Make sure both lifted ends still stay visible inside close upright portraits. Grouped butter yellow touches bring warm balance to cool mirrors."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Start with these three Event Wala Dost package prices when comparing options. Every layout above is a design suggestion, not a fixed package inclusion list—ask which parts fit your budget and confirm the total upfront.",
+          "Plan on 30-90 minutes for setup, checking both room access and start timing. Payment terms are 50% in advance, with the rest payable once the work is done."
+        ]
+      },
+      {
+        "id": "planning-in-bodakdev",
+        "heading": "Planning in Bodakdev",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If your society or building uses more than one gate, share the exact entrance with your date and time slot."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Check the brightest reflection in your test photo right on your phone. Mirrors bounce flash straight back, so turn flash off and shift slightly sideways if colours look washed out."
+      },
+      {
+        "question": "What happens if the mirror reflects a busy part of the room?",
+        "answer": "Angle your seating spot slightly toward a plain wall instead of shooting straight into the glass. Check that reflected angle through your camera before adding any extra balloons."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Measure the actual bare wall beside the mirror and share it with your photo. Keeping the shape simple ensures your main detail still reads sharply inside close shots."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Make sure one final message names the exact Bodakdev location, chosen colours, overall wall shape, agreed total price, and the exact time everything needs to be ready."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Point straight to what grabbed your eye—whether the top curve or a colour pair—and ask clearly what adapts nicely beside your mirror or glossy wall."
+      },
+      {
+        "question": "How do I keep the photographer out of the mirror?",
+        "answer": "Step slightly off to one side and shoot diagonally across the corner rather than standing dead centre. Check for reflected doorways too before locking the balloon placement."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-bopal-ahmedabad",
+      "balloon-decoration-in-chandkheda-ahmedabad",
+      "balloon-decoration-in-gota-ahmedabad",
+      "balloon-decoration-in-maninagar-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-bopal-ahmedabad",
+    "title": "Balloon Decoration in Bopal, Ahmedabad",
+    "excerpt": "Find 13 balloon decoration ideas for a Bopal, Ahmedabad party that runs from tea to dinner. Compare colours in different light and check costs.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Bopal, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Bopal, Ahmedabad",
+    "metaDescription": "Find 13 balloon decoration ideas for a Bopal, Ahmedabad party that runs from tea to dinner. Compare colours in different light and check costs.",
+    "keywords": [
+      "balloon decoration in bopal ahmedabad",
+      "balloon decoration in Bopal Ahmedabad",
+      "birthday decoration Bopal Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Hosting a party in Bopal that starts over afternoon tea and rolls right through dinner? Look at your chosen wall twice before picking colours. Shades that look bright and cheerful at four in the afternoon can go completely flat under warm indoor lights at eight.",
+    "contentSections": [
+      {
+        "id": "choosing-colours-for-a-change-of-light",
+        "heading": "Choosing colours for a change of light",
+        "level": 2,
+        "paragraphs": [
+          "If you have access to the room the evening before, take two quick shots of the same corner—one in afternoon daylight and one after dark with regular room bulbs switched on. Compare the wall next to the window against the wall straight across from it.",
+          "Pick one layout below and imagine it in both light settings. Feel free to swap in colours from another idea if you like the shape but want richer evening contrast."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-bopal-party",
+        "heading": "13 design ideas for your Bopal party",
+        "level": 2,
+        "paragraphs": [
+          "1. Apricot daylight: Space separate round bunches evenly across the upper wall above the seats like clean dots. On a tighter flat wall, use fewer bunches so open gaps stay crisp. Fade steadily from apricot into sage green left to right.",
+          "2. Blue twilight: Place one wide band above the guests and cap both sides with small separate bunches. Keep those side clusters tight if your family shoots mostly upright phone photos. Add a touch of cream at the slimmest point so blue stays readable at night.",
+          "3. Olive shade: Stretch a slim tail out behind a tight round cluster high on the wall, like a comet. Curve that tail lightly so it breaks up straight room corners and windows. Just enough butter yellow keeps olive distinct even after daylight fades.",
+          "4. Pink evening: Carry a slender line across the party wall, rising softly into two low humps before tapering away. Leave the dip between both peaks wide enough to read from across the room. Light brown on smaller balloons warms pink nicely after sunset.",
+          "5. Warm ivory: Trace the top right edge with a short curve dipping cleanly down at the tip. Compare ivory right next to the window against the same shade deeper inside the room—warm bulbs shift it fast. Two sky blue accents keep things fresh.",
+          "6. Violet hour: Shape a relaxed loose cloud high above the seats, tucking tiny balloons along its lower edge. Leaving that lower rim slightly uneven looks far warmer than a stiff straight edge. Coral sparingly along the rim keeps violet clear at dinner time.",
+          "7. Red sunset: Anchor two fuller clusters high on the wall and join them with a light bridge of smaller balloons. From across the hall, that slim middle connects both sides cleanly. A few mint green balloons along the top catch evening bulb light nicely.",
+          "8. Pale gold: Set two smaller bunches on either side of one wider cluster above the guests. Double-check pale gold specifically after switching on evening lamps so it doesn't blend into cream paint. Blend two gold tones with a little white where they meet.",
+          "9. Mint morning: Line the upper wall with shallow scalloped downward curves of roughly even depth. Keeping curves steady helps the line flow smoothly from daylight straight through night photos. Small pockets of white break up solid mint softly.",
+          "10. Cream glow: Float a slightly lopsided half moon high above the seats to pull eyes comfortably toward one side. Turn that longer tail toward whichever side of the wall stays quieter. Warm grey tucked behind pushes cream forward cleanly.",
+          "11. Deep purple: Run a slender crescent curving down one side of the party wall while leaving the top clear. Pick a spot where that strong curve still reads distinctly after sunset. Tiny rose pink pockets highlight shape shifts under dinner lights.",
+          "12. Orange dusk: Put a compact egg shape high on the wall just past one shoulder of your seated guests. Leave plain bare paint around it so the entire oval shows clearly inside frame. Grouped deep blue balloons give calm contrast after dark.",
+          "13. Rose light: Hang two slim lines over the seating spot, making one roughly twice as long as the other. Offset the starting points slightly for an easy, informal vibe. Silver slipped lightly between bigger balloons catches warm bulb glow cleanly."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three standard starting rates for Ahmedabad. Show the team your chosen shape and confirm clearly what the quoted tier covers—remember these thirteen layouts are inspiration ideas, not fixed package inclusions.",
+          "Allow 30-90 minutes for setup, counting back from the first photo or earliest arrival. Payment terms are 50% in advance, with the rest payable once the work is done."
+        ]
+      },
+      {
+        "id": "planning-in-bopal",
+        "heading": "Planning in Bopal",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Mention your building or society name along with any gate entry rules when checking your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I check what my budget covers?",
+        "answer": "Start by sharing your spending limit upfront. Ask clearly which parts of your preferred design fit inside that amount and double-check that it covers the actual wall area you planned."
+      },
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Send one wide photo with rough width and height written beside it. Clearly mark doors, windows, curtains, or switches that need to remain totally clear."
+      },
+      {
+        "question": "How do I avoid a dark face in an afternoon picture?",
+        "answer": "Move your seating so the window falls slightly off to the side rather than straight behind everyone's backs. Shift a step closer toward the light until faces look bright and clear."
+      },
+      {
+        "question": "Will pastel colours still show up after dinner?",
+        "answer": "Always test pastel shades against your real wall once evening bulbs come on. Adding a slightly deeper tone along one edge helps hold the outline once daylight disappears."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Count backwards from the earliest minute you want photos or tea-time guests stepping in. Keep the full 30-90 minutes window clear and confirm upfront when the team enters."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with the single shade you genuinely love, pair it with a lighter companion, and check both under actual afternoon and evening room lights before adding a third."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-chandkheda-ahmedabad",
+      "balloon-decoration-in-gota-ahmedabad",
+      "balloon-decoration-in-maninagar-ahmedabad",
+      "balloon-decoration-in-nikol-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-chandkheda-ahmedabad",
+    "title": "Balloon Decoration in Chandkheda, Ahmedabad",
+    "excerpt": "Plan balloon decoration in Chandkheda, Ahmedabad for a family portrait across generations. Compare 13 layouts, prices and booking details.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Chandkheda, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Chandkheda, Ahmedabad",
+    "metaDescription": "Plan balloon decoration in Chandkheda, Ahmedabad for a family portrait across generations. Compare 13 layouts, prices and booking details.",
+    "keywords": [
+      "balloon decoration in chandkheda ahmedabad",
+      "balloon decoration in Chandkheda Ahmedabad",
+      "birthday decoration Chandkheda Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "When a family celebration in Chandkheda brings grandparents, parents, and little cousins into the same photo, start planning from the seated front row. Put the chairs down first and check how much blank wall still shows once taller adults stand right behind them.",
+    "contentSections": [
+      {
+        "id": "fitting-several-generations-into-one-picture",
+        "heading": "Fitting several generations into one picture",
+        "level": 2,
+        "paragraphs": [
+          "Do a quick dry run with two chairs and just one standing family member. Step slightly farther back than usual and take one test shot. Notice right where the tallest head meets the wall—and leave a clean breathing gap above it before placing any balloon line.",
+          "Pick one layout below and imagine it behind your whole family. You can always pull a shade from one idea and pair it with a shape from another."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-chandkheda-party",
+        "heading": "13 design ideas for your Chandkheda party",
+        "level": 2,
+        "paragraphs": [
+          "1. Warm red: Run soft hanging loops along the top edge of the wall, much like the neat hem of a curtain. Keep loops close in depth so the border reads as one steady line across big group shots. Pale gold accents help red pop from afar.",
+          "2. Green shade: Leave a clean stretch of bare wall separating a round cluster from a curved comma bunch. Showing that open paint keeps both shapes crisp instead of blending behind crowded shoulders. Light peach pockets break up solid green warmly.",
+          "3. Peach glow: Place one wide bunch right above the standing adults, balanced by smaller round clusters on either side. Give that centre bunch enough span to still frame close two-person portraits nicely. Grouped soft pink balloons create one calm focal spot.",
+          "4. Blue sky: Set a compact oval high on the wall, nudged slightly off centre past the standing adults. One tidy shape slips smoothly into tight shots and wide family frames alike. Two shades of blue in neat blocks add clean depth.",
+          "5. Cream: Sweep one relaxed curve above the front row, pulling the left side slightly lower than the right. That open higher side gives extra standing room for taller uncles or cousins. Paler cream softens the transition between balloon sizes.",
+          "6. Purple: Start high on the portrait wall with the biggest balloons and slope steadily down toward smaller ones. Even a modest drop adds gentle movement behind straight rows of chairs. Small deep blue patches mark shape shifts neatly.",
+          "7. White: Float a loose cloud high above the seated row with tiny balloons tucked along the lower edge. Smooth upper curves paired with a softer bottom keep big group frames warm and relaxed. Coral hints along the top catch room lights nicely.",
+          "8. Coral: Draw a comet high on the portrait wall: one round cluster trailing a long thin tail. Bending that tail slightly stops it looking rigid against straight doorways or frames. A slim light brown edge holds coral sharp against light paint.",
+          "9. Yellow: Gather the biggest balloons at the top left edge and taper steadily toward the middle. Pull the last few balloons tight for a neat finished point. Fade softly from cheerful yellow into calm warm grey as the eye moves across.",
+          "10. Pink: Bridge two full upper clusters with a single slim row of tiny balloons across the middle. That open centre shows plenty of wall paint and stops the setup looking heavy behind big families. Keeping shades close lets sizing carry the pattern.",
+          "11. Teal: Hang a short upper strip above a longer lower row behind the seated front row. Double-check the clear height left above the tallest person standing in the back row. Keep mostly teal with a tiny pinch of lilac where it narrows.",
+          "12. Warm gold: Run a broad band above the front row with a slender underline of smaller balloons right below it. Snap one test photo with one seated relative and another standing behind to check spacing. Leave the centre gold and touch white lightly outside.",
+          "13. Mint: Trace the top right corner with a short curve turning neatly downward at the end. Check both outer ends of the seated row first so nobody on the edge drops outside the frame. Start with sky blue on one side and blend into mint."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Start with these three Event Wala Dost package prices when shortlisting options. If you saved a photo online, point straight to the piece you care about most and confirm what the package actually covers plus your final quoted total.",
+          "Allow 30-90 minutes for setup, counting backwards from your first photo or arrival time. Payment terms stay simple: 50% in advance, with the rest payable once the work is done."
+        ]
+      },
+      {
+        "id": "planning-in-chandkheda",
+        "heading": "Planning in Chandkheda",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Mention your building name and any gate entry rules when checking availability for your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Click one quick test shot with the flash switched off and scan for bright white patches. If shine hides balloon shades, shift slightly sideways and try again with normal room lights."
+      },
+      {
+        "question": "Where should children stand in a big family portrait?",
+        "answer": "Seat little ones right beside grandparents or hold younger kids in laps with parents standing nearby. Leaving the middle clear means every child stays visible without anyone leaning sideways."
+      },
+      {
+        "question": "How do we fit people of different heights into one shot?",
+        "answer": "Keep elders seated across the front row and place taller adults slightly staggered behind the gaps. Run your main balloon band right above the standing row so colour shows across both ends."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Use the reference image to kick off the chat. Check realistically which parts fit inside your flat or hall, and agree on any changes before transferring the advance."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Double-check that one message lists the date, full address, access time, agreed shape and colours, package tier, and final total amount so everyone works off the same plan."
+      },
+      {
+        "question": "Can I choose a package just from the pictures?",
+        "answer": "Share your spending limit upfront first. Ask directly which parts of your preferred design fit that tier and make sure the planned width covers your full seating area."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-gota-ahmedabad",
+      "balloon-decoration-in-maninagar-ahmedabad",
+      "balloon-decoration-in-nikol-ahmedabad",
+      "balloon-decoration-in-prahlad-nagar-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-gota-ahmedabad",
+    "title": "Balloon Decoration in Gota, Ahmedabad",
+    "excerpt": "See 13 balloon decoration ideas in Gota, Ahmedabad that keep the path from kitchen to table clear. Compare costs and setup time.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Gota, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Gota, Ahmedabad",
+    "metaDescription": "See 13 balloon decoration ideas in Gota, Ahmedabad that keep the path from kitchen to table clear. Compare costs and setup time.",
+    "keywords": [
+      "balloon decoration in gota ahmedabad",
+      "balloon decoration in Gota Ahmedabad",
+      "birthday decoration Gota Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Before you book balloons for a home party in Gota, try a quick test. Carry a tray from your kitchen to the farthest chair at the dining table. Notice which corners feel tight and where someone would squeeze past you.",
+    "contentSections": [
+      {
+        "id": "keeping-the-route-to-the-table-open",
+        "heading": "Keeping the route to the table open",
+        "level": 2,
+        "paragraphs": [
+          "Pull out the chair closest to the kitchen before clicking a wall photo to send your decorator. A picture taken with tucked-in chairs hides the real width. With that chair pulled out, the walking space becomes clear to everyone.",
+          "You also do not have to copy a single idea word for word. If you like the shape from one design and the colours from another, mention both when sharing what you want."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-gota-gathering",
+        "heading": "13 design ideas for your Gota gathering",
+        "level": 2,
+        "paragraphs": [
+          "1. Mango yellow: Put evenly spaced round bunches high above the table end, like dots across the wall. Leave equal empty space at both ends so the row looks tidy. Start with white on one side and bring in mango yellow gradually across the row.",
+          "2. Tea brown: Start high on the dining room wall with larger balloons and slope down to smaller ones. Point the narrow end toward the spot where guests gather. Use pale orange for the smaller balloons so tea brown carries the main shape.",
+          "3. Peach juice: Run a light belt of colour above the family and trail off into small clusters at both sides. Small gaps near the tips make the centre look fuller. Mix in a few deep blue balloons where you want the eye to pause.",
+          "4. Green lime: Place two upright lines beside the table end, making one noticeably shorter than the other. Put the taller side against the cleaner stretch of wall. Two shades of green kept in separate patches look sharper than mixing them randomly.",
+          "5. Cream coffee: Meet two lines in a soft point above the family, like a wide V. Pull the nearest dining chair back first so nobody brushes against the ends while standing up. Soften the size shift with a paler cream shade.",
+          "6. Red apple: Set a short strip above a longer row on the wall at the table end. Shift the starting points slightly off centre for a relaxed home feel. Pick a lighter shade of red for the smallest balloons.",
+          "7. Pink guava: Trace a loose half circle above the table end, finishing one side higher than the other. A gentle bend leaves extra headroom near the middle. Keep the shape in one shade if your wall already has heavy patterns or frames.",
+          "8. Blue china: Fan out short rows from one side above the family seating. This adds colour while keeping the kitchen walkway completely free. Slip little groups of silver balloons between blue patches to break up solid colour blocks.",
+          "9. Orange squash: Build a broad wedge high on the left of the dining wall, pointing inward. A heavy start and slim finish guide the eye clearly in photos. Use butter yellow as a thin border if orange blends into cream paint.",
+          "10. White sugar: Climb three clusters up the dining wall like uneven steps toward the ceiling. Place the steps slightly closer together as they rise higher. Keep most balloons white and tuck a little lilac at the narrowest tip.",
+          "11. Lilac grape: Set one wide bunch above the family with a smaller round cluster on each side. Give the middle enough width to show clearly in close portraits. Add a touch of pale gold at one end and keep the rest lilac.",
+          "12. Teal cup: Leave the top edge almost bare and place a tall narrow crescent along one outer side. Walk past with a tray once to confirm enough space stays open. Alternate small touches of sage green with wider sections of teal.",
+          "13. Plum pudding: Turn a line of balloons downward at the right edge of the dining wall. Keep one arm longer so the eye moves straight into the picture. Cluster a few warm grey balloons together so they read as one clean accent."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost keeps these three options for Ahmedabad. Show the team your preferred shape and check what the quoted amount covers. These ideas are inspiration, not a list of package inclusions.",
+          "Setup takes 30-90 minutes, so pick a time when someone can let the team in and show the exact wall. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "planning-in-gota",
+        "heading": "Planning in Gota",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost handles balloon decoration in Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your building name and gate entry rules when checking availability."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Measure the usable width and send it alongside your picture. Ask for a simpler outline instead of cramming too much in, so the main detail still shows cleanly in close photos."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Check the brightest spot on your phone screen first. Flash often washes out lighter shades. If a colour looks faded, step slightly to the side and click again without flash."
+      },
+      {
+        "question": "Can the dining area double as a picture spot?",
+        "answer": "Yes—keep the setup at the end farthest from the kitchen route. Test it so one guest can pause for a quick picture while another walks past safely with plates."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Allow the full 30-90 minutes for setup. If you want everything ready by six, keep the space open from half past four and reconfirm the timing beforehand."
+      },
+      {
+        "question": "How do I leave space for serving dishes?",
+        "answer": "Picture the table loaded with everything, including extra bowls brought out later. Keep balloons strictly on the wall behind the table so the serving side stays open and clear."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Definitely—it helps start the conversation clearly. Share it with a photo of your own wall, check what suits your space and budget, and confirm any changes before paying the 50% advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-maninagar-ahmedabad",
+      "balloon-decoration-in-nikol-ahmedabad",
+      "balloon-decoration-in-prahlad-nagar-ahmedabad",
+      "balloon-decoration-in-satellite-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-maninagar-ahmedabad",
+    "title": "Balloon Decoration in Maninagar, Ahmedabad",
+    "excerpt": "Explore 13 balloon decoration ideas in Maninagar, Ahmedabad. Plan a photo spot for visiting families and check prices and booking terms.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Maninagar, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Maninagar, Ahmedabad",
+    "metaDescription": "Explore 13 balloon decoration ideas in Maninagar, Ahmedabad. Plan a photo spot for visiting families and check prices and booking terms.",
+    "keywords": [
+      "balloon decoration in maninagar ahmedabad",
+      "balloon decoration in Maninagar Ahmedabad",
+      "birthday decoration Maninagar Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "When relatives visit in small groups for a function in Maninagar, a photo corner fills up fast. Before picking colours, ask one simple question: where will the next family wait while one group clicks a picture?",
+    "contentSections": [
+      {
+        "id": "making-space-for-visiting-families",
+        "heading": "Making space for visiting families",
+        "level": 2,
+        "paragraphs": [
+          "Choose a corner where two people can wait without standing behind whoever holds the phone. Walk that short loop from the waiting spot to the photo wall and back to the chairs. Keep those corners uncluttered.",
+          "Start by picking two designs you like below. Look at each one from the view of both the family posing and the person taking the picture."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-maninagar-gathering",
+        "heading": "13 design ideas for your Maninagar gathering",
+        "level": 2,
+        "paragraphs": [
+          "1. Jasmine white: Trace a relaxed half circle above the gathering area, finishing one side higher than the other. Turn the longer end toward the quieter side of the wall. Work a little deep blue into the gaps between bigger balloons for soft depth.",
+          "2. Red greeting: Stretch a thin row of small balloons between two fuller bunches across the top of the wall. From across the room, that slim middle connects both sides nicely. Use butter yellow along the edge if red blends into the paint.",
+          "3. Peach welcome: Frame the gathering spot with two upright shapes, keeping one noticeably shorter. Leave more space between them than the width of your largest family group. Use ivory sparingly along the edge so peach stays clear on camera.",
+          "4. Mint shade: Sweep a slender tail out from a round cluster near the top, like a shooting star. Place the smallest balloons right at the pointed tip. Keep two tones of mint in separate patches for a cleaner pattern.",
+          "5. Yellow smile: Bring two lines together overhead like a wide letter V above visiting relatives. Spread the arms wider if you expect big group portraits. Add a few warm grey balloons along the top to catch room light softly.",
+          "6. Lilac bunches: Set three bunches climbing upward near one side of the wall. Make the final group fullest so the pattern gets a clear stopping point. Pair two tones of lilac with a little sage green where they meet.",
+          "7. Blue: Group the balloons into one large cloud between two smaller puffs above the family. Drop the side groups slightly lower so the centre rises gently. Small touches of peach help every curve stand out in photos.",
+          "8. Orange grove: Turn a horizontal line downward along the right edge of the photo wall. Check that an open route stays clear from the photo corner back to the seats. Place a few mint green balloons together as one clean spot of colour.",
+          "9. Soft pink: Place one compact oval slightly off centre on the photo wall. Single shapes like this work well in close portraits without crowding small living rooms. Break up large pink patches with little groups of white balloons.",
+          "10. Green garden: Start high on the wall with the biggest balloons and slope gently down to smaller ones. Test the span with a few relatives standing underneath first. Keep the middle green and save sky blue strictly for the outer edge.",
+          "11. Caramel cream: Let a thick bunch spill across the top left corner, narrowing steadily toward the centre. Check right away where the next family will wait so nobody brushes against it. Use caramel cream mostly with a little rose pink at the narrowest tip.",
+          "12. Plum velvet: Pair a tight round ball of colour with a longer curved bunch high on the wall. The smaller cluster balances out the heavier end of the curve. Keep light brown toward the back so plum velvet pops forward in photos.",
+          "13. Turquoise pool: Shape two soft hills joined by a narrow strip of balloons across the wall. Make one peak slightly taller if the shape looks too even. Fade turquoise gradually into coral moving from left to right."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost offers these three tiers in Ahmedabad. The designs above are suggestions rather than guaranteed inclusions. Confirm which parts of your chosen reference fit your package and check the final total before booking.",
+          "Plan for 30-90 minutes of setup. Check both when your gathering begins and when someone can open the room. Payment is 50% advance, with the rest due once the work is done."
+        ]
+      },
+      {
+        "id": "planning-in-maninagar",
+        "heading": "Planning in Maninagar",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If your building has more than one gate, share the entry details along with your date and time slot."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What measurements are useful for planning?",
+        "answer": "Send one wide photo of the wall with the usable width and height written beside it. Mark switches, curtains, doors, or shelves that need to stay uncovered so the decorator sizes everything properly."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Share the occasion, area, date, and the time someone can hand over the room. A photo taken a few steps back saves back-and-forth because it immediately shows how much wall space you have."
+      },
+      {
+        "question": "Can we take portraits while other guests are having tea?",
+        "answer": "Yes—put the photo spot on a side wall away from where tea and snacks are served. Leave open floor behind the person clicking photos so they do not bump into seated relatives."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Measure the open width first and share it with your wall photo. Ask to simplify the outline instead of squeezing too many shapes together, so the main colour shows clearly in close shots."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Send the reference right beside a picture of your own wall. Mark the section you like—even a quick circle on your phone—so the team knows which details matter most to you."
+      },
+      {
+        "question": "How do we stop the photo queue blocking the doorway?",
+        "answer": "Keep the photo wall away from the main door. Use a side wall where guests step in from one end for their photo and walk smoothly toward the seating from the other."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-nikol-ahmedabad",
+      "balloon-decoration-in-prahlad-nagar-ahmedabad",
+      "balloon-decoration-in-satellite-ahmedabad",
+      "balloon-decoration-in-thaltej-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-nikol-ahmedabad",
+    "title": "Balloon Decoration in Nikol, Ahmedabad",
+    "excerpt": "See 13 balloon decoration ideas for a party in Nikol, Ahmedabad. Leave space for games and family photos and compare package prices.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Nikol, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Nikol, Ahmedabad",
+    "metaDescription": "See 13 balloon decoration ideas for a party in Nikol, Ahmedabad. Leave space for games and family photos and compare package prices.",
+    "keywords": [
+      "balloon decoration in nikol ahmedabad",
+      "balloon decoration in Nikol Ahmedabad",
+      "birthday decoration Nikol Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Will your party in Nikol start with family pictures and turn into children's games ten minutes later? Pick a wall layout that stays safe and out of the way the moment someone drags the chairs aside.",
+    "contentSections": [
+      {
+        "id": "keeping-the-floor-free-for-games",
+        "heading": "Keeping the floor free for games",
+        "level": 2,
+        "paragraphs": [
+          "Push the chairs back first, then click your room photo for the decorator. Mark the widest patch of floor the kids will need. Even the lower tips of your balloon design should stay well clear of that play zone.",
+          "As you read the ideas below, pick your shape first. Once you know where the balloons will sit on the wall, narrowing down colours gets much easier."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-nikol-party",
+        "heading": "13 design ideas for your Nikol party",
+        "level": 2,
+        "paragraphs": [
+          "1. Red dash: Use two thin horizontal lines above the seating, with one roughly twice as long as the other. Keep the left ends lined up cleanly and leave the right ends uneven. Add a touch of pale gold at one end and leave the rest red.",
+          "2. Yellow bounce: Link two fuller bunches with a thin strand of smaller balloons high across the wall outside the play area. Put one end slightly higher for a gentle slope. Keep pale orange toward the back so yellow stands out in phone shots.",
+          "3. Blue ripple: Start with one wide band above where friends gather, then finish both ends with separate small bunches. Small gaps near the tips make the centre look fuller. Keep most of it blue with a small splash of warm grey off centre.",
+          "4. Pink: Group the balloons into one large cloud between two smaller puffs above friends and family. Give the middle bunch enough width to show well in close photos. Keep two shades of pink in separate patches for a bolder pattern.",
+          "5. Green field: Arrange a dotted row of separate round bunches of similar size high on the wall. Double-check the height with chairs pushed back for games. Work a little white between bigger green balloons for a softer overall look.",
+          "6. Orange sprint: Build a comet shape high outside the play zone with a round head and long thin tail. Leaving the entire floor bare keeps games safe and lively. Break up solid orange stretches with small clusters of silver balloons.",
+          "7. Purple: Draw a gentle diagonal across the upper third of the wall, shifting gradually from larger balloons to smaller ones. Keep the slope easy so the entire line fits in a wide photo. Repeat a hint of cream in two places to connect the look.",
+          "8. Cloud white: Shape a wide shallow V above the group, softening the bottom point with smaller balloons. Keep the point rounded with clear space below for smiling faces. Stick mostly with white and add a little rose pink right at the bend.",
+          "9. Teal: Begin with a narrow stripe outside the play area and widen it twice into two soft rounded peaks. Keep the dip wide enough to read from across the room. Mix two teal tones with a little butter yellow where they join.",
+          "10. Lime leap: Leave a clear gap of bare wall between one round bunch and another curved like a comma. That empty strip keeps both outlines sharp instead of blending together. Alternate small touches of lilac with wider sections of lime.",
+          "11. Cherry red: Give the seating area a tall border on one side and a shorter upright border opposite. Leaving the middle wide open keeps angled portraits spacious. Use ivory for the smallest balloons so cherry red drives the main shape.",
+          "12. Peach: Arrange three rounded groups climbing like steps toward one corner outside the play area. A gentle climb suits wide living room walls best. Add just enough deep blue so pale peach remains easy to spot from across the room.",
+          "13. Rainbow race: Run a shallow wave across the wall above the seating with one soft dip near the middle. Keep both ends safely high and clear of jumping kids. Group colours in short runs so every shade gets room to show properly."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three tiers for Ahmedabad. These 13 layouts are ideas to guide your choice, not guaranteed inclusions. Confirm which parts of your saved picture fit the quoted amount before confirming.",
+          "Allow 30-90 minutes for setup, counting back from guest arrival or your first photo moment. Payment is 50% advance, and the rest after completion."
+        ]
+      },
+      {
+        "id": "planning-in-nikol",
+        "heading": "Planning in Nikol",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Include your full address and nearest landmark so the team reaches the right gate easily."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with one main shade plus a small touch of a second colour. Test both beside your wall paint before deciding whether adding a third shade actually helps or crowds the photo."
+      },
+      {
+        "question": "Can I choose a package just from the pictures?",
+        "answer": "Do not rely on photos alone. Ask for a clear note covering the balloon arrangement and final total, then compare that against your reference before sending the advance."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Pick one end as your starting point, keep your favourite colour there, and trim down the rest rather than squashing everything together. Clean spacing looks far neater indoors."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Put the saved picture, agreed price, wall spot, contact person giving entry, and finish time in one quick message. Clear details prevent party-day mix-ups."
+      },
+      {
+        "question": "How do I keep the party colours visible during games?",
+        "answer": "Place the main shade in a broad line across the upper wall. Even when children spread across the whole room, that colour still frames every action photo clearly."
+      },
+      {
+        "question": "Where should we put the balloons if there are games?",
+        "answer": "Keep them strictly on a high stretch of wall away from the play area. Make sure extra balloons, loose strings, and popped pieces stay completely out of kids' reach."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-prahlad-nagar-ahmedabad",
+      "balloon-decoration-in-satellite-ahmedabad",
+      "balloon-decoration-in-thaltej-ahmedabad",
+      "balloon-decoration-in-vastrapur-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-prahlad-nagar-ahmedabad",
+    "title": "Balloon Decoration in Prahlad Nagar, Ahmedabad",
+    "excerpt": "Explore 13 evening balloon decoration ideas in Prahlad Nagar, Ahmedabad. Compare colours under warm lights and check setup time and prices.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Prahlad Nagar, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Prahlad Nagar, Ahmedabad",
+    "metaDescription": "Explore 13 evening balloon decoration ideas in Prahlad Nagar, Ahmedabad. Compare colours under warm lights and check setup time and prices.",
+    "keywords": [
+      "balloon decoration in prahlad nagar ahmedabad",
+      "balloon decoration in Prahlad Nagar Ahmedabad",
+      "birthday decoration Prahlad Nagar Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Planning an after-work celebration in Prahlad Nagar? Check how your wall looks under evening bulbs before ordering pastel shades off a daytime photo. Warm yellow lighting can turn white paint slightly creamy and shift how pale tones sit together.",
+    "contentSections": [
+      {
+        "id": "choosing-a-palette-for-evening-lights",
+        "heading": "Choosing a palette for evening lights",
+        "level": 2,
+        "paragraphs": [
+          "Hold a plain white sheet of paper near the wall under your usual evening lights. If the wall reads cream beside it, check closely how two pale balloon shades will stand apart after sunset.",
+          "Browse the ideas below and picture them in your space. You can always borrow colours from one design and pair them with the shape of another."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-prahlad-nagar-event",
+        "heading": "13 design ideas for your Prahlad Nagar event",
+        "level": 2,
+        "paragraphs": [
+          "1. Indigo night: Put two full bunches high on the evening backdrop and connect them with a thin trail of smaller balloons. A single slim row through the centre keeps plenty of wall visible. Start with peach on one side and blend into indigo.",
+          "2. Ivory glow: Set two upright lines framing the sitting area, with one ending clearly shorter than the other. Leave enough middle open for angled photos. Fade ivory slowly into pale gold left to right so evening light plays softly across it.",
+          "3. Amber gold: Form a soft cloud overhead with gentle rounded dips along the underside. Keep the upper edge neat and the lower half relaxed for after-work comfort. Use pale orange sparingly along the edge so amber stays sharp under bulbs.",
+          "4. Berry red: Place a wide strip above guests and finish both ends with separate small clusters. Small gaps near the tips make the middle appear fuller. Add just enough lilac along the outline so the colour holds neatly after dark.",
+          "5. Olive green: Use two thin horizontal lines above the seating, one roughly twice as long as the other. A slim gap keeps both lines distinct in phone pictures. Mix in a few silver balloons where you want light to catch gently.",
+          "6. Pink dusk: Build two uneven bunches on the backdrop: one round cluster and one curved like a comma. Leave a strip of bare wall between them so each outline reads cleanly. Stick to one shade if your wall already has heavy detail.",
+          "7. White moon: Climb three rounded bunches in steps toward one corner of the backdrop. Space them closer together near the ceiling. Keep light brown tucked toward the back so white stands forward clearly under warm lights.",
+          "8. Purple velvet: Start with a narrow stripe on the backdrop and widen it twice into two soft rounded peaks. Compare both shades under your actual evening bulbs first. For a calmer feel, stay close in tone and let sizes carry the look.",
+          "9. Orange evening: Cluster balloons into one large cloud between two smaller puffs above guests. Give the middle plenty of width for close portraits. Alternate touches of butter yellow with wider runs of orange to keep things warm and lively.",
+          "10. Teal shadow: Gather larger balloons at the upper left and taper smoothly toward the centre. Tuck the last few closely together for a clean finish. Use soft pink for smaller balloons so teal drives the main shape cleanly.",
+          "11. Peach light: Turn a horizontal line downward once it reaches the right edge of the backdrop. Check bulb warmth with a white sheet nearby first. Break up big peach areas with small clusters of deep blue so photos keep contrast.",
+          "12. Navy sky: Place small round balls of colour at regular intervals above the sitting area. Look at the wall after daylight fades since navy darkens quickly. Small patches of warm grey pick out the pattern gently.",
+          "13. Lilac glow: Put one compact oval slightly off centre on the backdrop. Simple shapes fit naturally into close portraits with friends. Pick a lighter lilac shade for the smallest balloons so the outline shows smooth depth."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Use these Event Wala Dost prices as a starting guide. Show the team your favourite shape and confirm what your quote actually covers, since these ideas are suggestions rather than fixed package items.",
+          "Setup takes 30-90 minutes, so count backwards from when you need the room ready. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "planning-in-prahlad-nagar",
+        "heading": "Planning in Prahlad Nagar",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your full address and nearest landmark so the team finds the right gate smoothly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I check what my budget covers?",
+        "answer": "Confirm the exact shape, colour mix, and rough wall width with the team. A package name alone will not tell you whether every part of a saved photo fits that price."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes—send it alongside a clear shot of your room. Mark the detail you care about most so the team can suggest what works realistically for your space."
+      },
+      {
+        "question": "How do I check colours if I can only visit during the day?",
+        "answer": "Close the curtains briefly and switch on the same lights you will use that evening. Hold something white beside the wall to see how warm the bulbs look."
+      },
+      {
+        "question": "Which colours can I check first under warm bulbs?",
+        "answer": "Compare cream beside white, and dark blue beside a brighter blue. Looking at colours in pairs shows quickly how much warm light shifts each shade."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send the event type, area, date, and entry timing for the team. One photo taken a few steps back explains your available wall space right away."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Try regular room lights without flash first and zoom into the brightest spot on screen. If colour disappears in glare, step slightly aside and click again."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-satellite-ahmedabad",
+      "balloon-decoration-in-thaltej-ahmedabad",
+      "balloon-decoration-in-vastrapur-ahmedabad",
+      "balloon-decoration-in-bodakdev-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-satellite-ahmedabad",
+    "title": "Balloon Decoration in Satellite, Ahmedabad",
+    "excerpt": "Planning balloon decoration in Satellite, Ahmedabad? Try 13 ideas that work across living and dining areas, with prices and setup time.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Satellite, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Satellite, Ahmedabad",
+    "metaDescription": "Planning balloon decoration in Satellite, Ahmedabad? Try 13 ideas that work across living and dining areas, with prices and setup time.",
+    "keywords": [
+      "balloon decoration in satellite ahmedabad",
+      "balloon decoration in Satellite Ahmedabad",
+      "birthday decoration Satellite Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Hosting people at home in Satellite? When your living room opens straight into the dining area, one single wall often does double duty. Before choosing balloon colours, look at that same wall from both rooms so the setup feels right from every seat.",
+    "contentSections": [
+      {
+        "id": "one-wall-seen-from-two-rooms",
+        "heading": "One wall seen from two rooms",
+        "level": 2,
+        "paragraphs": [
+          "Take two quick photos on your phone: one standing near the sofa, another sitting on a dining chair. Notice which stretch of wall shows up in both frames. Place your main colour right in that overlapping section and let the sides thin out smoothly.",
+          "As you go through the ideas below, settle on the shape first. Once the outline feels right for both views, picking colours becomes much simpler."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-satellite-celebration",
+        "heading": "13 design ideas for your Satellite celebration",
+        "level": 2,
+        "paragraphs": [
+          "1. Blue: Guide a thin horizontal line across the shared wall, lifting into two low humps before tapering off. Making one peak taller than the other keeps the look casual instead of rigid. Little pockets of rose pink break up the wider blue sections cleanly.",
+          "2. Saffron: Run a slender row of small balloons between two fuller bunches along the top edge. A single middle strip leaves plenty of clean paint visible from both sides of the flat. A few patches of butter yellow highlight each shift in shape.",
+          "3. Cream echo: Hug one outer edge of the shared wall with a narrow moon shape, leaving most of the wall bare. Face the hollow curve toward guests so it frames faces neatly. Alternating small hits of white with longer runs of cream keeps it light.",
+          "4. Green: Place a neat oval high on the shared wall, slightly off centre from where people gather. Walk back and check whether the green catches the eye from both the dining chairs and the sofa. A deeper green around the edge sharpens the outline.",
+          "5. Pink: Sweep a soft curve over the dining area and drop the left side slightly lower. That easy bend gives extra headroom to taller guests near the centre. Working pale orange between larger pink balloons softens the transition nicely.",
+          "6. Coral: Dip the centre of a wide V toward your guests and tuck smaller balloons neatly around the tip. Wider arms naturally fit larger family groups inside one frame. A few silver balloons along the upper edge catch room light gently.",
+          "7. Purple: Build a broad wedge high on the left of the shared wall, pointing its narrow tip inward. Going wide to slim directs attention straight toward the seating area. Keep ivory strictly along the edge so purple stays crisp on camera.",
+          "8. White drift: Step three clusters climbing up the shared wall, setting each slightly higher than the last. Pause to compare the view from your dining table against the view from the sofa. Use a lighter white for the smallest balloons at the tip.",
+          "9. Peach glow: Layer two thin rows above the dining table, stopping the shorter one halfway along the first. Line up the left ends sharply and leave the right ends uneven. Keep shades closely matched so balloon sizes carry the gentle pattern.",
+          "10. Soft grey: Set a wide bunch in the middle above guests, backed by smaller round groups on both sides. Put the fullest detail right where living and dining views overlap. Letting soft grey fade gradually into pale gold left to right adds quiet warmth.",
+          "11. Lemon lift: Leave a strip of plain wall between one round bunch and another curved like a comma. Placing the round bunch slightly higher connects both shapes cleanly without touching. Leave most of it lemon with one small splash of deep blue off centre.",
+          "12. Rust orange: Tuck a slim row beneath a much thicker strip above the dining table. End the lower line just short of the top strip on both sides for tidy balance. If your shared wall already has art or texture, keep everything one shade.",
+          "13. Teal link: Trace soft curtain-hem loops across the upper edge of the shared wall. Wide loops suit big family photos while smaller loops frame tighter portraits better. Keep the centre teal and save sage green strictly for the outer edge."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these Event Wala Dost tiers as a starting point when planning your budget. Share your preferred shape with the team and check honestly what the quote covers—the 13 layouts above are design ideas, not fixed package items.",
+          "Setup takes 30-90 minutes, so allow the full window before guests walk in. Payment works on 50% advance to lock the booking, with the remaining balance paid after the work is done."
+        ]
+      },
+      {
+        "id": "planning-in-satellite",
+        "heading": "Planning in Satellite",
+        "level": 2,
+        "paragraphs": [
+          "Along with Satellite, Event Wala Dost serves Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Drop your complete address and nearest landmark when messaging so the team reaches the right entrance."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I make two adjoining rooms feel connected?",
+        "answer": "Run one clear colour line high above furniture visible from both rooms. Adding a light accent closer to the dining side guides attention naturally from the sofa toward the table."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Start with your event date, area, and rough budget. Mention the one design detail you want to keep most, plus a wide photo showing both angles of the wall if possible."
+      },
+      {
+        "question": "What if the dining area is darker than the living room?",
+        "answer": "Place lighter accents toward the dimmer dining side and check them with dining lights switched on. Keep your stronger colour toward the brighter living room so both views stay balanced."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Use any saved photo to kick off the chat clearly. Check which pieces fit your actual wall size and budget, and settle any tweaks before transferring the 50% advance."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Keep up to 90 minutes free ahead of your event. If you want photos ready by six in the evening, have the room handed over by half past four and reconfirm timings beforehand."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with the shade you genuinely like best, pair it with one softer shade, and test both together under the exact lights you will use during the party."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-thaltej-ahmedabad",
+      "balloon-decoration-in-vastrapur-ahmedabad",
+      "balloon-decoration-in-bodakdev-ahmedabad",
+      "balloon-decoration-in-bopal-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-thaltej-ahmedabad",
+    "title": "Balloon Decoration in Thaltej, Ahmedabad",
+    "excerpt": "Choosing balloon decoration in Thaltej, Ahmedabad? See 13 designs for a hall, check the view from the back row and compare package prices.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Thaltej, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Thaltej, Ahmedabad",
+    "metaDescription": "Choosing balloon decoration in Thaltej, Ahmedabad? See 13 designs for a hall, check the view from the back row and compare package prices.",
+    "keywords": [
+      "balloon decoration in thaltej ahmedabad",
+      "balloon decoration in Thaltej Ahmedabad",
+      "birthday decoration Thaltej Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Booking a hall for a function in Thaltej? Before finalizing a design from close-up phone shots, walk right to the back row and look forward. Tiny delicate details often vanish from fifty feet away, while one bold, clean curve reads clearly across the entire room.",
+    "contentSections": [
+      {
+        "id": "designing-for-the-back-row",
+        "heading": "Designing for the back row",
+        "level": 2,
+        "paragraphs": [
+          "Stand near the last row of chairs, snap a wide phone photo, and shrink it down slightly on screen. If your chosen pattern blurs together, group colours into bigger sections with a sharper outer shape instead of scattering small clusters everywhere.",
+          "Look through the 13 layouts below and picture them on your actual hall wall. Feel free to mix a favourite outline from one idea with a colour palette from another."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-thaltej-event",
+        "heading": "13 design ideas for your Thaltej event",
+        "level": 2,
+        "paragraphs": [
+          "1. Royal blue: Set a comet shape across the upper hall wall—one full round head trailing into a slender tail. Check whether guests at the back can still spot the blue above seated shoulders. Pair two tones of royal blue with a hint of warm grey where they meet.",
+          "2. Bold red: Run a sloping band across the upper wall, trimming balloon sizes gradually toward the end. Take one wide test picture from the doorway to see how clearly the line shows. Repeat a small splash of sky blue in two spots to balance the bold red.",
+          "3. Clear yellow: Place a neat egg shape high on the wall, just past one shoulder of the main group. Tilting the narrower end slightly upward adds friendly lift without feeling crowded. Keep the core yellow and save mint green for the outside edge.",
+          "4. Deep teal: Leave a wide strip of plain wall between one round bunch and another shaped like a comma. The smaller cluster quietly offsets the heavier end of the curve. Staying with close teal tones lets changing balloon sizes do the visual work cleanly.",
+          "5. Bright pink: Spill a thick cluster across the top left edge of the hall wall, slimming smoothly toward the centre. Pull the last few balloons snugly together for a crisp finish. Use a paler pink for the smallest sizes so the curve reads cleanly from afar.",
+          "6. Forest green: Climb three clusters up the hall wall like steps heading toward one corner. A shallow slope works much better than a steep one when your wall is wider than it is tall. Slip in a few light brown balloons where the eye can pause naturally.",
+          "7. Purple: Set two smaller clusters flanking a noticeably wider middle bunch above the guests of honour. Lower those side pieces slightly so the centre lifts into a gentle peak. Keep almost everything purple with just one touch of sage green at an outer tip.",
+          "8. White: Layer a short horizontal strip directly above a longer row behind the front seating. Step back to the final row to confirm both lines read clearly without merging into one blob. Add one small pop of deep blue slightly off centre.",
+          "9. Orange: Stretch a wide band above the guests of honour, breaking off into small separate bunches at both ends. Small gaps near the tips make the middle section feel stronger from across the room. Group a few pale gold balloons together as one distinct accent.",
+          "10. Navy: Arc a gentle curve over the front seating, taking the left side slightly lower than the right. That smooth bend preserves breathing room above people standing in the middle. Alternate slim touches of pale orange with wider stretches of deep navy.",
+          "11. Warm gold: Link two full sections across the top wall with a single narrow row of small balloons. Leaving the centre slim exposes clean wall behind, which looks refined from far seating. Separate two shades of gold into distinct blocks for sharper distance contrast.",
+          "12. Coral: Underline a broad coral band behind the front seating with a thin line of much smaller balloons. Leave a narrow gap between both rows so they stay separate in wide shots. Make the smaller underline butter yellow so coral stays front and centre.",
+          "13. Lime green: Frame the top right corner with a short curve that turns smoothly downward. Keeping one arm noticeably longer guides attention straight back toward the guests. Stick to one single lime shade if the hall backdrop already has panels, curtains, or prints."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three pricing tiers across Ahmedabad. Share your preferred shape with the team and ask clearly what fits the quoted amount, since these ideas are design suggestions rather than fixed package inclusions.",
+          "Allow 30-90 minutes for setup, counting back from guest arrival or your first photograph—whichever comes first. Payment is 50% advance, with the rest paid once the work is done."
+        ]
+      },
+      {
+        "id": "planning-in-thaltej",
+        "heading": "Planning in Thaltej",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost handles bookings across Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. When checking dates, share your exact hall address, event date, and finish deadline."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Keep your chosen photo, agreed total, exact wall area, contact person opening the hall, and completion time together in one message. Having all five points confirmed prevents day-of confusion."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Count back from the very first moment guests walk in or cameras come out. If you are planning a surprise, arrange for someone to hand over the hall keys well before the setup window starts."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Pick the single strongest part of your reference layout and request a shorter version. One bold, readable curve almost always works better than cramming several tiny details into a tight hall corner."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with one main shade and a smaller dose of a second colour. Test both beside the hall backdrop before deciding whether adding a third shade adds contrast or just clutter."
+      },
+      {
+        "question": "How do I make a wide hall feel right for a small group?",
+        "answer": "Let the width of the occupied chairs guide your layout instead of trying to cover the entire wall. Focusing colour directly above where people actually sit keeps photos tight and warm."
+      },
+      {
+        "question": "What will people sitting at the back notice first?",
+        "answer": "Almost always the largest block of contrasting colour. Keep that main patch directly above your gathering spot so late guests spot where the celebration sits the second they walk in."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-vastrapur-ahmedabad",
+      "balloon-decoration-in-bodakdev-ahmedabad",
+      "balloon-decoration-in-bopal-ahmedabad",
+      "balloon-decoration-in-chandkheda-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-vastrapur-ahmedabad",
+    "title": "Balloon Decoration in Vastrapur, Ahmedabad",
+    "excerpt": "Plan balloon decoration in Vastrapur, Ahmedabad around a favourite chair. See 13 portrait ideas, setup times and Event Wala Dost prices.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Vastrapur, Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Vastrapur, Ahmedabad",
+    "metaDescription": "Plan balloon decoration in Vastrapur, Ahmedabad around a favourite chair. See 13 portrait ideas, setup times and Event Wala Dost prices.",
+    "keywords": [
+      "balloon decoration in vastrapur ahmedabad",
+      "balloon decoration in Vastrapur Ahmedabad",
+      "birthday decoration Vastrapur Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "For an intimate celebration in Vastrapur, one favourite armchair can decide your entire layout. Place it where the daylight or lamp light feels nicest, sit down, and notice which wall naturally frames your shoulders.",
+    "contentSections": [
+      {
+        "id": "framing-a-favourite-seat",
+        "heading": "Framing a favourite seat",
+        "level": 2,
+        "paragraphs": [
+          "Angle the chair slightly and click one quick test portrait with someone sitting in it. Look at both armrests and the space above the backrest. Often one side carries noticeably more blank wall for colour than the other.",
+          "As you browse the 13 layouts below, pick your outline first. Once the curve fits your chair comfortably, matching colours gets much easier."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-vastrapur-celebration",
+        "heading": "13 design ideas for your Vastrapur celebration",
+        "level": 2,
+        "paragraphs": [
+          "1. Honey cream: Trace a loose half circle overhead, letting one end finish higher than the other. Picking a cream shade that echoes a quiet detail in your cushion keeps the portrait calm. Tuck a few lilac balloons along the top edge to catch gentle light.",
+          "2. Pink cushion: Start with a slim horizontal stripe and widen it twice into two soft rounded peaks. Pivot the chair slightly to see where extra pink peeks neatly behind your shoulders. Cluster a few peach balloons together so they read cleanly as one accent.",
+          "3. Blue cotton: Climb three separate clusters up the portrait wall like neat steps toward the ceiling, spacing them tighter near the top. Keeping most of the pattern blue leaves portraits calm and uncluttered. Slip one small splash of ivory slightly off centre.",
+          "4. Sage leaf: Gather the biggest balloons high on the left edge and taper gradually toward the middle. Bring the last few tight together for a clean, pointed finish. Just enough pale orange along the border keeps soft sage distinct from light walls.",
+          "5. Terracotta orange: Run a slender crescent downward along one side of the portrait wall, leaving the top completely open. Extra fullness halfway down makes that inward bend show clearly on phone screens. Blend two shades of terracotta with a sliver of deep blue where they join.",
+          "6. Plum silk: Set one compact oval high on the wall, slightly off centre behind the seat. Simple ovals fit comfortably inside close birthday or milestone portraits without crowding. Keep plum dominant and tuck a little rose pink at the narrowest point.",
+          "7. White lace: Shape soft curtain-hem loops across the upper wall behind the chair, finishing with full loops at both ends for clean edges. Staying within gentle close tones lets varied balloon sizes create subtle depth in portrait lighting.",
+          "8. Warm brown: Take a diagonal slope across the upper portrait wall, shrinking balloon sizes gradually as it descends. Point the narrower end toward whichever side you want guests looking. Repeating a soft hint of cream twice ties the layout together naturally.",
+          "9. Peach linen: Space round bunches evenly across the upper wall like bold dots across a page, matching empty gaps to cluster size. Let peach ease gently into light brown moving left to right for a warm, grounded home look.",
+          "10. Olive branch: Add a thin underline of smaller balloons below a broad olive band above the armchair. Align both rows neatly on one side while staggering the other end slightly. Stick strictly to olive if your chair fabric or wall already feels busy.",
+          "11. Lilac velvet: Leave generous blank wall between one round bunch and another curved like a comma. Click a quick test seated photo keeping both chair arms inside the frame. Blending a paler lilac in between softens the step from big to small sizes.",
+          "12. Rust red: Spread a fan of short balloon rows radiating from one side behind the portrait spot, leaving slivers of bare wall between rows so it feels airy. Touch one outer end lightly with white and leave the rest plain rust red.",
+          "13. Mint: Extend a line smoothly across the wall and curve it down at the far right edge, stopping comfortably above face level so it never hides anyone's eyes or hair. Small breaks of crisp white give the eye natural rest spots."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost uses these three packages across Ahmedabad. Always show your chosen layout to the team and confirm what fits your quoted figure—these 13 designs are ideas rather than fixed package inclusions.",
+          "Allow 30-90 minutes for setup, counting back from when photos or guests begin. Payment is 50% advance, with the rest paid after completion."
+        ]
+      },
+      {
+        "id": "planning-in-vastrapur",
+        "heading": "Planning in Vastrapur",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost serves Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your exact address, date, and preferred ready time when checking slots."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Snap one wide photo showing the chair and full wall height, then jot down usable width beside it. Highlight doors, switches, or shelves that must remain clear so sizing stays accurate."
+      },
+      {
+        "question": "Will a high chair back hide the design?",
+        "answer": "Sit down and note where the top of the backrest sits relative to your shoulders. Begin the main curve clearly above that line so the balloons frame you rather than disappearing behind upholstery."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Lift the single strongest curve out of your reference photo and ask for a shorter span. One neat outline reads far cleaner behind an armchair than several squeezed shapes."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Confirm exact location, colours, balloon shape, final total, and finish deadline in one clear text before the event date so everyone shares the same expectations."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Work backwards from the earliest moment photos need to start, keeping the entire 30-90 minute window free where possible and confirming entry access ahead of arrival."
+      },
+      {
+        "question": "Can we use a patterned chair in the picture?",
+        "answer": "Yes—pull one quieter accent shade directly from the chair pattern and repeat it in the balloons. Keeping a slim wall gap around the chair back separates both outlines neatly."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-bodakdev-ahmedabad",
+      "balloon-decoration-in-bopal-ahmedabad",
+      "balloon-decoration-in-chandkheda-ahmedabad",
+      "balloon-decoration-in-gota-ahmedabad"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-price-in-ahmedabad",
+    "title": "Balloon Decoration Price in Ahmedabad",
+    "excerpt": "Check balloon decoration prices in Ahmedabad, from Silver at Rs 1,999 to Luxury at Rs 9,999+. Compare 13 designs and learn what to ask before booking.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration Price in Ahmedabad",
+    "metaDescription": "Check balloon decoration prices in Ahmedabad, from Silver at Rs 1,999 to Luxury at Rs 9,999+. Compare 13 designs and learn what to ask before booking.",
+    "keywords": [
+      "balloon decoration price in ahmedabad",
+      "balloon decoration in Ahmedabad",
+      "balloon decoration price Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Two balloon photos can look almost identical on a small phone screen. Look closer though: one might sit above a narrow stool corner, while the other stretches across an entire hall wall. Before asking for a quote, make sure you know which scale you are actually pricing.",
+    "contentSections": [
+      {
+        "id": "comparing-designs-on-the-same-budget",
+        "heading": "Comparing designs on the same budget",
+        "level": 2,
+        "paragraphs": [
+          "Say you love the top arch in one picture and the two side bunches in another. Circle the main piece first. Get a plain written note explaining what fits your budget before tacking on extras so comparisons stay honest.",
+          "As you scroll through the 13 layouts below, picture each inside your real space. You can easily pair a shape from one idea with colours borrowed from another."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three package figures as a starting guide for Ahmedabad. Always share your preferred photo and ask directly what the quoted price covers—these ideas are suggestions, not a checklist of guaranteed inclusions.",
+          "Setup takes 30-90 minutes, so plan enough buffer before guests show up. Payment is 50% advance, and the remaining balance is paid after the work is done."
+        ]
+      },
+      {
+        "id": "13-design-ideas-to-compare-before-asking-for-a-quote",
+        "heading": "13 design ideas to compare before asking for a quote",
+        "level": 2,
+        "paragraphs": [
+          "1. Ivory: Frame your chosen photo area with one tall upright border and a shorter matching side opposite. Leave enough middle width for your group so nobody overlaps the balloons awkwardly. Repeating a touch of white twice ties the quiet layout together cleanly.",
+          "2. Two blues: Meet two tapered lines in a soft overhead point, like a wide relaxed V. Spreading the arms wider frames larger groups comfortably in phone shots. Small patches of cream highlight shifts between balloon sizes cleanly.",
+          "3. A hint of red: Run a shallow wave above the photo spot with just one gentle dip near the middle. Keep both ends rising slightly so they remain visible even in tight vertical phone shots. A thin border of warm grey prevents red from blending into darker walls.",
+          "4. Peach: Leave the top edge nearly bare and sweep one tall narrow crescent along an outer side. Taper both tips cleanly while building fullness around the widest curve. Combine two peach tones with a hint of lilac where they meet.",
+          "5. Mint: Stretch a broad band overhead with tiny clusters breaking off at both outer edges. Keep those ends modest if most photos will be shot upright on phones. Using a deeper mint along the outer layer creates a crisp silhouette.",
+          "6. Yellow: Set a clear strip of blank wall between one round bunch and another curved like a comma. Placing the round bunch slightly higher keeps both shapes connected naturally without touching or crowding.",
+          "7. Soft grey: Spread a fan of short balloon rows radiating from one side above the group, keeping slim strips of background visible between rows so it feels airy. Touch one outer end lightly with coral while leaving the rest plain soft grey.",
+          "8. Coral: Offset a neat oval slightly to one side of the photo wall, tilting the narrow tip slightly upward for subtle energy. Mixing in a handful of deep blue balloons gives the eye calm contrast spots.",
+          "9. White highlights: Place a slim underline of smaller balloons beneath a broader white band overhead. Line up one end neatly while staggering the opposite side slightly. Using a softer pale shade between sizes smooths the visual transition nicely.",
+          "10. Lilac layers: Finish the top right corner with a soft rounded curve turning downward into a short tail. Making one arm longer leads attention inward toward the people posing. Keep lilac dominant and tuck a touch of pale gold at the narrowest tip.",
+          "11. Forest green: Shape a repeating scalloped line of small downward curves across the upper backdrop. If your budget needs a tighter span, mark which middle section matters most before trimming the sides. Just enough white keeps dark green readable from a distance.",
+          "12. Orange: Build a dense cluster spilling across the top left edge and slim it steadily toward the centre. Show the exact start and stop points when requesting a price so quotes match reality. Keeping butter yellow toward the back helps orange stand out clearly.",
+          "13. Rose pink: Start from a narrow stripe and flare it twice into two gentle rounded peaks. Always ask directly whether that exact outline falls inside the package you are eyeing. Keep everything one rose shade if the room wall already carries heavy patterns."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost serves Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Send your exact area along with a note on when someone can grant entry for setup."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I compare two package quotes?",
+        "answer": "Give both quotes the exact same wall width and reference picture. Check carefully whether each note covers the entire photo or only the main highlighted section before comparing numbers."
+      },
+      {
+        "question": "How do I narrow down a long list of colours?",
+        "answer": "Begin with one main shade plus a small splash of a second tone. Hold both against your room wall first before deciding whether adding a third shade helps or feels noisy."
+      },
+      {
+        "question": "Can I choose a package just from the pictures?",
+        "answer": "No—always confirm the agreed shape, colours, and width clearly with the team. A package name alone never tells you if every piece of an online photo fits that figure."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Pull the single piece you love most and shrink its span cleanly rather than squeezing five shapes onto a small wall. One strong curve reads far better indoors."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Keep up to 90 minutes free ahead of photos. If everything needs to be ready by six, open access by half past four and reconfirm timings beforehand."
+      },
+      {
+        "question": "What does the plus sign on Luxury mean?",
+        "answer": "Rs 9,999 is simply the starting figure for the Luxury tier. Always confirm the final exact price for your chosen arrangement before locking your party budget."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "best-balloon-decoration-in-ahmedabad",
+      "balloon-decoration-at-home-in-ahmedabad",
+      "balloon-decoration-ideas-for-birthday-at-home-in-ahmedabad",
+      "balloon-decoration-in-ahmedabad-near-me"
+    ]
+  },
+  {
+    "slug": "balloon-ring-decoration-ideas-in-ahmedabad",
+    "title": "Balloon Ring Decoration Ideas in Ahmedabad",
+    "excerpt": "See 13 balloon ring ideas for Ahmedabad celebrations. Compare a slim outline with fuller curves and plan space for people, photos and your budget.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon ring decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Ring Decoration Ideas in Ahmedabad",
+    "metaDescription": "See 13 balloon ring ideas for Ahmedabad celebrations. Compare a slim outline with fuller curves and plan space for people, photos and your budget.",
+    "keywords": [
+      "balloon ring decoration ideas in ahmedabad",
+      "balloon ring decoration ideas Ahmedabad",
+      "ring backdrop decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "How much of the circle should stay visible? A light patch on one edge highlights the clean outline of a ring, while a fuller sweep can easily frame a larger family group standing together.",
+    "contentSections": [
+      {
+        "id": "using-the-open-centre-of-a-ring",
+        "heading": "Using the open centre of a ring",
+        "level": 2,
+        "paragraphs": [
+          "Try a simple trick before booking: draw a rough circle over a photo of your room on your phone and mark two dots where faces will sit. If the rim cuts across either dot, you need a wider open centre. Always confirm the exact size and support arrangement with your decorator first.",
+          "Shortlist two layouts from the list below, then picture each one from both sides: the people standing inside the circle and whoever clicks the photo."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-ring",
+        "heading": "13 design ideas for the ring",
+        "level": 2,
+        "paragraphs": [
+          "1. Green ring: Place two round clusters near the shoulders of the circle with a clear gap between them across the top. The eye still finishes the ring curve naturally. If the wall behind already has frames or busy paint, keep the clusters one single green shade.",
+          "2. Peach ring: Trace a thin band around most of the ring, thickening into one fuller section just past the top right edge. Even from an angle, that fuller patch gets a crisp start and end. Alternate touches of butter yellow across wider runs of soft peach.",
+          "3. Blue ring: Keep most of the colour across the upper arch while leaving both lower sides slim and airy. Check how much of the full ring actually fits inside an upright phone shot. Small pops of peach pick out the curve nicely.",
+          "4. Rose ring: Pack a thick sweep across the upper left quarter that narrows down cleanly toward the crown. Let the opposite edge stay bare so the ring outline peeks through from the front. Keep the centre rose and tuck a little lilac along the outer border.",
+          "5. Ivory ring: Give the ring a full crown right at the top and taper evenly down both sides. Step directly in front to check that left and right ends finish level. Staying within close ivory tones lets changing balloon sizes do the visual work softly.",
+          "6. Lemon ring: Build a double curve across the top rim and stop the outer row just before the inner one finishes. That small length gap creates gentle stepped ends. Add just enough coral so pale lemon holds a clear outline from across the room.",
+          "7. Violet ring: Run one long curve down the right arc and balance it with a short matching patch high on the left. That smaller piece sits right above the fullest stretch on the opposite side. A thin edge of mint green separates violet cleanly from darker walls.",
+          "8. Red ring: Start with one big bunch on the left shoulder and trail progressively smaller clusters across the crown. Leave slightly wider gaps between pieces as they shrink in size. Let red fade smoothly into silver moving left to right.",
+          "9. Orange ring: Split the balloons into three main sections along the circle, placing the widest bunch slightly off centre. Check that clear space stays visible between the balloons and everyone's heads. Leave nearly everything orange with a small splash of sky blue off centre.",
+          "10. Mint ring: Break the ring outline into short, equal-width bands spaced evenly around the curve. Step back a few feet to make sure each band follows the bend naturally without crowding. Start with ivory at one side and ease into mint along the rest.",
+          "11. Pink ring: Alternate large and small clusters around the outer edge, much like beads strung evenly around a necklace. Mirror the exact rhythm on both sides if you prefer tidy symmetry. A deeper pink around the outer rim sharpens the whole silhouette.",
+          "12. Gold ring: Give the outer line a scalloped edge built from repeating rounded bunches while keeping the inside curve smooth. That plain inner border keeps faces clear against simple background space. Slip a few sage green balloons near the top to catch room light softly.",
+          "13. White ring: Line the inside edge with smaller balloons and pack larger ones along the outer rim. Walk back with your phone camera until the entire outer circle fits comfortably inside the screen. Use crisp white mainly with a tiny hint of soft green at the narrowest bend."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three pricing tiers across Ahmedabad. Always show your chosen ring reference to the team and confirm what the quote covers—these 13 designs are ideas, not fixed package inclusions.",
+          "Setup takes 30-90 minutes, counting back from guest arrival or your earliest photo moment. Payment is 50% advance, with the rest paid once the work is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your address and note when someone can let the team in."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should people stand in relation to the ring?",
+        "answer": "Stand a short step forward from the circle so the full outline sits cleanly behind everyone's shoulders. Ask whoever clicks the photo to step back until a comfortable gap shows above the tallest head."
+      },
+      {
+        "question": "Should the ring be centred on the wall?",
+        "answer": "Centre it behind where people actually pose, not blindly at the wall's midpoint. If a door, shelf, or tall cabinet cuts into one side, shifting the ring slightly gives much cleaner portraits."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Send your event date, area, and rough budget first. Mention the single favourite detail you want kept from the ring photo, plus a clear picture showing your room space."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes—send it beside a wide photo of your own spot. Mark the exact curve or colour patch you like best so the decorator knows what matters most to you."
+      },
+      {
+        "question": "How do I check what my budget covers?",
+        "answer": "Request a plain note spelling out the agreed balloon layout and final total before sending money. Check both against your reference photo so there are zero surprises on event day."
+      },
+      {
+        "question": "What measurements are useful for planning?",
+        "answer": "Note the usable floor width and clear ceiling height where the ring will sit. Also flag ceiling fans, wall shelves, switches, or doorways that need room to stay clear and open."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-arch-decoration-ideas-in-ahmedabad",
+      "anniversary-decoration-ideas-at-home-in-ahmedabad",
+      "anniversary-decoration-in-ahmedabad",
+      "balloon-decoration-for-anniversary-at-home-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "best-balloon-decoration-in-ahmedabad",
+    "title": "Best Balloon Decoration in Ahmedabad",
+    "excerpt": "Find the best balloon decoration for your Ahmedabad venue. Compare 13 ideas by size, light and photo space, with prices from Rs 1,999.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Best Balloon Decoration in Ahmedabad",
+    "metaDescription": "Find the best balloon decoration for your Ahmedabad venue. Compare 13 ideas by size, light and photo space, with prices from Rs 1,999.",
+    "keywords": [
+      "best balloon decoration in ahmedabad",
+      "balloon decoration in Ahmedabad",
+      "balloon decoration price Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A setup that feels just right at an intimate family dinner can look tiny inside a big party hall. The smartest way to pick the right design is comparing your saved photos honestly against the room you actually have.",
+    "contentSections": [
+      {
+        "id": "judging-a-design-against-your-space",
+        "heading": "Judging a design against your space",
+        "level": 2,
+        "paragraphs": [
+          "Try covering the sofa, rug, and lighting in an online photo with your thumb. Do you still like the balloons themselves, or was it the fancy room around them? That quick check makes explaining your taste much easier.",
+          "You also do not have to copy everything from one image. Feel free to grab a shape from one idea below and match it with colours from another."
+        ]
+      },
+      {
+        "id": "13-design-ideas-to-compare-side-by-side",
+        "heading": "13 design ideas to compare side by side",
+        "level": 2,
+        "paragraphs": [
+          "1. White simplicity: Layer a short horizontal strip above a longer balloon row behind the photo area. Leaving a slim strip of bare paint between them keeps both lines clear in phone photos. Use silver for the smallest balloons so crisp white leads the shape.",
+          "2. Blue contrast: Pack the biggest balloons into the upper left corner and taper smoothly toward the middle. A bold start tapering to a neat tip points attention inward toward people posing. Grouping a few light brown balloons together forms one calm contrast spot.",
+          "3. Green balance: Sweep a slender tail out from a round upper cluster, shaped like a shooting star. Give that tail a soft bend so it stands apart from straight walls and window frames. Little groups of coral break up wider stretches of green cleanly.",
+          "4. Pink detail: Connect two fuller bunches along the top with a slim string of tiny balloons. Lifting one side slightly higher tilts the bridge naturally. Keeping pink shades closely matched lets changing balloon sizes create subtle visual rhythm.",
+          "5. Orange rhythm: Set two uneven bunches on the wall: one compact round cluster and one curved like a comma. Check how much fullness fits comfortably without crowding seating below. Keep both strictly orange if the wall already carries frames or textured paint.",
+          "6. Cream softness: Hang a slightly lopsided half moon above the photo zone to pull focus smoothly toward one side of the frame. Compare it mentally against a fuller shape on that exact same wall. Tucking deep blue toward the back helps soft cream pop forward.",
+          "7. Red focus: Climb three bunches upward from one side of the main wall like easy steps. A gentle slope works best when your room is wider than it is tall. Keep nearly everything red with just one small splash of sage green slightly off centre.",
+          "8. Lilac shade: Fan out short rows of balloons from a single side high above the group. Vary row lengths so individual tips read distinctly even inside wide group photos. Leave the middle lilac and save warm grey for the outer edge.",
+          "9. Yellow accent: Place a slim moon curve along one outer side of the wall, leaving most of the background open and clean. Adding slightly more fullness halfway up makes the inward arc show clearly. A thin edge of pale orange sharpens yellow on cream paint.",
+          "10. Teal depth: Carry a steady belt of colour overhead, tapering off into small separate clusters on both sides. Small gaps near the tips make the middle patch look noticeably richer. Combine two tones of teal with a light touch of butter yellow where they meet.",
+          "11. Gold warmth: Frame your photo spot with two upright balloon columns, keeping one noticeably shorter than the other. Leave ample open wall between them for slightly angled portraits. Using a lighter gold for the smallest balloons softens the edges nicely.",
+          "12. Peach light: Place one wide central bunch above guests and place smaller round groups flanking each side. Think about how well that silhouette reads in both wide group shots and tight close-ups. Working a hint of lilac between big balloons adds gentle softness.",
+          "13. Purple: Begin with a narrow stripe along the wall and widen it twice into two soft rounded peaks. Make the dip wide enough to stay readable from the opposite side of the room. Repeat a small hint of pale gold in two spots to link everything."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Start with these three tiers when comparing options with Event Wala Dost in Ahmedabad. Show the team your preferred layout and confirm what the quoted amount covers—the designs here are ideas, not fixed inclusions.",
+          "Setup takes 30-90 minutes, so keep the full window open before your guests arrive. Payment is 50% advance, with the remaining balance paid after completion."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost serves Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Include your building name and any gate entry rules when checking your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I choose a full wall or a small cluster?",
+        "answer": "Match the setup to the photos you will actually click most. If family shots are mostly tight portraits, a huge wall edge might barely show inside the frame, whereas a crisp cluster sits neatly right behind faces."
+      },
+      {
+        "question": "How do I choose between two designs I like equally?",
+        "answer": "Sketch both roughly over a single photo of your wall. Pick whichever leaves comfortable room for people to stand and still displays its signature colours clearly in close shots."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Borrow one main shade from something already inside the frame—an outfit, cushion, or curtain. Add a quieter second colour beside it so the first shade stands out without competing."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send the event occasion, your area, preferred date, and earliest room access time. Adding one wide photo clicked a few steps back immediately shows available space clearly."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Definitely—point out the exact piece that caught your eye, like the top curve or colour pairing. Then ask honestly what adapts cleanly to your room and budget."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Put the exact location, colour mix, balloon shape, final total, and target ready time together in one note before paying the advance so everyone works off the same plan."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-at-home-in-ahmedabad",
+      "balloon-decoration-ideas-for-birthday-at-home-in-ahmedabad",
+      "balloon-decoration-in-ahmedabad-near-me",
+      "balloon-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-at-home-in-ahmedabad",
+    "title": "Birthday Decoration at Home in Ahmedabad",
+    "excerpt": "Hosting a birthday at home in Ahmedabad? Try 13 balloon layouts around your sofa and dining table, with costs, setup time and booking details.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Decoration at Home in Ahmedabad",
+    "metaDescription": "Hosting a birthday at home in Ahmedabad? Try 13 balloon layouts around your sofa and dining table, with costs, setup time and booking details.",
+    "keywords": [
+      "birthday decoration at home in ahmedabad",
+      "birthday decoration Ahmedabad",
+      "birthday balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "By the time the birthday cake actually comes out at home, the dining table is usually crowded with snacks, plates, and napkins. Picking a wall spot that still works smoothly when every chair is full makes the whole evening easier.",
+    "contentSections": [
+      {
+        "id": "planning-around-your-furniture",
+        "heading": "Planning around your furniture",
+        "level": 2,
+        "paragraphs": [
+          "Before choosing corners, put out a few plates on the table and pull the chairs back as far as guests normally do. The stretch of clean wall still clearly visible above that last chair is usually your best starting spot.",
+          "Pick any design from the list below and imagine it behind your sofa or table. You can always lift a shape from one idea and pair it with colours from another."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-a-family-birthday",
+        "heading": "13 design ideas for a family birthday",
+        "level": 2,
+        "paragraphs": [
+          "1. Sunday sunshine: Arc a warm yellow curve overhead, dipping the left end slightly lower than the right. That open opposite side creates comfortable standing room for family portraits. Leave nearly everything yellow with one small splash of soft pink off centre.",
+          "2. Pink lemonade: Place a neat egg shape high on the living room wall, just beyond one shoulder of the group. Check how clearly it shows from the sofa where relatives normally click phone photos. Blend two shades of pink with a touch of cream where they meet.",
+          "3. Denim blue: Cluster one generous bunch right above the family, framed by smaller round groups on both sides. Setting side pieces slightly lower raises the middle into a soft peak. Start with ivory at one edge and ease steadily into denim blue.",
+          "4. Apricot cream: Build a broad wedge high on the left of the living room wall, tapering inward toward the centre. Pull dining chairs back to test the sightline during dinner. Keeping close warm tones lets changing balloon sizes create gentle texture.",
+          "5. Green apple: Shape a scalloped row of small downward curves across the upper wall, finishing with full loops at both ends for tidy closure. Choosing a deeper green around the outer balloons sharpens the outline cleanly against light paint.",
+          "6. Coffee brown: Run a relaxed shallow wave above the birthday table with one gentle dip near the middle. Keep table space directly below free so setting down the cake feels unhurried when everyone gathers to sing. Small silver clusters break up brown nicely.",
+          "7. Cherry red: Stretch a thin row of tiny balloons between two fuller sections high across the living room wall. From across the flat, that slim middle ties both ends together cleanly. Alternate small touches of peach between wider sections of cherry red.",
+          "8. Lavender mist: Build a soft cloud bank over the birthday table using smaller clusters tucked below one larger bunch. Keep the upper edge rounded and the underside loose for a warm home look. Fade lavender gently into light brown moving left to right.",
+          "9. Butter yellow: Start with a slim stripe on the living room wall and widen it twice into two gentle rounded peaks. Space those peaks slightly wider than two people's shoulders so close photos frame faces neatly. Tuck a hint of coral between larger balloons.",
+          "10. Sky blue: Underline a broad blue band above the table with a narrow strip of smaller balloons, keeping a slim gap so both rows read separately in pictures. Scattered little patches of rose pink highlight each turn in the pattern.",
+          "11. Pearl white: Sweep a comet layout high across the wall—one full round head followed by an angled thin tail that draws eyes smoothly across the background. Placing a few mint green balloons close together gives one crisp accent spot.",
+          "12. Watermelon pink: Stretch a wide strip directly above the family and cap both sides with separate small bunches. Even when relatives fill the entire middle during group shots, outer details stay visible. Keep the centre pink and save sage green for outer edges.",
+          "13. Deep teal: Layer two slim horizontal rows above the cake table, ending the shorter row roughly halfway along the first. Line up the left ends sharply and leave right ends uneven for a relaxed finish. Repeat pale gold twice to link everything together."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost offers these three packages across Ahmedabad. If you are working from an online reference photo, highlight your favourite piece and confirm both inclusions and the final price before booking.",
+          "Setup takes 30-90 minutes, so keep the full window open before guests walk in. Payment is 50% advance, with the rest paid after work is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your exact location, date, and target ready time when enquiring."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send your date, area, and rough budget first. Add the single detail you care about most in your design plus one photo showing the sofa or table area."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes—flag what caught your attention, whether it is the arch line or a colour mix. The team can tell you plainly what works inside your room width."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Take the main section you love and build a shorter span instead of squeezing too many shapes onto a small wall. One clean curve always reads better indoors."
+      },
+      {
+        "question": "What if our sofa is too heavy to move?",
+        "answer": "Leave it right where it sits. Have someone sit in the middle for a quick phone photo and start the main balloons high enough to clear the sofa back cleanly."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Double-check that your note names exact address, balloon colours, agreed shape, total price, and the time everything must be finished before you send the advance."
+      },
+      {
+        "question": "Can we use the dining table for cake and dinner?",
+        "answer": "Easily—just clear one tidy end before bringing out the cake. Keeping balloons strictly on the wall behind lets the table switch smoothly from snacks to cake cutting and dinner."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad",
+      "birthday-party-decoration-ideas-in-ahmedabad",
+      "birthday-party-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-ideas-for-boys-in-ahmedabad",
+    "title": "Birthday Decoration Ideas for Boys in Ahmedabad",
+    "excerpt": "Browse 13 birthday decoration ideas for boys in Ahmedabad, from space colours to cricket greens. See how to plan a design and check costs.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Boys birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Decoration Ideas for Boys in Ahmedabad",
+    "metaDescription": "Browse 13 birthday decoration ideas for boys in Ahmedabad, from space colours to cricket greens. See how to plan a design and check costs.",
+    "keywords": [
+      "birthday decoration ideas for boys in ahmedabad",
+      "birthday decoration ideas for boys Ahmedabad",
+      "boys birthday balloons Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Hand your son a blank sheet and ask him to sketch his own birthday party—chances are you will get a racetrack, a rocket sky, or maybe even a giant bright orange. Turning one fun detail from his favourite toys into a wall layout feels far more personal than generic party prints.",
+    "contentSections": [
+      {
+        "id": "turning-his-favourite-things-into-patterns",
+        "heading": "Turning his favourite things into patterns",
+        "level": 2,
+        "paragraphs": [
+          "Ask which part of his favourite toy or sport he likes most. Wheels can turn into round dot clusters, while a racing stripe works easily as a crisp colour band right behind the cake table.",
+          "Browse the 13 layouts below and picture each on your room wall. Feel free to swap any colour palette into a different shape if that fits his interests better."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-his-birthday",
+        "heading": "13 design ideas for his birthday",
+        "level": 2,
+        "paragraphs": [
+          "1. Silver rocket: Build a loose cloud high above the cake spot with smaller balloons tucked softly beneath the lower rim. Keep the upper outline smooth while leaving the bottom relaxed. Putting two shades of silver in separate patches adds bolder depth.",
+          "2. Green pitch: Layer a short horizontal strip above a longer row behind the cake table. Let him pick whether he prefers sharp contrast or a softer blend. Using ivory for smaller filler balloons keeps cricket green leading the whole layout cleanly.",
+          "3. Red race car: Form a broad wedge high on the left of the wall, pointing its narrow tip inward. Keep clear room directly underneath so he can stand proudly with friends after cake cutting. Small patches of cream highlight turns in the shape.",
+          "4. Deep blue sea: Leave bare wall visible between one round cluster and another shaped like a comma. Placing the round bunch slightly higher connects both shapes cleanly without touching. Alternate slim pops of lilac between wider runs of deep blue.",
+          "5. Orange tiger: Set one neat oval high on the wall, slightly off centre behind the birthday boy and friends, tilting the narrow tip slightly up for playful energy. Pair two orange shades with a sliver of white right where they join.",
+          "6. Yellow digger: Start high with the largest balloons and slope steadily down to smaller sizes. A gentle angle keeps the whole line comfortably inside wide party photos. Keep yellow dominant in the middle and tuck coral only near the outer edge.",
+          "7. Purple planet: Trace an easy half circle above the cake spot, ending one side slightly higher than the other. That soft arc opens headroom nicely for taller relatives joining the shot. Use warm grey lightly around the edge to sharpen purple.",
+          "8. Brown dinosaur: Space separate round bunches like a dotted line across the upper wall above the cake. Use fewer clusters on narrower walls so blank gaps stay clearly readable. Darker brown around the outer edge gives crisp definition.",
+          "9. Lime skateboard: Dip a wide V softly toward the birthday boy and his friends, placing smaller balloons around the rounded bottom tip. Keep generous clear space underneath for faces. Using a lighter lime for smaller sizes smooths the bend cleanly.",
+          "10. Blue train: Place two smaller clusters flanking a wide central bunch right above the birthday group. Ask him to borrow a second colour from a favourite comic, shirt, or board game. Small pockets of white give the eye natural rest spots.",
+          "11. Black piano keys: Spread slim rows out like an open folding fan high behind the group. Point the longest ray toward your emptiest wall stretch for balanced framing. A few rose pink balloons along the top edge keep the look bright in photos.",
+          "12. Rainbow crayons: Leave the upper edge bare and run one tall narrow crescent down an outer side, tapering both tips neatly while thickening the widest middle bend. Group bright crayon colours in short clean sections instead of mixing them randomly.",
+          "13. Teal jungle: Arc a gentle low wave above the cake spot to bring friendly motion to a straight wall. Leave wide clearance underneath for taller family members standing in line. Start with pale gold on one side and blend gradually into teal."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these Event Wala Dost figures as your honest starting point in Ahmedabad. Before locking a package, agree clearly on colours, layout shape, and width covered, then confirm the final quote.",
+          "Setup takes 30-90 minutes, so pick a slot when someone is home to open the room and show the chosen wall. Payment is 50% advance, with the rest paid once work wraps up."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost serves Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your society or building name and gate entry instructions when booking."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes—point out the exact piece you liked, whether it is the arch line or colour combo, and ask honestly what fits your wall size and budget."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Keep the full 30-90 minutes free ahead of photos. If cake cutting or guest arrival starts at six, open the room by half past four and reconfirm timings beforehand."
+      },
+      {
+        "question": "Can we use team colours without a sports theme everywhere?",
+        "answer": "Easily—run both team shades together in one neat band right above the cake. A thin accent stripe hints clearly at a jersey without covering the entire living room."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Begin with one side of the design, keep his main favourite colour right there, and shorten the rest instead of squeezing too many shapes onto a small wall."
+      },
+      {
+        "question": "What if he likes two completely different things?",
+        "answer": "Look for one colour they share. A blue train and a blue cricket shirt pair smoothly into a blue setup finished with one narrow stripe in his second favourite shade."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Start with one strong main shade plus a smaller dose of a second tone. Test both next to your wall paint before deciding whether adding a third shade actually helps."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "kids-birthday-decoration-in-ahmedabad",
+      "1st-birthday-balloon-decoration-ideas-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-ideas-for-girls-in-ahmedabad",
+    "title": "Birthday Decoration Ideas for Girls in Ahmedabad",
+    "excerpt": "Find 13 birthday decoration ideas for girls in Ahmedabad inspired by favourite colours, sports and hobbies. Check prices and setup time.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Girls birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Decoration Ideas for Girls in Ahmedabad",
+    "metaDescription": "Find 13 birthday decoration ideas for girls in Ahmedabad inspired by favourite colours, sports and hobbies. Check prices and setup time.",
+    "keywords": [
+      "birthday decoration ideas for girls in ahmedabad",
+      "birthday decoration ideas for girls Ahmedabad",
+      "girls birthday balloons Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Ask her to pick a colour from something she genuinely loves right now. It could be the green on her cricket bat, the lilac on her sketchbook, or the blue of a jacket she wears often. Starting from one real detail feels more personal than buying generic party items.",
+    "contentSections": [
+      {
+        "id": "letting-her-interests-lead-the-design",
+        "heading": "Letting her interests lead the design",
+        "level": 2,
+        "paragraphs": [
+          "If she enjoys drawing, peek inside her pencil box and notice which two pencils run out first. Hold those colours beside the birthday wall in normal room light. That small personal detail means more than filling the room with extra bits.",
+          "As you go through the 13 ideas below, choose the shape first. Once you see which curve fits your wall best, picking colours is simple."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-her-birthday",
+        "heading": "13 design ideas for her birthday",
+        "level": 2,
+        "paragraphs": [
+          "1. Cricket green: Set three rounded bunches climbing up the birthday wall like soft steps toward one corner. A shallow slope suits wide walls best. Mix two green shades with a small touch of ivory right where they meet.",
+          "2. Lilac sketchbook: Space small round clusters evenly above the cake area, leaving equal empty gaps at both ends. It reads neatly like dots across a page. Keep mostly lilac with a hint of silver at the narrowest point.",
+          "3. Pink ballet slippers: Place one compact egg shape high on the wall, just past one shoulder of the group. Tilt the narrow end slightly up for a light feel. Cluster a few white balloons together so they read as one clean highlight.",
+          "4. Ocean blue: Leave a strip of blank wall between one round bunch and another curved like a comma. That space lets both outlines stay crisp in photos. Repeat a small splash of coral in two spots to link them together.",
+          "5. Orange basketball: Add a rounded corner at the top right of the birthday wall with a short tail pointing down. Check whether the shape feels fun behind the cake table. A thin white edge helps orange show sharply on cream walls.",
+          "6. Sunflower yellow: Draw a soft diagonal across the upper third of the wall, shifting gradually from bigger balloons to smaller ones. Keep the slope gentle for wide friend photos. Start with deep blue on one end and move into yellow.",
+          "7. Purple galaxy: Curve an arc over the cake area, taking the left end lower than the right. That higher open side leaves extra space for guests to stand comfortably. A little cream along the outer edge keeps purple bright under lights.",
+          "8. Red cherries: Run one wide strip above the birthday girl and her friends, capping both sides with small separate bunches. Outer details still show even when everyone fills the middle. Use butter yellow lightly along the border so red leads.",
+          "9. Mint ice cream: Flow a shallow wave above the cake area with one easy dip near the middle. Ask her which detail she wants right above the cake during the song. A touch of lilac at one edge keeps mint cool.",
+          "10. Denim jacket: Begin with a narrow stripe and flare it twice into two soft rounded peaks. Leave open wall space below so her close friends fit comfortably in photos. Tuck a little warm grey between larger balloons for a softer look.",
+          "11. Rainbow pencils: Add a slim underline of smaller balloons below a broader band above the cake area. Line up one end neatly and stagger the other slightly. Group colours in short clean sections so each shade shows up clearly.",
+          "12. Peach roses: Trail a thin tail out behind a round cluster high on the wall, like a shooting star. Angle the tail lightly so eyes move toward the cake spot. Alternate small touches of white with wider runs of peach.",
+          "13. Teal peacock: Place one short strip above a longer balloon row behind the cake area. Shift starting points slightly off centre for a relaxed look. Break up wide teal patches with small groups of mint green balloons."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these three Event Wala Dost rates as your starting point in Ahmedabad. The 13 designs above are suggestions rather than fixed package inclusions. Ask which parts of your chosen picture fit the quoted amount and confirm the final total before booking.",
+          "Plan for 30-90 minutes of setup, checking both when the party starts and when someone can open the room. Payment is 50% advance, with the rest paid once the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your address and mention when someone will be there to let the team in."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Count back from the earliest moment you need photos ready. Keep the full 30-90 minute window free where possible, and reconfirm the entry timing ahead of party day."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Try regular room light first. Flash often wipes out softer colours with bright glare. If glare hides a shade on screen, shift a step aside and compare both photos."
+      },
+      {
+        "question": "How do we use her favourite colour if the wall is similar?",
+        "answer": "Choose a noticeably lighter or darker tone for the balloons closest to the paint. Put her favourite shade in front so both layers separate cleanly in portraits."
+      },
+      {
+        "question": "How can she help if the final design is a surprise?",
+        "answer": "Let her pick between two colour pairs ahead of time during a casual chat. Keep the actual wall pattern and chosen room corner a secret until setup finishes."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Put the saved picture, agreed total price, exact wall spot, contact person giving entry, and finish time in one message so everyone stays on the same page."
+      },
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Send one wide photo taken a few steps back with wall width and height written beside it. Mark doors, switches, or shelves that need to stay clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "kids-birthday-decoration-in-ahmedabad",
+      "1st-birthday-balloon-decoration-ideas-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-in-ahmedabad-price-list",
+    "title": "Birthday Decoration in Ahmedabad Price List",
+    "excerpt": "See the Ahmedabad birthday decoration price list for Silver, Gold and Luxury. Compare 13 balloon ideas and check what to confirm before paying.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Birthday Decoration in Ahmedabad | Price List and Ideas",
+    "metaDescription": "See the Ahmedabad birthday decoration price list for Silver, Gold and Luxury. Compare 13 balloon ideas and check what to confirm before paying.",
+    "keywords": [
+      "birthday decoration in ahmedabad price list",
+      "birthday decoration Ahmedabad",
+      "birthday balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Place the three package numbers beside your favourite birthday photo before sending a message. If everything in that saved picture does not fit your budget, ask yourself plainly which part matters most to keep and which part you could simplify.",
+    "contentSections": [
+      {
+        "id": "reading-a-birthday-quote-line-by-line",
+        "heading": "Reading a birthday quote line by line",
+        "level": 2,
+        "paragraphs": [
+          "Jot down two short lists before calling anyone. Put the one feature you really want right behind the cake on list one. Put extra colours, side clusters, or secondary shapes you would happily adjust on list two.",
+          "Pick two layouts you genuinely like below and check each from both angles: how family members look standing in front of it, and how cleanly the entire outline fits on a phone screen from across the room."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three starting rates for Ahmedabad. Always show the team your preferred shape and ask plainly what the quoted amount covers. Remember that these 13 layouts are design ideas to guide your conversation, not a fixed list of package inclusions.",
+          "Plan for 30-90 minutes of setup, confirming both guest arrival and when someone can open the room for the team. Payment is 50% advance, with the rest paid once the work is done."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-your-birthday-budget",
+        "heading": "13 design ideas for your birthday budget",
+        "level": 2,
+        "paragraphs": [
+          "1. Pink frosting: Place three bunches near one side of the birthday wall and step each one slightly higher toward the ceiling. Fix the exact width above the cake before comparing quotes side by side. Start with deep blue on one end and ease smoothly into pink frosting.",
+          "2. Bright blue: Run a wide horizontal band behind the birthday group, finishing both ends with tiny separate clusters. Leaving small blank gaps near the tips makes the middle look noticeably fuller without adding bulk. Let bright blue shift gently into silver moving left to right.",
+          "3. Mango yellow: Shape a comet across the upper birthday wall—one round full head tapering cleanly into a thin tail. Put the smallest balloons right at the pointed tip so the curve feels light. Soft pink at the small end lets bright mango yellow lead cleanly.",
+          "4. Red cherry: Gather bigger balloons high on the upper left and taper down steadily toward the middle of the wall. Decide early whether that sweeping outline matters more to you than matching exact shades. Keep mostly red with a bit of warm grey at the narrow tip.",
+          "5. Green mint: Draw a soft diagonal across the upper third of the wall, shrinking balloon sizes gradually as it descends. Keep the slope gentle so wide group photos catch the whole line inside one frame. Group a few pale orange balloons together for one clean warm accent.",
+          "6. Purple grape: Set a short horizontal strip directly above a longer row behind the cake table. Shift starting points slightly off centre for a relaxed home feel instead of stiff alignment. Add a thin coral border if dark room paint absorbs purple under ceiling lights.",
+          "7. Orange soda: Carry a neat line across the wall and turn it downward once it reaches the right edge. Check whether that corner bend still shows nicely when cropped vertically for phone screens. A lighter orange shade smooths the shifts between larger and smaller balloons.",
+          "8. White icing: Meet two tapered lines in a soft overhead point, shaped like a wide letter V. Spreading the arms wider frames bigger family groups comfortably without covering faces. Break up solid white stretches with small grouped touches of soft ivory.",
+          "9. Teal sugar: Put one compact oval high on the wall, slightly off centre from where people gather. Leave plenty of calm empty space around it so the full outline reads clearly on camera. Repeat a tiny hint of butter yellow in two places to link the layout.",
+          "10. Peach cream: Dot small round bunches evenly across the stretch above the cake table. Use fewer bunches on tighter walls so blank gaps stay visible instead of crowding. Keep nearly everything soft peach cream with one small splash of sage green slightly off centre.",
+          "11. Warm gold: Fan short rows outward from one point overhead, varying lengths slightly so individual tips stay separate inside wide family photos. One single gold shade looks clean and steady if your wall already has textured paint, curtains, or framed photos.",
+          "12. Lime zest: Run a shallow wave behind the cake table to soften straight horizontal room lines. Let both outer ends lift gently so close cake-cutting photos still catch the curve clearly. Crisp white along the edge keeps fresh lime easy to read from afar.",
+          "13. Chocolate brown: Add a thin underline of smaller balloons below a broad chocolate band right above the cake table. Confirm plainly in your quote whether both rows fit inside your chosen amount. One small hint of lilac brightens dark brown gently without distracting."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost serves Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If your society or building has multiple gates, share the right gate instructions along with your date and preferred setup slot."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Verify the date, full address, room access timing, agreed wall design, package name, and final quoted total together in one simple message so everyone works from the exact same details on party day."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Try regular room light first and check the brightest part of the image on your phone screen. Flash often washes lighter shades out. If glare hides a colour, step slightly aside and click again without flash."
+      },
+      {
+        "question": "Can I tell which birthday package a photo shows?",
+        "answer": "No—a single photo never shows real wall width, ceiling height, or balloon count clearly. Always ask directly which pieces of that design fit inside your target budget before booking."
+      },
+      {
+        "question": "Is Rs 1,999 the full price of every birthday setup?",
+        "answer": "Rs 1,999 is the Silver package price. Ask the team honestly whether your chosen birthday layout fits inside Silver and confirm the exact final figure before transferring any advance payment."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Allow up to 90 minutes for setup in your schedule. If you need everything ready by six in the evening, keep room access open from half past four and reconfirm entry timing a day earlier."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send the occasion, your Ahmedabad area, preferred date, and when someone can open the room for the team. One wide photo taken a few steps back immediately explains how much usable space you have."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-in-ahmedabad",
+      "birthday-party-decoration-ideas-in-ahmedabad",
+      "birthday-party-decoration-in-ahmedabad",
+      "birthday-decoration-at-home-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-in-ahmedabad",
+    "title": "Birthday Decoration in Ahmedabad",
+    "excerpt": "Plan birthday decoration in Ahmedabad around your cake table. See 13 balloon ideas, prices from Rs 1,999 and tips for group pictures.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Decoration in Ahmedabad",
+    "metaDescription": "Plan birthday decoration in Ahmedabad around your cake table. See 13 balloon ideas, prices from Rs 1,999 and tips for group pictures.",
+    "keywords": [
+      "birthday decoration in ahmedabad",
+      "birthday decoration Ahmedabad",
+      "birthday balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Think back to the last birthday picture your family shared in the group chat. Chances are someone leaned far over the cake, an arm blocked half the balloons, and a cousin barely squeezed into the frame. Planning your wall around how people actually gather near the cake fixes all three headaches easily.",
+    "contentSections": [
+      {
+        "id": "making-room-around-the-birthday-cake",
+        "heading": "Making room around the birthday cake",
+        "level": 2,
+        "paragraphs": [
+          "Put an empty dinner plate where the cake will sit and take one quick test shot while someone leans forward to blow out candles. If their hands or shoulders hide the wall behind them, shift colour wider toward both sides instead of piling everything right in the dead middle.",
+          "Browse the 13 layouts below and picture each behind your own table. Feel free to mix a favourite shape from one idea with colours borrowed from another."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-cake-cutting",
+        "heading": "13 design ideas for cake cutting",
+        "level": 2,
+        "paragraphs": [
+          "1. Confetti colours: Swing a slightly lopsided half moon above the cake table so eyes move nicely toward one side. Leave comfortable elbow space for the friend who always jumps in at the last second. Group confetti shades in short clean runs so every colour shows clearly.",
+          "2. Lemon icing: Shape a wide shallow V overhead, softening the bottom dip with smaller balloons. Check from your camera spot that the lowest point stays clear above tall heads. A slim pale orange edge helps bright lemon stand out sharply against cream room paint.",
+          "3. Strawberry: Build two uneven bunches across the birthday wall: one tight round cluster and another curved like a comma. Leave blank wall between them so each shape stays crisp on camera. Keeping close pink shades creates a clean, calm look for home portraits.",
+          "4. Cocoa cream: Curve a soft rounded corner at the top right edge with a short downward tail. Making one arm noticeably longer draws attention straight toward the cake below. Blend two cocoa tones together with a hint of silver right where they meet.",
+          "5. Blueberry pop: Put one compact oval high on the birthday wall, slightly off centre from where the group poses. Test one wide shot with a family member standing on either side of the birthday person. A few lilac balloons clustered together form one calm contrast spot.",
+          "6. Peach sorbet: Frame the cake table with a tall upright border on one side and a shorter matching border opposite. Leave middle width wider than your largest photo group. Keep the centre peach sorbet and save soft light brown strictly for the outer edge.",
+          "7. Cherry topping: Layer two slim horizontal rows above the cake table, stopping the shorter strip roughly halfway along the first. Offset starting points slightly off centre for an easy, relaxed home feel. Move smoothly from soft cream into bright cherry topping across the wall.",
+          "8. Mint chip: Place small round clusters evenly across the wall stretch above the cake table. Leave matching open gaps at both ends so close shots still feel balanced. A few butter yellow balloons tucked near the top edge catch ceiling lights softly.",
+          "9. Orange fizz: Set two big bunches high on the birthday wall and join them across the middle with a slim trail of smaller balloons. Leaving the centre thin keeps plenty of clean wall behind candles and faces. Keep two orange shades in separate patches for sharper contrast.",
+          "10. Grape jelly: Build a broad wedge high on the left, pointing its slim tip inward toward the cake. Keeping the opposite corner plain adds natural balance without crowding. Mix in a few pale gold balloons where you want eyes to pause lightly.",
+          "11. Caramel gold: Stack one slim row beneath a noticeably thicker strip above the cake table. Line up one outer end neatly and stagger the other slightly for relaxed movement. Use mint green sparingly along the border so warm caramel gold stays clearly in focus.",
+          "12. Pistachio green: Leave the top wall mostly bare and place one tall narrow crescent along an outer side. Extra fullness halfway down makes that inward bend clear in phone photos. Working soft coral between larger green balloons adds gentle warmth without loud contrast.",
+          "13. Plum cake: Form a loose cloud high above the cake table with smaller balloons tucked softly under the bottom rim. Step back to confirm how much actually shows once the cake and candles sit below. Stick with one plum shade if the wall already looks busy."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Start with these three Event Wala Dost rates when comparing designs in Ahmedabad. Show the team your preferred shape and check plainly what the quoted amount covers—these 13 designs are ideas rather than fixed package inclusions.",
+          "Allow 30-90 minutes for setup, confirming both room entry timing and guest arrival. Payment is 50% advance, with the rest paid once work is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If your society or building has multiple gates, share clear gate instructions along with your date and preferred time slot."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Share the occasion, your Ahmedabad area, preferred date, and when someone can open the room for the team. One wide picture taken a few steps back immediately explains available wall space."
+      },
+      {
+        "question": "Where should the cake go?",
+        "answer": "Set the table a step forward from the wall instead of pushing it flat against the paint. That small gap gives space to stand behind the cake with friends on both sides."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Start from one outer end, keep your main colour there, and shorten the tail instead of squeezing too many shapes onto a small wall. Clean spacing reads better indoors."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Put your chosen photo, agreed price, exact wall spot, contact person opening the door, and finish deadline together in one quick message before transferring any advance."
+      },
+      {
+        "question": "What if the cake already has several colours?",
+        "answer": "Borrow one quiet accent shade directly from the icing and repeat it overhead. Leave a plain patch of wall right around the cake so its own colours stay clear and crisp."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Pick one main shade from something already inside the frame, like an outfit or table cover, and pair it with a quieter second shade so both stay balanced without crowding photos."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-party-decoration-ideas-in-ahmedabad",
+      "birthday-party-decoration-in-ahmedabad",
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list"
+    ]
+  },
+  {
+    "slug": "birthday-party-decoration-ideas-in-ahmedabad",
+    "title": "Birthday Party Decoration Ideas in Ahmedabad",
+    "excerpt": "Explore 13 birthday party decoration ideas in Ahmedabad that connect the entrance, cake and seating areas. See prices and setup details.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Birthday Party Decoration Ideas in Ahmedabad",
+    "metaDescription": "Explore 13 birthday party decoration ideas in Ahmedabad that connect the entrance, cake and seating areas. See prices and setup details.",
+    "keywords": [
+      "birthday party decoration ideas in ahmedabad",
+      "birthday decoration Ahmedabad",
+      "birthday balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "At a lively birthday party, guests rarely stand still taking in the whole room at once. They walk in spotting friends, drift toward snacks and drinks, and suddenly squeeze together in one spot the moment someone shouts that the cake is ready. Planning colours with that real movement in mind keeps the whole space feeling connected.",
+    "contentSections": [
+      {
+        "id": "connecting-different-parts-of-the-party",
+        "heading": "Connecting different parts of the party",
+        "level": 2,
+        "paragraphs": [
+          "Picture a friend arriving twenty minutes late. The second they step through the door, which corner tells them right away where the main gathering sits? Put your strongest colour block right there and keep the walking route leading toward it open and clear.",
+          "You never have to copy a layout strictly as written. Grab an outline you enjoy from one idea below and swap in colours from another if that suits your flat or hall better."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-a-birthday-gathering",
+        "heading": "13 design ideas for a birthday gathering",
+        "level": 2,
+        "paragraphs": [
+          "1. Tangerine pop: Dot small round balls of colour at even intervals across the wall stretch above the cake area. On tighter walls, use fewer dots so blank wall gaps stay visible. Work a tiny touch of pale gold between larger tangerine balloons for soft evening warmth.",
+          "2. Pink party punch: Fan short rows of balloons outward from one side high above the birthday crowd. Keep the walking path between the food counter and cake spot completely clear so plates move safely. Ease from crisp white on one outer edge into cheerful pink across the rest.",
+          "3. Green carnival: Set two generous bunches high on the party wall and link them with a slender trail of smaller balloons. Test mentally that friends can step smoothly into photos from both left and right sides. Pair two shades of green with a light pop of peach where they join.",
+          "4. Royal blue: Start high with the largest balloons and slope steadily downward toward smaller sizes. Even a modest drop between both ends creates clean direction across plain walls. If curtains, shelves, or wall frames already crowd the background, keep everything one bold shade of royal blue.",
+          "5. Purple confetti: Begin with a slim horizontal stripe along the party wall and flare it twice into two gentle rounded peaks. Spacing those peaks slightly wider than two people's shoulders frames close friends nicely. Keep bright confetti colours grouped in short clean sections so every shade pops clearly.",
+          "6. Red candy: Layer two slender horizontal rows above the cake spot, stopping the shorter strip about halfway along the first. Line up both left ends sharply while letting the right ends finish unevenly for relaxed fun. Use red mainly with a small hint of butter yellow at the narrowest tip.",
+          "7. Yellow spotlight: Trace soft curtain-hem loops across the upper edge of the party wall, closing both outer ends with complete rounded loops so edges look tidy. Blending a slightly paler yellow in between keeps transitions between bigger and smaller sizes smooth and friendly.",
+          "8. Mint splash: Carry a clean horizontal belt of colour overhead above guests, trailing off into tiny separate clusters on both edges. Stand back near the doorway to confirm the mint band catches eyes right as people enter. Just enough cream outlines the shape crisply from afar.",
+          "9. Gold sparkle: Arrange three rounded bunches stepping upward toward one corner of the party wall. Build the final highest bunch fullest so the pattern gets a definite, balanced stopping point. Picking a deeper gold around the outer balloons gives sharp contrast under regular ceiling lights.",
+          "10. Lilac: Place two uneven bunches on the wall: one full round cluster alongside another stretched gently like a comma. Leave a crisp strip of bare paint separating them so each outline reads cleanly. Small grouped clusters of light brown break up wide stretches of lilac gently.",
+          "11. Coral burst: Offset one neat oval slightly away from centre on the party wall and tilt its narrow tip slightly upward for subtle bounce. Repeat a light touch of mint green in two separate places so the whole corner feels linked without looking crowded.",
+          "12. White bubbles: Shape a gentle low wave above the cake spot to soften straight room lines. Keep the centre dip shallow enough that clear space stays above even the tallest guest's head. Slip a handful of coral balloons into the mix so the white pattern gets warm stopping points.",
+          "13. Teal disco: Finish the top right edge of the party wall with a soft rounded corner dipping briefly downward. Round off that hanging tip comfortably above eye level so nobody bumps into it during group shots. Add a few silver balloons near the top edge to pick up evening lights lightly."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three starting packages for Ahmedabad. Before picking a tier, agree clearly on the colours, exact shape, and wall width covered, then confirm the final quoted amount for your choice.",
+          "Plan for 30-90 minutes of setup, checking both when your gathering starts and when someone can open the space. Payment is 50% advance, with the rest paid once work finishes."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your exact location along with when someone will be present to let the team in."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Start clicking under the regular room lights already switched on. If bright spots hide the balloon colours on your phone screen, shift a step left or right and compare angles before asking guests to line up."
+      },
+      {
+        "question": "Where should friends gather for the birthday song?",
+        "answer": "Keep one wide clear patch directly in front of the cake with comfortable sightlines from both sides. Make sure whoever records the video can step back a few feet without bumping into chairs or food bowls."
+      },
+      {
+        "question": "Do all the party corners need the same colours?",
+        "answer": "Not at all—one shared main shade is plenty. Use your strongest version right behind the cake and repeat a quieter, smaller dose wherever people sit down to talk and eat."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Allow up to 90 minutes for setup. If you want everything finished by six in the evening, have the space opened by half past four and reconfirm timings beforehand."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Pull out the single strongest section you love and ask for a shorter span instead of cramming several smaller shapes together. One clean bold curve reads much better indoors."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Confirm the exact address, agreed balloon colours, chosen shape, final quoted total, and ready deadline in one simple message before transferring the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-party-decoration-in-ahmedabad",
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "birthday-party-decoration-in-ahmedabad",
+    "title": "Birthday Party Decoration in Ahmedabad",
+    "excerpt": "Organise a birthday party in Ahmedabad with 13 balloon designs for greetings, games and cake cutting. Check package prices and setup time.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Birthday Party Decoration in Ahmedabad",
+    "metaDescription": "Organise a birthday party in Ahmedabad with 13 balloon designs for greetings, games and cake cutting. Check package prices and setup time.",
+    "keywords": [
+      "birthday party decoration in ahmedabad",
+      "birthday decoration Ahmedabad",
+      "birthday balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "At almost every birthday party, there is that one busy moment when everybody gets up off their chairs at once. Picture that exact rush before deciding where to place your cake table and balloons. A little thinking ahead stops people from tripping over chairs or blocking the doorway mid-song.",
+    "contentSections": [
+      {
+        "id": "planning-the-order-of-the-party",
+        "heading": "Planning the order of the party",
+        "level": 2,
+        "paragraphs": [
+          "Walk through your evening mentally from start to finish: greetings at the door, quick games for kids or cousins, and finally cake cutting. Pick one sensible spot for each step and check whether the same stack of chairs has to be dragged back and forth twice.",
+          "You do not need to lock yourself into a single idea word for word. Pair a shape you like from one layout below with colours borrowed from another to fit your own space."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-birthday-party",
+        "heading": "13 design ideas for the birthday party",
+        "level": 2,
+        "paragraphs": [
+          "1. Gold welcome: Set one generous central bunch high above birthday guests, backed by smaller round groups on both sides. Check that people can move smoothly from games straight toward the cake table without squeezing past corners. Keep gold dominant and tuck a light hit of coral at the narrowest tip.",
+          "2. Red spotlight: Start with a narrow horizontal stripe across the wall and widen it twice into two soft rounded peaks. Space those peaks slightly wider than two shoulders so close group photos frame faces cleanly. Slip a slightly paler red between sizes so transitions read softly.",
+          "3. Green apple: Layer a short horizontal strip above a longer balloon row along the wall behind the cake table. Leaving a slim gap of bare wall keeps both lines distinct inside phone pictures. Stick mostly with fresh green apple and place one small splash of silver slightly off centre.",
+          "4. Blue beat: Curve a narrow moon shape along one side edge of the wall, keeping most of the wall calm and empty. Double-check that late arrivals can still sneak quietly to their seats during cake cutting. Combine two tones of blue with a little crisp white right where they meet.",
+          "5. Pink sugar: Draw a smooth diagonal line across the upper third of the wall, shifting gradually from larger balloons to smaller sizes. Test the space mentally with everyone bunched up just like they stand during the birthday song. Mixing a few light brown balloons gives gentle pause spots.",
+          "6. Orange cheer: Run a broad band overhead above birthday guests, letting tiny separate clusters break free at both outer sides. That spreads lively detail into wide group photos even when people pack the middle tightly. Deeper orange along outer edges keeps the silhouette crisp from across the room.",
+          "7. Violet: Gather a thick cluster spilling from the top left corner and taper smoothly down toward the centre. Tuck the final few balloons close together for a neat pointed finish. Keep the main body violet and save a gentle touch of sage green strictly for the outer rim.",
+          "8. Lemon splash: Frame your cake table with two upright vertical shapes, making one clearly shorter than the other for relaxed balance. Place the taller side against the emptier, plainer patch of wall. Keep everything strictly one lemon shade if the wall already carries frames or heavy patterns.",
+          "9. Mint: Build a soft cloud bank directly over the cake table by tucking smaller bunches beneath one bigger cluster. Keeping the bottom edge slightly uneven adds friendlier character than a ruler-straight line. Small scattered touches of crisp white pick out each change in curve cleanly.",
+          "10. White foam: Trail a slender line behind one round ball of colour high on the wall like a gentle comet tail. Angling that tail slightly draws attention right across the room. Keeping shades close together lets varied balloon sizes give quiet depth without visual noise.",
+          "11. Peach punch: Step three rounded bunches upward along the wall, setting them closer together as they rise toward the ceiling. That easy climb lifts attention naturally when guests stand around the table. Repeat a hint of deep blue in two small spots to tie the whole shape together.",
+          "12. Teal: Finish the upper edge of the wall with repeating soft curtain-hem loops, completing full rounded loops at both ends so the border reads cleanly. Adding a slim ivory outline keeps deep teal crisp against darker walls or evening shadows.",
+          "13. Plum finale: Sweep a smooth curve across the cake table and drop the left side noticeably lower than the right. Angle that longer end toward the quieter half of the background so portraits feel balanced. Use soft pink sparingly along the border so rich plum stays in focus."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost offers these three tiers across Ahmedabad. Before choosing a package, confirm colours, agreed shape, and wall width covered, then check the final quoted amount for your specific layout.",
+          "Setup takes 30-90 minutes, so count backwards from when guests walk in and keep the full window open. Payment is 50% advance, with the rest paid once work is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your full address and nearest landmark so the team reaches the right entrance cleanly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we cut the cake where guests arrived?",
+        "answer": "Yes, once everyone is settled inside. Just make sure the entrance still stays usable for late arrivals and people can gather comfortably without blocking the doorway or hallway out."
+      },
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Send one wide picture with wall width and height written beside it. Flag doors, shelves, switches, or curtains that must stay free so sizing fits the room accurately."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Send the reference image right alongside a wide photo of your own space. Circle the specific curve or colour pairing you care about most so the team sees your priorities clearly."
+      },
+      {
+        "question": "How do I check what my budget covers?",
+        "answer": "Request a clear written description of the agreed balloon setup and final quoted total. Match both lines against your reference photo before transferring the advance."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Share the occasion, your area, preferred date, and when someone can open the room. One picture taken several steps back immediately explains how much wall width you have."
+      },
+      {
+        "question": "Should guests face the entrance during cake cutting?",
+        "answer": "Think about where late guests will walk in. If they end up crossing right in front of the phone camera mid-song, turn the cake area toward a quieter side wall instead."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad",
+      "birthday-party-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "birthday-room-decoration-in-ahmedabad",
+    "title": "Birthday Room Decoration in Ahmedabad",
+    "excerpt": "Choose a birthday room design in Ahmedabad with 13 balloon ideas for gift opening and portraits. Compare natural light, evening light and costs.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Birthday room balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Room Decoration in Ahmedabad",
+    "metaDescription": "Choose a birthday room design in Ahmedabad with 13 balloon ideas for gift opening and portraits. Compare natural light, evening light and costs.",
+    "keywords": [
+      "birthday room decoration in ahmedabad",
+      "birthday room decoration Ahmedabad",
+      "surprise room decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Stand right where the birthday person will sit to open gifts. Now check from the other end of the room. Can you see their face properly, or is a bright window right behind their head? Checking that early avoids washed-out photos later.",
+    "contentSections": [
+      {
+        "id": "finding-the-right-light-for-birthday-pictures",
+        "heading": "Finding the right light for birthday pictures",
+        "level": 2,
+        "paragraphs": [
+          "Ask a friend to sit on the spot for two minutes. Click one phone photo with only daylight coming in and another once your regular evening room lights are on. Pick whichever wall makes their expression easiest to read without dark shadows.",
+          "Start by shortlisting two layouts below that catch your eye. Picture each one both from the chair where gifts are opened and from the spot where someone stands holding the phone."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-birthday-room",
+        "heading": "13 design ideas for the birthday room",
+        "level": 2,
+        "paragraphs": [
+          "1. Bright lemon: Run a row of soft loops along the top edge of the birthday wall, like the lower hem of a curtain. Use wide loops for group shots and smaller ones for close portraits. Start with pale orange on one end and move into lemon yellow across the row.",
+          "2. Sky blue: Set two upright lines on either side of the gift area, letting one finish well before the other. Try one test shot with your normal bedroom lights switched on. Alternate small touches of sage green with wider sections of sky blue for balanced colour.",
+          "3. Pink glow: Put one compact oval high on the birthday wall, slightly off to one side of the group. A single neat shape stays easily inside close portraits without awkward cropping. Let pink ease gradually into cream from left to right across the arrangement.",
+          "4. Red flash: Place a slim line of small balloons between two fuller sections across the top of the birthday wall. Leaving the middle thin keeps plenty of painted wall on show. For a quieter look, stay within close red shades and vary balloon sizes instead.",
+          "5. Cool green: Pair one tight round ball of colour with a longer curved bunch high on the birthday wall. Place the round bunch slightly higher so both pieces look joined together. Add a light touch of soft pink at one end and keep the rest green.",
+          "6. Peach shade: Build a soft bank of clouds above the gift area by tucking smaller bunches beneath one bigger cluster. Leave a few tiny bunches slightly apart from the main cloud like little drops. Paler peach balloons soften the change from larger sizes to smaller ones.",
+          "7. White highlights: Set two small clusters on either side of one much wider bunch above the birthday group. Have the birthday person face slightly toward the window so white stays bright without glare. Group a few lilac balloons together as one clear spot of colour.",
+          "8. Orange burst: Bring a balloon line down in a soft dip above the gift area before lifting it back up again. Choose a wall where faces stay bright once gift boxes come out. Keep most of the row plain orange with a small spot of mint green off centre.",
+          "9. Plum shadows: Mark the top-right corner of the birthday wall with a short curve that turns downward at the end. Round off the tip well above face level so it clears heads in portraits. Combine two tones of plum with a little light brown right where they meet.",
+          "10. Lilac mist: Try two slim rows above the gift area, stopping the shorter row about halfway along the first. Line up the left ends evenly and leave the right ends uneven for an easy finish. Break up wider lilac patches with small groups of silver balloons.",
+          "11. Mint tint: Draw a gentle sloping line across the upper third of the wall, slowly reducing balloon sizes along the way. Keep the slant mild if you want the whole line inside wide photos. Use warm grey for the smaller balloons while mint carries the main shape.",
+          "12. Amber gold: Build a broad wedge high on the left of the birthday wall with its narrow tip pointing inward. Leave the opposite corner plain so the gold has room to stand out. Repeat a small hint of white in two spots to link both sides together.",
+          "13. Deep blue: Let three clusters climb the birthday wall like uneven steps, each placed slightly higher than the last. Make the top group fullest so the pattern ends cleanly. Work a little pale gold between bigger blue balloons to soften dark shades under bedroom light."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three package options for Ahmedabad. The thirteen designs here are inspiration suggestions, not a fixed list of package inclusions. Ask clearly which parts of your chosen picture fit inside your budget and confirm the total before booking.",
+          "Allow 30-90 minutes for setup, so choose a time when someone can open the door and show the team the wall. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your full address and the nearest landmark so the team reaches the right entrance without confusion."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should friends stand while gifts are opened?",
+        "answer": "Let everyone gather softly to one side of the seat so they see the gifts without blocking window light. Keep a straight open angle clear for the person taking photos."
+      },
+      {
+        "question": "Which direction should the birthday person face?",
+        "answer": "Try angling slightly toward the window rather than sitting straight with the back to it. Check through the phone screen that both eyes look bright without making them squint."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Measure the usable wall width and share that number along with a plain room photo. Ask for a simpler outline so the main detail still shows inside closer shots."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Start with the light already inside the room. If a bright reflection hides balloon shades, shift a little to one side and compare both photos before turning flash on."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes, send the saved image alongside a plain wide photo of your own wall. Mark the section you like most so the team knows which details matter to you."
+      },
+      {
+        "question": "How do I narrow down a long list of colours?",
+        "answer": "Pick one shade from something already inside the photo, like a curtain or bedsheet. A quieter second colour helps that first choice stand out without looking busy."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad",
+      "birthday-party-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "car-decoration-for-birthday-surprise-in-ahmedabad",
+    "title": "Car Decoration for Birthday Surprise in Ahmedabad",
+    "excerpt": "Plan a parked car birthday surprise in Ahmedabad with 13 balloon ideas for the open boot. See package prices and tips for the reveal.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Car balloon decoration for birthday surprise in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Car Decoration for Birthday Surprise in Ahmedabad",
+    "metaDescription": "Plan a parked car birthday surprise in Ahmedabad with 13 balloon ideas for the open boot. See package prices and tips for the reveal.",
+    "keywords": [
+      "car decoration for birthday surprise in ahmedabad",
+      "car decoration for birthday surprise Ahmedabad",
+      "car boot balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Picture the birthday guest walking slowly toward a parked car. Will they spot the surprise straight away, or wait until you open the boot? Deciding that first keeps the whole setup simple and safe.",
+    "contentSections": [
+      {
+        "id": "staging-the-reveal-in-a-parked-car",
+        "heading": "Staging the reveal in a parked car",
+        "level": 2,
+        "paragraphs": [
+          "Park inside a permitted space with enough standing room behind the car for photos. Open the boot all the way and check the latch, side hinges and rear glass carefully. Plan a display inside the parked boot that you can lift out in one go before driving.",
+          "You might like the colour from one idea below and the outline from another. Mention both details together when sharing what you have in mind."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-open-boot",
+        "heading": "13 design ideas for the open boot",
+        "level": 2,
+        "paragraphs": [
+          "1. Cherry reveal: Place two matching bunches at opposite ends of the open boot, leaving the middle space free for a gift box while parked. Lift the whole setup out before starting the car. Use pale orange lightly along the outer rim so cherry stays easy to spot.",
+          "2. Black and gold: Lay two low rows across the boot floor, keeping the back row slightly taller than the front one. Double-check that nothing rubs against the hinges or locking latch. Keep the front row gold so it reads clearly against the black row behind it.",
+          "3. Peach peek: Shape one low mound right in the centre of the boot with smaller bunches tucked around its base. Check that the entire piece lifts out easily once photos wrap up. Add a light touch of sky blue at one edge and keep the rest peach.",
+          "4. Electric blue: Form a loose oval across the middle of the empty boot with a plain border of carpet showing around it. This shape works well for close photos taken straight from behind the parked car. Place a few sage green balloons together as one clear spot of colour.",
+          "5. Silver lining: Spread a flat fan shape across the boot floor with its wider edge pointing toward the back seats. Leave small gaps between the outer rows so each line reads cleanly from above. Keeping the whole fan plain silver suits boots that already have busy trim.",
+          "6. Lime flash: Run one diagonal line from the near-left corner of the boot toward the far-right corner. Use slightly bigger balloons toward the back end so the stripe stays visible from outside. Start with light brown on one edge and bring in more lime moving across.",
+          "7. Sunflower yellow: Build a small crescent inside one side of the boot with its open curve facing the middle. Smaller balloons at both tips help the moon shape read clearly in photos. Pick a deeper yellow tone for the outer edge so the outline stays sharp.",
+          "8. Plum surprise: Run a low border along three inside walls of the boot, keeping the edge near the bumper free. Round off both corners gently and confirm the latch closes freely without pinching. Tuck a little silver between bigger plum balloons to lighten dark interiors.",
+          "9. Racing red: Gather several rounded groups into a cloud shape resting against the back wall of the boot. Keep the top line comfortably below the rear glass even while the car stays parked. Small spots of rose pink help pick out the curved bumps in photos.",
+          "10. Pink bubblegum: Lay short bands running front to back across the boot floor, like stripes on a birthday parcel. Make each band wide enough to read from a few paces away. Break up wider stretches of pink with neat little clusters of peach balloons.",
+          "11. Orange sunset: Tuck a compact bunch into the left inner corner of the open boot and narrow it toward the middle. Keep the loose end well inside the lip of the boot so nothing catches. Alternate small touches of white with wider stretches of orange across the display.",
+          "12. Cloud white: Arrange three small round groups across the boot floor like a tidy row of sweets. Step back a few paces behind the parked car to check spacing. Leave most of the setup plain white and add one small splash of coral off centre.",
+          "13. Teal: Fill the back of the boot with a low wave dipping softly to one side. Check the view from the path your birthday guest will walk up on foot. A few paler teal balloons smooth the change between bigger and smaller sizes."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these Event Wala Dost prices as a starting guide for your budget. Reference photos online often mix several items together. Ask what fits inside the balloon decoration quote and verify the final total before deciding.",
+          "Allow 30-90 minutes for setup, checking when the car stays parked with keys available as well as when the reveal starts. Payment is 50% advance, and the rest after the work is complete."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Send the exact location with a quick note on who will meet the team and open the car."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send your date, full address and the time you need the car ready. Add one wide photo of the open boot and a short note explaining the design you like."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Keep the exact parking location, colours, balloon shape, agreed total and ready-by time inside one message. Writing everything down avoids confusion on the day."
+      },
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Take one quick test photo with flash switched off and scan for bright patches. Step slightly to one side before trying again under different parking lights."
+      },
+      {
+        "question": "How can I photograph the boot opening?",
+        "answer": "Have one person lift the boot open while another clicks from a clear spot to the side. Keep everyone inside the parking space and away from moving vehicles."
+      },
+      {
+        "question": "Can the balloons stay on while we drive?",
+        "answer": "No, keep this setup strictly for a stationary parked car. Remove the complete arrangement and check windows, mirrors, lights and number plates before moving the vehicle."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Allow up to 30-90 minutes for setup. If you want everything ready by six, plan to have the car parked and open by half past four and confirm timing early."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Car Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/car-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "room-decoration-for-birthday-surprise-in-ahmedabad",
+      "birthday-room-decoration-in-ahmedabad",
+      "hotel-room-decoration-for-birthday-in-ahmedabad",
+      "birthday-decoration-at-home-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "corporate-decoration-in-ahmedabad",
+    "title": "Corporate Decoration in Ahmedabad",
+    "excerpt": "Plan corporate balloon decoration in Ahmedabad with 13 designs for team pictures and gatherings. Keep signs visible and check package prices.",
+    "category": "Ahmedabad Corporate Events",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Corporate event balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Corporate Decoration in Ahmedabad",
+    "metaDescription": "Plan corporate balloon decoration in Ahmedabad with 13 designs for team pictures and gatherings. Keep signs visible and check package prices.",
+    "keywords": [
+      "corporate decoration in ahmedabad",
+      "corporate decoration Ahmedabad",
+      "office event balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Before picking company shades, find out where the team photo will actually happen. A display that looks neat beside reception can still leave half the group pushed outside the frame once colleagues gather around.",
+    "contentSections": [
+      {
+        "id": "planning-for-team-photos-and-guests",
+        "heading": "Planning for team photos and guests",
+        "level": 2,
+        "paragraphs": [
+          "Take a photo of the room while the presentation screen is switched on. Check the view from the farthest chair and again from the doorway. Keep the presentation screen, office signs and walking routes open throughout the event.",
+          "Pick one layout below and imagine it on your own wall. Feel free to borrow a colour from another idea if you like the shape but want a closer match for your workplace."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-office-event",
+        "heading": "13 design ideas for the office event",
+        "level": 2,
+        "paragraphs": [
+          "1. Navy welcome: Group balloons above the colleagues into one wide cloud sitting between two smaller puffs. Bring the side bunches slightly lower so the middle forms a gentle peak. Keep the entire shape solid navy if your wall behind already has plenty of detail.",
+          "2. White space: Run a slim line across the event wall that rises into two low humps before narrowing at both ends. Make one peak slightly taller if a completely even pattern feels stiff. Use two close shades of white in separate patches for clearer group photos.",
+          "3. Green milestone: Build a soft bank of clouds above the team photo spot using smaller bunches beneath one bigger cluster. A slightly uneven lower edge feels livelier than a flat straight bar. Add a little light brown sparingly along the edge so green stands out clearly.",
+          "4. Silver: Mark the top-right corner of the event wall with a short curve turning down at the end. Check that the bend stays inside the frame when cropped for a phone screen. Paler silver balloons smooth the change between bigger and smaller sizes.",
+          "5. Orange launch: Pair a broad orange band above the team photo area with a thin underline in smaller balloons below it. Leave a narrow strip of bare wall between both rows so they stay distinct in photos. Keep the middle one colour and save pale gold for the outside.",
+          "6. Blue team: Bring a gentle curve over the team photo area and drop it slightly farther down on the left. Check from every chair that the presentation screen stays easy to see. Place silver balloons toward the back so the main blue comes forward clearly.",
+          "7. Soft grey: Build two uneven bunches on the event wall, one round and one stretched out like a comma. Take one wide practice photo with colleagues standing in two rows. Start with coral on one side and blend gradually into soft grey across the wall.",
+          "8. Teal: Spread several slim rows out like a folding fan high above the colleagues. Point the longest line toward the clearest open stretch of wall. Alternate small touches of ivory with wider blocks of teal so the layout stays bright and balanced.",
+          "9. Red accent: Use a row of evenly spaced round bunches high above the photo spot, like neat dots across a page. Use fewer dots inside a narrow room so open gaps stay visible. For a quieter version, keep red shades close and vary balloon sizes instead.",
+          "10. Purple: Put one smooth egg shape high on the event wall, just outside one shoulder of the standing group. A single shape fits neatly inside close portraits of speakers or award winners. Add a touch of warm grey at one tip and keep the rest purple.",
+          "11. Gold anniversary: Join two slim lines above the colleagues into a soft wide point, like a very open letter V. Keep the bottom tip rounded and leave clear space underneath for tall team members. Let gold fade gradually into soft peach moving from left to right.",
+          "12. Yellow highlight: Gather the largest balloons at the upper-left corner of the wall and narrow the line toward the middle. Confirm that the company name stays easy to read in group photos. Add just enough pale orange so the yellow outline shows from across the room.",
+          "13. Black tie: Try a comet shape at the top of the event wall with one round head and a long thin tail. Place the smallest balloons right at the tip of the tail for a neat ending. Keep black along the outer curve and white closer to the centre."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three package options for Ahmedabad. Show the team your preferred shape and check what the quoted amount covers. These ideas are design suggestions, not a fixed list of package inclusions.",
+          "Allow 30-90 minutes for setup, counting backwards from when the room needs to be ready. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Include the date, exact office location and ready-by time when you enquire."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How many colours work well together?",
+        "answer": "Pick one shade from something already inside the frame, like the wall or logo. A quieter second colour helps that first choice stand out clearly without looking busy."
+      },
+      {
+        "question": "Can I choose a package just from the pictures?",
+        "answer": "Confirm the shape, colours and total width directly with the team first. A package name alone will not tell you whether every part of a saved photo fits inside that price."
+      },
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Send a wide photo with rough measurements written beside it. Mark any screens, signs or doorway sections that need to stay open and unused."
+      },
+      {
+        "question": "Should we use every colour in the company logo?",
+        "answer": "Pick the one shade people recognise fastest and compare it against your wall. Keep existing lettering clear and confirm the proposed colours with whoever approves the event."
+      },
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Look straight at the brightest patch on your phone screen before clicking. If bright reflections hide balloon colour there, try taking the next shot from a different side."
+      },
+      {
+        "question": "What if the team picture happens after a presentation?",
+        "answer": "Check the room with the screen both on and off beforehand. Choose a wall stretch that can stay ready for photos without interrupting slides or speakers."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Corporate Event Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/corporate-events"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "party-decoration-in-ahmedabad",
+      "balloon-arch-decoration-ideas-in-ahmedabad",
+      "balloon-ring-decoration-ideas-in-ahmedabad",
+      "terrace-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "haldi-decoration-in-ahmedabad",
+    "title": "Haldi Decoration in Ahmedabad",
+    "excerpt": "Find 13 haldi decoration ideas in Ahmedabad that pair balloons with yellow outfits and leave space for the ceremony. Compare package prices.",
+    "category": "Ahmedabad Wedding & Banquet Decor",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Haldi decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Haldi Decoration in Ahmedabad",
+    "metaDescription": "Find 13 haldi decoration ideas in Ahmedabad that pair balloons with yellow outfits and leave space for the ceremony. Compare package prices.",
+    "keywords": [
+      "haldi decoration in ahmedabad",
+      "haldi decoration Ahmedabad",
+      "haldi ceremony decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Hold a yellow dupatta right against a yellow wall and click one phone photo. If both shades blend into each other, a different balloon colour behind the seat brings the outfit clearly back into view.",
+    "contentSections": [
+      {
+        "id": "balancing-yellow-with-the-ceremony-colours",
+        "heading": "Balancing yellow with the ceremony colours",
+        "level": 2,
+        "paragraphs": [
+          "Place the ceremony seat first and notice which side relatives will walk up from with bowls. Leave enough room so people bend forward comfortably without brushing the wall. Keep balloons behind the seat and well away from haldi splashes during the ceremony.",
+          "As you read the ideas below, pick the shape first. Once you see where balloons belong behind the seat, narrowing down colours becomes far easier."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-haldi-ceremony",
+        "heading": "13 design ideas for the haldi ceremony",
+        "level": 2,
+        "paragraphs": [
+          "1. Marigold orange: Run a broad belt of marigold above the family and narrow it into smaller clusters at both sides. Keep floor space clear beside the seat so relatives can approach with bowls easily. Try a few lilac balloons along the top to catch daylight cleanly.",
+          "2. Leaf green: Spread several slim rows out like an open folding fan high above the family seating. Point the longest row toward the clearest stretch of wall. Keep most of the fan leafy green and use a little white near the narrowest end.",
+          "3. Turmeric yellow: Build a soft bank of clouds above the ceremony seat using smaller bunches beneath one bigger cluster. Leave a few tiny bunches slightly apart from the main cloud like drops. Keeping the whole cloud plain yellow works well against busy or patterned walls.",
+          "4. Jasmine white: Arrange three rounded groups rising across the haldi backdrop like steps climbing toward one corner. Bring upper steps slightly closer together near the ceiling edge. Use soft pink lightly along the outer rim so white stands out against light paint.",
+          "5. Pink lotus: Bring a gentle curve over the ceremony seat and carry its left side a little farther down. An easy bend leaves extra open room behind seated guests near the middle. Alternate small touches of mint green with wider stretches of pink lotus.",
+          "6. Red: Draw a gentle sloping line across the upper third of the haldi backdrop, changing balloon sizes slowly. Let the small end point toward whichever corner guests notice first. Repeat a hint of pale gold in two spots to link both sides together.",
+          "7. Lime green: Leave a clean gap on the haldi backdrop between one round cluster and another shaped like a comma. A narrow strip of bare wall separates them so both shapes read clearly in photos. Keep lime shades close together if you want a calmer look.",
+          "8. Amber glow: Stretch a slim line out behind a round ball of colour high on the haldi backdrop like a comet tail. Tilt the tail gently so it draws eyes across the background. Work a little ivory between bigger amber balloons for a softer morning finish.",
+          "9. Cream cotton: Give the top-right corner of the haldi backdrop a rounded bend with a short tail pointing down. Confirm that the curve stays visible when cropped for a phone screen. Add a touch of silver at one end and keep the rest plain cream.",
+          "10. Coral petals: Dip the middle of a wide V gently toward the family with smaller balloons around the tip. Keep the bottom edge high enough to stay clear of bowls and splashes. Leave most of the coral plain and add a small splash of cream off centre.",
+          "11. Teal contrast: Try two gentle hills linked by a narrow band of balloons across the haldi backdrop. Compare the teal shade right beside the yellow outfit before finalising it. Keep white toward the back so rich teal comes forward clearly in daylight photos.",
+          "12. Mango yellow: Place two upright lines on either side of the ceremony seat, stopping one well before the other. Set the taller line against whichever half of your wall looks plainer. Combine two mango yellow tones with a little deep blue right where they meet.",
+          "13. Rose pink: Stack one narrow row below a thicker strip of balloons over the ceremony seat. Line both rows up evenly on one end and stagger them on the other side. Mix in a few plain white balloons where you want the eye to pause."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Keep these three Event Wala Dost figures handy when planning your budget. Show the team your preferred shape and check what the quoted amount covers. These ideas are design suggestions, not a fixed list of package inclusions.",
+          "Allow 30-90 minutes for setup, counting backwards from the first photo or arrival of guests. Payment is 50% advance, and the rest after the work is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your full address and the nearest landmark so the team finds the right entrance quickly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Start with the daylight or room lighting already around you. If a bright reflection hides balloon colours, shift slightly to one side and compare both photos."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Begin with the date and location. Then share your rough budget and the one part of the design you definitely want to keep in your plan."
+      },
+      {
+        "question": "How do I narrow down a long list of colours?",
+        "answer": "Pick one shade from something already inside the frame, like outfits or curtains. A quieter second colour helps that first choice stand out clearly."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Point out exactly what caught your eye, perhaps the top curve or a specific pair of colours. Ask plainly what fits comfortably on your wall."
+      },
+      {
+        "question": "Should the background match the haldi bowls and fabrics?",
+        "answer": "Pick one shade from the fabrics for the outer edges of the display. Keeping the middle calmer helps people, yellow outfits and ceremony details show clearly."
+      },
+      {
+        "question": "How can yellow clothing stand out at a haldi?",
+        "answer": "Try green, cream or pink directly behind the shoulders where faces sit. Save brighter yellow balloons for outer edges so outfits show up separately."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Wedding Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/wedding-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "mehndi-decoration-in-ahmedabad",
+      "party-decoration-in-ahmedabad",
+      "terrace-decoration-in-ahmedabad",
+      "balloon-arch-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "home-decoration-in-ahmedabad",
+    "title": "Home Decoration in Ahmedabad",
+    "excerpt": "Use your own furniture and colours to plan home decoration in Ahmedabad. Explore 13 balloon arrangements, package prices and booking details.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Home balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Home Decoration in Ahmedabad",
+    "metaDescription": "Use your own furniture and colours to plan home decoration in Ahmedabad. Explore 13 balloon arrangements, package prices and booking details.",
+    "keywords": [
+      "home decoration in ahmedabad",
+      "home decoration Ahmedabad",
+      "balloon decoration at home Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Which corner of your home would you happily leave just as it is for a party? A colourful wall, a wooden cabinet or a patterned sofa can already do half the visual work for you.",
+    "contentSections": [
+      {
+        "id": "using-what-is-already-in-the-room",
+        "heading": "Using what is already in the room",
+        "level": 2,
+        "paragraphs": [
+          "Pick one item in your home that guests always notice, like a bright cushion cover or framed family photos. Let that single piece guide where balloon colours start and end so the whole room feels balanced.",
+          "Choose one idea below and picture it above your own seating. You can borrow a colour from another number if you like the shape but want a different mood at home."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-a-celebration-at-home",
+        "heading": "13 design ideas for a celebration at home",
+        "level": 2,
+        "paragraphs": [
+          "1. Walnut brown: Set a short strip above a longer row of balloons behind the family seating. Shift both starting edges slightly apart if you want a relaxed home feel. Keep most of the layout walnut brown and use a little ivory at the narrowest end.",
+          "2. Ivory wall: Stack one narrow row below a much thicker strip of balloons over the family sofa. Leave a clean gap between both rows so each line stays clear in pictures. Choose sage green for smaller balloons while soft ivory carries the pattern.",
+          "3. Blue tile: Run a wide band above the people in the photo, letting small groups break away at both ends. Check how the blue sits right beside your favourite cabinet or chair. Keeping shades close lets balloon sizes add quiet interest without crowding.",
+          "4. Rose cushion: Give the top-right corner of the feature wall a rounded bend with a short tail pointing down. Confirm the curve stays visible when cropped for phone screens. Use lilac lightly along the outer rim so rose stays easy to see.",
+          "5. Green plants: Use a row of evenly spaced round bunches high above the family seating, like neat dots across a page. Leave equal empty wall space at both outer ends. One solid green works cleanly if plants and cushions already fill the room.",
+          "6. Yellow curtain: Run a shallow wave across the wall above the seating, with one gentle dip near the middle. Lift both ends slightly so the pattern stays visible in close photos. Keep warm grey toward the back so yellow stands out clearly.",
+          "7. Grey stone: Set the first of three bunches near one side of the feature wall and step the others upward. Pull upper steps closer together as they climb near the ceiling edge. Add just enough peach along the side to keep the outline clear from afar.",
+          "8. Rust pottery: Start high on the feature wall with the largest balloons and slope slowly down to the smallest. Borrow your second colour straight from a cushion or curtain nearby. Use soft pink as a thin edge if rust blends into darker paint.",
+          "9. White linen: Let a thick cluster spill across the top-left of the feature wall and narrow down toward the middle. Keep the last few balloons close together for a neat end point. Use a paler white tone on smaller balloons for gentle depth.",
+          "10. Peach cotton: Set a fluffy cloud shape above the family seating with small rounded dips along the lower edge. Match the peach loosely to one object staying out in the room. Mix in a few sky blue balloons where you want the eye to pause.",
+          "11. Plum upholstery: Shape a wide shallow V above the seated group and soften the bottom point with smaller balloons. Check the lowest dip from your usual camera spot before settling on height. Start with pale orange on one side and move gradually into plum.",
+          "12. Teal glass: Pick a spot on the feature wall slightly off centre for a small oval of balloons. Leave plain wall space all around it so the full oval fits inside photos. Place a few rose pink balloons along the top to catch room light.",
+          "13. Orange print: Spread several slim rows out like a folding fan high above the sofa. Leave a thin strip of wall between rows so the fan stays open and light. Fade orange gradually into butter yellow moving from left to right across the wall."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Keep these three Event Wala Dost figures handy as a starting point. If you are working from a saved photo, point out the part you like most. Confirm what the package includes and the final total before booking.",
+          "Allow 30-90 minutes for setup, counting backwards from when you want the home ready and leaving the full window open if possible. Payment is 50% advance, and the rest after the work is finished."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your full address and nearest landmark so the team reaches the right entrance easily."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the room has several different wood finishes?",
+        "answer": "Check whether a warm or cool tone appears more than once across the furniture. Try cream or soft green beside it first before adding stronger bright shades."
+      },
+      {
+        "question": "How can I adapt a wide design to a narrow spot?",
+        "answer": "Keep the part of the pattern you like best and try a shorter version of it. One clear curve reads better than several tiny shapes squeezed together."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Count backwards from the earliest moment you need the space ready. Allow the full 30-90 minutes window where possible and confirm when the team can enter."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes, send the saved image alongside a wide photo of your own wall. Mark the section you like so the team knows which details matter most to you."
+      },
+      {
+        "question": "Can I use a wall that already has family pictures?",
+        "answer": "Leave a clean margin around the frames and group the balloons toward one side. Look through your camera first so no faces in framed photos get half covered."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Keep the exact location, colours, balloon shape, agreed total and ready-by time inside one message. Writing everything down keeps the whole plan clear on the day."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-at-home-in-ahmedabad",
+      "balloon-decoration-ideas-for-birthday-at-home-in-ahmedabad",
+      "balloon-decoration-in-ahmedabad-near-me",
+      "balloon-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "hotel-room-decoration-for-birthday-in-ahmedabad",
+    "title": "Hotel Room Decoration for Birthday in Ahmedabad",
+    "excerpt": "Plan a hotel room birthday surprise in Ahmedabad with 13 balloon ideas. Check access, hotel permissions, package prices and setup time.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Hotel room birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Hotel Room Decoration for Birthday in Ahmedabad",
+    "metaDescription": "Plan a hotel room birthday surprise in Ahmedabad with 13 balloon ideas. Check access, hotel permissions, package prices and setup time.",
+    "keywords": [
+      "hotel room decoration for birthday in ahmedabad",
+      "hotel room decoration for birthday Ahmedabad",
+      "surprise hotel room setup Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A birthday surprise inside a hotel starts with a quick conversation at reception. Check when you can enter the room and what the hotel allows on walls before you settle on a saved picture.",
+    "contentSections": [
+      {
+        "id": "planning-around-hotel-access",
+        "heading": "Planning around hotel access",
+        "level": 2,
+        "paragraphs": [
+          "Include check-in time and the walk up to the room when working out your schedule. If access begins only when the birthday guest arrives, think about keeping the surprise for after dinner or a short outing instead.",
+          "As you browse the ideas below, pick the shape first. Once you know which wall the hotel clears, choosing balloon colours becomes far simpler."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-hotel-surprise",
+        "heading": "13 design ideas for the hotel surprise",
+        "level": 2,
+        "paragraphs": [
+          "1. Champagne gold: Start with a wide strip above the two of you and finish both ends with separate little bunches. This fills wide hotel shots nicely even when people sit right in the middle. Use ivory lightly along the edge so champagne gold stands out clearly.",
+          "2. Cherry red: Pair two uneven bunches on the approved wall, one neat round ball and one stretched like a comma. The smaller bunch balances out the heavier end cleanly. Keep coral slightly behind cherry red so the main colour comes forward in photos.",
+          "3. Blue night: Give a broad blue band above the birthday spot a thin underline in smaller balloons. Leave a slim gap of bare wall between both rows so they stay separate in pictures. Repeat a hint of soft pink in two spots to connect the look.",
+          "4. Blush pink: Join two fuller clusters near the top corners of the approved wall with one slim middle row. Keeping the centre thin leaves plenty of clean hotel wall on show. Pair two close blush pink shades in separate patches for gentle contrast.",
+          "5. Peach glow: Run a gentle low wave above the birthday spot to bring soft movement to a straight hotel wall. Keep the dip high enough to leave open space above the tallest person standing below. Break up wider peach patches with little groups of sage green.",
+          "6. Purple velvet: Carry a line of balloons across and turn it downward at the right edge of the approved wall. Keep one arm longer so the eye moves straight into the picture. Stay purple through the middle with a little white along the outside.",
+          "7. Mint cool: Pick a point above the two of you and let short balloon lines open out from there. Confirm beforehand whether the hotel permits the support this shape needs. Keeping colours close lets balloon sizes do the visual work quietly.",
+          "8. White linen: Let a thick cluster spill across the top-left of the approved wall and narrow down toward the middle. Keep the last few balloons close together for a neat end point. Start with butter yellow on one side and move gradually into white.",
+          "9. Rose gold: Give the birthday spot one tall upright border on one side and a shorter border opposite. Check with hotel staff before planning anything near lamps or curtains. A few paler rose gold balloons smooth the step between bigger and smaller sizes.",
+          "10. Orange zest: Place small round balls of colour spaced evenly across the space above the birthday spot. Use fewer dots inside smaller hotel rooms so open wall gaps stay clear. Add just enough peach so orange stays visible under warm hotel bulbs.",
+          "11. Green fern: Arrange two slim rows above the birthday spot and stop the shorter one halfway along the first. Shift both starting edges slightly apart for a relaxed finish. Mix in a few light brown balloons where you want the eye to pause.",
+          "12. Yellow light: Shape a wide shallow V above the two of you and soften the middle point with smaller balloons. Keep the luggage corner and walkway to the bathroom completely free. Use lilac for smaller balloons while yellow carries the main lines.",
+          "13. Silver grey: Climb three rounded groups diagonally up the approved wall like steps heading toward one corner. Place upper steps slightly closer together near the ceiling edge. Use a lighter shade of silver on the smallest balloons for gentle depth."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "These are the three package prices from Event Wala Dost for Ahmedabad. The ideas above are suggestions, not a fixed list of package inclusions. Ask which parts of your chosen picture fit inside the package and confirm the total before booking.",
+          "Allow 30-90 minutes for setup, counting backwards from when you want the room ready and leaving the full window open if possible. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If the building has multiple gates, share entrance details along with your date and preferred time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Start with the warm lighting already inside the hotel room. If a bright reflection hides balloon colours, shift slightly to one side and compare both photos."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Count backwards from the earliest moment you need the room ready. Leave the full 30-90 minutes window where possible and confirm when the team can enter."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Use the saved photo to start the chat. Check which parts are permitted inside your room and agree on any changes before paying the 50% advance."
+      },
+      {
+        "question": "What if the hotel changes my room at check-in?",
+        "answer": "Check the new wall layout and confirm hotel permission again quickly. Send an updated room photo and agree on any design changes before work starts."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Keep the chosen photo and agreed price together in one message. Confirm which wall will be used, who will grant entry and when work must finish."
+      },
+      {
+        "question": "What do I need to ask reception before booking?",
+        "answer": "Ask when the room will be free, who is allowed to enter and which surfaces are off limits. Get clear permission for the balloon setup before paying an advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "room-decoration-for-birthday-surprise-in-ahmedabad",
+      "birthday-room-decoration-in-ahmedabad",
+      "room-decoration-in-ahmedabad",
+      "room-decoration-for-anniversary-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "kids-birthday-decoration-in-ahmedabad",
+    "title": "Kids Birthday Decoration in Ahmedabad",
+    "excerpt": "Plan a kids' birthday in Ahmedabad with 13 balloon decoration ideas for cake and photos while keeping the play area clear. See package prices.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Kids birthday balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Kids Birthday Decoration in Ahmedabad",
+    "metaDescription": "Plan a kids' birthday in Ahmedabad with 13 balloon decoration ideas for cake and photos while keeping the play area clear. See package prices.",
+    "keywords": [
+      "kids birthday decoration in ahmedabad",
+      "kids birthday decoration Ahmedabad",
+      "kids balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Watch where children go the moment they step into the party room. If they head straight for the open floor, keep that area free for games and lift the birthday colours up onto the wall instead.",
+    "contentSections": [
+      {
+        "id": "planning-around-games-and-cake",
+        "heading": "Planning around games and cake",
+        "level": 2,
+        "paragraphs": [
+          "Decide where games will happen before bringing out chairs. Keep balloons, loose strings and any broken pieces completely out of children's reach. Leave enough open space so adults can walk to the middle without shifting furniture sideways.",
+          "Choose one idea below and picture it above your cake spot. Feel free to borrow a colour from another number if you like the shape but want a brighter feel."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-kids-party",
+        "heading": "13 design ideas for the kids' party",
+        "level": 2,
+        "paragraphs": [
+          "1. Yellow duck: Pair one tight round ball of yellow with a longer curved bunch high on the wall behind the games. Leave a clean strip of bare wall between them so both shapes read clearly. Paler yellow balloons soften the change from bigger sizes to smaller ones.",
+          "2. Green dinosaur: Line up evenly spaced round bunches high above the cake spot, like neat dots across a page. Keep matching empty space at both ends so the row looks balanced. Small patches of rose pink highlight the shape changes nicely.",
+          "3. Red engine: Place one wide central bunch above the birthday group and add a smaller round group on each side. Give the middle cluster enough width to hold up inside closer shots. Tuck a little soft pink between bigger balloons for a lighter finish.",
+          "4. Pink cupcake: Bring a line of balloons down in a gentle dip above the cake spot before lifting it back up. Leave the play floor clear even when chairs slide backward. Repeat a hint of sky blue in two spots to connect the look.",
+          "5. Blue whale: Sweep a slim tail out from a round cluster near the top of the wall, like a shooting star. Give the tail a light bend so it stands out against straight room lines. Use cream sparingly along the outer rim so blue stays clear.",
+          "6. Orange fox: Mark the top-right corner of the wall above the games with a short curve turning down at the end. Keep every balloon safely above children's reach throughout the party. Use lilac as a thin edge if orange blends into your wall paint.",
+          "7. Purple space: Pick a spot slightly off centre on the wall past the games for a compact oval of balloons. Leave plain wall space around it so the whole oval fits inside phone photos. Use butter yellow for smaller balloons while purple carries the pattern.",
+          "8. Cloud white: Build a broad wedge high on the left of the wall with its narrow tip pointing inward. Keep the final few balloons tight together for a tidy point. Alternate small touches of mint green with wider stretches of white so the shape stands out.",
+          "9. Lime frog: Set the first of three bunches near one side of the wall and step the others upward. A shallow climb works well when a room has more width than height. Add a touch of deep blue at one end and keep the rest lime green.",
+          "10. Brown teddy: Spread several slim rows out like a folding fan high above the birthday group. Check the view from children's height as well as your own standing angle. Use a paler brown shade for the smallest balloons so the fan feels gentle.",
+          "11. Rainbow colours: Try two gentle hills linked by a narrow band of balloons on the wall behind the games. Raise one peak slightly taller if an even look feels too rigid. Group each colour into short solid runs so every shade shows clearly in photos.",
+          "12. Teal ocean: Run a wide band above the birthday group with tiny clusters breaking away at both ends. Small open gaps near the tips make the middle look fuller. For a quieter setup, keep teal shades close together and vary balloon sizes instead.",
+          "13. Peach bunny: Repeat shallow U-shaped loops along the top of the wall for a scalloped outline. Keep every curve roughly the same depth so it reads as one continuous line. Combine two peach tones together with a little silver right where they meet."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these Event Wala Dost figures as a starting guide for your budget. Reference pictures online often combine several items together. Ask what is covered inside the balloon quote and confirm the final total before booking.",
+          "Allow 30-90 minutes for setup, counting backwards from when you want the room ready before guests arrive. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If your building has more than one gate, share entrance details with your date and time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I get a group picture before everyone starts playing?",
+        "answer": "Have the photo spot finished before friends arrive. Take one quick group picture as soon as guests gather, leaving the games floor free for the rest of the party."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Send the saved picture beside a wide photo of your own wall. Mark the section you like most so the team knows which details matter most to you."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Measure the usable wall width and share it with your picture. Ask about keeping the outline simple so the main detail shows cleanly in tighter shots."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Count backwards from the earliest time you need everything ready. Leave the full 30-90 minutes window where possible and confirm who will let the team in."
+      },
+      {
+        "question": "Can the children choose the design together?",
+        "answer": "Give them a simple choice between two patterns such as stripes or dots. Adults can then decide where balloons go so the play floor stays safely clear."
+      },
+      {
+        "question": "Can I choose a package just from the pictures?",
+        "answer": "Ask for a clear line describing the agreed balloon setup and the final total. Check both against your reference photo before paying the 50% advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "1st-birthday-balloon-decoration-ideas-in-ahmedabad",
+      "birthday-decoration-ideas-for-boys-in-ahmedabad",
+      "birthday-decoration-ideas-for-girls-in-ahmedabad",
+      "birthday-decoration-at-home-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "mehndi-decoration-in-ahmedabad",
+    "title": "Mehndi Decoration in Ahmedabad",
+    "excerpt": "Explore 13 mehndi decoration ideas in Ahmedabad with room for friends, comfortable seating and close photos of hands. See prices and timing.",
+    "category": "Ahmedabad Wedding & Banquet Decor",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Mehndi decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Mehndi Decoration in Ahmedabad",
+    "metaDescription": "Explore 13 mehndi decoration ideas in Ahmedabad with room for friends, comfortable seating and close photos of hands. See prices and timing.",
+    "keywords": [
+      "mehndi decoration in ahmedabad",
+      "mehndi decoration Ahmedabad",
+      "mehndi ceremony decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Try sitting down with both arms resting comfortably in front of you. That exact space is what you need to protect for a mehndi corner, especially once friends gather close to sit and talk.",
+    "contentSections": [
+      {
+        "id": "framing-the-seat-and-leaving-hands-free",
+        "heading": "Framing the seat and leaving hands free",
+        "level": 2,
+        "paragraphs": [
+          "Place the seat down with proper arm support and ask a friend to sit directly opposite. Check how natural light or room lamps fall onto your hands. Keep the boldest part of the balloons slightly higher and away from close-up photos of fresh mehndi.",
+          "You might like the colour from one idea below and the outline from another. Mention both together when you describe the setup you want."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-mehndi-gathering",
+        "heading": "13 design ideas for the mehndi gathering",
+        "level": 2,
+        "paragraphs": [
+          "1. Henna green: Start with a wide strip above the friends and finish both ends with small separate bunches. Keep both ends short if you expect mostly upright phone pictures. Repeat a hint of light brown in two spots to pull the green together.",
+          "2. Plum silk: Let two slim lines meet in a soft point above the friends like a wide letter V. Check the lowest dip from your camera spot before settling on height. Add a touch of sky blue at one end and leave the rest plum.",
+          "3. Fuchsia pink: Curve a lopsided half moon above the main seat to pull attention toward one side of the photo. A gentle bend leaves extra room for seated guests near the middle. Use two close fuchsia shades in separate patches for a fuller pattern.",
+          "4. Orange marigold: Mark the top-right corner of the mehndi backdrop with a short curve turning downward at the edge. Round off the tip well above face height so it stays behind heads. Use mint green lightly along the border so marigold stands out clearly.",
+          "5. Cream: Build a soft bank of clouds above the main seat using smaller bunches beneath one bigger cluster. Keep the area near both elbows open while mehndi is being applied. Break up wide cream stretches with little groups of lilac balloons.",
+          "6. Peacock blue: Make a dotted line above the main seat using separate round bunches of similar size. Use fewer dots inside narrow spaces so plain wall gaps remain visible. Keep most of the row peacock blue with a little butter yellow at the narrow end.",
+          "7. Deep red: Frame the main seat with two upright shapes on the wall, making one clearly shorter than the other. Leave the gap between both sides wider than the group you plan to photograph. Use peach as a thin edge if deep red blends into dark paint.",
+          "8. Yellow thread: Bridge two fuller clusters near the top of the mehndi backdrop with one thin row of smaller balloons. Leave comfortable room beside the seat so nobody brushes against wet mehndi. Use coral for the smaller balloons while yellow carries the pattern.",
+          "9. Emerald green: Put one neat egg shape high on the mehndi backdrop, just beyond one shoulder of the seated group. Tilt the narrow end slightly upward for a playful look. A few paler green balloons soften the step from bigger to smaller sizes.",
+          "10. Rose gold: Sweep a slim tail out from a round cluster near the top of the mehndi backdrop, like a shooting star. Give the tail a light bend so it stands out against straight room lines. Leave most of the shape calm with one small spot of soft pink off centre.",
+          "11. Purple vine: Place the biggest balloons at the upper-left corner of the mehndi backdrop and slim the line toward the middle. A broad start and narrow finish give the eye a clear path to follow. Switch to a lighter purple shade for the smallest balloons.",
+          "12. White jasmine: Gather balloons into one broad stripe above the main seat with a second thinner stripe just below it. Stop the lower line just short of both outer ends of the upper one. Place a few pale gold balloons together as one clear spot of colour.",
+          "13. Rust brown: Spread several slim rows out like a folding fan high above the friends. Check how light falls onto hands from the seat opposite before fixing placement. Add just enough deep blue so the rust outline reads cleanly from afar."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost lists these three figures as a starting point for your budget. The designs above are inspiration suggestions, not fixed package inclusions. Ask which parts of your chosen picture fit inside the package and confirm the total before booking.",
+          "Allow 30-90 minutes for setup, counting backwards from the first photo or guest arrival. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. If the building has more than one gate, share entrance details with your date and time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we leave enough space for the person applying mehndi?",
+        "answer": "Set both seats down first and check the reach between them. Keep balloons strictly behind the seating so both people can shift comfortably without disturbing the design."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Start with the daylight or room lighting already around you. If a bright reflection hides balloon colours, move slightly to one side and compare both photos."
+      },
+      {
+        "question": "Can I choose a package just from the pictures?",
+        "answer": "Confirm the shape, colours and total width with the team first. A package name alone will not tell you whether every part of a saved photo is included."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes, use it to start the conversation. Check which details fit comfortably in your own room and agree on any changes before paying the 50% advance."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Pick one end of the design as your starting point. Keep the main colour strong there and see how much of the rest fits comfortably."
+      },
+      {
+        "question": "Where should friends sit for photos of their mehndi together?",
+        "answer": "Seat friends side by side with hands angled toward the light. Check that everyone can lift their hands into frame without leaning across wet mehndi."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Wedding Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/wedding-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "haldi-decoration-in-ahmedabad",
+      "party-decoration-in-ahmedabad",
+      "terrace-decoration-in-ahmedabad",
+      "balloon-ring-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "party-decoration-in-ahmedabad",
+    "title": "Party Decoration in Ahmedabad",
+    "excerpt": "Match party decoration in Ahmedabad to a dinner or a lively reunion. Find 13 balloon ideas, prices and practical seating tips.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Party balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Party Decoration in Ahmedabad",
+    "metaDescription": "Match party decoration in Ahmedabad to a dinner or a lively reunion. Find 13 balloon ideas, prices and practical seating tips.",
+    "keywords": [
+      "party decoration in ahmedabad",
+      "party decoration Ahmedabad",
+      "party balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A quiet dinner for close friends and a lively family reunion can happen in the exact same room. Where people spend most of their time changes the smartest way to decorate that room for the evening.",
+    "contentSections": [
+      {
+        "id": "matching-the-layout-to-the-way-people-gather",
+        "heading": "Matching the layout to the way people gather",
+        "level": 2,
+        "paragraphs": [
+          "Notice where a guest spends the longest stretch of the celebration. At a sit-down dinner that is usually around the dining chairs, while at a reunion it may be near the entrance or snacks. Put your main colours where eyes naturally stay.",
+          "As you browse the ideas below, choose the shape first. Once placement is clear inside your room, picking colours for both daylight and lamps becomes far easier."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-party",
+        "heading": "13 design ideas for the party",
+        "level": 2,
+        "paragraphs": [
+          "1. Blue dinner: Build a soft bank of clouds above the gathering spot using small bunches beneath one bigger cluster. A slightly uneven lower edge feels livelier than a flat straight line. Add just enough sage green so the blue outline shows cleanly from afar.",
+          "2. Coral brunch: Try a comet layout at the top of the party wall with one round head and a long thin tail. Set the tail at a light slope so it pulls the eye across the room. Keep white toward the back so warm coral comes forward clearly.",
+          "3. Yellow lunch: Set two upright lines on opposite sides of the gathering spot, ending one clearly before the other. Leave enough space open in the middle for angled photos. Use deep blue as a thin edge if yellow blends into light wall paint.",
+          "4. Green garden: Place a slim line of small balloons between two fuller sections along the top of the party wall. Leaving the middle thin keeps plenty of painted wall visible. For a quieter mood, keep green shades close together and vary balloon sizes.",
+          "5. Pink punch: Link two gentle hills across the party wall with a narrow band of balloons between them. Keep the dip between peaks wide enough to read from across the room. Alternate small touches of mint green with wider stretches of pink.",
+          "6. Red dance: Start high on the party wall with the biggest red balloons and slope gently down to the smallest. Keep walking paths clear between groups of friends and chairs. Mix in a few butter yellow balloons where you want the eye to pause.",
+          "7. Ivory supper: Bring a gentle curve over the gathering spot and take the left side slightly farther down. Check how the line looks from the busiest table chair during dinner. Let ivory fade gradually into sky blue moving from left to right.",
+          "8. Gold evening: Spread several slim rows out like a folding fan high above the friends. Vary row lengths slightly so separate tips show clearly even in wide photos. Mix two shades of gold together with a little white right where they meet.",
+          "9. Teal breeze: Use a row of evenly spaced round bunches high above the gathering spot, like neat dots across a page. Keep matching empty space at both ends of the row. Break up wider teal stretches with little groups of pale gold balloons.",
+          "10. Lilac tea: Build two uneven bunches on the party wall, one round and one stretched out like a comma. Use the smaller bunch to balance out the fuller end of the curve. Pick a deeper lilac shade for outer balloons to keep the outline clear.",
+          "11. Orange picnic: Set the first of three bunches near one side of the party wall and step the others upward. Bring upper steps slightly closer together near the ceiling line. Group a few warm grey balloons together as one neat contrast spot.",
+          "12. Plum night: Give the top-right corner of the party wall a rounded bend with a short tail pointing down. Check the view from wherever guests pause to stand and chat. Use a lighter shade of plum for the smallest edge balloons.",
+          "13. Mint cooler: Gather balloons into one broad stripe above the gathering spot with a second thinner stripe below it. Stop the lower row just short of both outer ends of the upper one. A few paler mint balloons soften changes between sizes."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these Event Wala Dost prices as a starting guide for your budget. If you are working from a saved photo, point out the part you like most. Confirm what the package includes and the total price before booking.",
+          "Allow 30-90 minutes for setup, checking when the space becomes free as well as when guests arrive. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Mention your building name and any entry rules while checking availability for your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Write down the clear width and height where you plan to place balloons. Include wall edges in your photo so the decorator sees where usable space ends."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Check the brightest patch on your phone screen before clicking. If reflections hide balloon colours there, step slightly to one side and try again without flash."
+      },
+      {
+        "question": "Can one wall work for lunch and an evening party?",
+        "answer": "Check it once in daylight and again with evening lights switched on. A layout with a clean outline holds up nicely under both lighting conditions."
+      },
+      {
+        "question": "Should I choose a different design for a seated dinner?",
+        "answer": "Look at the wall from seated chair height. A slim line placed just above seated heads stays visible throughout dinner without crowding the table."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send your date, full address and ready-by time. Add one wide wall photo and a short note explaining the design and colours you prefer."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Check the date, address, access time, agreed design, package name and final total together in one message so everyone follows the same plan."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad",
+      "birthday-party-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "proposal-decoration-in-ahmedabad",
+    "title": "Proposal Decoration in Ahmedabad",
+    "excerpt": "Planning a private proposal in Ahmedabad? See 13 balloon decoration ideas for a quiet setting, plus package prices and timing tips.",
+    "category": "Ahmedabad Romantic Decoration",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Proposal balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Proposal Decoration in Ahmedabad",
+    "metaDescription": "Planning a private proposal in Ahmedabad? See 13 balloon decoration ideas for a quiet setting, plus package prices and timing tips.",
+    "keywords": [
+      "proposal decoration in ahmedabad",
+      "proposal decoration Ahmedabad",
+      "romantic proposal setup Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Would your partner enjoy walking into a room full of bright colour, or would they rather notice one small thoughtful detail while the two of you sit quietly and talk?",
+    "contentSections": [
+      {
+        "id": "choosing-how-to-ask-the-question",
+        "heading": "Choosing how to ask the question",
+        "level": 2,
+        "paragraphs": [
+          "Picture the minute right after you ask. Where will both of you sit down together to talk? Place the main colour within sight of that spot and let the rest of the room stay familiar and calm for both of you.",
+          "As you read the ideas below, pick the shape first. Once you see where balloons fit quietly in the room, narrowing down shades feels much easier."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-proposal",
+        "heading": "13 design ideas for the proposal",
+        "level": 2,
+        "paragraphs": [
+          "1. First date red: Trace a loose half circle above the quiet corner and let one end finish higher than the other. Keep the space between you open so you can talk comfortably. Use two close shades of red in separate patches for gentle depth.",
+          "2. Quiet ivory: Group balloons above the two of you into one large cloud sitting between two smaller puffs. Give the middle enough width to show clearly inside close shots. Start with sky blue on one side and blend gradually into ivory across the shape.",
+          "3. Garden green: Build a broad wedge high on the left of the proposal wall with its narrow tip pointing inward. Keep the last few balloons close together for a neat finish. Break up wider green patches with small groups of ivory balloons.",
+          "4. Pink roses: Pick a spot on the proposal wall slightly off centre for a small oval of rose balloons. Tilt the narrow end slightly upward for a light angle. For a quieter mood, keep rose tones close and let balloon sizes carry the shape.",
+          "5. Twilight blue: Run a pair of slim lines above the quiet corner, making one about twice as long as the other. Line up both left ends evenly and leave the right side relaxed and uneven. Use a lighter blue shade for the smallest balloons.",
+          "6. Warm gold: Repeat shallow U-shaped loops along the top edge of the proposal wall for a scalloped outline. Use wider loops for larger walls and smaller ones for close portraits. Keep the shape solid gold if curtains or frames already fill the room.",
+          "7. Peach blush: Leave a generous strip of bare wall between one round cluster and another shaped like a comma. The smaller bunch balances out the heavier end cleanly. Repeat a small hint of silver in two places to connect both shapes together.",
+          "8. Silver moon: Run a shallow wave across the wall above the quiet corner with one gentle dip near the middle. Choose the wall side your partner notices first while sitting down. Use pale orange for smaller balloons so silver stays easy to see.",
+          "9. Plum evening: Line up evenly spaced round bunches high above the quiet corner, like quiet dots across a page. Check that both of you can sit facing each other without needing a fixed mark. Add a touch of soft pink at one edge and leave the rest plum.",
+          "10. White jasmine: Mark the top-right corner of the proposal wall with a short curve turning down at the edge. Round off the end before it reaches face level. Leave most of the shape white with a small splash of peach just off centre.",
+          "11. Coral sunset: Try two gentle hills linked by a narrow band of balloons across the proposal wall. Raise one peak slightly taller if symmetry feels too planned. Work a little white between bigger coral balloons for a softer evening finish.",
+          "12. Lilac haze: Arrange a fan of short balloon rows above the two of you, opening from one point near a side edge. Vary lengths slightly so separate tips show clearly in wide shots. Keep white toward the back so lilac comes forward in photos.",
+          "13. Deep teal: Shape a wide shallow V above the two of you and soften the centre dip with smaller balloons. Keep the point rounded with clear space underneath for portraits. Pick a deeper teal shade for outer balloons so the outline stays sharp."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost keeps these three package options for Ahmedabad. Show the team your preferred shape and ask what the quoted total covers. The ideas above are suggestions, not a fixed list of package inclusions.",
+          "Allow 30-90 minutes for setup, counting backwards from the first photo or arrival time. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Mention your building name and any entry rules when checking availability for your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I choose a package just from the pictures?",
+        "answer": "Confirm the shape, colours and total width directly with the team first. A package name alone will not tell you whether every detail of a saved photo is included."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Start from one end of the design as your base. Keep the main colour clear there and see how much of the rest fits comfortably."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Start with the date and location. Then share your rough budget and the one part of the design you definitely want to keep."
+      },
+      {
+        "question": "How much decoration do I need for a private proposal?",
+        "answer": "One small curve in a colour you both like can be plenty. Leave room to face each other naturally without having to stand on a set mark."
+      },
+      {
+        "question": "How can I make the colours personal without giving away the plan?",
+        "answer": "Borrow a shade from a spot you often visit or something your partner wears regularly. Place it where they notice it first when entering the room."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Count backwards from the earliest moment you need the space ready. Allow the full 30-90 minutes window where possible and confirm room access early."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "room-decoration-for-anniversary-in-ahmedabad",
+      "anniversary-room-decoration-ideas-in-ahmedabad",
+      "anniversary-decoration-ideas-at-home-in-ahmedabad",
+      "anniversary-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "room-decoration-for-anniversary-in-ahmedabad",
+    "title": "Room Decoration for Anniversary in Ahmedabad",
+    "excerpt": "Planning an anniversary room in Ahmedabad? Compare 13 balloon layouts from the doorway and the seats, with setup time and package prices.",
+    "category": "Ahmedabad Romantic Decoration",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Anniversary room balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Room Decoration for Anniversary in Ahmedabad",
+    "metaDescription": "Planning an anniversary room in Ahmedabad? Compare 13 balloon layouts from the doorway and the seats, with setup time and package prices.",
+    "keywords": [
+      "room decoration for anniversary in ahmedabad",
+      "anniversary room decoration Ahmedabad",
+      "romantic room decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A room can look lovely from the doorway and still feel crowded once two people sit down together. For an anniversary, take one minute to check the view from both directions before settling on a design.",
+    "contentSections": [
+      {
+        "id": "balancing-the-doorway-and-the-seating-area",
+        "heading": "Balancing the doorway and the seating area",
+        "level": 2,
+        "paragraphs": [
+          "Take a test photo with the bedside lamps on and the main room light switched off. If the chosen corner fades into shadow, move the balloons closer to the light you normally use in the evening.",
+          "Pick one layout from the ideas below and picture it in your room. You can borrow a colour from another number if you like the shape but want a different mood for the evening."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-an-anniversary-evening",
+        "heading": "13 design ideas for an anniversary evening",
+        "level": 2,
+        "paragraphs": [
+          "1. Burgundy evening: Shape a wide shallow V above the two of you and soften the centre point with smaller balloons. Spreading both arms wider frames more of the seating nicely. Use two close burgundy shades in separate patches for gentle depth.",
+          "2. Cream moonlight: Run a soft belt of cream above the two of you that trails into smaller clusters at both sides. Small open gaps near the tips help the middle look fuller. Group a few ivory balloons together as one clear pale spot.",
+          "3. Blush pink: Build a soft bank of clouds above the anniversary seating using small bunches beneath one bigger cluster. Leave a few tiny bunches slightly apart like little drops. Keep most of the cloud blush pink with a small splash of coral off centre.",
+          "4. Bronze glow: Stack one narrow row below a much thicker strip of balloons over the anniversary seating. Stop the lower line just short of both ends of the upper one. Keep most balloons warm bronze and tuck a little peach at the narrow end.",
+          "5. Sea green: Repeat shallow U-shaped loops along the top of the room wall for a scalloped border. Check the doorway view with evening room lights kept low. Add a few white balloons along the upper edge so they catch warm light softly.",
+          "6. Soft lilac: Start with a slim lilac stripe on the wall and widen it twice into two rounded peaks. Check the shade beside your curtains once drawn for the evening. A few small patches of silver help mark the rise and dip neatly.",
+          "7. Rose red: Frame the anniversary seating with two upright shapes on the wall, making one clearly shorter than the other. Leave enough width so both of you sit within view of the colours. Keep the middle rose red and save a little cream outside.",
+          "8. Honey gold: Arrange three rounded groups climbing the room wall like steps toward one corner. A shallow slope works best when a wall has more width than height. Use mint green for smaller balloons while honey gold carries the main shape.",
+          "9. Ivory quiet: Make a dotted line above the anniversary seating using separate round bunches of similar size. Match the blank gaps roughly to bunch width for a calm repeating row. Mix in a few butter yellow balloons where you want the eye to pause.",
+          "10. Navy night: Open short balloon rows out like a folding fan from one point near a side edge above the two of you. Vary row lengths slightly so tips show separately in wide photos. Use warm grey along the edge if navy blends into dim walls.",
+          "11. Peach light: Place two smaller clusters on either side of one much wider bunch above the two of you. Give the centre enough width to read inside closer couple shots. Let peach fade gradually into deep blue moving from left to right.",
+          "12. Pearl grey: Bring a gentle curve over the anniversary seating and take the left side farther down. Turn that longer end toward the calmer side of your room wall. Add just enough pale orange so pearl grey stays clear under dim lamps.",
+          "13. Plum dusk: Stretch a slim line out behind a round ball of colour high on the room wall like a comet tail. Tilt the tail gently so it pulls the eye across the background. Mix two plum shades together with a little light brown where they meet."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Start with these three Event Wala Dost figures when comparing designs. Before choosing a package, agree on colours, shape and how far the balloons extend. Confirm the final amount for your chosen layout before paying.",
+          "Allow 30-90 minutes for setup, counting backwards from the first photo or evening arrival. Event Wala Dost takes 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share the exact location with a note on when someone will let the team in."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if we have two different bedside lights?",
+        "answer": "Switch both lamps on together and click a photo from the doorway. Choose the wall side where the shade looks closest to what you pictured."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Keep the chosen photo and agreed price together in one message. Confirm where balloons will go, who gives access and when setup must finish."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Count backwards from the earliest moment you need the room ready. Leave the full 30-90 minutes window where possible and confirm room entry timing."
+      },
+      {
+        "question": "Should the design face the bed or the doorway?",
+        "answer": "For a surprise, build for the doorway view. For a relaxed evening inside the room, sit together first and pick whichever wall both of you naturally face."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes, point out what caught your eye, like the top shape or colour pair. Ask plainly what fits comfortably on your bedroom wall."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Share the occasion, your area and the time you can grant entry. One wide photo taken a few steps back explains available wall space clearly."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "anniversary-decoration-ideas-at-home-in-ahmedabad",
+      "anniversary-decoration-in-ahmedabad",
+      "balloon-decoration-for-anniversary-at-home-in-ahmedabad",
+      "room-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "room-decoration-for-birthday-surprise-in-ahmedabad",
+    "title": "Room Decoration for Birthday Surprise in Ahmedabad",
+    "excerpt": "Plan a birthday room surprise in Ahmedabad from the first glimpse through the door. Explore 13 balloon designs and Event Wala Dost prices.",
+    "category": "Ahmedabad Birthday Ideas",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Birthday room balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Room Decoration for Birthday Surprise in Ahmedabad",
+    "metaDescription": "Plan a birthday room surprise in Ahmedabad from the first glimpse through the door. Explore 13 balloon designs and Event Wala Dost prices.",
+    "keywords": [
+      "room decoration for birthday surprise in ahmedabad",
+      "birthday room decoration Ahmedabad",
+      "surprise room decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Open the door just a little and look inside. Whatever shows through that narrow gap is the first part of the surprise, even if you planned the whole display around the opposite wall.",
+    "contentSections": [
+      {
+        "id": "working-out-the-first-glimpse",
+        "heading": "Working out the first glimpse",
+        "level": 2,
+        "paragraphs": [
+          "Ask someone at home to open the door as they normally do. A door swinging right across your design hides it for too long. Shift the brightest patch toward whichever side they notice first when walking in.",
+          "You might like the colour from one idea below and the outline from another. Mention both details together when sharing what you have in mind."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-birthday-reveal",
+        "heading": "13 design ideas for the birthday reveal",
+        "level": 2,
+        "paragraphs": [
+          "1. Red hint: Start high on the surprise wall with the biggest red balloons and slope down to the smallest. Keep the slope gentle so the full line fits inside wide photos. Use rose pink for smaller balloons while red carries the pattern.",
+          "2. Blue secret: Let a thick cluster spill across the top-left of the surprise wall and slim down toward the centre. Keep the final few balloons tight for a neat point. Leave most of the design blue with a small splash of mint green off centre.",
+          "3. Candy pink: Set a short strip above a longer row of balloons behind the gift corner. Shift starting points slightly apart for a relaxed home feel. For a quieter look, keep pink shades close together and vary balloon sizes instead.",
+          "4. Green glow: Frame the gift corner with two upright shapes on the wall, making one shorter than the other. Leave the middle open enough for angled photos from the doorway. Add a touch of cream at one end and keep the rest green.",
+          "5. Amber evening: Dip the middle of a wide V gently toward the birthday guests with small balloons around the tip. Wider arms frame larger groups comfortably. Combine two close shades of amber with a little sage green right where they meet.",
+          "6. Violet shadow: Set the first of three bunches near one side of the surprise wall and step the others upward. Make the highest group fullest so the pattern finishes cleanly. Put a few coral balloons along the top to catch room light.",
+          "7. Peach sunrise: Repeat shallow U-shaped loops along the top edge of the surprise wall for a scalloped outline. Let the birthday person step fully inside before taking the first photo. Repeat a hint of light brown in two places to connect the look.",
+          "8. Cream surprise: Turn a line of cream balloons downward as it reaches the right edge of the surprise wall. Check mirrors beforehand for anything that could give the surprise away early. Use a little warm grey at the narrowest tip.",
+          "9. Cherry flash: Trace a loose half circle above the gift corner and finish one end higher than the other. Leaving the open side free gives friends extra room beside the seat. Work a little white lightly between bigger cherry balloons.",
+          "10. Teal splash: Run a line of small balloons between two fuller sections across the top of the surprise wall. Lift one side slightly higher to give the middle line a gentle slope. Use lilac as a thin edge if teal blends into dark walls.",
+          "11. Mango burst: Build a soft bank of clouds above the gift corner using smaller bunches beneath one bigger cluster. Round off the upper edge and keep the bottom loose and easy. Start with deep blue on one end and move into mango yellow.",
+          "12. Silver moon: Give a broad band above the gift corner a thin underline in smaller balloons. Stop the lower row just short of both ends of the upper one. Let silver fade gradually into ivory moving from left to right.",
+          "13. Chocolate brown: Pick a point above the birthday guests and let short lines of balloons open out from there. Check what shows through the first few inches of open door before fixing placement. Use two brown shades in separate patches for contrast."
+        ]
+      },
+      {
+        "id": "what-does-it-cost-in-ahmedabad",
+        "heading": "What does it cost in Ahmedabad?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "These are the three package prices from Event Wala Dost for Ahmedabad. Show the team your preferred shape and check what the quoted total covers. The ideas above are suggestions, not a fixed list of package inclusions.",
+          "Allow 30-90 minutes for setup, choosing a slot when someone can give quiet entry and show the team the wall. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your full address and nearest landmark so the team finds the right entrance quickly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I narrow down a long list of colours?",
+        "answer": "Start with one main colour and a small amount of a second quieter shade. Check both against your bedroom wall before deciding whether a third would even help."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Keep the chosen photo and agreed price together in one message. Confirm where balloons will go, who gives access and when setup needs to finish."
+      },
+      {
+        "question": "How can I keep the surprise hidden until the door opens?",
+        "answer": "Pick an inside wall that stays out of sight from the corridor. Double-check any mirror facing the open door so reflections do not spoil it early."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Count backwards from the earliest moment you need the space ready. Allow the full 30-90 minutes window where possible and confirm room access timing."
+      },
+      {
+        "question": "What if I cannot get into the room ahead of time?",
+        "answer": "Check who else can give access with permission while the birthday person is out. If nobody can, plan a later reveal after dinner instead."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Check the brightest patch on your phone screen before clicking. If bright glare hides balloon colours, move slightly to one side and try again with room light."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list",
+      "birthday-decoration-in-ahmedabad",
+      "birthday-party-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "room-decoration-in-ahmedabad",
+    "title": "Room Decoration in Ahmedabad",
+    "excerpt": "Make the most of a small room in Ahmedabad with 13 balloon designs that keep doors and seating clear. Compare prices and setup times.",
+    "category": "Ahmedabad Romantic Decoration",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Room balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Room Decoration in Ahmedabad",
+    "metaDescription": "Make the most of a small room in Ahmedabad with 13 balloon designs that keep doors and seating clear. Compare prices and setup times.",
+    "keywords": [
+      "room decoration in ahmedabad",
+      "room decoration Ahmedabad",
+      "home room balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A simple way to judge any bedroom or living space is to open every door you plan to use. That blank wall beside a wardrobe often shrinks very quickly once cupboard doors swing open wide.",
+    "contentSections": [
+      {
+        "id": "making-a-small-room-easy-to-use",
+        "heading": "Making a small room easy to use",
+        "level": 2,
+        "paragraphs": [
+          "Test the path from the doorway to the far corner with one chair pulled out. If you have to turn sideways to squeeze past, move your balloon layout up onto the wall instead.",
+          "Start by picking two designs below that catch your eye. Check each one both from the spot where guests sit and from the spot where someone stands taking phone photos."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-room",
+        "heading": "13 design ideas for the room",
+        "level": 2,
+        "paragraphs": [
+          "1. Pale blue: Take a sloping line across the upper part of the room wall and reduce balloon sizes slowly along the way. Point the narrow end toward whichever side guests notice first. Start with warm grey on one edge and blend gradually into pale blue.",
+          "2. Cream: Shape a wide shallow V above the people in the photo and soften the middle point with smaller balloons. Check the lowest dip from your camera spot before settling on height. Pick a deeper cream tone for outer balloons to keep the edge clear.",
+          "3. Rose pink: Turn a line of balloons downward as it reaches the right edge of the room wall. Keep one arm noticeably longer so the eye moves straight into the photo. Keep most balloons rose pink with a little silver tucked at the narrow end.",
+          "4. Green corner: Place a short strip above a longer row of balloons behind the sitting area. Leaving a clean gap between them helps both rows read clearly in phone photos. Use pale orange for smaller balloons while green carries the main pattern.",
+          "5. Lilac: Repeat shallow U-shaped loops along the top of the room wall for a soft scalloped border. Keep every curve roughly the same depth so the line looks neatly connected. Small patches of white help mark the turns cleanly against light paint.",
+          "6. Red: Build a narrow moon shape along one outer edge so most of the room wall stays plain. Keep both points fine and build fuller colour through the middle curve. Keep the core deep red and save butter yellow for the outer rim.",
+          "7. White: Make a dotted line above the sitting area using separate round bunches of similar size. Keep colour within easy view of where you spend most of the evening. Work a little coral between bigger white balloons for gentle warmth indoors.",
+          "8. Teal: Bring a gentle curve over the sitting area and take its left side slightly farther down. A mild bend leaves extra open space behind heads near the middle. Add a few peach balloons along the top edge to catch regular room light.",
+          "9. Orange: Link two gentle hills with a narrow band of balloons across the room wall. Keep the middle dip wide enough to read cleanly from across a smaller room. Repeat a hint of deep blue in two spots to tie both sides together.",
+          "10. Grey shadow: Bring a balloon line down in a soft dip above the sitting area before lifting it back up again. Walk across the room with a chair pulled out to test space. Use white as a thin edge if grey blends into darker paint.",
+          "11. Yellow beam: Bridge two fuller clusters at the top of the room wall with one slim middle row. Open wardrobe doors once beforehand to check usable wall width. Break up wide yellow stretches with little groups of rose pink balloons for balance.",
+          "12. Peach glow: Place one wide central bunch above the group and add a smaller round cluster on each side. Extra middle width keeps colour visible when people sit shoulder to shoulder. Group a few ivory balloons together as one clear pale spot.",
+          "13. Purple: Arrange three rounded groups climbing the room wall like steps toward one corner. Make the final group fullest so the pattern has a clear ending point. Place sky blue slightly toward the back so purple comes forward in photos."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost keeps these three package options for Ahmedabad. The ideas above are suggestions, not a fixed list of package inclusions. Ask clearly which parts of your chosen picture fit inside your budget and confirm the total before booking.",
+          "Allow 30-90 minutes for setup, counting backwards from when you want the room ready and leaving the full window open if possible. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Include the date, exact address and ready-by time when you enquire about availability."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Take one quick test photo with the flash off and scan for bright patches. Shift slightly to one side before trying again under regular room lighting."
+      },
+      {
+        "question": "Is it better to decorate a long wall or a short one?",
+        "answer": "A short wall gives more camera distance down the length of the room. A long wall works better when several people stand together side by side."
+      },
+      {
+        "question": "What belongs in my final booking note?",
+        "answer": "Keep the date, address, access time, agreed design, package name and final total in one message so everyone follows the exact same plan."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Count backwards from when guests first enter the room. For surprise setups, remember someone needs to be available earlier to grant entry."
+      },
+      {
+        "question": "How do I use a room with very little blank wall?",
+        "answer": "Look right above the widest piece of furniture for a clear horizontal strip. A slim layout there keeps the rest of the room easy to use."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Share the occasion, your area and the time you can grant entry. A wide photo taken a few steps back explains available space clearly."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-room-decoration-in-ahmedabad",
+      "room-decoration-for-birthday-surprise-in-ahmedabad",
+      "anniversary-room-decoration-ideas-in-ahmedabad",
+      "room-decoration-for-anniversary-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "terrace-decoration-in-ahmedabad",
+    "title": "Terrace Decoration in Ahmedabad",
+    "excerpt": "Try 13 terrace decoration ideas in Ahmedabad with sheltered balloon layouts, sunset colours and an indoor backup plan. Check setup costs.",
+    "category": "Ahmedabad Decoration Guides",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Terrace balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Terrace Decoration in Ahmedabad",
+    "metaDescription": "Try 13 terrace decoration ideas in Ahmedabad with sheltered balloon layouts, sunset colours and an indoor backup plan. Check setup costs.",
+    "keywords": [
+      "terrace decoration in ahmedabad",
+      "terrace decoration Ahmedabad",
+      "rooftop balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Visit the terrace around the exact hour you plan to celebrate. Notice which side catches the last evening sunlight, where the breeze blows from and how guests reach the seating area safely.",
+    "contentSections": [
+      {
+        "id": "choosing-a-sheltered-terrace-wall",
+        "heading": "Choosing a sheltered terrace wall",
+        "level": 2,
+        "paragraphs": [
+          "Pick a solid sheltered wall set well back from the terrace edge and staircase. Confirm building permission and suitable support before deciding on a tall shape. Keep one indoor wall option easy to reach as a simple backup plan.",
+          "As you browse the ideas below, pick the shape first. Once placement on a sheltered wall is clear, choosing shades for sunset light becomes much easier."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-terrace",
+        "heading": "13 design ideas for the terrace",
+        "level": 2,
+        "paragraphs": [
+          "1. Sunset orange: Place two small clusters on either side of one much wider bunch above the guests. Give the middle enough width to show clearly inside close group photos. Mix two warm orange shades together with a little silver right where they meet.",
+          "2. Cloud white: Stretch a slim line behind a round ball of white high on the sheltered wall like a comet tail. Bend the tail slightly so it stands out against straight outdoor lines. Use peach lightly along the rim so white stays visible outdoors.",
+          "3. Sky blue: Build a broad wedge high on the left side of the sheltered wall with its narrow tip pointing inward. Leave the opposite corner empty for clean outdoor contrast. Keep most balloons sky blue with a little rose pink at the narrow end.",
+          "4. Leaf green: Let three clusters climb the sheltered wall like uneven steps, each sitting slightly higher than the last. Check how setting sunlight changes green behind your guests. Work a little pale gold between bigger balloons for a softer evening look.",
+          "5. Pink dusk: Run a wide pink band above the guests with small groups breaking away at both ends. Small open gaps near the tips make the middle look fuller. Keep solid pink if terrace lights or plants already add plenty of detail.",
+          "6. Sand cream: Line evenly spaced round bunches high above terrace seating like neat dots across a wall. Use fewer dots on narrower walls so open gaps stay clear. Place a few mint green balloons together as one neat spot of colour.",
+          "7. Lemon sun: Give the terrace seating one tall upright border on one side and a shorter border opposite. Leave the middle wide open for angled photos across the terrace. Pick a deeper yellow tone for outer balloons so the outline stays clear.",
+          "8. Teal breeze: Pair one tight round ball with a longer curved bunch high on the sheltered wall. Choose the protected side well away from any open terrace edge. A few paler teal balloons help soften changes from bigger sizes to smaller ones.",
+          "9. Purple twilight: Start with a narrow stripe on the sheltered wall and widen it twice into two soft rounded peaks. Space the peaks slightly wider than two people sitting together. Keep most of it purple with a small splash of ivory off centre.",
+          "10. Red horizon: Spread several slim rows out like a folding fan high above the guests. Leave a narrow strip of bare wall between lines so the fan stays open. Tuck a few warm grey balloons along the top to catch fading light.",
+          "11. Mint garden: Repeat shallow U-shaped loops along the top edge of the sheltered wall for a scalloped border. Use wide loops for bigger groups and smaller ones for close portraits. Break up wide mint stretches with little groups of soft pink balloons.",
+          "12. Peach dawn: Make a loose cloud high above terrace seating with smaller bunches tucked along its lower edge. Leave a few tiny bunches slightly apart like little drops. Keep white toward the back so warm peach comes forward cleanly in photos.",
+          "13. Navy night: Place a narrow moon shape along one outer side so most of the sheltered wall stays bare. Check once how that same compact idea fits your indoor backup wall. Keep navy shades close together and vary balloon sizes instead."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Start with these three Event Wala Dost figures when comparing designs. Before choosing a package, agree on colours, shape and how far balloons extend. Confirm the final amount for that particular layout before booking your date.",
+          "Allow 30-90 minutes for setup, agreeing on a time when someone can grant terrace access and show the exact wall. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Mention your building name and any society entry rules while checking availability for your date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the terrace is windy on the day?",
+        "answer": "Agree on an indoor backup wall in advance. If the outdoor layout cannot be secured properly, move inside and use the same colours against a clean wall."
+      },
+      {
+        "question": "How should I plan for pictures just before sunset?",
+        "answer": "Check whether low sunlight sits directly behind the seating area. Try a side angle if the bright sky turns faces dark in your test photos."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Send your date, full address and ready-by time. Add one wide photo of the terrace wall and a short note explaining your preferred design."
+      },
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Use the saved photo to start the chat. Check which parts fit safely on your terrace wall and agree on changes before paying the 50% advance."
+      },
+      {
+        "question": "How do I narrow down a long list of colours?",
+        "answer": "Pick one shade from something already inside the terrace scene. A quieter second colour helps that first choice stand out clearly in evening light."
+      },
+      {
+        "question": "Should I take pictures with the flash on?",
+        "answer": "Take one quick test photo with flash switched off and scan for bright patches. Move slightly to one side before trying again under different light."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/anniversary-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "party-decoration-in-ahmedabad",
+      "home-decoration-in-ahmedabad",
+      "birthday-decoration-at-home-in-ahmedabad",
+      "birthday-decoration-in-ahmedabad-price-list"
+    ]
+  },
+  {
+    "slug": "welcome-baby-balloon-decoration-ideas-in-ahmedabad",
+    "title": "Welcome Baby Balloon Decoration Ideas in Ahmedabad",
+    "excerpt": "Welcome a baby in Ahmedabad with 13 balloon colour ideas for the first family pictures. See setup time, package costs and payment terms.",
+    "category": "Ahmedabad Baby Celebrations",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Welcome baby balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Welcome Baby Balloon Decoration Ideas in Ahmedabad",
+    "metaDescription": "Welcome a baby in Ahmedabad with 13 balloon colour ideas for the first family pictures. See setup time, package costs and payment terms.",
+    "keywords": [
+      "welcome baby balloon decoration ideas in ahmedabad",
+      "welcome baby decoration Ahmedabad",
+      "welcome baby balloon setup Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "The first picture of a family coming home often happens in a hurry. One simple sweep of colour on the wall frames that moment nicely even when nobody stops to pose properly.",
+    "contentSections": [
+      {
+        "id": "choosing-colours-for-the-first-family-picture",
+        "heading": "Choosing colours for the first family picture",
+        "level": 2,
+        "paragraphs": [
+          "Pick one seating spot where a parent can rest comfortably as long as needed. Keep balloons out of reach and well away from the baby's sleeping space. Relatives can join the photo a few at a time without crowding the chair.",
+          "Choose one idea below and picture it above your seating wall. Feel free to borrow a colour from another number if you like the shape but want a softer feel."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-welcome-photo",
+        "heading": "13 design ideas for the welcome photo",
+        "level": 2,
+        "paragraphs": [
+          "1. Morning peach: Curve a slim line into a crescent down one side of the welcome wall and leave the top open. Keep both ends fine and build fuller colour along the middle curve. Repeat a hint of white in two spots to tie it together.",
+          "2. Lemon drops: Build a broad wedge high on the left of the welcome wall with its narrow tip pointing inward. Keep the busiest block away from the baby's face in close photos. Place a few deep blue balloons together as one clear spot of colour.",
+          "3. Sky blue: Frame the family seating with two upright shapes on the wall, making one shorter than the other. Leave the middle open enough for slightly angled family photos. Use pale orange lightly along the edge so sky blue stands out clearly.",
+          "4. Cloud pink: Make a dotted line above the family seating using separate round bunches of similar size. Match empty gaps roughly to bunch width for a calm repeating row. Keep most of it cloud pink with a small splash of butter yellow off centre.",
+          "5. Tender green: Set a thin row of small balloons between two fuller sections across the top wall. Keeping the centre light leaves plenty of home wall visible. Let tender green fade gradually into ivory moving from left to right.",
+          "6. Cream fleece: Repeat shallow U-shaped loops along the top of the welcome wall for a scalloped border. Keep curve depths even so the line looks connected in portraits. Choose a deeper cream tone for outer balloons to keep the edge clear.",
+          "7. Lilac dream: Give a broad band above the family seating a slim underline in smaller balloons. Match both ends evenly on one side and stagger them on the other. Small patches of mint green help mark changes in shape neatly.",
+          "8. Apricot light: Group balloons above the parents into one wide cloud between two smaller puffs. Leave space beside the chair so an older sibling fits easily in frame. Use two close shades of apricot in separate patches for gentle warmth.",
+          "9. Butter yellow: Try a comet layout at the top of the welcome wall with one round head and a thin tail. Give the tail a light bend so it stands out against straight lines. Keep colours close together and vary balloon sizes instead.",
+          "10. White blossoms: Put one compact oval high on the welcome wall, slightly off to one side of the parents. Pick a wall far enough from the resting room for quiet visits. Mix two close white shades with a little soft green where they meet.",
+          "11. Dusty rose: Set a fluffy cloud shape above the family seating with small rounded dips along the bottom. Keep the top edge rounded and lower half looser. Alternate narrow touches of soft pink with wider stretches of dusty rose.",
+          "12. Mint sprigs: Join two slim lines gently above the parents like a wide letter V. Check the lowest dip from your camera spot before settling on height. Add just enough coral so the mint outline reads clearly from across the room.",
+          "13. Pale turquoise: Curve a lopsided half moon above the family seating to pull attention toward one side. A gentle bend leaves extra plain space behind heads near the middle. Use a lighter turquoise tone for the smallest balloons."
+        ]
+      },
+      {
+        "id": "how-much-should-you-budget",
+        "heading": "How much should you budget?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Treat these Event Wala Dost figures as a starting guide for your budget. If you are working from a saved photo, point out the part you like most. Confirm what the package includes and the final total before booking.",
+          "Allow 30-90 minutes for setup, counting backwards from the first photo or arrival of guests. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your full address and nearest landmark so the team reaches the right entrance easily."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How should I explain a design from a photo?",
+        "answer": "Send the saved picture beside a wide photo of your own wall. Mark the section you like most so the team knows which details matter most to you."
+      },
+      {
+        "question": "What if the space is smaller than it looks in photos?",
+        "answer": "Pick one end of the design as your starting point. Keep the main colour clear there and see how much of the rest fits comfortably."
+      },
+      {
+        "question": "Which colours work with a printed baby blanket in photos?",
+        "answer": "Check the smallest shade inside the blanket print and repeat it quietly on the wall. Keeping the background simple lets the printed blanket show clearly."
+      },
+      {
+        "question": "What should I send with my enquiry?",
+        "answer": "Share the occasion, your area and the time you can grant entry. One wide photo taken a few steps back explains available wall space clearly."
+      },
+      {
+        "question": "What should I confirm before paying the advance?",
+        "answer": "Keep the exact location, colours, balloon shape, agreed total and ready-by time inside one message before paying the 50% advance."
+      },
+      {
+        "question": "How do we include an older sibling in the picture?",
+        "answer": "Keep a comfortable place right next to a seated parent. Extend the balloon line slightly over that side so everyone fits into one photo easily."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-ahmedabad",
+      "baby-shower-decoration-ideas-at-home-in-ahmedabad",
+      "baby-shower-decoration-in-ahmedabad",
+      "baby-shower-decoration-price-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "welcome-baby-decoration-at-home-in-ahmedabad",
+    "title": "Welcome Baby Decoration at Home in Ahmedabad",
+    "excerpt": "Plan a welcome baby decoration at home in Ahmedabad with 13 balloon ideas that leave the entrance clear. Check costs and setup time.",
+    "category": "Ahmedabad Baby Celebrations",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Welcome baby balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Welcome Baby Decoration at Home in Ahmedabad",
+    "metaDescription": "Plan a welcome baby decoration at home in Ahmedabad with 13 balloon ideas that leave the entrance clear. Check costs and setup time.",
+    "keywords": [
+      "welcome baby decoration at home in ahmedabad",
+      "welcome baby decoration Ahmedabad",
+      "welcome baby balloon setup Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "On the day everyone comes home, the first thing a new parent wants is a comfortable chair. Plan the whole welcome around that short clear walk from your front door straight to the sofa.",
+    "contentSections": [
+      {
+        "id": "keeping-the-way-home-clear",
+        "heading": "Keeping the way home clear",
+        "level": 2,
+        "paragraphs": [
+          "Walk inside carrying a bag and picture someone walking right beside you. Keep that entire walking path open. Make sure balloons stay well away from the baby, the cot and every spot set aside for quiet rest.",
+          "You might like the colour from one idea below and the outline from another. Mention both details together clearly when describing the setup you want."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-homecoming",
+        "heading": "13 design ideas for the homecoming",
+        "level": 2,
+        "paragraphs": [
+          "1. Milk white: Turn a balloon line downward as it reaches the right edge of the welcome wall. Round off the end well above anyone's face level so portraits stay neat. Use soft pink lightly along the outer edge so white stays easy to see.",
+          "2. Apricot morning: Place small round balls of colour evenly spaced above the living room seating. Use fewer dots inside smaller rooms so open wall gaps stay clearly visible. Work a little warm grey between bigger apricot balloons for a gentle finish.",
+          "3. Soft blue: Curve a lopsided half moon above the living room seating to pull focus gently toward one side. A mild bend leaves plenty of open room behind seated heads. Alternate narrow touches of white with wider stretches of soft blue across the wall.",
+          "4. Pale lemon: Make a scalloped top edge with several small downward curves along the welcome wall. Finish each end with one complete loop for a neat closed border. Combine two close lemon tones together with a little light brown right where they meet.",
+          "5. Tea green: Place a slim line of small balloons between two fuller sections across the top wall. From across the room that thin centre links both sides cleanly. Start with ivory on one edge and move gradually into tea green across the row.",
+          "6. Dusty pink: Gather balloons into one broad stripe above the living room seating with a thinner stripe just below it. Pick a wall parents can see without stopping inside the doorway. Use white for smaller balloons while dusty pink carries the main shape.",
+          "7. Cloud lavender: Run two slim lines above the living room seating, making one roughly twice as long as the other. Shift both starting edges slightly apart for a relaxed home feel. Add a touch of cream at one end and leave the rest plain lavender.",
+          "8. Vanilla yellow: Pick a spot slightly off centre on the welcome wall for one small oval of balloons. A single compact shape fits neatly inside close family portraits. Break up wide vanilla stretches with little groups of mint green balloons for light contrast.",
+          "9. Rose peach: Start with a slim stripe on the welcome wall and widen it twice into two soft rounded peaks. Check that the turn from your doorway toward the sofa stays open. Add just enough white so the outline reads clearly from across the room.",
+          "10. Cool mint: Try a comet layout at the top of the welcome wall with one round head and a thin tail. Bend the tail lightly so it stands out against straight room lines. Keep the middle mint with a little coral along the outside rim.",
+          "11. Dove grey: Build two uneven bunches on the welcome wall, one round and one stretched out like a comma. Take the family photo from a spot keeping the bedroom path free. Let dove grey fade gradually into pale gold moving from left to right.",
+          "12. Powder blue: Run a light belt of colour above the new parents trailing into smaller clusters at both sides. Keep both ends short if you expect mostly upright phone shots. Keep pale orange toward the back so powder blue comes forward nicely.",
+          "13. Warm ivory: Gather the largest balloons at the upper-left corner of the welcome wall and slim down toward the centre. A fuller start and narrow end guide the eye clearly in photos. Pick a deeper ivory tone for outer balloons to keep the edge neat."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Start with these three Event Wala Dost figures when comparing designs for your home. Before choosing a package, agree on colours, shape and how far balloons extend. Confirm the final amount for that particular layout before booking.",
+          "Allow 30-90 minutes for setup, checking when the house becomes free as well as when parents arrive. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your date, exact address and ready-by time when checking slot availability."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I show the size of the space clearly?",
+        "answer": "Send one wide wall photo with rough measurements written beside it. Mark any doorways or wall stretches that need to stay open and unused."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Send your date, full address and ready-by time. Add one wide photo of the wall and a short note explaining the design you like."
+      },
+      {
+        "question": "What if the homecoming time changes?",
+        "answer": "Arrange for someone at home to handle access. Contact the team as soon as timings shift and check what options work for your booking."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes, point out what caught your eye, like the top curve or colour pair. Ask plainly what fits comfortably on your living room wall."
+      },
+      {
+        "question": "Where should we welcome the parents if the entrance is narrow?",
+        "answer": "Use the first open wall inside the living room instead. Everyone can step in, put bags down and click photos once settled comfortably."
+      },
+      {
+        "question": "When should setup begin?",
+        "answer": "Count backwards from the earliest time you need the space ready. Allow the full 30-90 minutes window where possible and confirm entry timing."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-ahmedabad",
+      "baby-shower-decoration-ideas-at-home-in-ahmedabad",
+      "baby-shower-decoration-in-ahmedabad",
+      "baby-shower-decoration-price-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "welcome-baby-decoration-in-ahmedabad",
+    "title": "Welcome Baby Decoration in Ahmedabad",
+    "excerpt": "Try 13 welcome baby decoration ideas in Ahmedabad for a family gathering with a separate quiet space. Check package costs and booking terms.",
+    "category": "Ahmedabad Baby Celebrations",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Welcome baby balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Welcome Baby Decoration in Ahmedabad",
+    "metaDescription": "Try 13 welcome baby decoration ideas in Ahmedabad for a family gathering with a separate quiet space. Check package costs and booking terms.",
+    "keywords": [
+      "welcome baby decoration in ahmedabad",
+      "welcome baby decoration Ahmedabad",
+      "welcome baby balloon setup Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "When relatives want a cheerful welcome and new parents want a quiet afternoon at home, put the balloons where visitors gather while the baby rests comfortably in another room.",
+    "contentSections": [
+      {
+        "id": "separating-the-welcome-from-the-resting-space",
+        "heading": "Separating the welcome from the resting space",
+        "level": 2,
+        "paragraphs": [
+          "Agree on one quiet room for the new parents before planning the welcome wall layout. Keep balloons and loose pieces well away from the baby and every sleeping area. Let the main family gathering stay in a separate open living space.",
+          "As you browse the ideas below, pick the shape first. Once you know which living room wall stays busiest for guests, choosing soft shades becomes much simpler."
+        ]
+      },
+      {
+        "id": "13-design-ideas-for-the-family-welcome",
+        "heading": "13 design ideas for the family welcome",
+        "level": 2,
+        "paragraphs": [
+          "1. Cream welcome: Frame the family corner with two upright shapes on the wall, making one shorter than the other. Keep a clear open path from your entrance toward the quiet room. Leave most balloons cream with a small splash of ivory off centre.",
+          "2. Baby blue: Place two smaller clusters on either side of one wider bunch above the visitors. Keep the whole setup inside the family area and far from the cot. Add a touch of rose pink at one edge and keep the rest baby blue.",
+          "3. Apricot smile: Spread several slim rows out like a folding fan high above the visitors. Vary row lengths slightly so separate tips show clearly inside wide photos. Add just enough sage green so the apricot outline reads cleanly from across the room.",
+          "4. Mint meadow: Set the first of three bunches near one side of the welcome wall and step the others upward. A shallow climb suits walls with more width than height. Use two close mint shades in separate patches for gentle contrast indoors.",
+          "5. Pink petals: Pick a spot slightly off centre on the welcome wall for one small oval of balloons. Tilt the narrow end slightly upward for a light playful look. Place a few lilac balloons along the top edge to catch regular room light.",
+          "6. Lavender sky: Give the upper edge of the welcome wall soft loops like the lower hem of a curtain. Finish both ends with one complete loop for a neat border. Keep the middle lavender with a little light brown along the outer rim.",
+          "7. White cotton: Gather balloons into one broad stripe above the family corner with a second thinner stripe below it. Match both ends evenly on one side and stagger them on the other. Keep most balloons white with pale orange at the narrow end.",
+          "8. Pale green: Bring a balloon line down in a gentle dip above the family corner before lifting it back up. Keep the dip high enough to leave clear room above the tallest guest. Solid pale green works nicely against patterned living room walls.",
+          "9. Honey yellow: Build a soft bank of clouds above the family corner using smaller bunches beneath one bigger cluster. Choose a wall where visitors can gather happily while parents rest. Repeat a hint of sky blue in two spots to connect both sides.",
+          "10. Soft coral: Run a thin line across the welcome wall that rises into two low humps before slimming away. Keep the dip between peaks wide enough to read from across the room. Let soft coral fade gradually into peach from left to right.",
+          "11. Dove grey: Dip the middle of a wide V gently toward the visitors with smaller balloons around the tip. Spreading both arms wider frames more of the family cleanly. Break up wide grey patches with little groups of plain white balloons.",
+          "12. Rose milk: Take a sloping line across the upper welcome wall and shrink balloon sizes slowly along the way. Point the narrow end toward whichever side guests notice first. Mix in a few silver balloons where you want the eye to pause.",
+          "13. Turquoise mist: Place small round balls of colour evenly spaced across the wall above the family corner. Match empty gaps roughly to bunch width for a calm repeating row. Work a little white lightly between bigger turquoise balloons for softness."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment-terms",
+        "heading": "Decoration cost and payment terms",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost keeps these three package options for Ahmedabad. The ideas above are suggestions, not a fixed list of package inclusions. Ask clearly which parts of your chosen picture fit inside your budget and confirm the total before booking.",
+          "Allow 30-90 minutes for setup, counting backwards from the first photo or guest arrival. Payment is 50% advance, and the rest after the work is done."
+        ]
+      },
+      {
+        "id": "areas-in-ahmedabad",
+        "heading": "Areas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost covers Satellite, Bodakdev, Vastrapur, Thaltej, Bopal, Maninagar, Nikol, Chandkheda, Gota, Prahlad Nagar, SG Highway and Shilaj. Share your full address, flat number and nearest landmark so the team knows which entrance gate to use without delay."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I check for glare in pictures?",
+        "answer": "Start with the daylight or room lighting already around you. If a bright reflection hides balloon shades, move slightly to one side and compare both photos."
+      },
+      {
+        "question": "Where should we take a larger family picture?",
+        "answer": "Pick a spot away from the entrance and the baby's resting room. Gather relatives first so parents can join briefly whenever they feel ready."
+      },
+      {
+        "question": "What details help when I ask about a date?",
+        "answer": "Send your date, full address and ready-by time. Add one wide photo of the wall and a short note explaining the design you like."
+      },
+      {
+        "question": "Can relatives take pictures before the baby arrives?",
+        "answer": "Yes, pick a living room wall where family can gather comfortably without crowding the entrance. Parents can join later once settled in."
+      },
+      {
+        "question": "How much time should I leave before the first picture?",
+        "answer": "Count backwards from the earliest time you need the space ready. Allow the full 30-90 minutes window where possible and confirm clearly who will handle entry timing."
+      },
+      {
+        "question": "Can I use a picture I found online?",
+        "answer": "Yes, use it to start the chat. Check which parts fit comfortably in your living room wall space and agree on any changes before paying the 50% advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Baby Shower Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-ahmedabad",
+      "baby-shower-decoration-ideas-at-home-in-ahmedabad",
+      "baby-shower-decoration-in-ahmedabad",
+      "baby-shower-decoration-price-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "1st-birthday-balloon-decoration-ideas-in-bangalore",
+    "title": "1st Birthday Balloon Decoration Ideas in Bangalore | 12 Looks",
+    "excerpt": "Explore 12 first birthday balloon ideas in Bangalore for seated family portraits, sibling pictures and a party planned around nap time.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "1st birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "1st Birthday Balloon Decoration Ideas in Bangalore | 12 Looks",
+    "metaDescription": "Explore 12 first birthday balloon ideas in Bangalore for seated family portraits, sibling pictures and a party planned around nap time.",
+    "keywords": [
+      "1st birthday balloon decoration ideas in bangalore",
+      "1st birthday balloon decoration ideas Bangalore",
+      "first birthday decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Open any family's first birthday album and you will notice one thing straight away. Most of the best photos show the baby sitting happily on a parent's or grandparent's lap, not posing solo in front of a big wall. Plan your colours around that simple seated portrait first. Pick a comfortable chair for a parent and the baby, and ask someone to click a quick phone photo from seated eye level. Look for a soft patch of colour above everyone's shoulders, keeping every balloon well out of reach of curious little hands. Try clicking one birthday shot with the same family member who held the baby in an early newborn photo. Even if you have shifted flats in Bangalore since then, repeating one familiar shade in the balloons ties those two moments together nicely.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Candy shop stripe: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a cheerful striped look. Run the band roughly as wide as your photo group, keeping both ends rounded, and leave room on one side for an older sibling to step in.",
+          "2. Monsoon sky canopy: Cluster white balloons into loose, uneven clouds with a slim streak of slate blue peeking between the bigger bunches. Keep the bottom line level while lifting the centre overhead. Place this on a dedicated wall safely beyond reach of the baby and visiting kids.",
+          "3. Mint chip crescent: Build one side full and rounded, then taper both ends toward an open middle space where parents and baby sit or stand. Tuck small pairs of dark brown across a mint green base, spacing them clearly so the dotted look reads cleanly.",
+          "4. Denim steps: Arrange three compact clusters rising like neat steps, each section wider than the one above it. Mix two shades of blue in broad bands with darker denim forming the outer edge. Have adults stand a few steps ahead with plenty of room to hold the baby.",
+          "5. Jasmine spray: Break the outline into slim arms of different lengths, pointing the longest arm toward the middle of your frame. Group white balloons into small flower-like clusters with hints of green only where they meet. Keep the nearest doorway clear for whoever carries the baby in.",
+          "6. Orchid loop: Curve the line back toward itself and pause just before closing the gap so both ends remain easy to spot. Gather orchid purple balloons in light sprays of three and soften the spaces with cream. Keep this well away from the cot or feeding chair.",
+          "7. Lemon ice fold: Shape a shallow V with a soft bend in the centre, keeping the lowest point comfortably above the tallest head. Border each pocket of lemon yellow with pale blue and group a few larger ice blue balloons at one end. Check the view from a grandparent's chair first.",
+          "8. Sunset bookends: Split the look into two upright bunches of matching height with a generous stretch of plain wall between them. Blend warm orange into coral near the centre while keeping solid colour blocks on the outer ends so the family stays the clear focus.",
+          "9. Lavender fields pair: Run two slender rows of lavender with smaller olive green balloons showing through the middle gap. Set one fuller rounded cluster on one side and a smaller version opposite, leaving the centre open for close-up portraits of the baby on a lap.",
+          "10. Blue pottery drift: Use a wide stretch of calm ivory with short strokes of cobalt blue at steady intervals, like the trim on a favourite plate. Build three separate islands stepping gradually upward from left to right, leaving a wider gap right before the last island.",
+          "11. Peach orchard oval: Picture a stretched oval with soft ends and a fuller centre, leaving a clean margin of bare wall around the whole shape. Mix three sizes of warm peach balloons in loose bunches, adding an occasional pair of sage green ones at the tips.",
+          "12. Ocean foam trail: Sweep cool aqua across the wall with a frothy row of smaller white balloons tracing the highest curve. Follow one full cluster with smaller bunches spaced further apart until the last pair stands alone. Echoing a shade from the baby's outfit links the portrait nicely."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance to confirm your booking, with the rest paid after work is done. Rs 9,999+ for Luxury is a starting rate, so check which parts of your chosen photo fit the package and confirm the final total beforehand.",
+          "Allow 30-90 minutes for setup. If you want relaxed portraits before guests arrive, count back from your first photo time when deciding entry access."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I plan around nap time?",
+        "answer": "Pick a calm window right after the baby's usual nap for family photos, when they are fed and cheerful. Get the adults and siblings ready first before bringing the baby into the frame."
+      },
+      {
+        "question": "Can I use the number one as a design idea?",
+        "answer": "Yes, try a slim upright cluster with a short angled tip on a background wall. Discuss the outline beforehand and keep every piece well out of reach of small children."
+      },
+      {
+        "question": "How do I describe a colour I saw online?",
+        "answer": "Send the reference picture and name the shade in plain words, like soft peach or sky blue. Phone screens vary, so confirm which shades are available before you finalise."
+      },
+      {
+        "question": "What makes a pattern easy to see from far away?",
+        "answer": "Broad bands and clear colour changes stand out best across a room. Save smaller details for the section right near the seat where people stand close for photos."
+      },
+      {
+        "question": "When should I plan the first picture?",
+        "answer": "Keep some breathing room after the agreed finish time so nobody rushes. Having the main family ready before guests walk in helps you click clean photos early."
+      },
+      {
+        "question": "Are all the designs on this page part of one package?",
+        "answer": "No, these are separate ideas to help you choose. Pick your favourite look and ask Event Wala Dost to confirm the matching package and final amount for your space."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "kids-birthday-decoration-in-bangalore",
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "anniversary-decoration-ideas-at-home-in-bangalore",
+    "title": "Anniversary Decoration Ideas at Home in Bangalore",
+    "excerpt": "Plan an anniversary at home in Bangalore around tea, dinner or a favourite corner. Get 12 balloon ideas, costs and tips for photos together.",
+    "category": "Bangalore Romantic Decoration",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Anniversary balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Anniversary Decoration Ideas at Home in Bangalore",
+    "metaDescription": "Plan an anniversary at home in Bangalore around tea, dinner or a favourite corner. Get 12 balloon ideas, costs and tips for photos together.",
+    "keywords": [
+      "anniversary decoration ideas at home in bangalore",
+      "anniversary decoration Bangalore",
+      "anniversary balloon decoration at home Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "If the two of you always share morning tea by the living room window, you already have the right spot to celebrate. An everyday corner you genuinely love carries far more warmth and real history than an empty wall in the spare room. Before browsing reference photos, think about your favourite daily routine at home. Pick the spot where you usually sit together and look at it honestly, with your regular cups, books, or cushions still there. Working around real life makes the surprise feel personal. Planning a quiet breakfast anniversary? Leave your usual cups on the table and borrow a touch of their colour for the balloons nearby. Write a short note about a morning you both still laugh over, and read it together before the rest of the house wakes up.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Sunrise oval: Fan pale pink balloons outward around a bright golden yellow centre so a little morning sun peeks through the pink. Keep the shape like a stretched oval with soft ends and a thick centre, leaving a margin of plain wall visible all around.",
+          "2. Lagoon loop: Curve the line back toward itself and pause just before closing so both ends remain clearly visible. Shape a wave of turquoise over a deep blue base, letting lighter balloons spill past one end. Adding a shade from an earlier date makes a sweet private reminder.",
+          "3. Lavender fields stripe: Run two slender rows of lavender with smaller olive green balloons showing through the middle gap. Keep the band roughly as wide as the two of you, rounding off both ends cleanly. Frame your dinner table for two while keeping the tabletop clear.",
+          "4. Parrot border: Place a lively burst of fuchsia between two long stretches of parrot green, echoing a hint of pink at the far edge. Keep the strip slim along its length and finish with a fuller bunch where the eye rests, leaving colour visible on either side of you both.",
+          "5. Peach orchard canopy: Pair three sizes of warm peach balloons in loose clusters with an occasional pair of sage green ones at the ends. Keep the lower edge mostly level while lifting the centre slightly overhead. Setting a framed couple photo on a nearby shelf ties the shades together.",
+          "6. Lemon ice bookends: Border each pocket of lemon yellow with pale blue and gather a few bigger ice blue balloons at one end. Split the design into two upright groups of equal height with bare wall between them, placing the fuller side where your partner looks first.",
+          "7. Ribbon swoop: Thread a fine line of soft gold through rich burgundy balloons, letting the gold dip out of sight briefly before reappearing along the run. Start high on the right, make a shallow dip through the middle, and lift the final few balloons slightly upward.",
+          "8. Cocoa drift: Build three separate islands rising gently from left to right, leaving the widest gap just before the final cluster. Let warm cream fill most of the shape, then tuck cocoa brown into the deeper pockets. This works nicely behind two chairs for a long evening chat.",
+          "9. Plum corner: Use blush pink for the larger balloons and trace a thin broken line of plum purple through the smaller gaps. Pull the eye toward the upper left corner with the biggest balloons tucked into the bend and smaller ones trailing lightly along the top.",
+          "10. Clay fan: Pair a warm beige base with two generous swirls of terracotta that narrow gently toward the edge. Let three short branches spread out from one point with a slim gap between them so every arm holds its shape nicely in warm home lighting.",
+          "11. Mint chip spray: Scatter tiny pairs of dark brown across a mint green base, leaving enough plain green around each pair for a clear dotted look. Break the outline into uneven arms of varying lengths, with the longest arm pointing gently toward the middle of your photo spot.",
+          "12. Ink and paper steps: Set one crisp stripe of navy blue against a much wider stretch of clean white, keeping the line sharp. Arrange three compact clusters like small steps, each wider than the one above. Check the shades under your normal dinner lights first."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost works on a 50% advance, with the rest paid after work is finished. Ask for the final amount for your room and a clear list of what is included, because a package name alone leaves room for different expectations.",
+          "Keep 30-90 minutes aside for setup. Share your anniversary date and available entry slot early so the team can confirm your chosen design fits comfortably."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if we want dinner and photos in different places?",
+        "answer": "Use the best-lit corner for balloons and portraits, then carry one matching colour over to the dining table using plates or napkins you already own. Both spaces will feel naturally connected."
+      },
+      {
+        "question": "Can we include a handwritten message?",
+        "answer": "Yes, place your own handwritten note right where your partner will spot it over tea or dinner. Leave the area behind the note plain so your handwriting stays easy to read."
+      },
+      {
+        "question": "Should I include the surroundings in my reference picture?",
+        "answer": "Yes. A wide shot shows curtains, windows, and nearby furniture clearly. Send a second close-up photo if there is a small colour detail or shape you want to highlight."
+      },
+      {
+        "question": "How can I make a bold colour look quieter?",
+        "answer": "Keep the strong shade gathered into one compact patch and give the rest of the setup to a softer neutral. Even a small touch of deep colour stands out nicely across a room."
+      },
+      {
+        "question": "Do I need to be there for the whole setup?",
+        "answer": "Ask beforehand what access and quick approvals the team will need. If you step out to keep your partner busy, stay reachable on phone and decide who will review the finished work."
+      },
+      {
+        "question": "Are all the designs on this page part of one package?",
+        "answer": "No, these are separate ideas to help you choose a style for your home. Pick your favourite and ask Event Wala Dost to confirm the package and final cost for that setup."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "anniversary-decoration-in-bangalore",
+      "balloon-decoration-for-anniversary-at-home-in-bangalore",
+      "anniversary-room-decoration-ideas-in-bangalore",
+      "room-decoration-for-anniversary-in-bangalore"
+    ]
+  },
+  {
+    "slug": "anniversary-decoration-in-bangalore",
+    "title": "Anniversary Decoration in Bangalore | Ideas for Two or More",
+    "excerpt": "Explore 12 anniversary decoration ideas in Bangalore for a couple or a family gathering. Plan portraits, choose colours and compare prices.",
+    "category": "Bangalore Romantic Decoration",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Anniversary balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Anniversary Decoration in Bangalore | Ideas for Two or More",
+    "metaDescription": "Explore 12 anniversary decoration ideas in Bangalore for a couple or a family gathering. Plan portraits, choose colours and compare prices.",
+    "keywords": [
+      "anniversary decoration in bangalore",
+      "anniversary decoration Bangalore",
+      "anniversary balloon decoration at home Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "A quiet dinner for two and a big family silver anniversary need very different layouts, yet both start with one practical question: who is going to stand in that first picture? Put the couple right at the centre and click two test photos on your phone—one close portrait of just the two of them, and a wider shot with space for relatives on both sides. Notice the stretch of wall visible in both frames. That shared middle section is the best spot to anchor your balloons. Planning a milestone celebration for your parents? Ask each sibling to choose one old family photo from a different decade. Look through them together for a shade that keeps appearing, like the green of an old garden or the red of an old family car, and build your colours from there.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Midnight cloud: Break up a rich midnight blue base with tiny silver clusters spaced like stars, finishing with one bigger silver patch at the far end. Gather the balloons into a broad uneven mound with soft bumps along the top and a flatter edge below, great behind two chairs.",
+          "2. Snow steps: Arrange three compact clusters like neat stairs, each lower section slightly wider than the one above. Mix different sizes of crisp white balloons in rounded bunches and pick out one section in silver. Keep the middle open so the pattern frames close couple photos cleanly.",
+          "3. Plum drift: Build three separate islands stepping gently upward from left to right, leaving the widest gap before the last island. Use blush pink for the larger balloons and trace a thin broken line of plum purple through smaller gaps. Adding a colour from an old date makes a sweet private nod.",
+          "4. Parrot fold: Make a shallow V with a soft bend in the middle, keeping the lowest point comfortably above the tallest head. Place a burst of fuchsia between two long stretches of parrot green and repeat a hint of pink at the far end. Test warm shades under dinner lights first.",
+          "5. Ribbon pair: Put a generous rounded bunch on one side and a smaller version opposite, leaving the centre open for close couple portraits. Wind a fine line of soft gold through burgundy balloons, letting the gold disappear briefly before coming back into view along the curve.",
+          "6. Clay canopy: Use a warm beige base with two generous swirls of terracotta narrowing gently toward the edge. Keep the lower line mostly level while adding height through the middle overhead. Pick a wall where both of you can stand close with colour still visible on either side.",
+          "7. Guava corner: Pull the eye toward the upper left corner with the largest balloons in the bend and smaller ones trailing along the top. Group guava pink balloons close together and slip leaf green along one edge of each bunch. It frames a table for two while keeping the tabletop free.",
+          "8. Sandcastle bookends: Split the look into two upright columns of matching height with plenty of plain wall open between them. Keep sky blue across the upper stretch and add a wavy strip of warm beige below, tucking a few blue dots into the beige for a fresh daytime feel.",
+          "9. Peach orchard crescent: Make one side full and rounded, then taper both ends toward an open middle space where the couple or family will gather. Pair three sizes of warm peach balloons in loose bunches with an occasional pair of sage green ones at the tips.",
+          "10. Cocoa oval: Think of a stretched oval with soft ends and a thick centre, leaving a clear margin of bare wall around the whole shape. Let cream fill most of the outline, then tuck small pockets of cocoa brown into deeper gaps for a cosy indoor finish.",
+          "11. Watermelon border: Keep the outline narrow from start to finish, ending with one fuller bunch where the eye rests. Trace a thin green line around a wide patch of watermelon pink, keeping the green snug along the outer edge just like a melon rind.",
+          "12. Apricot stripe: Create a soft scalloped edge with warm white balloons and fill shallow dips with pops of apricot. Run it as a tidy horizontal band roughly as wide as your photo group, rounding off both ends cleanly on the wall your partner sees first."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is done. Because Rs 9,999+ for Luxury is a starting price, confirm which elements of your reference photo fit your package and get the final total before paying.",
+          "Setup takes 30-90 minutes. If room entry starts late, check the revised finish time with the team before setting arrival times for guests."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we hint at a silver anniversary without using grey everywhere?",
+        "answer": "Pair small silver accents against deep midnight blue or crisp white instead of filling the wall with grey. Repeating silver at the opposite end ensures it shows in wider family pictures too."
+      },
+      {
+        "question": "How do we include our children in the portrait?",
+        "answer": "Take a few close shots as a couple first. Then call the children to join in front, making sure the main colour sits high enough behind everyone to stay visible."
+      },
+      {
+        "question": "Should I include the surroundings in my reference picture?",
+        "answer": "Yes. A wide shot shows room boundaries, doors, and furniture right away. Send a second close-up photo if there is a particular detail or shade you want to highlight."
+      },
+      {
+        "question": "What if the colours look too busy together?",
+        "answer": "Group each shade into a larger solid patch rather than scattering tiny spots everywhere. Check again from a few steps back before deciding whether to drop a shade completely."
+      },
+      {
+        "question": "Can another person be there while I get ready?",
+        "answer": "Yes, assign one contact to handle door access and answer quick questions. Share the final approved picture and confirmed details with them so nothing gets mixed up while you get dressed."
+      },
+      {
+        "question": "Does a reference picture tell me which package to choose?",
+        "answer": "A reference image shows the look you like, not the final price. Ask Event Wala Dost for the matching package and a clear list of agreed work before planning your spend."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-for-anniversary-at-home-in-bangalore",
+      "anniversary-decoration-ideas-at-home-in-bangalore",
+      "anniversary-room-decoration-ideas-in-bangalore",
+      "room-decoration-for-anniversary-in-bangalore"
+    ]
+  },
+  {
+    "slug": "anniversary-room-decoration-ideas-in-bangalore",
+    "title": "Anniversary Room Decoration Ideas in Bangalore",
+    "excerpt": "Use a shared memory to plan anniversary room decoration in Bangalore. See 12 colour ideas, tips for evening light and package prices.",
+    "category": "Bangalore Romantic Decoration",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Anniversary room balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Anniversary Room Decoration Ideas in Bangalore",
+    "metaDescription": "Use a shared memory to plan anniversary room decoration in Bangalore. See 12 colour ideas, tips for evening light and package prices.",
+    "keywords": [
+      "anniversary room decoration ideas in bangalore",
+      "anniversary room decoration Bangalore",
+      "romantic room decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "A favourite holiday you took together often gives you a much better colour scheme than a wall packed with red hearts. Think of the painted blue shutters at your first hotel or the warm brown walls of a cafe you both loved. Start with one real memory you share. Open an old photo on your phone, pull two shades from the background, and check how they look against your room walls under the exact lamps you will use that evening. Say you met at a college fest. Pick one colour from an old fest t-shirt and balance it with a softer neutral in the balloons. Place that old shirt or a photo from that day somewhere your partner will spot right after the first surprise.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Sandcastle canopy: Keep the bottom edge mostly level while lifting the centre into a soft rounded curve overhead. Use sky blue across the upper stretch and a wavy strip of warm beige underneath, tucking a few blue dots into the beige for a calm evening backdrop.",
+          "2. Mint chip swoop: Start high on the right, make a shallow dip toward the middle, and lift the final few balloons upward on the left. Scatter small dark brown pairs across a cool mint green base, spacing them clearly so the dotted pattern reads cleanly across the room.",
+          "3. Mango steps: Build three compact clusters like small steps, each lower section slightly wider than the one above. Pair plump bunches of mango yellow with two or three deep green balloons tucked at the top of each cluster, keeping the centre open behind your faces for close portraits.",
+          "4. Cocoa border: Let soft cream cover most of the outline, then tuck cocoa brown clusters into deeper gaps between balloons. Keep the shape narrow along its length and finish with a fuller bunch where the eye rests, picking a wall where both of you fit comfortably.",
+          "5. Ocean foam stripe: Sweep cool aqua across the wall with a frothy row of smaller white balloons following the highest curve. Run it as a neat band roughly as wide as the two of you, rounding off both ends cleanly behind two chairs for a long chat.",
+          "6. Ribbon trail: Weave a fine trail of soft gold through rich burgundy balloons, letting the gold disappear briefly before returning along the line. Follow one generous cluster with gradually smaller bunches, widening the spaces until a final pair stands neatly alone.",
+          "7. Midnight pair: Place a fuller rounded bunch on one side and a smaller twin opposite, keeping the middle open for close couple portraits. Break up a midnight blue base with tiny silver star-like clusters and one larger silver patch, framing your dinner table while leaving the tabletop clear.",
+          "8. Plum fold: Use blush pink for the bigger balloons and draw a slim broken line of plum purple through smaller gaps. Shape a shallow V with a soft centre bend comfortably above the tallest head. Setting a small framed photo on a nearby shelf ties the colours together.",
+          "9. Poppy crown: Give the centre section a clear high point flanked by two smaller peaks over a smooth bottom edge. Spread bright scarlet across the shape with a few small black centres spaced apart like poppies, placed on the wall your partner sees first.",
+          "10. Watermelon cloud: Gather balloons into a broad uneven mound with soft bumps along the top and a flatter bottom line. Wrap a thin green edge around a wide patch of watermelon pink like a melon rind, checking how the warm shade reads under dinner lights.",
+          "11. Orchid drift: Cluster orchid purple balloons in light sprays of three and soften the spaces between tips with cream. Arrange three separate islands stepping gently upward from left to right, leaving the widest breathing space right before the final island.",
+          "12. Monsoon sky crescent: Gather white balloons into soft uneven clouds with a narrow run of slate blue showing between larger bunches. Build one side full and rounded, then taper both ends smoothly toward an open middle space where the two of you will stand."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance, and you pay the rest after work is completed. Use these three tiers to plan your budget, and check the exact layout and total with the team beforehand, especially if you are considering Luxury.",
+          "Keep 30-90 minutes aside for setup. Share your anniversary date and available room entry slot early so the team can make sure your design fits smoothly."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I include a wedding memory without covering a wall?",
+        "answer": "Set one of your framed wedding photos on a clear shelf and repeat one shade from it in the balloons nearby. Leaving plain wall around the frame keeps both looking clean."
+      },
+      {
+        "question": "What if we have very different tastes?",
+        "answer": "Pick one colour each—use the quieter shade across most of the setup, and gather the brighter colour neatly in one spot where you both want the eye to land."
+      },
+      {
+        "question": "What if I only have a rough sketch?",
+        "answer": "A rough sketch works fine. Draw the outer shape, shade where you want fuller colour, add a person for scale, and send it alongside a real photo of your room."
+      },
+      {
+        "question": "Will pale colours show up in photos?",
+        "answer": "Look at your wall shade first. Putting a medium colour along one edge helps pale balloons stand out clearly against light walls, especially in smaller phone pictures."
+      },
+      {
+        "question": "What if someone wants a different look on the day?",
+        "answer": "Pause and check with the person who confirmed the booking. Confirm how any change affects timing and the final amount before saying yes on the spot."
+      },
+      {
+        "question": "How do I check what the price covers?",
+        "answer": "Ask for a short written summary covering colours, shape, and wall area. Compare it side by side with your reference photo and clear up any gaps before paying."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-for-anniversary-at-home-in-bangalore",
+      "anniversary-decoration-ideas-at-home-in-bangalore",
+      "anniversary-decoration-in-bangalore",
+      "room-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "baby-shower-balloon-decoration-themes-in-bangalore",
+    "title": "Baby Shower Balloon Decoration Themes in Bangalore",
+    "excerpt": "Find 12 balloon themes for a baby shower in Bangalore, from sky colours to fruit patterns. Match the invitation and check costs and timing.",
+    "category": "Bangalore Baby Celebrations",
+    "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
+    "imageAlt": "Baby shower balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Baby Shower Balloon Decoration Themes in Bangalore",
+    "metaDescription": "Find 12 balloon themes for a baby shower in Bangalore, from sky colours to fruit patterns. Match the invitation and check costs and timing.",
+    "keywords": [
+      "baby shower balloon decoration themes in bangalore",
+      "baby shower decoration Bangalore",
+      "baby shower balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "A good baby shower theme rarely needs anything complicated. Sometimes it starts with one small detail, like the tiny painted lemons on your WhatsApp invite. Repeat that cheerful yellow in one or two places around the room and even a plain living room wall feels connected to the celebration. Start right there with your invitation colours. Put your thumb over the text and just look at the shapes and shades—a round fruit, a striped border, or a soft little cloud can easily guide the balloon layout. Going with a simple fruit theme? Name each seating cluster or table after a fruit when you run family games. A crisp lemon yellow and leaf green balloon backdrop pulls the whole afternoon together with the invite, even if you leave the rest of the room untouched.",
+    "contentSections": [
+      {
+        "id": "12-baby-shower-themes",
+        "heading": "12 baby shower themes",
+        "level": 2,
+        "paragraphs": [
+          "1. Monsoon sky corner: Pull the eye toward the upper left corner with the largest balloons tucked into the bend and smaller ones trailing gently across the top. Gather white balloons in soft, uneven clouds with a slim streak of slate blue peeking between them—ideal behind family seating when several people share the spotlight.",
+          "2. Mango ripple: Follow the outline of a relaxed wave, spacing the high crests far enough apart so the curve reads clearly in wide shots. Mix plump bunches of mango yellow with two or three deep green balloons clustered at the top of each group for a bright, warm daytime look.",
+          "3. Sea glass oval: Picture a stretched oval with soft ends and a fuller centre, leaving a clean margin of bare wall around the whole shape. Alternate uneven pools of sea green and light blue with a few small balloons crossing the join, leaving space beside the chair for relatives to lean in for pictures.",
+          "4. Buttercup swoop: Build a relaxed patch of butter yellow balloons with small white clusters peeking out between them like little petals. Start high on the right side, dip gently across the centre, and lift the last few balloons slightly upward for a breezy afternoon feel.",
+          "5. Guava trail: Group vibrant guava pink balloons close together and tuck a thin touch of leaf green along one edge of each bunch. Start with one generous cluster and follow it with progressively smaller bunches, widening the gaps between them until a final pair sits neatly alone.",
+          "6. Rose garden spray: Tuck a few wine red balloons inside a wider patch of dusty pink so the deeper centres read like little flowers from across the room. Break the outline into several uneven arms of different lengths, letting the longest one point softly toward the middle of your photo spot.",
+          "7. Watermelon fan: Trace a thin green band around a wide patch of watermelon pink, keeping the green snug along the edge just like a melon rind. Spread three short branches outward from one anchor point with a slim gap between them so every arm keeps its crisp shape.",
+          "8. Parrot pair: Place a lively burst of fuchsia between two long stretches of parrot green and echo a hint of pink at the far edge. Set one fuller rounded cluster on one side and a smaller twin opposite, keeping gifts in a separate spot so the colours behind the chair stay clear all afternoon.",
+          "9. Marigold bookends: Arrange round bunches of marigold yellow around smaller orange centres, keeping the flower clusters bold enough to spot from across the hall. Split the design into two upright sections of matching height with plain wall between them, checking the height while the guest of honour is seated comfortably.",
+          "10. Mint chip border: Dot small pairs of dark brown across a fresh mint green base, spacing them out so the pattern reads cleanly. Keep the line narrow from end to end and finish with a fuller bunch where the eye rests, adding a hint of your invite shade near the main chair.",
+          "11. Ink and paper canopy: Keep the lower line almost straight while adding gentle height through the centre overhead. Run one bold stripe of navy blue across a wide field of crisp white with a sharp join, checking how the backdrop frames the view when a second chair is pulled up for a chat.",
+          "12. Poppy stripe: Stretch a tidy horizontal band roughly as wide as your photo group, rounding off both ends smoothly. Fill the shape with bright scarlet and a few small black centres spaced nicely apart like poppies, pulling the main chair slightly forward so there is a clean gap behind the mum-to-be."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Booking with Event Wala Dost requires a 50% advance, with the remaining balance paid after the work is done. Treat the 12 ideas above as starting points to talk through, and confirm the exact colours, size, and shape covered by your chosen package before making a payment.",
+          "Setup takes 30-90 minutes. If building access starts later than planned, double-check the revised finish time with the team before confirming guest arrival times."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can a theme work without a printed picture?",
+        "answer": "Yes, easily. Colour and shape carry a theme on their own—a soft pale blue curve with small white balloon clusters suggests a clear summer sky without needing any printed poster or cut-out."
+      },
+      {
+        "question": "How can we keep the theme a surprise?",
+        "answer": "Use a neutral label in the family WhatsApp group and share the actual colour plan privately with whoever is letting the team inside. Keeping the invite simple also keeps the surprise safe."
+      },
+      {
+        "question": "Should I include the surroundings in my reference picture?",
+        "answer": "Yes. A wide photo shows room limits, curtains, fans, and nearby furniture clearly. Send a second close-up shot if there is one small colour mix or curve you want to highlight."
+      },
+      {
+        "question": "What if the colours look too busy together?",
+        "answer": "Try grouping each shade into a bigger solid patch rather than scattering small dots everywhere. Step back and look through your phone camera before deciding whether to drop a shade completely."
+      },
+      {
+        "question": "Can another person be there while I get ready?",
+        "answer": "Yes, appoint one point of contact to handle entry access and quick layout questions. Share the final approved photo and confirmed details with them in one message so setup runs smoothly."
+      },
+      {
+        "question": "Does a reference picture tell me which package to choose?",
+        "answer": "A reference image shows the look you prefer, not the exact quote. Ask Event Wala Dost which package matches that style and get a clear written list of what is included before budgeting."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-decoration-ideas-at-home-in-bangalore",
+      "baby-shower-decoration-in-bangalore",
+      "baby-shower-decoration-price-in-bangalore",
+      "welcome-baby-balloon-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "baby-shower-decoration-ideas-at-home-in-bangalore",
+    "title": "Baby Shower Decoration Ideas at Home in Bangalore",
+    "excerpt": "Try 12 ideas for a baby shower at home in Bangalore. Plan colours around family seating, make space for gifts and check package prices.",
+    "category": "Bangalore Baby Celebrations",
+    "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
+    "imageAlt": "Baby shower balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Baby Shower Decoration Ideas at Home in Bangalore",
+    "metaDescription": "Try 12 ideas for a baby shower at home in Bangalore. Plan colours around family seating, make space for gifts and check package prices.",
+    "keywords": [
+      "baby shower decoration ideas at home in bangalore",
+      "baby shower decoration Bangalore",
+      "baby shower balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "In any Bangalore home baby shower, things fill up fast. Someone walks in with a box of sweets, an aunt pulls up a dining chair, and within ten minutes the main sofa is packed. That is why a home shower always goes better when you sort out the seating plan before picking balloons. Start with the main chair for the guest of honour. Place a small side table next to it for water or snacks, then test it properly—can a friend sit close for a quiet chat and stand up again without nudging the table or bumping the wall? Planning a family guessing game? Put the game host where everyone can see them without turning their backs on the guest of honour. A wider balloon arrangement spanning behind both chairs, with a clean walking gap between rounds, keeps the whole living room relaxed.",
+    "contentSections": [
+      {
+        "id": "12-baby-shower-themes",
+        "heading": "12 baby shower themes",
+        "level": 2,
+        "paragraphs": [
+          "1. Mint chip stripe: Run a long horizontal band roughly as wide as your photo group, keeping both ends neatly rounded. Tuck tiny dark brown pairs across a fresh mint green base with enough plain green between them so the crisp dotted pattern shows clearly from across the hall.",
+          "2. Ribbon crescent: Build one side full and rounded, then gently taper both tips toward an open centre where people sit or pose. Weave a fine trail of soft gold through deep burgundy balloons, letting it tuck away briefly before reappearing, while keeping a clear sightline from other chairs during games.",
+          "3. Orchid outline: Run the balloons along the top edge and down just one side, like two thick brush strokes framing a picture. Gather orchid purple balloons in light sprays of three softened with warm cream, echoing a small touch of your invite colour on the side closest to the main chair.",
+          "4. Sandcastle ripple: Keep sky blue across the upper section and add a soft wavy strip of warm beige below, tucking a few stray blue dots into the beige. Follow a gentle wave shape with the high points spaced well apart so the rhythm reads cleanly in wider family photos.",
+          "5. Ocean foam fold: Sweep cool aqua across the wall with a frothy row of smaller white balloons tracing the highest curve. Shape it into a shallow V with a soft centre bend, checking that the lowest point stays comfortably above the tallest person's head.",
+          "6. Lemon ice cloud: Frame each pocket of lemon yellow with pale blue and gather a few larger ice blue balloons together at one end. Cluster the whole group into a wide uneven mound with gentle bumps along the top and a flatter bottom line above the sofa.",
+          "7. Forest trail: Start with a broad block of forest green and soften its outer edges with sandy beige balloons in mixed sizes. Follow one generous cluster with gradually smaller bunches spaced further apart until the last pair sits alone—check how it looks with a second chair pulled up beside the mum-to-be.",
+          "8. Apricot spray: Break the outline into uneven arms of varying lengths, letting the longest one point gently toward the middle of the frame. Form a soft scalloped edge with warm white balloons and tuck apricot into the dips, leaving space beside the chair for relatives to lean in easily.",
+          "9. Rose garden canopy: Nest a few wine red balloons inside a wider patch of dusty pink so the darker centres look like small flowers from a distance. Keep the bottom line fairly straight while building gentle extra height across the middle for a soft canopy overhead.",
+          "10. Ink and paper loop: Set one crisp, bold stripe of navy blue against a wider field of clean white with a sharp join. Curve the line back toward itself and pause just before closing the gap so both ends show, checking the height while the guest of honour sits comfortably.",
+          "11. Sea glass crown: Alternate uneven pools of sea green and light blue with a few small balloons crossing the line between them. Lift the centre to a clear peak flanked by two smaller rises over a smooth lower edge, and keep a separate corner for gifts so the backdrop stays visible.",
+          "12. Monsoon sky oval: Gather white balloons into soft uneven clouds with a slim run of slate blue peeking between larger bunches. Shape a stretched oval with soft ends and a thick centre, leaving bare wall all around—ideal behind family seating when several people share the frame."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Rs 9,999+ for Luxury is a starting rate, so check which elements of your chosen photo fit your package and lock in the final amount beforehand.",
+          "Setup takes 30-90 minutes. If flat access starts later than expected, check the updated finish time with the team before telling relatives when to arrive."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where can grandparents sit for pictures?",
+        "answer": "Keep one comfortable chair on each side of the main seat so elders do not have to stand or bend awkwardly. A broad horizontal band of colour spanning above all three seats keeps the group photo well balanced."
+      },
+      {
+        "question": "How do we keep a surprise shower comfortable?",
+        "answer": "Check quietly with someone close to the guest of honour about her preferred timing, energy levels, and seating comfort. Keep a quiet bedroom open nearby in case she wants a short breather during the afternoon."
+      },
+      {
+        "question": "What should I send with my first enquiry?",
+        "answer": "Send a clear phone photo of your living room wall, your party date, locality, and the time you want setup finished. Mention any apartment visitor gate or lift timing rules right away."
+      },
+      {
+        "question": "How do I choose between warm and cool colours?",
+        "answer": "Look at the outfits the family plans to wear along with your existing curtains and paint. Pick shades that give everyone's faces a clean, bright outline under the daylight or indoor lights you expect."
+      },
+      {
+        "question": "What should I check just before work starts?",
+        "answer": "Do a quick two-minute walkthrough of the exact wall position, chosen shades, and finish time with the person handling setup. Point out fans, switches, or fragile frames that need to stay completely clear."
+      },
+      {
+        "question": "How do I check what the price covers?",
+        "answer": "Ask for a short written message listing the colours, shape, and wall coverage included. Compare it next to your reference photo and clear up anything that does not match before paying."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-decoration-in-bangalore",
+      "baby-shower-decoration-price-in-bangalore",
+      "baby-shower-balloon-decoration-themes-in-bangalore",
+      "welcome-baby-balloon-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "baby-shower-decoration-in-bangalore",
+    "title": "Baby Shower Decoration in Bangalore | Seating and Colour",
+    "excerpt": "Plan a baby shower in Bangalore with 12 balloon themes, seating tips for the guest of honour and space for family pictures. Check prices.",
+    "category": "Bangalore Baby Celebrations",
+    "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
+    "imageAlt": "Baby shower balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Baby Shower Decoration in Bangalore | Seating and Colour",
+    "metaDescription": "Plan a baby shower in Bangalore with 12 balloon themes, seating tips for the guest of honour and space for family pictures. Check prices.",
+    "keywords": [
+      "baby shower decoration in bangalore",
+      "baby shower decoration Bangalore",
+      "baby shower balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "At a baby shower, the guest of honour often spends most of the afternoon in one spot—chatting with elders, unwrapping gifts, and clicking photos with friends one by one. Because everything revolves around that chair, the layout around it needs to handle all three smoothly. Start by picturing how guests will walk up to the chair. Keep one side open for people carrying gift bags or sweet boxes, and do a quick test walk from your front door to see where a second person can pause naturally for a photo. If families will come up in turns for blessings and pictures, decide in advance which side they walk in from and which side they step out. Leaving a small clear space on the exit side lets the next family wait nearby without photobombing the current shot.",
+    "contentSections": [
+      {
+        "id": "12-baby-shower-themes",
+        "heading": "12 baby shower themes",
+        "level": 2,
+        "paragraphs": [
+          "1. Lagoon fan: Build a soft wave of turquoise over a deep blue base, letting the lighter balloons spill past one end. Spread three short branches outward from one anchor point with slim gaps between them so every arm holds its shape, leaving a clear sightline during family games.",
+          "2. Mint chip pair: Dot tiny pairs of dark brown balloons across a cool mint green base, spacing them out cleanly so the pattern reads well. Place one fuller rounded bunch on one side and a smaller twin opposite, keeping the middle wall open for close seated portraits.",
+          "3. Ink and paper stripe: Set one crisp, bold stripe of navy blue against a wider field of clean white with a sharp dividing line. Stretch it into a tidy band roughly as wide as your photo group, rounding off both ends smoothly for a clean modern finish.",
+          "4. Rainbow ripple: Move steadily from red through orange, yellow, green, and blue to violet in short colour blocks with clean joins. Follow a gentle wave shape with the high points spaced well apart, checking how the colours sit when a second chair is pulled up for a chat.",
+          "5. Lemon ice canopy: Border each pocket of lemon yellow with pale blue and cluster a few bigger ice blue balloons together at one end. Keep the bottom edge mostly straight while lifting the centre gently overhead, pulling the main chair slightly forward so there is visible space behind her.",
+          "6. Ocean foam swoop: Start high on the right, make a shallow dip through the centre, and turn the final balloons slightly upward. Sweep aqua across the wall with a frothy row of smaller white balloons along the top curve, leaving a gap beside the chair for relatives to lean in easily.",
+          "7. Blue pottery steps: Use a broad stretch of calm ivory with short strokes of cobalt blue spaced evenly like the trim on a classic plate. Arrange three compact clusters rising like neat steps, with each lower tier slightly wider than the one resting above it.",
+          "8. Orchid trail: Follow one generous cluster with gradually smaller bunches, widening the spaces between them until the last pair sits alone. Gather orchid purple balloons in light sprays of three and soften the gaps between tips with warm cream.",
+          "9. Lime soda crescent: Build one side full and rounded, then taper both ends toward an open middle space where people sit or stand. Edge a line of bright lime green with tiny white bubble-like clusters spaced wider toward the tips—great behind family seats sharing the spotlight.",
+          "10. Champagne drift: Let calm ivory take up most of the look and gather champagne gold into a bright accent patch near the edge. Build three separate islands stepping softly upward from left to right, echoing a tiny touch of your invite colour near the main chair.",
+          "11. Peach orchard loop: Curve the line back toward itself and pause just before closing the gap so both ends remain easy to spot. Mix three sizes of warm peach balloons in relaxed clusters with an occasional pair of sage green ones tucked right at the tips.",
+          "12. Sea glass spray: Break the outline into slim arms of varying lengths, letting the longest arm point gently toward the middle of the frame. Alternate uneven pools of sea green and light blue with small balloons crossing the join, checking the height from the seated guest of honour's view."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the remaining half paid after work is finished. Use these three tiers to fix your budget, and confirm the exact design and final total with the team beforehand, especially for Luxury.",
+          "Setup takes 30-90 minutes. Share the exact time you want the room ready along with the earliest time the decorators can get inside."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can the chair sit off centre?",
+        "answer": "Yes, that often looks more natural in smaller flats. Place the fuller section of balloons on the open side of the frame and keep enough floor space for a friend or relative to pull up a second chair."
+      },
+      {
+        "question": "Where should guests leave their good wishes?",
+        "answer": "If you have your own greeting cards or a guestbook, set them on a side table near the exit. Guests can write messages comfortably without forming a queue right beside the main chair."
+      },
+      {
+        "question": "What should I send with my first enquiry?",
+        "answer": "Send a clear photo of the room, the date, your Bangalore locality, and your target finish time. Mention any gated community entry rules or lift timings early so setup stays on schedule."
+      },
+      {
+        "question": "How many colours should I pick?",
+        "answer": "Two shades are a reliable starting point. If you want to bring in a third colour, keep it gathered in one small patch and check whether it makes the outline pop from across the room."
+      },
+      {
+        "question": "How much time should I keep for setup?",
+        "answer": "Keep 30-90 minutes aside for the balloon work itself. Work backwards from when you want the space completely ready, leaving separate buffer time for gate entry and getting dressed."
+      },
+      {
+        "question": "How does the advance work?",
+        "answer": "You pay 50% upfront to block the slot and settle the remaining amount after the work is completed. Always confirm the full price for your exact design first so both payments are clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-decoration-price-in-bangalore",
+      "baby-shower-balloon-decoration-themes-in-bangalore",
+      "baby-shower-decoration-ideas-at-home-in-bangalore",
+      "welcome-baby-balloon-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "baby-shower-decoration-price-in-bangalore",
+    "title": "Baby Shower Decoration Price in Bangalore | Budget Guide",
+    "excerpt": "Check baby shower decoration prices in Bangalore, from Silver at Rs 1,999 to Luxury at Rs 9,999+. Explore 12 themes and plan setup around the main seat.",
+    "category": "Bangalore Baby Celebrations",
+    "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
+    "imageAlt": "Baby shower balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Baby Shower Decoration Price in Bangalore | Budget Guide",
+    "metaDescription": "Check baby shower decoration prices in Bangalore, from Silver at Rs 1,999 to Luxury at Rs 9,999+. Explore 12 themes and plan setup around the main seat.",
+    "keywords": [
+      "baby shower decoration price in bangalore",
+      "baby shower decoration Bangalore",
+      "baby shower balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Whenever sisters, cousins, or in-laws pool money for a baby shower, everyone pictures something slightly different in their head. One person is thinking of a neat backdrop behind the main chair, while another expects balloons from the front gate all the way into the hall. Before talking packages, get everyone on the same page about the exact wall you are paying to decorate. Drop one photo of the seating area into the family WhatsApp group and mark out the sofa, chair, or side table you already have at home. If the family settles on Gold at Rs 4,999, focus first on the view directly behind the guest of honour's seat. Check clearly what that amount covers there before adding another corner, and let one person pin the agreed price and design in the group chat so nobody gets confused later.",
+    "contentSections": [
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance to confirm the slot, with the rest paid after work is completed. Keep in mind that Rs 9,999+ for Luxury is a starting figure—always check which parts of your reference photo fit your chosen package and confirm the final total before booking."
+        ]
+      },
+      {
+        "id": "12-baby-shower-themes",
+        "heading": "12 baby shower themes",
+        "level": 2,
+        "paragraphs": [
+          "1. Marigold trail: Follow one generous cluster with gradually smaller bunches spaced further apart until the last pair stands alone. Pair round clusters of marigold yellow beside smaller orange centres, keeping the flower shapes bold enough to read clearly from across the hall.",
+          "2. Cherry fan: Spread three short branches outward from one starting point with a slim gap between them so every arm keeps its shape. Tuck pairs of cherry red balloons at the ends of cream sections for a crisp beat, pulling the main chair forward slightly for a clean gap behind her.",
+          "3. Lavender fields outline: Run two slim rows of lavender with smaller olive green balloons showing through the middle gap. Trace the colour along the top edge and down one side like two bold brush strokes, leaving a clear view from other chairs during games and blessings.",
+          "4. Watermelon spray: Wrap a thin green line around a wide patch of watermelon pink like a melon rind. Break the silhouette into uneven arms of varying lengths pointing toward the middle, and keep a separate spot for gifts so the backdrop stays visible all afternoon.",
+          "5. Lilac mist ripple: Start with soft pale grey and gradually mix in more lilac along the run until the final section turns solid purple. Follow a gentle wave shape with well-spaced crests, leaving a comfortable gap beside the chair for relatives to lean in for photos.",
+          "6. Midnight fold: Break up a rich midnight blue base with tiny silver clusters spaced like stars, ending with one fuller silver patch. Shape a shallow V with a soft bend in the middle, making sure the lowest point stays comfortably above the tallest head.",
+          "7. Rose garden bookends: Split the setup into two upright columns of matching height with plenty of bare wall open between them. Nest a few wine red balloons inside wider patches of dusty pink so the deeper centres read like little flowers from across the room.",
+          "8. Denim canopy: Keep the lower edge mostly level while lifting the centre gently overhead into a rounded canopy. Mix two shades of blue in broad bands with darker denim framing the outer edge—great behind family seating when several people share the spotlight.",
+          "9. Poppy corner: Draw the eye toward the upper left corner with the largest balloons anchored in the bend and smaller ones trailing across the top. Fill the cluster with bright scarlet and a few well-spaced black centres to suggest cheerful poppies.",
+          "10. Berry stripe: Start with a tight bunch of raspberry pink and sweep a deep purple edge around it that widens gradually along the curve. Stretch it into a neat band as wide as your photo group, echoing a tiny touch of your invite colour near the main chair.",
+          "11. Lime soda loop: Curve the line back toward itself and pause just before closing the gap so both tips stay visible. Edge bright lime green with tiny white bubble-like clusters spaced wider toward the ends, checking the height while the guest of honour sits comfortably.",
+          "12. Champagne border: Let calm ivory cover most of the arrangement and gather champagne gold into one bright patch near the edge. Keep the outline narrow from start to finish and finish with a fuller cluster where you want the eye to stop.",
+          "Setup takes 30-90 minutes. Let the team know when you want the space ready alongside the earliest time they can enter the flat or hall."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we get a separate rate for just the chair area?",
+        "answer": "The prices listed above are package rates rather than per-item charges. Describe the exact wall behind the chair and ask Event Wala Dost which tier suits it before splitting the cost among relatives."
+      },
+      {
+        "question": "Does the number of shower guests decide the price?",
+        "answer": "No, pricing is not calculated per guest. Simply tell the team how many people you want to fit together in the main photo frame so they can confirm the right wall width and package."
+      },
+      {
+        "question": "What if I only have a rough sketch?",
+        "answer": "A rough hand sketch is totally fine. Outline the shape you want, shade in the fuller section, draw a person for scale, and send it along with a real phone photo of your room."
+      },
+      {
+        "question": "How do I choose between warm and cool colours?",
+        "answer": "Check the outfits the family plans to wear along with your wall paint and curtains. Choose shades that make faces look clear and bright under the room light you expect on the day."
+      },
+      {
+        "question": "What if someone wants a different look on the day?",
+        "answer": "Pause and check with the person who confirmed the booking first. Always ask how a change affects setup timing and the final quote before agreeing to anything on the spot."
+      },
+      {
+        "question": "Can I combine parts of two ideas?",
+        "answer": "Yes, easily. Take the shape you like from one idea and pair it with the colour mix from another—just get the final combined design and price confirmed before paying the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-bangalore",
+      "baby-shower-decoration-ideas-at-home-in-bangalore",
+      "baby-shower-decoration-in-bangalore",
+      "welcome-baby-balloon-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-arch-decoration-ideas-in-bangalore",
+    "title": "Balloon Arch Decoration Ideas in Bangalore | 12 Shapes",
+    "excerpt": "Compare 12 balloon arch designs in Bangalore, from a half arch to a wide curve for group photos. Check opening widths, costs and timing.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Balloon arch decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Arch Decoration Ideas in Bangalore | 12 Shapes",
+    "metaDescription": "Compare 12 balloon arch designs in Bangalore, from a half arch to a wide curve for group photos. Check opening widths, costs and timing.",
+    "keywords": [
+      "balloon arch decoration ideas in bangalore",
+      "balloon arch decoration ideas Bangalore",
+      "balloon arch setup Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "A balloon arch over an apartment doorway and one built behind a sofa for group photos do completely different jobs. The doorway arch has to let people walk through comfortably all evening, while a photo-wall arch is all about giving your pictures a clean outline. Start by checking the clear opening inside the arch before choosing shades. Mark both base ends on a phone photo of your space, imagine a line just above the tallest guest's head, and see how much wall height is actually left for the top curve. If people will keep walking through that doorway during the party, do a quick dry run with a family member beside you. Picture carrying a tray of snacks or holding a kid's hand—if either feels tight, leave the doorway free and move the arch to a proper photo wall instead.",
+    "contentSections": [
+      {
+        "id": "12-balloon-arch-designs",
+        "heading": "12 balloon arch designs",
+        "level": 2,
+        "paragraphs": [
+          "1. Sunrise wide arch: Fan pale pink balloons outward around a bright golden yellow centre so warm morning light seems to peek through. Give the top a long, almost flat stretch before curving down at both ends to frame a whole row of guests—sketch the inside opening first for larger groups.",
+          "2. Snow offset arch: Shift the highest point slightly left of centre and let the right slope stretch gently all the way across to the far side. Mix different sizes of crisp white balloons in soft rounded bunches and highlight one compact section with silver for an airy, modern silhouette.",
+          "3. Cherry gateway: Keep the shoulders of the arch fairly upright and square with a shallow, gentle curve across the top to fit a wide opening neatly. Tuck pairs of cherry red balloons at the ends of short cream sections so the red creates a steady, cheerful rhythm.",
+          "4. Sandcastle double curve: Keep sky blue across the upper arch and run a soft wavy band of warm beige below, tucking a few stray blue dots into the beige. Build a smaller inner curve tucked just inside the main arch, leaving a thin strip of bare wall visible between the two lines.",
+          "5. Mint chip window arch: Combine a smooth rounded top half with two short straight side legs to create the feel of an arched window behind seated guests. Scatter tiny dark brown pairs across a fresh mint green base, spacing them clearly so the dotted look reads nicely.",
+          "6. Watermelon garden arch: Trace a slim green edge around a wide band of watermelon pink, keeping the green snug along the outside like a melon rind. Let the outer edge swell into soft rounded clusters like garden bushes while keeping the inner opening smooth and tidy.",
+          "7. Rose garden horseshoe: Nest a few wine red balloons inside wider patches of dusty pink so the deeper centres look like tiny flowers from across the room. Drop both legs straight down from a rounded top, checking shoulder width and leaving bare wall above the highest curve.",
+          "8. Ocean foam low arc: Sweep a shallow curve across the wall behind seated guests, stopping both ends just past the outer chairs. Pair cool aqua with a frothy row of smaller white balloons along the top curve, stepping back to confirm both sides look balanced from the camera spot.",
+          "9. Cocoa peak: Let creamy white fill most of the outline and tuck small pockets of cocoa brown into deeper gaps. Meet both rising legs in a gentle roof-like point at the top, and always confirm how the arch stands and whether your hall allows floor supports.",
+          "10. Lagoon leaning arch: Shape a bright wave of turquoise over a deep blue base, letting lighter balloons spill softly past one end. Build one wide, heavy foot sweeping gradually over to a slimmer foot opposite—if near a door, test the full door swing first.",
+          "11. Marigold split arch: Set round clusters of marigold yellow beside smaller orange centres so the flower shapes stand out clearly across the room. Leave a tiny intentional break at the very top where both rising arms nearly meet at equal height, checking clear shoulder width first.",
+          "12. Jasmine half arch: Cluster white balloons into small flower-like shapes with sparse touches of green where they meet. Climb up one side and bend smoothly across the centre into a fine tip over the open side—check the angle from both directions if guests walk past it."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Rs 9,999+ for Luxury is a starting rate, so check which elements of your chosen photo fit your package and get the final figure confirmed upfront.",
+          "Plan for 30-90 minutes of setup time. Share your party date and available entry window early so the team can confirm your arch fits smoothly."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How wide should the opening look in a group photo?",
+        "answer": "Picture the people standing at both ends of your group first. Leave a clean strip of plain wall visible beyond their outer shoulders before the balloons begin so nobody looks squeezed in."
+      },
+      {
+        "question": "Can the arch sit behind a table instead of a door?",
+        "answer": "Yes, that works really well. Match the inner width to the people standing behind the table, and check from your camera angle how much of the lower legs the table will hide."
+      },
+      {
+        "question": "How do I narrow down a folder full of ideas?",
+        "answer": "Pick just one reference photo for the arch shape and one for the colour mix. Label each clearly in your message so the decorator knows straight away what to follow from each picture."
+      },
+      {
+        "question": "What makes a pattern easy to see from far away?",
+        "answer": "Broad bands and simple, clear colour shifts always stand out better across a room or hall. Save tiny colour accents for areas right near eye level where guests take close portraits."
+      },
+      {
+        "question": "Can another person be there while I get ready?",
+        "answer": "Yes, assign one point of contact to handle entry access and quick layout questions. Share the final approved picture and confirmed details with them so nothing gets mixed up."
+      },
+      {
+        "question": "What if I already own some of the things in my reference photo?",
+        "answer": "Circle or point out the items you already have at home and mention where you will keep them. Ask Event Wala Dost for a quote focused strictly on the balloon work you need."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-ring-decoration-ideas-in-bangalore",
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-at-home-in-bangalore",
+    "title": "Balloon Decoration at Home in Bangalore | Small Spaces",
+    "excerpt": "See 12 ways to use small corners for balloon decoration at home in Bangalore. Plan portrait photos and compare Event Wala Dost packages.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration at Home in Bangalore | Small Spaces",
+    "metaDescription": "See 12 ways to use small corners for balloon decoration at home in Bangalore. Plan portrait photos and compare Event Wala Dost packages.",
+    "keywords": [
+      "balloon decoration at home in bangalore",
+      "balloon decoration in Bangalore",
+      "balloon decoration price Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Before assuming your flat is too small for balloons, take a slow walk around the rooms with your phone held upright. You might be surprised—a slim stretch of wall between a window and a bookshelf often fills the entire phone screen cleanly. Look first for a corner that fits an upright portrait shot nicely. Step back into the hallway or passage and frame that exact corner again. Many Bangalore flats easily fit two people standing together in that frame without dragging a single sofa out of place. Try clicking two test photos of the corner—one vertical and one sideways. If the wide shot pulls in switches, shoes, or dining clutter, keep the vertical spot for neat portraits and use the main sofa for relaxed family photos later in the evening.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Jasmine trail: Start with one generous cluster and follow it with progressively smaller bunches, widening the gaps until a final pair sits alone. Group white balloons in little flower shapes with sparse hints of green where they meet—great above the longer side of an L-shaped sofa.",
+          "2. Sea glass border: Keep the outline slim from end to end, finishing with one fuller bunch where the eye rests. Alternate uneven pools of sea green and light blue with small balloons crossing the join, echoing the line of your curtains without touching the fabric or blocking the rod.",
+          "3. Parrot drift: Place a cheerful pop of fuchsia between two long stretches of parrot green and repeat a hint of pink at the far edge. Build three separate islands stepping gently upward from left to right in the quieter end of the living room where two chairs can face the camera.",
+          "4. Clay pair: Set a fuller rounded cluster on one side and a smaller twin opposite, keeping the middle clear for close portraits. Pair a warm beige base with two smooth swirls of terracotta narrowing toward the edges on a wall facing the main door so guests notice it straight away.",
+          "5. Sandcastle stripe: Run a tidy horizontal band roughly as wide as your photo group, keeping both ends smoothly rounded. Keep sky blue across the upper stretch and a wavy strip of warm beige below, mounted high above a sideboard so the top stays completely free for plates and glasses.",
+          "6. Candy shop fold: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively striped look. Shape a shallow V with a gentle centre bend, keeping the lowest point comfortably above the tallest head even in rooms with lower ceilings.",
+          "7. Apricot ripple: Follow a relaxed wave shape with high crests spaced well apart so the rhythm reads clearly in photos. Create a soft scalloped edge with warm white balloons and tuck small pops of apricot into the dips along the wall beside your dining area for lunch photos.",
+          "8. Mint chip fan: Spread three short branches outward from one starting point with slim gaps between them so every arm holds its shape. Scatter tiny dark brown pairs across a cool mint green base, spacing them out cleanly so the dotted look reads nicely in compact rooms.",
+          "9. Forest outline: Build a broad block of forest green and soften its outer edges with sandy beige balloons in mixed sizes. Trace the balloons along the top edge and down just one side like two bold brush strokes framing a neat photo corner.",
+          "10. Ocean foam crescent: Sweep cool aqua across the wall with a frothy row of smaller white balloons following the highest curve. Keep one side full and generous, then taper both ends smoothly toward an open middle space where one or two people can pose comfortably.",
+          "11. Buttercup loop: Build a loose patch of butter yellow balloons with small white clusters peeking out between them like little petals. Curve the line back toward itself and pause just before closing the gap—ideal on the wall behind a small bench for seated pictures with elders.",
+          "12. Orchid crown: Gather orchid purple balloons in light sprays of three and soften the spaces between their tips with warm cream. Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge so compact walls still feel festive."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the remaining balance paid after work is finished. Pick the section of the wall that matters most to you and confirm clearly what fits your agreed tier, remembering that Rs 9,999+ for Luxury is a starting rate.",
+          "Allow 30-90 minutes for setup. If you want relaxed family portraits before guests ring the bell, count backwards from your first photo time when setting the entry slot."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I use the passage for photos?",
+        "answer": "Only if there is a recessed nook where people can stand clear of normal foot traffic. In most flats, standing in the passage to photograph a living room wall works much better."
+      },
+      {
+        "question": "What can I do with a wall full of switches?",
+        "answer": "Never block switches or sockets—keep every control easy to see and reach. Find a clean patch of wall to one side and let the area right around the switchboard stay plain."
+      },
+      {
+        "question": "How do I describe a colour I saw online?",
+        "answer": "Send the reference picture and also name the shade in simple everyday words, like pale peach or sky blue. Phone screens vary a lot, so check exact available shades before confirming."
+      },
+      {
+        "question": "What makes a pattern easy to see from far away?",
+        "answer": "Broad colour blocks and clear, simple contrasts always stand out better across a room. Keep tiny details for the spot near eye level where guests actually stand for close portraits."
+      },
+      {
+        "question": "When should I plan the first picture?",
+        "answer": "Keep a comfortable buffer after the promised setup finish time so nobody rushes. Getting the main family ready before guests arrive ensures you click clean, unhurried pictures early on."
+      },
+      {
+        "question": "Are all the designs on this page part of one package?",
+        "answer": "No, these are 12 separate looks to help you pick what suits your home. Choose your favourite and ask Event Wala Dost to confirm the matching package and final cost for your space."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-ideas-for-birthday-at-home-in-bangalore",
+      "balloon-decoration-in-bangalore-near-me",
+      "balloon-decoration-in-bangalore",
+      "balloon-decoration-price-in-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-for-anniversary-at-home-in-bangalore",
+    "title": "Balloon Decoration for Anniversary at Home in Bangalore",
+    "excerpt": "Bring wedding colours into your anniversary balloons at home in Bangalore. Explore 12 designs, ways to mark the years and setup costs.",
+    "category": "Bangalore Romantic Decoration",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Anniversary balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration for Anniversary at Home in Bangalore",
+    "metaDescription": "Bring wedding colours into your anniversary balloons at home in Bangalore. Explore 12 designs, ways to mark the years and setup costs.",
+    "keywords": [
+      "balloon decoration for anniversary at home in bangalore",
+      "anniversary decoration Bangalore",
+      "anniversary balloon decoration at home Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Pull out a photo of what the two of you wore on your wedding day before picking anniversary balloons. Even one tiny thread of green in a saree border or the deep navy of a wedding jacket can give you a far more meaningful starting palette than generic party colours. Hold that old wedding picture next to a current photo of your living room. Look for a shade from your wedding outfits that still stands out cleanly against today's curtains, wall paint, and sofa cushions. If your wedding clothes had fine gold accents, echo gold in short, clean breaks between larger patches of colour rather than overdoing it. Step back to check that those small touches still show, then pull out your wedding album after dinner and spot the matching shades together.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Champagne canopy: Let calm ivory cover most of the setup and cluster champagne gold in a bright patch near one edge. Keep the bottom edge fairly straight while lifting the middle gently overhead so it frames a sofa or seated couple cleanly.",
+          "2. Ribbon drift: Build three separate islands stepping smoothly upward from left to right, leaving the widest gap right before the last island. Weave a fine trail of soft gold through rich burgundy balloons, letting the gold tuck away briefly before reappearing along the run.",
+          "3. Ink and paper border: Keep the outline slim from start to finish and end with a fuller bunch where you want the eye to stop. Set one crisp, bold stripe of navy blue against a wide stretch of clean white with a sharp dividing line.",
+          "4. Sunset oval: Blend warm orange smoothly into coral across the middle while keeping solid colour blocks at both outer ends. Shape a stretched oval with soft ends and a thick centre, leaving a clean open space between the two of you for close portraits.",
+          "5. Lemon ice crescent: Build one side full and rounded, then taper both ends toward an open centre where you both sit or stand. Frame each pocket of lemon yellow with pale blue and add a small detail in a colour you both wore on an early date.",
+          "6. Lime soda crown: Edge a lively line of lime green with tiny white bubble-like clusters spaced wider toward the outer tips. Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge—great behind two chairs for a long chat.",
+          "7. Clay steps: Arrange three compact clusters rising like small steps, each lower tier slightly wider than the one above. Pair a warm beige base with two generous swirls of terracotta narrowing toward the edges on a wall where you both fit comfortably with colour on either side.",
+          "8. Forest fold: Build a broad block of forest green and soften its outer edge with sandy beige balloons in mixed sizes. Shape a shallow V with a gentle centre bend, checking that the lowest point stays comfortably above the tallest head.",
+          "9. Parrot corner: Draw the eye toward the upper left corner with the largest balloons tucked in the bend and smaller ones trailing across the top. Drop a lively burst of fuchsia between two stretches of parrot green, echoing one shade in a framed couple photo nearby.",
+          "10. Ocean foam outline: Trace the colour along the top edge and down one side like two bold brush strokes framing a picture. Sweep cool aqua with a frothy row of smaller white balloons along the curve to frame your dinner table while leaving the tabletop clear.",
+          "11. Marigold loop: Pair round clusters of marigold yellow beside smaller orange centres so the flower shapes stand out across the room. Curve the line back toward itself and stop just short of closing the gap on the wall your partner sees first when walking in.",
+          "12. Sunrise trail: Start with one generous cluster and follow it with smaller bunches spaced progressively wider until a final pair sits alone. Fan pale pink balloons around a bright golden yellow centre so a warm morning sun seems to peek through the pink."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost works on a 50% advance, with the rest paid after work is completed. Focus on the part of the design you care about most and verify it against your agreed quote, remembering that Rs 9,999+ for Luxury is a starting rate.",
+          "Keep 30-90 minutes aside for setup. Share your anniversary date and available room entry slot early so the team can confirm your chosen design fits comfortably."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can we mark the year without big numbers?",
+        "answer": "For an early anniversary, try one small cluster per year. For a bigger milestone, use one colour for each decade and a second shade for the extra years—subtle and personal."
+      },
+      {
+        "question": "Can a plain white wall suit wedding colours?",
+        "answer": "Yes, white walls actually make rich wedding shades pop nicely. Leave a crisp strip of white space between deep tones so every colour keeps a clean, sharp outline in photos."
+      },
+      {
+        "question": "What measurements are useful before booking?",
+        "answer": "Note the rough clear width and height of your chosen wall. Send a wide photo showing doors, curtains, and nearby furniture, and point out anything that needs to stay accessible."
+      },
+      {
+        "question": "How many colours should I pick?",
+        "answer": "Two shades are a reliable starting point. If you want a third, keep it gathered in one compact spot and check whether it makes the outline stand out from across the room."
+      },
+      {
+        "question": "What should I check just before work starts?",
+        "answer": "Do a quick walkthrough of the exact wall position, colours, and finish time with whoever handles setup. Point out fans, switches, or frames that need to remain completely clear."
+      },
+      {
+        "question": "How does the advance work?",
+        "answer": "You pay 50% in advance to book the slot and settle the balance after work is done. Confirm the full amount for your agreed design first so both payments are clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "anniversary-decoration-ideas-at-home-in-bangalore",
+      "anniversary-decoration-in-bangalore",
+      "room-decoration-for-anniversary-in-bangalore",
+      "anniversary-room-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-ideas-for-birthday-at-home-in-bangalore",
+    "title": "Balloon Decoration Ideas for Birthday at Home in Bangalore",
+    "excerpt": "Explore 12 birthday balloon ideas for a Bangalore home. Use a sideboard, sofa or clear wall to frame the cake and compare package prices.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration Ideas for Birthday at Home in Bangalore",
+    "metaDescription": "Explore 12 birthday balloon ideas for a Bangalore home. Use a sideboard, sofa or clear wall to frame the cake and compare package prices.",
+    "keywords": [
+      "balloon decoration ideas for birthday at home in bangalore",
+      "balloon decoration in Bangalore",
+      "balloon decoration price Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "A plain white wall above your dining sideboard can look massive when the room is empty. Bring in a birthday cake and four friends crowding around to sing, and suddenly the usable wall space shrinks fast. Before settling on a balloon layout, trace the outline right above the furniture you already have. Sketch the top edge of your sideboard or sofa quickly on paper—test a rising curve on one rough draft and two shorter bursts of colour on another to see what balances the room. A narrow cabinet actually helps you decide neatly where the balloons should stop. Picture two straight vertical lines rising from either corner of the cabinet: keep most of the balloons tucked inside those lines, letting just one playful tail curl slightly outside.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Candy shop loop: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively striped feel. Curve the line back toward itself and pause just before closing the gap—great on the wall behind a small bench for seated pictures with older family members.",
+          "2. Poppy fan: Fill the look with bright scarlet and a few well-spaced black centres to suggest cheerful poppies. Spread three short branches outward from one anchor point with slim gaps between them on a wall facing the main door so guests notice it the moment they step in.",
+          "3. Rainbow trail: Move smoothly from red through orange, yellow, green, and blue to violet in crisp short colour blocks. Follow one generous cluster with progressively smaller bunches, widening the spaces between them until the last pair stands neatly on its own.",
+          "4. Forest corner: Pull the eye toward the upper left corner by anchoring the biggest balloons in the bend and trailing smaller ones along the top. Build a broad block of forest green softened along its outer edge with mixed sizes of sandy beige balloons.",
+          "5. Ink and paper drift: Build three separate islands rising gently from left to right, leaving the widest gap right before the last island. Set one bold stripe of navy blue against a wider stretch of crisp white—ideal above the longer side of an L-shaped sofa where friends gather.",
+          "6. Cherry crown: Tuck pairs of cherry red balloons at the ends of short cream sections for a clean, repeating beat. Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge that frames the birthday cake table cleanly.",
+          "7. Mango swoop: Pair plump clusters of mango yellow with two or three deep green balloons clustered at the top of each bunch. Start high on the right, dip gently through the middle, and lift the final balloons upward in the quieter corner of the living room.",
+          "8. Snow crescent: Mix different sizes of crisp white balloons in soft rounded bunches and highlight one compact section with silver. Keep one side full and rounded, tapering both ends toward an open middle, letting the edge of a bookcase naturally mark where the balloons end.",
+          "9. Sunrise fold: Fan pale pink balloons around a bright golden yellow centre so warm light seems to peek through the pink. Shape a shallow V with a gentle centre bend high above a sideboard so the cabinet top stays completely clear for plates, cake, and glasses.",
+          "10. Blue pottery border: Use a broad stretch of calm ivory with short strokes of cobalt blue spaced evenly like the trim on a classic plate. Keep the line narrow along the wall beside your dining area, finishing with a fuller bunch so colours show up in lunch photos.",
+          "11. Plum ripple: Follow a gentle wave outline with high crests spaced wide enough to read cleanly in group shots. Use blush pink for the larger balloons and trace a slim broken line of deep plum purple through the smaller pockets between them.",
+          "12. Sunset pair: Blend warm orange into soft coral across the centre while keeping solid blocks of colour at both outer ends. Set one fuller rounded cluster on one side and a smaller twin opposite, keeping the middle wall open for close cake-cutting portraits."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance when booking, with the rest paid after work is done. Decide which part of the wall matters most and check clearly what your agreed price covers, remembering that Rs 9,999+ for Luxury is a starting rate.",
+          "Allow 30-90 minutes for setup. If you want relaxed birthday portraits before friends arrive, count back from your first photo time when booking the entry slot."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I make a patterned wall work for a birthday?",
+        "answer": "Yes—borrow one quiet background shade from your wallpaper or textured paint. Group balloons into solid blocks instead of busy mixes so the wall peeks through cleanly in deliberate spots."
+      },
+      {
+        "question": "Should the balloons match the cake exactly?",
+        "answer": "One shared colour is more than enough. If your birthday cake has detailed icing or toppers, keep larger plain patches of colour behind it so the cake stands out clearly in photos."
+      },
+      {
+        "question": "What if I only have a rough sketch?",
+        "answer": "A rough sketch works fine. Draw the outer silhouette, shade where you want fuller colour, sketch a person for scale, and send it alongside a real phone photo of your living room."
+      },
+      {
+        "question": "How many colours should I pick?",
+        "answer": "Two shades are a dependable starting point. If you want a third colour, cluster it in one small section and check whether it helps the overall outline stand out cleanly."
+      },
+      {
+        "question": "What if the access time changes?",
+        "answer": "Message Event Wala Dost the moment your timing shifts. Double-check whether the full design still fits in the shorter window before updating friends on the party start time."
+      },
+      {
+        "question": "What should I check when the work is done?",
+        "answer": "Step back to your main photo spot and compare the finished wall with your agreed plan. Mention any small tweaks while the team is still there, then clear the remaining balance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-bangalore-near-me",
+      "balloon-decoration-in-bangalore",
+      "balloon-decoration-price-in-bangalore",
+      "best-balloon-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-bangalore-near-me",
+    "title": "Balloon Decoration Near Me in Bangalore | Booking Guide",
+    "excerpt": "Looking for a balloon decorator nearby in Bangalore? Check areas, package prices and timing with Event Wala Dost, and compare 12 designs.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration Near Me in Bangalore | Booking Guide",
+    "metaDescription": "Looking for a balloon decorator nearby in Bangalore? Check areas, package prices and timing with Event Wala Dost, and compare 12 designs.",
+    "keywords": [
+      "balloon decoration in bangalore near me",
+      "balloon decoration in Bangalore",
+      "balloon decoration price Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Anyone living in a Bangalore gated society knows that a map pin alone means very little. The decorator might be two kilometres away, yet still get stuck if the gate printed on your invite is residents-only or needs a security passcode. Start your enquiry by spelling out the real route from the visitor gate to the party room. Jot down the society or building name, exact visitor gate, tower, and flat or hall number, and attach one clear photo of the actual wall so design talk can begin right away. A crisp first message saves ten back-and-forth calls. Something like: \"Our party is in Bellandur on Saturday. Visitors enter through Gate 2 and the hall is on the first floor. We can open the room at 4 PM and need setup ready by 6 PM. Is that slot open?\"",
+    "contentSections": [
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance to confirm your booking, with the rest paid after work is done. Because Rs 9,999+ for Luxury is a starting rate, check which parts of your reference photo fit your chosen package and lock in the final quote beforehand."
+        ]
+      },
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Mango bookends: Split the setup into two upright columns of matching height with plenty of plain wall open between them. Pair plump bunches of mango yellow with two or three deep green balloons tucked neatly at the top of each cluster for a bright, welcoming frame.",
+          "2. Denim spray: Mix two shades of blue in broad bands with darker denim forming the outer edge of each section. Break the outline into uneven arms of varying lengths, letting the longest one point gently toward the middle of your photo frame.",
+          "3. Lemon ice trail: Frame each pocket of lemon yellow with pale blue and gather a few bigger ice blue balloons at one end. Follow one full cluster with smaller bunches spaced wider until the last pair stands alone, checking first if your preferred shades fit your chosen tier.",
+          "4. Parrot cloud: Place a burst of fuchsia between two long stretches of parrot green and echo a hint of pink at the far end. Gather the balloons into a broad uneven mound, keeping shades fixed while asking how changing the width affects your package tier.",
+          "5. Watermelon canopy: Trace a thin green band around a wide patch of watermelon pink like a melon rind. Keep the lower line almost straight while lifting the middle gently overhead into a rounded canopy that frames group photos cleanly.",
+          "6. Clay stripe: Stretch a neat horizontal band roughly as wide as your photo group, keeping both ends smoothly rounded. Pair a warm beige base with two generous swirls of terracotta narrowing gently toward the edges for a calm, grounded living room backdrop.",
+          "7. Monsoon sky outline: Cluster white balloons into soft uneven clouds with a slim streak of slate blue peeking between larger bunches. Run the line along the top edge and down one side, keeping your exact wall size and date consistent when comparing options.",
+          "8. Rainbow crown: Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge. Move smoothly from red through orange, yellow, green, and blue to violet, comparing a shorter span before deciding how much wall you want covered.",
+          "9. Champagne oval: Let calm ivory fill most of the outline and gather champagne gold into a bright patch near one edge. Shape a stretched oval with soft ends and a thick centre, leaving a tidy margin of bare wall visible all around.",
+          "10. Plum steps: Arrange three compact clusters rising like neat steps, each lower tier slightly wider than the one above. Use blush pink for the fuller balloons with a broken line of plum purple tucked between them, sketching it within your existing furniture width first.",
+          "11. Jasmine pair: Group white balloons into small flower-like clusters with sparse hints of green where they meet. Put one fuller rounded bunch on one side and a smaller twin opposite, picking one main wall and asking for a clear list of what goes there.",
+          "12. Midnight ripple: Follow a relaxed wave outline with high crests spaced wide enough to show in group photos. Break up a rich midnight blue base with tiny silver star-like clusters, mentioning which colours you are flexible on if keeping the shape matters most.",
+          "Setup takes 30-90 minutes. Share your preferred ready time along with the earliest moment the decorators can enter the society or hall."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I check availability near my address?",
+        "answer": "Message Event Wala Dost with your locality, party date, and exact entry window. Always get slot confirmation for your specific apartment or hall address before sending any advance payment."
+      },
+      {
+        "question": "Is the nearest result always the easiest booking?",
+        "answer": "Not always. Compare confirmed setup timings, entry readiness, and clarity on the design for your wall. A nearby map listing tells you nothing about whether your exact time slot is free."
+      },
+      {
+        "question": "How do I describe a colour I saw online?",
+        "answer": "Share the reference picture and name the shade in plain everyday words, like soft mint or deep navy. Phone screens tweak colours easily, so verify exact shades in stock before deciding."
+      },
+      {
+        "question": "What if the colours look too busy together?",
+        "answer": "Try clustering each shade into a bigger solid patch rather than scattering tiny spots everywhere. Step back and view the wall through your phone camera before dropping any shade."
+      },
+      {
+        "question": "How do I avoid last minute confusion?",
+        "answer": "Put the final approved photo, colours, and entry timing together in one clean message. Share that exact message with whoever opens the door so old reference photos do not cause mix-ups."
+      },
+      {
+        "question": "Who takes care of clearing up afterwards?",
+        "answer": "Discuss takedown and clearing up while confirming your booking. Agree clearly beforehand on who collects the balloons and loose tape, and by what time the space needs to be spotless again."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-bangalore",
+      "balloon-decoration-price-in-bangalore",
+      "best-balloon-decoration-in-bangalore",
+      "balloon-decoration-at-home-in-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-bangalore",
+    "title": "Balloon Decoration in Bangalore | 12 Looks for Different Spaces",
+    "excerpt": "Choose balloon decoration in Bangalore with 12 layouts for real rooms. Check wall space, compare package prices and plan for group photos.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Bangalore | 12 Looks for Different Spaces",
+    "metaDescription": "Choose balloon decoration in Bangalore with 12 layouts for real rooms. Check wall space, compare package prices and plan for group photos.",
+    "keywords": [
+      "balloon decoration in bangalore",
+      "balloon decoration in Bangalore",
+      "balloon decoration price Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "When you scroll through balloon photos online, one crucial detail is almost always missing: where the photographer was actually standing. In a narrow Bangalore apartment hall or compact clubhouse room, that missing bit matters far more than how many balloons are on the wall. Start by picking the widest clear wall in your space. Walk backwards until your whole family or friend group would fit comfortably inside your phone screen, then look honestly at how much wall is actually visible on both sides. Think about a room with a wide doorway but very little depth inside. A big entrance arch might look great from the corridor yet vanish from every single photo taken inside the room. A neat side wall with a crisp sweep of colour gives guests a real photo spot they use all evening.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Sea glass canopy: Alternate uneven pools of sea green and light blue with small balloons crossing the join. Keep the lower line mostly level while lifting the centre gently overhead, echoing the line of nearby curtains without attaching anything to the fabric or rod.",
+          "2. Forest bookends: Split the setup into two upright columns of matching height with a generous stretch of plain wall open between them. Build broad blocks of forest green softened along their outer edges with sandy beige balloons in mixed sizes.",
+          "3. Mint chip crown: Scatter tiny dark brown pairs across a fresh mint green base, spacing them clearly so the dotted look reads cleanly. Lift the centre to a soft peak flanked by two smaller rises, letting a bookcase edge naturally mark where the balloons stop.",
+          "4. Denim swoop: Mix two shades of blue in broad bands with darker denim forming the outer edge of each section. Start high on the right side, dip gently across the middle, and turn the final few balloons slightly upward on the left.",
+          "5. Lagoon oval: Picture a stretched oval with soft ends and a thick centre, leaving a clean margin of bare wall visible all around. Build a bright wave of turquoise above a deep blue base, leaving tidy breathing space above any framed family photos nearby.",
+          "6. Watermelon crescent: Trace a thin green band around a wide patch of watermelon pink like a melon rind. Build one side full and rounded, then taper both ends smoothly toward an open middle space where guests stand comfortably for group pictures.",
+          "7. Snow spray: Break the outline into slim arms of varying lengths, pointing the longest arm gently toward the centre of your frame. Mix different sizes of crisp white balloons with a compact touch of silver on a plain stretch between two door frames.",
+          "8. Rainbow corner: Move steadily from red through orange, yellow, green, and blue to violet in crisp colour blocks. Pull the eye toward the upper left corner with the largest balloons anchored in the bend on a wall facing the main entrance.",
+          "9. Sunset loop: Curve the line back toward itself and pause just before closing the gap so both ends remain easy to see. Blend warm orange into soft coral near the centre while keeping solid blocks of colour firmly anchored at both outer ends.",
+          "10. Poppy cloud: Fill the arrangement with bright scarlet and a few well-spaced black centres to suggest cheerful poppies. Gather the balloons into a broad uneven mound with gentle bumps along the top edge and a flatter, steadier line below.",
+          "11. Rose garden border: Tuck a few wine red balloons inside a wider patch of dusty pink so the deeper centres look like little flowers from a distance. Keep the line slim along the wall beside your dining area so the colours show up in lunch photos.",
+          "12. Ink and paper pair: Set one bold stripe of navy blue against a wider field of clean white with a sharp dividing line. Put a fuller rounded cluster on one side and a smaller twin opposite on the wall behind a small bench for seated portraits."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance when booking, with the rest paid after work is finished. Use these three tiers to fix your budget, and confirm the exact layout and total with the team upfront, especially if you are considering Luxury.",
+          "Allow 30-90 minutes for setup. If you want relaxed photos before guests arrive, count back from your first picture time when booking entry access."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I use one design for two occasions?",
+        "answer": "Yes—pick one shade both people genuinely like and give each celebration its own side of the frame. Keeping the middle plain lets everyone jump in for shared group shots."
+      },
+      {
+        "question": "Which shape suits a wall with a low beam?",
+        "answer": "Go with a wide, gentle curve sitting cleanly below the beam where there is still comfortable headroom. A slim horizontal border is much easier to keep neat under a beam."
+      },
+      {
+        "question": "How can I explain a design over the phone?",
+        "answer": "Start with the overall shape, then name the colours and point out where you want the fullest bunch. Follow up immediately with a marked room photo so both sides stay aligned."
+      },
+      {
+        "question": "How can I make a bold colour look quieter?",
+        "answer": "Cluster the strong shade into one compact section and give most of the wall to a calmer neutral. Even a small patch of deep colour reads clearly from across the hall."
+      },
+      {
+        "question": "How do I avoid last minute confusion?",
+        "answer": "Keep your approved design, shade choices, and setup timing in one single message. Forward that same note to whoever is at the venue so no old screenshot causes confusion."
+      },
+      {
+        "question": "What if I already own some of the things in my reference photo?",
+        "answer": "Point out the items you already have at home and say where you plan to place them. Ask Event Wala Dost for a quote focused strictly on the balloon work you want."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-price-in-bangalore",
+      "best-balloon-decoration-in-bangalore",
+      "balloon-decoration-at-home-in-bangalore",
+      "balloon-decoration-ideas-for-birthday-at-home-in-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-btm-layout-bangalore",
+    "title": "Balloon Decoration in BTM Layout, Bangalore | Shared Flats",
+    "excerpt": "Plan a surprise in a shared flat in BTM Layout, Bangalore. Try 12 balloon arrangements, coordinate room access and check package prices.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in BTM Layout, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in BTM Layout, Bangalore | Shared Flats",
+    "metaDescription": "Plan a surprise in a shared flat in BTM Layout, Bangalore. Try 12 balloon arrangements, coordinate room access and check package prices.",
+    "keywords": [
+      "balloon decoration in btm layout bangalore",
+      "balloon decoration in BTM Layout Bangalore",
+      "birthday decoration BTM Layout Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Pulling off a birthday surprise in a shared BTM Layout flat usually means working around real roommate life—someone on a late office call, a clothes drying stand near the balcony, and a common dining table stacked with everyone's stuff. Start by picking one shared corner everyone can happily clear for a few hours. Agree on the exact stretch of wall and the setup slot beforehand, checking that flatmates can still walk freely to their bedrooms, the bathroom, and the kitchen without dodging balloons. If four flatmates are teaming up for the surprise, nominate just one person to coordinate the final photo and timing with the decorators. Everyone else can handle cake, food delivery, music, and keeping the birthday person busy outside—one single point of contact keeps the secret intact.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Sea glass trail: Alternate uneven pools of sea green and light blue with small balloons crossing the join. Follow one generous cluster with progressively smaller bunches until a final pair stands alone, checking the view from the foot of the bed so bedding and colours match nicely.",
+          "2. Mango cloud: Gather balloons into a broad uneven mound with gentle bumps along the top and a flatter bottom line. Pair plump bunches of mango yellow with two or three deep green balloons tucked neatly at the top of each cluster for a cheerful room backdrop.",
+          "3. Ink and paper spray: Set one bold stripe of navy blue against a wider field of clean white with a sharp join. Break the outline into uneven arms pointing toward the middle, facing the bedroom entrance so the open door reveals the full pattern right away.",
+          "4. Sunset outline: Blend warm orange into coral across the middle while keeping solid colour blocks at both ends. Trace the line along the top edge and down one side like two thick brush strokes, leaving floor space for suitcases and a clear path to the bathroom.",
+          "5. Buttercup fan: Spread three short branches outward from one starting point with slim gaps between them so every arm holds its shape. Build a relaxed patch of butter yellow balloons with small white clusters peeking out between them like cheerful little petals.",
+          "6. Blue pottery corner: Use a broad stretch of calm ivory with short strokes of cobalt blue spaced evenly like trim on a plate. Anchor the biggest balloons in the upper left bend where they catch nicely in a bedroom mirror without blocking the glass itself.",
+          "7. Lime soda fold: Edge a lively line of bright lime green with tiny white bubble-like clusters spaced wider toward the outer tips. Shape a shallow V with a gentle centre bend, keeping the lowest point comfortably above the tallest roommate's head.",
+          "8. Mint chip loop: Curve the line back toward itself and pause just before closing the gap so both tips stay visible. Scatter tiny dark brown pairs across a cool mint green base, keeping the window completely clear so you can open curtains for extra daylight photos.",
+          "9. Lilac mist steps: Start with soft pale grey and mix in more lilac along the run until the last section turns solid purple. Arrange three compact clusters rising like neat steps on a plain wall well away from tube lights, AC vents, and the ceiling fan path.",
+          "10. Monsoon sky ripple: Cluster white balloons in soft uneven clouds with a narrow streak of slate blue peeking between larger bunches. Follow a gentle wave shape with crests spaced wide enough that the curve shows clearly even in tight room photos.",
+          "11. Apricot crown: Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge. Form a soft scalloped edge with warm white balloons and pops of apricot on a clean side wall, keeping the bedside free for phones and water bottles.",
+          "12. Plum crescent: Use blush pink for the larger balloons and trace a slim broken line of plum purple through smaller gaps. Build one side full and rounded, tapering both ends smoothly toward an open centre where roommates can squeeze in for group shots."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Focus on the corner you care about most and check clearly what your agreed price covers, remembering that Rs 9,999+ for Luxury is a starting rate.",
+          "Setup takes 30-90 minutes. If getting the birthday person out of the flat takes longer than planned, check the revised finish time with the team before inviting friends over."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we keep the plan a surprise in a shared flat?",
+        "answer": "Have one flatmate stay back to handle entry and setup while another takes the birthday person out for coffee or dinner. Keep all decorator updates in a separate WhatsApp group."
+      },
+      {
+        "question": "Who should handle the bill in a shared flat?",
+        "answer": "Decide each flatmate's split beforehand and let one person note down the confirmed total. Handle UPI splits privately in your side group so payment messages never pop up accidentally."
+      },
+      {
+        "question": "What should I send with my first enquiry?",
+        "answer": "Send a clear phone photo of the room wall, your party date, BTM Layout address details, and target finish time. Mention any PG, hostel, or society gate entry rules straight away."
+      },
+      {
+        "question": "How do I choose between warm and cool colours?",
+        "answer": "Look at the room paint, bedsheets, and evening lighting first. Pick a colour pair that keeps faces bright and clear in regular phone photos under your flat's indoor lights."
+      },
+      {
+        "question": "What should I check just before work starts?",
+        "answer": "Do a quick two-minute walkthrough of the exact wall position, colours, and finish time with the person handling setup. Point out fans, wall hooks, or switches that must stay clear."
+      },
+      {
+        "question": "How do I check what the price covers?",
+        "answer": "Ask for a short written summary covering colours, shape, and wall coverage. Read it right beside your chosen reference photo and clear up any difference before paying the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-electronic-city-bangalore",
+      "balloon-decoration-in-hebbal-bangalore",
+      "balloon-decoration-in-hsr-layout-bangalore",
+      "balloon-decoration-in-indiranagar-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-electronic-city-bangalore",
+    "title": "Balloon Decoration in Electronic City, Bangalore | Office Ideas",
+    "excerpt": "Plan office balloons in Electronic City, Bangalore, with 12 ideas for team birthdays, tea breaks and group photos. Check costs and timing.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Electronic City, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Electronic City, Bangalore | Office Ideas",
+    "metaDescription": "Plan office balloons in Electronic City, Bangalore, with 12 ideas for team birthdays, tea breaks and group photos. Check costs and timing.",
+    "keywords": [
+      "balloon decoration in electronic city bangalore",
+      "balloon decoration in Electronic City Bangalore",
+      "birthday decoration Electronic City Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "An office birthday celebration during a tea break in Electronic City rarely lasts more than fifteen minutes. Half the squad walks in from a stand-up meeting just as the earlier batch is already heading back to their laptops. Start by picking a common spot everyone on the floor can locate in ten seconds. Stand right at the pantry entrance and check the wall across from you—make sure the tea queue and the walkway back to workstations stay completely clear. If your project runs across two shifts, pick a shared wall both teams can step up to without disturbing people on live calls. Mark where the first shift stood in a quick sample photo so the evening team can click a matching shot even if both groups barely overlap.",
+    "contentSections": [
+      {
+        "id": "12-ideas-for-the-office",
+        "heading": "12 ideas for the office",
+        "level": 2,
+        "paragraphs": [
+          "1. Sea glass steps: Alternate uneven pools of sea green and light blue with small balloons crossing the join. Build three compact clusters rising like neat steps, positioning the display well away from shared TV screens so presentation slides stay easy to read from the back.",
+          "2. Blue pottery cloud: Use a broad stretch of calm ivory with short strokes of cobalt blue spaced evenly like trim on a plate. Gather the balloons into a broad uneven mound, leaving a plain wall section behind the speaker so colours frame quick office videos cleanly.",
+          "3. Candy shop crown: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a cheerful striped look. Lift the centre to a peak flanked by two smaller rises—you can easily swap one shade for a company brand colour if the team prefers.",
+          "4. Forest stripe: Build a broad block of forest green softened along its outer edge with sandy beige balloons in mixed sizes. Run a tidy horizontal band roughly as wide as your team group shot, choosing a wall that leaves meeting room doors free during peak hours.",
+          "5. Peacock spray: Break the outline into slim arms of varying lengths pointing gently toward the centre of your frame. Surround small royal blue centres with rings of teal in mixed sizes, using the edge of a pinboard as a neat guide while keeping every notice visible.",
+          "6. Ink and paper ripple: Set one crisp, bold stripe of navy blue against a much wider field of clean white with a sharp join. Follow a gentle wave outline with high crests spaced well apart so the rhythm reads cleanly in wider team photos.",
+          "7. Clay drift: Pair a warm beige base with two generous swirls of terracotta narrowing gently toward the edges. Arrange three separate islands stepping softly upward from left to right, leaving the widest breathing space right before the last cluster for a neat workspace look.",
+          "8. Snow fold: Mix different sizes of crisp white balloons in soft rounded bunches and highlight one compact patch in silver. Shape a shallow V with a gentle centre bend, checking that the lowest point stays comfortably above the tallest teammate's head.",
+          "9. Apricot swoop: Start high on the right side, dip gently across the centre, and turn the final few balloons slightly upward. Form a soft scalloped edge with warm white balloons and small pops of apricot tucked into the shallow dips for a warm pantry backdrop.",
+          "10. Plum pair: Use blush pink for the larger balloons and trace a slim broken line of plum purple through smaller pockets. Set a fuller rounded cluster on one side and a smaller twin opposite on a common wall where teams gather without interrupting nearby calls.",
+          "11. Jasmine canopy: Group white balloons into small flower-like clusters with sparse hints of green where they meet. Keep the bottom edge mostly level while lifting the centre gently overhead, checking a wide test photo with colleagues standing at both ends of the row.",
+          "12. Peach orchard bookends: Pair three sizes of warm peach balloons in relaxed bunches with an occasional pair of sage green ones at the tips. Split the setup into two upright columns of matching height with plenty of plain wall open between them for group photos."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance to confirm your booking, with the rest paid after work is finished. Treat these 12 layouts as examples to discuss, and confirm the exact colours, size, and shape covered by your chosen tier before paying.",
+          "Setup takes 30-90 minutes. If tech-park visitor passes or security checks delay entry, check the updated finish time with the team before sending the cake-cutting ping on Slack or Teams."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can the team use the meeting room between calls?",
+        "answer": "Check the room calendar first and block the full setup window with admin permission. Keep projectors, conference mics, and whiteboards completely clear so the next meeting runs without hiccups."
+      },
+      {
+        "question": "Can we celebrate several team birthdays together?",
+        "answer": "Yes—use equal patches of each colleague's favourite shade around a shared centre so nobody feels left out. Leave enough straight floor space for everyone to line up in one row for the cake photo."
+      },
+      {
+        "question": "What if I only have a rough sketch?",
+        "answer": "A rough sketch on a notepad works great. Outline the shape, shade where you want fuller colour, draw a person for scale, and attach a quick phone photo of the office wall."
+      },
+      {
+        "question": "Can I choose a single shade?",
+        "answer": "Yes, one shade looks sharp in an office setting. Mixing larger and smaller balloons creates natural dips and light shadows so the outline still stands out cleanly."
+      },
+      {
+        "question": "What if the access time changes?",
+        "answer": "Let Event Wala Dost know as soon as security or room availability shifts. Check whether the full layout still fits before announcing a revised break time to the team."
+      },
+      {
+        "question": "How does the advance work?",
+        "answer": "You pay 50% upfront to confirm the slot and clear the remaining balance after work is done. Confirm the exact total for your agreed layout first so approvals stay straightforward."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-hebbal-bangalore",
+      "balloon-decoration-in-hsr-layout-bangalore",
+      "balloon-decoration-in-indiranagar-bangalore",
+      "balloon-decoration-in-jp-nagar-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-hebbal-bangalore",
+    "title": "Balloon Decoration in Hebbal, Bangalore | Window Light",
+    "excerpt": "Explore 12 balloon designs for a Hebbal home in Bangalore. Use window light for family portraits and compare decoration package prices.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Hebbal, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Hebbal, Bangalore | Window Light",
+    "metaDescription": "Explore 12 balloon designs for a Hebbal home in Bangalore. Use window light for family portraits and compare decoration package prices.",
+    "keywords": [
+      "balloon decoration in hebbal bangalore",
+      "balloon decoration in Hebbal Bangalore",
+      "birthday decoration Hebbal Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Big sliding windows in Hebbal apartments can give family portraits gorgeous, soft natural light—until you put the balloons right in front of that window. Place people with bright daylight directly behind their backs, and every phone photo turns their faces dark. Start by checking which way daylight falls across your living room at the actual party hour. Click two quick test shots of a family member—one facing toward the window and one standing sideways to it—then pick the wall that lights faces evenly without harsh shadows. If your window opens onto a bright balcony, let the curtain edge be your guide. Have people stand just inside the soft indoor shade facing toward the light; a gentle splash of colour on the adjacent side wall shows far richer detail from that exact angle.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Clay corner: Pull the eye toward the upper left corner by anchoring the biggest balloons in the bend and trailing smaller ones along the top. Pair a warm beige base with two generous swirls of terracotta narrowing gently toward the edges—warm earthy tones glow nicely in side daylight.",
+          "2. Forest crown: Build a broad block of forest green softened along its outer edge with mixed sizes of sandy beige balloons. Lift the centre to a clear peak flanked by two smaller rises over a smooth bottom edge so the silhouette holds crisp shape against bright rooms.",
+          "3. Parrot bookends: Place a cheerful burst of fuchsia between two long stretches of parrot green and echo a hint of pink at the far edge. Split the look into two upright columns of matching height, letting a bookcase edge naturally mark where the balloons stop.",
+          "4. Sea glass drift: Alternate uneven pools of sea green and light blue with small balloons crossing the join. Build three separate islands stepping softly upward from left to right on a plain stretch of wall between two door frames while keeping the wooden trim visible.",
+          "5. Berry oval: Start with a tight bunch of raspberry pink and sweep a deep purple edge around it that widens gradually along the curve. Shape a stretched oval with soft ends and a thick centre right above the longer side of an L-shaped sofa where guests settle in.",
+          "6. Poppy canopy: Keep the lower line almost straight while lifting the middle gently overhead into a rounded canopy. Fill the layout with bright scarlet and a few well-spaced black centres to suggest cheerful poppies that stand out boldly even in sunlit halls.",
+          "7. Sunset fan: Spread three short branches outward from one starting point with slim gaps between them so every arm holds its shape. Blend warm orange into coral near the centre, leaving tidy breathing space above framed family photos so both displays stay distinct.",
+          "8. Sunrise stripe: Stretch a neat horizontal band roughly as wide as your photo group, keeping both ends smoothly rounded. Fan pale pink balloons around a bright golden yellow centre, following the clean line of your curtains without touching the fabric or blocking the track.",
+          "9. Buttercup cloud: Build a relaxed patch of butter yellow balloons with small white clusters peeking out between them like little petals. Gather the balloons into a wide uneven mound with soft bumps along the top and a flatter, steady line underneath.",
+          "10. Candy shop border: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively striped look. Keep the outline slim from start to finish and end with one fuller bunch where you want the eye to pause in bright afternoon photos.",
+          "11. Cherry swoop: Tuck pairs of cherry red balloons at the ends of short cream sections for a crisp, repeating rhythm. Start high on the right, make a shallow dip through the middle, and lift the final balloons upward in the quieter corner of the living room.",
+          "12. Lilac mist crescent: Build one side full and rounded, then taper both ends smoothly toward an open middle space where people sit or stand. Start with soft pale grey and mix in more lilac until the end turns solid purple behind a small bench for seated elder portraits."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Keep in mind that Rs 9,999+ for Luxury is a starting rate, so check which elements of your chosen photo fit your package and get the final quote confirmed upfront.",
+          "Allow 30-90 minutes for setup. If you want daylight portraits before guests start arriving, count back from your first photo time when booking the entry slot."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the party runs past sunset?",
+        "answer": "Test your chosen wall under indoor bulbs as well as afternoon sun. Pairing one distinct light shade with one deeper shade helps the outline stay crisp when daylight fades into evening."
+      },
+      {
+        "question": "How do I avoid squinting in a bright room?",
+        "answer": "Angle the group slightly sideways rather than staring straight into direct balcony glare, or pull sheer curtains across to soften the light. Check faces on your phone screen first and tweak the angle."
+      },
+      {
+        "question": "Do I need a professional photo of the space?",
+        "answer": "Not at all—a normal phone photo taken in regular room light works great for starting the conversation. Try to include both the floor and ceiling so proportions are easy to judge."
+      },
+      {
+        "question": "Can I choose a single shade?",
+        "answer": "Yes, one colour looks clean and intentional. Mixing larger and smaller balloons creates natural dips and soft shadows, so the overall shape still reads clearly in photos."
+      },
+      {
+        "question": "What if someone wants a different look on the day?",
+        "answer": "Pause and check with whoever confirmed the booking first. Always confirm how any change affects setup timing and the final quote before agreeing to it on the spot."
+      },
+      {
+        "question": "How does the advance work?",
+        "answer": "You pay 50% upfront to lock in your date and settle the remaining balance after work is done. Confirm the full amount for your agreed design first so both payments are clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-hsr-layout-bangalore",
+      "balloon-decoration-in-indiranagar-bangalore",
+      "balloon-decoration-in-jp-nagar-bangalore",
+      "balloon-decoration-in-koramangala-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-hsr-layout-bangalore",
+    "title": "Balloon Decoration in HSR Layout, Bangalore | Flat Party Guide",
+    "excerpt": "Choose balloons for a flat in HSR Layout, Bangalore. See 12 ideas for open kitchens and living rooms, plus prices and setup times.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in HSR Layout, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in HSR Layout, Bangalore | Flat Party Guide",
+    "metaDescription": "Choose balloons for a flat in HSR Layout, Bangalore. See 12 ideas for open kitchens and living rooms, plus prices and setup times.",
+    "keywords": [
+      "balloon decoration in hsr layout bangalore",
+      "balloon decoration in HSR Layout Bangalore",
+      "birthday decoration HSR Layout Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "If you live in an HSR Layout flat, you already know how open kitchens sneak into every house party photo. The moment someone pulls out a phone for cake cutting, the sink, spice jars, and snack bowls end up right behind the birthday person. Nobody wants kitchen clutter stealing focus from friends and balloons. Before choosing colours, walk into your living room and look toward the kitchen from where the camera will stand. Try turning your cake table slightly on a rough sketch first. Even a small angle shift puts a clean side wall behind the birthday person instead of the kitchen slab. If your flat has a breakfast counter, put it to good use. Serve snacks and drinks from the kitchen side and keep the living room strictly for balloons and photos. Guests pick up food at one end and walk away, leaving a clear camera line for every shot.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Peach orchard cloud: Pair three sizes of peach balloons in relaxed bunches with a couple of sage-green ones tucked near both ends. Shape it like a wide, gentle cloud — slightly bumpy on top and flatter along the bottom. Leave a neat gap above any family photo frames so both displays stay distinct.",
+          "2. Lilac mist drift: Go for three separate islands of colour climbing in small steps from the left, leaving the widest gap right before the last cluster. Start with pale grey, blend in lilac as you move across, and finish in solid purple. Placed opposite the front door, guests notice it the moment they step inside.",
+          "3. Lemon ice corner: Pull the eye toward the upper-left wall corner with the biggest balloons at the bend and smaller ones trailing along the top. Border each lemon-yellow pocket with pale blue, leaving a few larger ice-blue balloons together at one end. Put this behind a small bench for comfortable seated photos with older relatives.",
+          "4. Lagoon border: Keep the line slim across the wall and end with a slightly fuller bunch right where you want people to pose. Layer a wave of turquoise above a deep-blue base, letting lighter balloons spill softly over one end. It suits the quieter side of the hall where two chairs can face the camera.",
+          "5. Buttercup crescent: Build a loose patch of butter-yellow balloons with tiny white clusters peeking through like flower petals. Keep one side round and full, then taper both ends toward an open middle space where people stand for cake cutting and portraits.",
+          "6. Candy shop outline: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively, cheerful stripe effect. Run the balloons across the top and down just one side, like two thick brush strokes framing a corner cleanly without eating into floor space.",
+          "7. Mango pair: Group plump bunches of mango yellow with two or three deep-green balloons tucked on top of each bunch. Place one large round cluster on one side and a much smaller matching one opposite, keeping the middle plain for portraits. A clean painted strip between two door frames works nicely here.",
+          "8. Sandcastle spray: Split the outline into several uneven arms of different lengths, pointing the longest arm toward the middle of the photo spot. Keep sky blue on top and a wavy strip of warm beige below, tucking a few stray blue dots into the beige to tie it together.",
+          "9. Apricot trail: Start with one big cluster and follow it with smaller bunches spaced further apart until just one pair sits alone at the end. Create a soft scalloped edge with warm white balloons and tuck apricot bunches into the dips. This sits nicely above the longer side of an L-shaped sofa.",
+          "10. Rose garden loop: Nest a few wine-red balloons inside a wider dusty-pink spread so the dark centres look like tiny flowers from across the room. Curve the line back toward itself without closing the circle completely. Hang it above a sideboard so the top surface stays free for plates and glasses.",
+          "11. Forest oval: Picture a stretched oval with a thick centre and soft ends, leaving plenty of plain wall showing around the whole shape. Build a rich forest-green base and soften its outer edge with sandy-beige balloons in mixed sizes for a calm, grown-up flat setup.",
+          "12. Poppy bookends: Use scarlet red dotted with small black centres like poppies, keeping plenty of red around each dark spot. Split the pattern into two upright columns of matching height with wide open wall between them so friends can stand comfortably in the centre."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to set your budget, and check the exact design and final total with the team first — especially for Luxury, which is a starting rate.",
+          "Keep 30-90 minutes aside for setup. Share your party date and available flat entry slot early so the team can confirm your chosen design fits smoothly."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the only clear wall faces the balcony?",
+        "answer": "Click a quick phone photo around your actual party time. Balcony light can flatter faces well as long as the camera is not staring into glare. Also make sure the photographer has room to step back without tripping on the sliding door track."
+      },
+      {
+        "question": "How do I keep the TV out of the background?",
+        "answer": "Stand near one corner of the sofa and angle your phone slightly across the hall instead of shooting straight ahead. A slight turn usually pushes the TV unit right outside the frame while keeping the balloons centred."
+      },
+      {
+        "question": "How do I describe a colour I saw online?",
+        "answer": "Share the picture along with plain words describing the shade you see. Phone screens shift tones constantly, so double-check which exact shades are in stock before deciding."
+      },
+      {
+        "question": "Can I swap the colours in an idea?",
+        "answer": "Yes, treat the shape and colour palette as two separate picks. Keep a similar gap between light and dark shades so the pattern stays crisp, then confirm shade availability with the team."
+      },
+      {
+        "question": "How do I avoid last minute confusion?",
+        "answer": "Put your confirmed design photo, colours, and setup time into one single message and forward it to whoever is at the flat. That way older reference photos never get mistaken for the final choice."
+      },
+      {
+        "question": "Does a reference picture tell me which package to choose?",
+        "answer": "A picture only shows the vibe you like, not wall size or density. Ask the team which package matches your photo and get a clear note on what is covered before locking your budget."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-indiranagar-bangalore",
+      "balloon-decoration-in-jp-nagar-bangalore",
+      "balloon-decoration-in-koramangala-bangalore",
+      "balloon-decoration-in-marathahalli-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-indiranagar-bangalore",
+    "title": "Balloon Decoration in Indiranagar, Bangalore | Dinner Parties",
+    "excerpt": "Find 12 balloon ideas for a dinner in Indiranagar, Bangalore. Plan the wall behind the table, check the lighting and compare package prices.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Indiranagar, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Indiranagar, Bangalore | Dinner Parties",
+    "metaDescription": "Find 12 balloon ideas for a dinner in Indiranagar, Bangalore. Plan the wall behind the table, check the lighting and compare package prices.",
+    "keywords": [
+      "balloon decoration in indiranagar bangalore",
+      "balloon decoration in Indiranagar Bangalore",
+      "birthday decoration Indiranagar Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "At a small dinner party in Indiranagar, most of the evening happens across the table. Friends lean in, pass bowls around, and talk for hours. Tall decorations stuck right in the middle of the table only get in the way of eye contact and easy conversation. A better starting point is the wall at the head of the dining table. Stand at the far end and take a quick photo down the length of the table. Both lines of chairs naturally pull the eye straight to that back wall — put your strongest colours right there. If you are hosting around a long table, ask someone at the opposite end to click a test shot before food comes out. Low or tiny patterns often vanish behind casseroles and serving dishes. Grouping your fuller balloons higher up on the wall keeps them clearly visible throughout dinner.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Clay crown: Give the centre a clear high point with two smaller rises on either side and a smooth bottom edge. Pair a warm beige base with two terracotta swirls that thin out neatly toward the outer ends. This also works nicely on a wall behind a wooden bench when older relatives want seated photos.",
+          "2. Sea glass fold: Alternate uneven pools of sea green and light blue with a few smaller balloons crossing between shades so it looks relaxed. Shape it into a shallow V with a gentle centre dip kept well above the tallest head. Placed above a sideboard, your counter stays completely free for plates and glasses.",
+          "3. Rainbow steps: Move from red through orange, yellow, green, blue, and violet in short colour blocks with clean joins. Stack three compact tiers like steps, making each lower section slightly wider than the one above. Try this at the quieter end of the room with two chairs angled for portraits.",
+          "4. Ink and paper trail: Start with one generous cluster followed by smaller bunches spaced wider apart until the last pair stands alone. Set a bold navy-blue stripe against a wide white field so the contrast stays sharp under evening lamps. It can echo the vertical line of your curtains without touching the fabric or track.",
+          "5. Candy shop corner: Pull the eye toward the upper-left corner with the largest balloons at the bend and smaller ones trailing along the top. Alternate rounded blocks of bubblegum pink and sky blue in even widths for a cheerful striped look. Let the side of a bookcase mark where the balloons stop neatly.",
+          "6. Apricot outline: Build a soft scalloped edge in warm white balloons and tuck small apricot bunches into the shallow dips. Run the line along the top and down just one side, like two thick brush strokes framing the wall without crowding nearby chairs.",
+          "7. Lavender fields swoop: Run two slender lines of lavender with smaller olive-green balloons peeking through the middle gap. Start high on the right, dip gently toward the centre, and turn the last few balloons upward again. A stretch of plain paint between two door frames keeps the doorway trim clean and open.",
+          "8. Midnight fan: Spread three short branches outward from one anchor point, leaving slim gaps so each branch holds its shape. Break up a rich midnight-blue base with small silver star-like clusters and one larger silver patch near the end. Under warm indoor lights, that dark blue and silver contrast stays sharp.",
+          "9. Blue pottery oval: Use a wide ivory base accented with short cobalt-blue strokes at even intervals, much like classic hand-painted dinner plates. Shape it into a long oval with a fuller middle and soft ends, leaving plain wall visible all around so it feels light and uncluttered.",
+          "10. Watermelon pair: Trace a thin green line around a broad watermelon-pink patch, keeping the green snug like a melon rind. Put one large rounded bunch on one side and a smaller partner bunch opposite, leaving the centre open for close shots. It also works nicely above the longer arm of an L-shaped sofa.",
+          "11. Forest canopy: Build a sturdy patch of forest green and soften the outer edge with sandy-beige balloons in mixed sizes. Keep the lower border almost level while adding extra height across the middle for a rounded canopy overhead. It feels calm and earthy during a long meal.",
+          "12. Marigold ripple: Shape the balloons into a relaxed wave with the high points spaced wide enough to show clearly in full-table shots. Place round bunches of marigold yellow beside smaller orange centres so the floral look stays readable from across the dining room."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Pay a 50% advance to Event Wala Dost when booking and settle the rest after work is done. Keep in mind Luxury is a starting rate. Check which parts of your chosen reference photo fit your selected package and get the final figure confirmed upfront.",
+          "Keep 30-90 minutes aside for setup. If you want neat room photos before guests arrive, count backwards from your first photo time when planning venue entry."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I use a wall with framed art?",
+        "answer": "Always get permission first from the homeowner or venue. Keep the balloons well clear of the frames instead of resting on them, and borrow one colour from the artwork so both feel naturally connected."
+      },
+      {
+        "question": "Should I match the cafe or dining room lighting?",
+        "answer": "Check your colours under the actual evening lights whenever possible. Warm yellow lamps often make cream and pale yellow blur together, so adding a darker accent keeps the shape crisp in phone photos."
+      },
+      {
+        "question": "What measurements are useful before booking?",
+        "answer": "Note down the clear width and height of your chosen wall patch. Send a wide photo showing nearby doors, switches, or furniture, and flag anything that must stay easy to reach during dinner."
+      },
+      {
+        "question": "How do I choose between warm and cool colours?",
+        "answer": "Look at both your room wall and what everyone plans to wear. Pick a pairing that gives faces a clean outline under your evening lighting rather than blending into yellow bulbs or pale paint."
+      },
+      {
+        "question": "How much time should I keep for setup?",
+        "answer": "Allow 30-90 minutes just for the balloon setup. Count backwards from the time you want the room ready, leaving separate buffer time for entry, table setting, and getting ready."
+      },
+      {
+        "question": "How do I check what the price covers?",
+        "answer": "Ask for a short written note listing the shape, colours, and rough wall space covered under your quote. Compare it side by side with your reference picture and clear up any gaps before paying."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-jp-nagar-bangalore",
+      "balloon-decoration-in-koramangala-bangalore",
+      "balloon-decoration-in-marathahalli-bangalore",
+      "balloon-decoration-in-whitefield-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-jp-nagar-bangalore",
+    "title": "Balloon Decoration in JP Nagar, Bangalore | Family Gatherings",
+    "excerpt": "Try 12 balloon ideas for a family gathering in JP Nagar, Bangalore. Frame the sofa for three generations and compare decoration prices.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in JP Nagar, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in JP Nagar, Bangalore | Family Gatherings",
+    "metaDescription": "Try 12 balloon ideas for a family gathering in JP Nagar, Bangalore. Frame the sofa for three generations and compare decoration prices.",
+    "keywords": [
+      "balloon decoration in jp nagar bangalore",
+      "balloon decoration in JP Nagar Bangalore",
+      "birthday decoration JP Nagar Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Picture three generations getting together at a JP Nagar home for a family lunch or milestone birthday. After eating, everyone naturally ends up on the main living room sofa — elders seated comfortably, kids perched on armrests, cousins crowding behind. Instead of pulling everyone to another room for pictures, decorate right around that sofa. Start with the sofa set up as it will actually look on the day. Keep the usual cushions in place, ask two family members to sit at either end, and check the clear wall gap between the tallest head and any shelf or clock above. That quick look shows your real working space. Click one quick trial photo with seated elders in front and taller relatives standing behind. If the back row hides the middle of the wall, shift the fuller part of your balloon layout slightly toward one outer corner. The sofa stays put, everyone sits comfortably, and the balloons remain visible in every frame.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Ocean foam crown: Sweep fresh aqua balloons across the wall with a frothy row of smaller white ones tracing the highest curve. Build a clear high point in the centre flanked by two smaller rises and a smooth lower edge. You can align it beside your living room curtains without touching the fabric or rod.",
+          "2. Sea glass stripe: Alternate uneven patches of sea green and light blue with a few smaller balloons crossing between shades. Shape it as a clean horizontal band roughly as wide as your family group, with neatly rounded ends. Placed on the wall facing the main door, relatives spot it straight away.",
+          "3. Sunrise border: Fan soft pale-pink balloons around a bright golden-yellow middle so a little morning sun seems to peek through. Keep the line slim across most of its length and finish with a fuller bunch where you want the eye to rest. A wooden bookcase edge makes a tidy natural stopping point.",
+          "4. Watermelon oval: Run a thin green border around a broad watermelon-pink patch, snug like a melon rind. Shape it into a stretched oval with a fuller belly and tapered ends, leaving plain painted wall visible around the edges so a family hall stays open and airy.",
+          "5. Lime soda steps: Edge a bright lime-green line with tiny white clusters like fizzy bubbles that spread further apart near both ends. Arrange three compact sections rising like small steps, with each lower tier slightly wider than the one above it for a lively daytime look.",
+          "6. Peacock crescent: Surround small royal-blue centres with rich teal rings, repeating the motif in two or three sizes. Make one side full and rounded while tapering both ends gently around an open middle where people sit or stand. Try this beside the dining area so the colours show up in candid lunch shots too.",
+          "7. Cocoa fan: Let cream take up most of the wall space, then tuck small cocoa-brown bunches into the deeper gaps between balloons. Fan three compact branches outward from one corner with slim gaps between them so each keeps its shape. Leave clear breathing room above existing family photo frames.",
+          "8. Jasmine ripple: Cluster crisp white balloons into little flower shapes and slip hints of green only into the narrow spots where flowers meet. Follow a gentle wave shape with the peaks spaced far enough apart to read clearly in wide family portraits.",
+          "9. Blue pottery fold: Stretch a wide ivory base accented with short cobalt-blue strokes at steady intervals, like hand-painted ceramic trim. Bend the whole pattern into a shallow V with a soft centre dip kept comfortably above the tallest person standing behind the sofa.",
+          "10. Snow canopy: Mix different sizes of white balloons in soft rounded clusters and highlight one small section in silver. Keep the bottom edge almost flat while building extra height across the middle for a calm overhead arch above seated relatives.",
+          "11. Lavender fields trail: Pair two slim rows of lavender with a line of smaller olive-green balloons peeking through the middle gap. Start with one generous cluster and let smaller bunches trail off with wider gaps until the last pair sits alone. Hanging it above a sideboard leaves the top free for snacks and plates.",
+          "12. Buttercup drift: Build a loose patch of butter-yellow balloons with little white groups peeping out like tiny petals. Split the layout into three separate islands rising gently from the left, with the widest gap just before the last cluster. It fits nicely in a quiet hall corner with two chairs facing the camera."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Pay a 50% advance to Event Wala Dost at booking and the rest after work is finished. Pick the exact part of the design you care about most and match it against your agreed quote. Luxury starts at Rs 9,999+, depending on your final layout.",
+          "Setup takes 30-90 minutes. Share both the earliest time the team can enter the house and the time you want everything ready for relatives."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I fit a large family into a small room for photos?",
+        "answer": "Skip cramming twenty people into one tight frame. Let grandparents stay comfortably seated on the sofa and take photos in smaller family batches. Keeping the same balloon corner visible in every shot ties the whole album together."
+      },
+      {
+        "question": "What if the sofa sits directly under a shelf?",
+        "answer": "Leave the shelf untouched instead of fighting for space around it. Decorate the open wall at one end of the sofa instead, and turn slightly toward that corner for clean group portraits."
+      },
+      {
+        "question": "Should I include the surroundings in my reference picture?",
+        "answer": "Yes. A wide shot showing the sofa, nearby shelves, doors, and ceiling helps the team judge real proportions. Send a second close-up photo if you want to show a specific colour mix or detail."
+      },
+      {
+        "question": "What makes a pattern easy to see from far away?",
+        "answer": "Broad colour blocks and clear light-versus-dark contrast read much better from across a room than tiny fussy details. Keep the main silhouette bold and save delicate touches for close-up spots."
+      },
+      {
+        "question": "Do I need to be there for the whole setup?",
+        "answer": "Check upfront what entry access or quick approvals the team needs at the start. If you have to step away, stay reachable on your phone and decide who will inspect the finished setup."
+      },
+      {
+        "question": "What if I already own some of the things in my reference photo?",
+        "answer": "Mark those items clearly on the photo and say where you plan to place them at home. Ask for a quote covering only the balloon work you actually want done."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-koramangala-bangalore",
+      "balloon-decoration-in-marathahalli-bangalore",
+      "balloon-decoration-in-whitefield-bangalore",
+      "balloon-decoration-in-yelahanka-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-koramangala-bangalore",
+    "title": "Balloon Decoration in Koramangala, Bangalore | Cafe Parties",
+    "excerpt": "Planning balloons for a cafe party in Koramangala, Bangalore? Try 12 designs that leave space for guests and table service. See prices too.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Koramangala, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration in Koramangala, Bangalore | Cafe Parties",
+    "metaDescription": "Planning balloons for a cafe party in Koramangala, Bangalore? Try 12 designs that leave space for guests and table service. See prices too.",
+    "keywords": [
+      "balloon decoration in koramangala bangalore",
+      "balloon decoration in Koramangala Bangalore",
+      "birthday decoration Koramangala Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Anyone planning a birthday at a Koramangala cafe knows how fast a roomy corner shrinks. At 4 PM your section looks wide open, and by 6 PM the next table fills up while waiters weave past carrying hot coffee and plates. If your balloons stick out too far, people bump into them constantly. Start by checking the exact zone the cafe has set aside for your group. Ask for a quick photo with the chairs pulled out to normal sitting positions, not pushed under the table. Mark the real boundary of your booking and pick a wall that sits squarely inside it. Also check which way the cafe staff will turn your table once it is joined for your party. Rotating a table by ninety degrees can put a completely different wall behind the birthday person. Lock that final table layout first, then pick your balloon shape.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Lavender fields crown: Pair two slim rows of lavender with smaller olive-green balloons peeking through the middle gap. Give the centre a clear high peak with two smaller curves beside it and a neat straight bottom edge. Keep walking space free on both sides so waiters can step in easily with trays.",
+          "2. Guava crescent: Cluster bright guava-pink balloons close together and slip a thin hint of leaf green along just one edge of each bunch. Keep one side full and round, tapering both ends toward an open centre for portraits. Matching one shade to your party invite helps friends spot your corner instantly.",
+          "3. Sea glass cloud: Mix uneven pools of sea green and light blue with a few smaller balloons crossing between shades for a relaxed look. Gather the balloons into a wide uneven mound with gentle bumps on top and a flatter bottom edge that stays clear of cafe tabletops.",
+          "4. Sunrise swoop: Fan pale-pink balloons around a bright golden-yellow core so a soft morning sun seems to peek through. Start high on the right wall, dip gently through the middle, and lift the last few balloons back upward on the left.",
+          "5. Blue pottery spray: Use a wide ivory base accented with short cobalt-blue strokes at steady intervals, like classic ceramic tableware. Break the outline into several short arms of varied lengths, pointing the longest arm straight toward the centre of the photo spot.",
+          "6. Denim border: Mix two shades of blue in clean broad bands, using deeper denim blue along the darker edge of each band. Keep the outline slim across the wall and end with a fuller cluster right behind whoever is giving the toast, even if they sit near one end of a long table.",
+          "7. Ink and paper bookends: Set one crisp stripe of navy blue against a broad white background so the contrast holds up under dim cafe lights. Split the display into two matching upright columns with plenty of plain wall between them for clean friend group photos.",
+          "8. Snow pair: Combine mixed sizes of white balloons into soft rounded bunches and highlight one section in silver. Place one big rounded cluster on one side and a smaller partner opposite, leaving the middle open for portraits. Keep the fuller bunch away from the food table where plates pile up.",
+          "9. Mango canopy: Pair plump clusters of mango yellow with two or three deep-green balloons resting on top of each bunch. Keep the bottom edge almost flat while building extra height across the middle. If the cafe allows a dedicated side wall, guests can pause there for photos on their way in.",
+          "10. Midnight drift: Break up rich midnight blue with small silver clusters spaced like stars, finishing with one bigger silver patch at the end. Arrange three floating islands stepping up gently from the left, with the widest gap before the final island. Let the serving counter edge separate the decor from the food queue.",
+          "11. Berry loop: Start with a tight bunch of raspberry pink and wrap a deep-purple edge around it that widens as it curves. Bend the line gently back toward itself without closing the circle completely. Check how much of the shape still shows once a row of friends gathers in front.",
+          "12. Champagne trail: Keep most of the balloons soft ivory and collect champagne gold into a bright highlight patch near one edge. Follow one generous main cluster with smaller bunches spaced wider apart until the last pair sits alone cleanly."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance to confirm booking, with the rest paid after work is finished. Choose the exact part of the setup you care about most and match it against the confirmed price. Luxury starts at Rs 9,999+, depending on your final design.",
+          "Setup takes 30-90 minutes. Cafes often give strict entry slots before evening rush, so if access starts late, check the realistic finish time with the team before inviting friends."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the cafe gives us a different table?",
+        "answer": "Take a fresh photo straight away and recheck the wall rules for that corner. A compact arrangement directly behind your group adapts far more easily than a wide arch if tables shift last minute."
+      },
+      {
+        "question": "Can guests at nearby tables stay out of our pictures?",
+        "answer": "Aim the camera squarely toward a solid wall inside your booked zone instead of across the cafe floor. Check both edges of your phone screen before calling friends over so neighbouring tables stay out of the frame."
+      },
+      {
+        "question": "How can I explain a design over the phone?",
+        "answer": "Describe the shape first, then the colours, and finally where the fullest bunch sits. Follow up right away with one marked reference photo so both sides stay on the exact same page."
+      },
+      {
+        "question": "What makes a pattern easy to see from far away?",
+        "answer": "Broad colour bands and clear light-versus-dark contrast read well even across a busy cafe. Keep the main silhouette clean and save small intricate details for up-close shots."
+      },
+      {
+        "question": "How do I avoid last minute confusion?",
+        "answer": "Keep the final design photo, shades, and entry timing together in one message. Forward it to the friend reaching the cafe first so an older inspiration image never gets mistaken for the confirmed plan."
+      },
+      {
+        "question": "Are all the designs on this page part of one package?",
+        "answer": "No, these are separate ideas to help you choose a style. Pick your favourite, share a photo of your cafe spot, and ask Event Wala Dost to confirm the exact package and total for that setup."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-marathahalli-bangalore",
+      "balloon-decoration-in-whitefield-bangalore",
+      "balloon-decoration-in-yelahanka-bangalore",
+      "balloon-decoration-in-btm-layout-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-marathahalli-bangalore",
+    "title": "Balloon Decoration in Marathahalli, Bangalore | After Work",
+    "excerpt": "Choose balloon decoration in Marathahalli, Bangalore, for an evening party. Find 12 designs, tips for late arrivals and package costs.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Marathahalli, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Marathahalli, Bangalore | After Work",
+    "metaDescription": "Choose balloon decoration in Marathahalli, Bangalore, for an evening party. Find 12 designs, tips for late arrivals and package costs.",
+    "keywords": [
+      "balloon decoration in marathahalli bangalore",
+      "balloon decoration in Marathahalli Bangalore",
+      "birthday decoration Marathahalli Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Anyone hosting a weekday evening party in Marathahalli knows what happens first. Friends walk in straight from office with laptop backpacks and helmets, and within ten minutes the first empty chair near the front door disappears under a pile of bags. Before fixing your balloon wall, check the first clear view past the entrance. Keep a separate spot strictly for bags and helmets, and set your photo corner a few steps further inside so backpacks stay out of every frame. With evening traffic, colleagues rarely arrive together. Plan one quick photo round when the early batch reaches and a second round after dinner. Place the balloons where they still show once the dining table is cleared, so nobody has to shift plates or give up seats just to click a picture.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Cocoa cloud: Let warm cream cover most of the space and tuck small cocoa-brown clusters into the deeper gaps between larger balloons. Shape it like a relaxed, wide cloud — slightly bumpy across the top and flatter underneath for a cosy evening mood.",
+          "2. Mint chip canopy: Scatter tiny dark-brown pairs across a fresh mint-green base, leaving enough plain green between them for a clear dotted look. Keep the bottom edge nearly flat and build gentle height across the centre. It works great behind colleagues pausing for quick photos before dinner starts.",
+          "3. Sunrise spray: Fan pale-pink balloons around a bright golden-yellow middle so warm sunlight seems to peek through. Break the edge into a few uneven arms of varied lengths, pointing the longest arm toward your photo centre. Test the view once a row of friends stands in front.",
+          "4. Watermelon fold: Trace a thin green rim around a wide watermelon-pink patch, snug like a melon rind. Shape it into a shallow V with a gentle centre dip kept safely above the tallest colleague's head. Put this on its own wall where guests stop easily on their way in.",
+          "5. Denim outline: Mix two shades of blue in clean broad bands, using deeper denim blue along the outer edge of each section. Run the balloons across the top and down just one side, like two bold frame strokes. Leave room on both sides for friends carrying snack trays.",
+          "6. Jasmine loop: Cluster crisp white balloons into little flower shapes and slip touches of green only where the bunches meet. Curve the line gently back toward itself without closing the circle completely so both tips stay neat and visible.",
+          "7. Cherry bookends: Place lively cherry-red pairs at the ends of short cream sections so the red forms a clean repeating rhythm. Split the display into two upright columns of matching height with plain wall between them, positioned where guests can still see the colour during a toast.",
+          "8. Lavender fields crescent: Pair two slender rows of lavender with smaller olive-green balloons showing through the middle gap. Build one side full and rounded while tapering both ends gently around an open centre where colleagues pose comfortably.",
+          "9. Blue pottery swoop: Use a wide ivory base accented with crisp cobalt-blue strokes at steady intervals, like hand-painted ceramics. Start high on the right, dip gently toward the middle, and curve the final balloons upward. Keep the fuller side away from the food counter where clutter builds quickly.",
+          "10. Orchid border: Gather orchid-purple balloons in neat clusters of three and fill the spaces between tips with soft cream. Keep the outline slim along most of the wall and finish with a fuller bunch right behind your main photo spot.",
+          "11. Sandcastle trail: Layer sky blue on top and a wavy strip of warm beige underneath, tucking a few blue dots into the beige. Start with one generous cluster and follow it with smaller bunches spaced wider apart until one last pair sits alone.",
+          "12. Lilac mist stripe: Begin with pale grey and gradually mix in lilac until the final section turns solid purple. Shape it as a clean horizontal band matching your group width, with softly rounded ends. Centre the richest patch behind whoever gives the toast."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is done. Always ask for the final amount for your space along with a clear list of what is included, because a package name alone can mean different things.",
+          "Setup takes 30-90 minutes. Share both the earliest entry time and when you want the room ready before friends finish work."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if guests arrive in small batches?",
+        "answer": "Keep one dedicated photo corner ready all evening, placed well away from the dinner queue. That way colleagues stuck in traffic can grab quick pictures the moment they arrive without blocking anyone."
+      },
+      {
+        "question": "Can we use the same place for photos and dinner?",
+        "answer": "Yes. Click larger group shots before everyone sits down to eat, and keep the balloons behind one end of the table so smaller candid photos still work during dinner."
+      },
+      {
+        "question": "How can I explain a design over the phone?",
+        "answer": "Describe the main shape first, then the colours, and where the fullest bunch belongs. Send one marked reference photo right after so both sides stay clear."
+      },
+      {
+        "question": "Can I swap the colours in an idea?",
+        "answer": "Yes, treat shape and colours separately. Keep a clear gap between light and dark shades so the pattern stays crisp under evening lights, then confirm shade stock."
+      },
+      {
+        "question": "When should I plan the first picture?",
+        "answer": "Leave a short buffer after the agreed finish time so nobody rushes in office clothes. Having close friends ready early makes the first photo round smooth and relaxed."
+      },
+      {
+        "question": "Does a reference picture tell me which package to choose?",
+        "answer": "A photo shows the style you like, not wall width or balloon density. Ask the team which package matches your photo and confirm what is covered before locking your budget."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-whitefield-bangalore",
+      "balloon-decoration-in-yelahanka-bangalore",
+      "balloon-decoration-in-btm-layout-bangalore",
+      "balloon-decoration-in-electronic-city-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-whitefield-bangalore",
+    "title": "Balloon Decoration in Whitefield, Bangalore | Clubhouse Ideas",
+    "excerpt": "Explore 12 balloon ideas for a Whitefield clubhouse in Bangalore. Check views from the back row, room access, costs and setup time.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Whitefield, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Whitefield, Bangalore | Clubhouse Ideas",
+    "metaDescription": "Explore 12 balloon ideas for a Whitefield clubhouse in Bangalore. Check views from the back row, room access, costs and setup time.",
+    "keywords": [
+      "balloon decoration in whitefield bangalore",
+      "balloon decoration in Whitefield Bangalore",
+      "birthday decoration Whitefield Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "In a Whitefield society clubhouse, an empty hall can mislead you during a quick walkthrough. Everything looks huge until the caretaker lines up rows of chairs, and suddenly the bottom half of your balloon setup vanishes behind people's backs. Begin by testing the view from the back row. Ask someone to sit in the front row while you stand right at the rear of the hall. Check which upper stretch of wall actually stays visible above their head — that is your real photo canvas. If the clubhouse has a small raised stage, check the angle from a child's seat in the front row too. A cake table pushed too close to the front edge can hide seated guests. Shifting the main photo spot slightly off-centre on your plan keeps everyone clearly in view.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Midnight oval: Break up deep midnight blue with small silver star-like clusters and one larger silver accent near the edge. Shape it into a stretched oval with a fuller belly and soft ends, leaving plain wall visible all around. Placed on a side wall, neighbours can stop for quick shots on their way in.",
+          "2. Blue pottery fan: Spread three compact branches outward from one corner with slim gaps between them so every branch stays crisp. Use a broad ivory base accented with short cobalt-blue strokes at steady intervals, like hand-painted tableware.",
+          "3. Ink and paper swoop: Set one bold navy-blue stripe against a wide white field so the contrast carries cleanly across a big hall. Start high on the right, dip gently across the middle, and turn the last balloons upward. Aim the main curve behind whoever is hosting or giving a toast.",
+          "4. Jasmine stripe: Cluster crisp white balloons into little flower shapes and slip touches of green only where bunches meet. Arrange it as a clean horizontal band matching your group width, with softly rounded ends that read clearly in wide shots.",
+          "5. Parrot canopy: Put a bright burst of fuchsia between two longer runs of parrot green, repeating a hint of pink at the far end. Keep the bottom edge almost flat while building extra height across the middle. Leave clear floor space in front so someone can step back for wide family photos.",
+          "6. Orchid corner: Pull attention into the upper-left wall corner with the largest balloons at the bend and smaller ones trailing along the top. Gather orchid-purple balloons into sprays of three and fill the spaces between tips with soft cream.",
+          "7. Ocean foam cloud: Sweep fresh aqua across the wall with a frothy row of smaller white balloons tracing the highest curve. Gather everything into a broad uneven mound — softly bumpy on top and flatter underneath. Keep this fuller pattern away from the buffet tables where snacks already crowd the view.",
+          "8. Guava loop: Group bright guava-pink balloons tightly together and tuck thin leaf green along just one edge of each bunch. Curve the line gently back toward itself without closing the gap completely so both ends stay distinct.",
+          "9. Lagoon spray: Layer a wave of turquoise above a deep-blue base, letting lighter balloons spill gently over one end. Break the outline into several uneven arms of varied lengths, pointing the longest arm straight toward the middle of your photo area.",
+          "10. Poppy border: Use bold scarlet red dotted with small black centres like poppies, keeping generous red around each dark spot. Keep the line slim across the wall and end with a fuller bunch right beside the serving area, neatly marking where the decor ends and the snack queue starts.",
+          "11. Sandcastle crescent: Keep sky blue on top and a wavy strip of warm beige underneath, tucking a few blue dots into the beige. Make one side full and rounded while tapering both ends around an open centre. Keep space free on both sides for two people stepping in with cake trays.",
+          "12. Watermelon ripple: Trace a thin green rim around a wide watermelon-pink spread, snug like a melon rind. Shape it into a gentle wave with peaks spaced far enough apart to read clearly from the back row. Matching one shade to your party invite ties the whole hall together."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Ask for the final amount for your clubhouse wall along with a clear list of what it covers, since a package name alone leaves room for mixed expectations.",
+          "Setup takes 30-90 minutes. Share both the earliest entry time allowed by the society and when you want the hall ready for guests."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I ask the clubhouse manager first?",
+        "answer": "Check when the earlier booking ends and the exact minute your decorators can enter. Also confirm the handover cutoff time so cleanup never feels rushed."
+      },
+      {
+        "question": "How do I plan for a clubhouse with a high ceiling?",
+        "answer": "Skip trying to fill empty wall up to the roof. Let your guests' height and furniture set the balloon level — a clean wide band above people's heads looks much neater with plain wall left empty above it."
+      },
+      {
+        "question": "How do I narrow down a folder full of ideas?",
+        "answer": "Pick one photo strictly for the shape and one photo for the colours. Label both clearly so nobody has to guess which bits you want to keep."
+      },
+      {
+        "question": "How can I make a bold colour look quieter?",
+        "answer": "Keep the bright shade in one smaller patch and let a softer neutral cover the rest. Even a small pop of strong colour stands out nicely across a large clubhouse hall."
+      },
+      {
+        "question": "Can another person be there while I get ready?",
+        "answer": "Yes. Pick one contact who can handle society entry and answer placement questions, and send them your final confirmed photo and notes beforehand."
+      },
+      {
+        "question": "Are all the designs on this page part of one package?",
+        "answer": "No, these are separate ideas to help you choose. Pick a favourite, share your hall photo, and ask Event Wala Dost to confirm the exact package and total for that setup."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-yelahanka-bangalore",
+      "balloon-decoration-in-btm-layout-bangalore",
+      "balloon-decoration-in-electronic-city-bangalore",
+      "balloon-decoration-in-hebbal-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-in-yelahanka-bangalore",
+    "title": "Balloon Decoration in Yelahanka, Bangalore | Verandah Ideas",
+    "excerpt": "Try 12 balloon ideas for a covered verandah in Yelahanka, Bangalore. Plan the move indoors for lunch and see prices and setup times.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Yelahanka, Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Balloon Decoration in Yelahanka, Bangalore | Verandah Ideas",
+    "metaDescription": "Try 12 balloon ideas for a covered verandah in Yelahanka, Bangalore. Plan the move indoors for lunch and see prices and setup times.",
+    "keywords": [
+      "balloon decoration in yelahanka bangalore",
+      "balloon decoration in Yelahanka Bangalore",
+      "birthday decoration Yelahanka Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Many independent houses in Yelahanka have a covered verandah where family gatherings kick off over tea and snacks before moving indoors for lunch. That wide doorway linking the verandah and dining area connects both halves of the day, so it deserves a quick look from both sides. Start by picking a sheltered wall that stays visible from inside the hall. Stand indoors looking out, then walk onto the verandah and look back in. Always keep a clear indoor backup wall ready just in case Bangalore weather turns breezy or rainy. If everyone gathers outside for tea first, click your initial family shots on the verandah before lunch starts. Repeating one shade from your indoor dining room helps both parts of the gathering feel tied together even when the balloons stay in one sheltered corner.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Lilac mist trail: Start with pale grey and gradually mix in lilac until the last section turns solid purple. Begin with one generous cluster followed by smaller bunches spaced wider apart until the last pair sits alone cleanly.",
+          "2. Rose garden drift: Tuck a few wine-red balloons inside a broader dusty-pink spread so the dark centres read like tiny flowers from across the verandah. Split the design into three floating islands rising gently from the left, with the widest gap just before the final cluster.",
+          "3. Lavender fields steps: Pair two slim rows of lavender with smaller olive-green balloons showing through the middle gap. Stack three compact tiers like neat steps, each lower tier slightly wider than the one above. Keep this against a sheltered inner wall well away from the outer verandah edge.",
+          "4. Cherry pair: Place bright cherry-red pairs at the ends of short cream sections so the red forms a lively repeating beat. Put one large rounded bunch on one side and a smaller partner opposite, leaving plain space in the middle for portraits.",
+          "5. Watermelon loop: Trace a thin green rim around a wide watermelon-pink spread, snug like a melon rind. Curve the line gently back toward itself without closing the circle completely. Only use a covered outdoor recess when the house approves the spot and the breeze stays calm.",
+          "6. Forest ripple: Build a broad forest-green block softened along its edge with sandy-beige balloons in mixed sizes. Shape it into a gentle wave with peaks spaced wide enough to show in full shots. Check upfront how pieces will be secured and collected so nothing blows away.",
+          "7. Clay fold: Use a warm beige base swirled with two smooth sweeps of terracotta that narrow gently toward the edges. Shape it into a shallow V with a soft centre dip kept comfortably above the tallest guest's head.",
+          "8. Jasmine crown: Arrange crisp white balloons in little flower clusters with subtle green tucked only where the flowers meet. Give the centre a soft high point flanked by two smaller rises and a level bottom edge. Pick an indoor wall of similar width as your backup if showers roll in.",
+          "9. Mint chip cloud: Scatter tiny dark-brown pairs across a fresh mint-green base, leaving enough plain green between them for a clear dotted look. Gather everything into a broad uneven mound — slightly bumpy on top and flatter below. Keep verandah steps and floor drops well clear of the photo spot.",
+          "10. Lagoon bookends: Layer a turquoise wave above a deep-blue base, letting lighter balloons spill gently over one end. Split the look into two upright columns of matching height with plain wall between them. Check afternoon sun angles so guests get a shady spot to pose.",
+          "11. Snow outline: Combine mixed sizes of white balloons in soft rounded groups and pick out one neat section in silver. Run the balloons along the top and down just one side, like two thick brush strokes framing a bright corner cleanly.",
+          "12. Marigold canopy: Set round clusters of marigold yellow beside smaller orange centres so the floral feel reads well from across the yard. Keep the bottom edge almost flat while building extra height through the middle. Keep every part well inside your boundary and clear of railings or overhead lines."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Pay a 50% advance to Event Wala Dost at booking and the rest after work is done. Use these tiers to plan your budget, and confirm your exact design and total with the team — especially if considering Luxury, since Rs 9,999+ is a starting rate.",
+          "Allow 30-90 minutes for setup. Share your date and entry slot early so the team can make sure your design fits comfortably."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I plan the whole design inside and still enjoy the verandah?",
+        "answer": "Yes, that works really well. Pick an indoor wall clearly visible through the open verandah door and keep the doorway completely free for people carrying plates and tea trays."
+      },
+      {
+        "question": "How do we keep lunch service moving through a narrow doorway?",
+        "answer": "Place the photo corner a few steps inside and move extra chairs away from the threshold. Gather everyone for pictures once the serving dishes have moved through."
+      },
+      {
+        "question": "How do I narrow down a folder full of ideas?",
+        "answer": "Choose one photo strictly for the shape and one photo for the colours. Label both clearly so nobody has to guess which parts to keep."
+      },
+      {
+        "question": "What makes a pattern easy to see from far away?",
+        "answer": "Broad colour blocks and clear light-versus-dark contrast read far better from across a verandah than tiny details. Keep delicate accents for close-up spots."
+      },
+      {
+        "question": "Can another person be there while I get ready?",
+        "answer": "Yes. Pick one contact who can handle entry, show the wall, and answer questions. Share your final confirmed photo and notes with them ahead of time."
+      },
+      {
+        "question": "What if I already own some of the things in my reference photo?",
+        "answer": "Mark those items clearly on the photo and mention where you plan to put them. Ask for a quote covering only the balloon work you need."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-in-btm-layout-bangalore",
+      "balloon-decoration-in-electronic-city-bangalore",
+      "balloon-decoration-in-hebbal-bangalore",
+      "balloon-decoration-in-hsr-layout-bangalore"
+    ]
+  },
+  {
+    "slug": "balloon-decoration-price-in-bangalore",
+    "title": "Balloon Decoration Price in Bangalore | Package Guide",
+    "excerpt": "Check balloon decoration prices in Bangalore with Silver, Gold and Luxury rates from Event Wala Dost. Compare 12 designs and plan your budget.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Decoration Price in Bangalore | Package Guide",
+    "metaDescription": "Check balloon decoration prices in Bangalore with Silver, Gold and Luxury rates from Event Wala Dost. Compare 12 designs and plan your budget.",
+    "keywords": [
+      "balloon decoration price in bangalore",
+      "balloon decoration in Bangalore",
+      "balloon decoration price Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Two families in Bangalore can save the exact same party photo on their phones and still have totally different budgets in mind. One person is only eyeing the neat little balloon curve above the cake table. The other person wants the whole living room wall packed floor to ceiling. The easiest way to get an honest, accurate quote is to mark the exact section of your reference picture you want priced. Open the photo on your phone, circle the balloon section you care about most, and cross out any furniture, props, or banners you already have at home. Ask for your quote based on that marked photo. Say you have kept Rs 4,999 aside for the party. Ask straight away what Gold will realistically cover on your specific wall. If your saved picture shows both a front door setup and a cake corner, point out which one comes first so your budget goes where it makes the biggest difference.",
+    "contentSections": [
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the remaining balance paid after work is complete. Pick the part of the design you care about most and match it against your agreed price. Luxury starts at Rs 9,999+, depending on your wall size and final layout."
+        ]
+      },
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Sunrise drift: Fan pale-pink balloons around a bright golden-yellow middle so a gentle sunrise peek shows through. Split the shape into three floating islands climbing in small steps from the left, with the widest gap before the last island. Compare the full stretch with a shorter version before deciding how much wall you really need covered.",
+          "2. Jasmine outline: Cluster crisp white balloons into little flower shapes with touches of green tucked only where the flowers meet. Run the balloons across the top and down just one side, like two bold brush strokes framing the corner. If the shape matters most to you, mention which shades you are flexible on when discussing budget.",
+          "3. Mint chip ripple: Scatter small dark-brown pairs across a fresh mint-green base, leaving enough plain green between them for a clear dotted look. Shape it like a smooth wave with peaks spaced wide enough to show clearly in full-room shots. Confirm upfront whether your chosen shades and wave width fit your target package.",
+          "4. Buttercup spray: Build a soft spread of butter-yellow balloons with tiny white clusters peeking through like little petals. Break the silhouette into a few uneven arms of varied lengths, pointing the longest arm neatly toward the middle of your photo spot.",
+          "5. Berry fold: Start with a tight bunch of raspberry pink and wrap a rich purple edge around it that widens as it curves. Bend the whole layout into a shallow V with a gentle centre dip kept comfortably above the tallest person's head.",
+          "6. Snow stripe: Mix different sizes of white balloons into soft rounded groups and pick out one crisp section in silver. Arrange it as a clean horizontal band roughly as wide as your family group, with softly rounded ends that look tidy in any home hall.",
+          "7. Rainbow fan: Move from red through orange, yellow, green, blue, and violet in compact blocks with clean joins between shades. Spread three short branches outward from one anchor point with slim gaps between them. For a fair price comparison, always share the same wall measurements and party date for every option you discuss.",
+          "8. Sea glass loop: Alternate uneven pools of sea green and light blue with a few smaller balloons crossing lightly between shades. Curve the line gently back toward itself, stopping just short of closing the circle so both ends remain clearly visible.",
+          "9. Lilac mist corner: Start with pale grey and gradually blend in lilac until the final section turns solid purple. Draw focus into the upper-left corner with the biggest balloons at the bend and smaller ones trailing along the top. Note down which extras from your reference photo you are happy to skip to keep this clean outline on budget.",
+          "10. Clay bookends: Use a warm beige base swirled with two generous sweeps of terracotta that taper neatly toward the edges. Split the layout into two upright columns of equal height, leaving plenty of plain wall open between them for family portraits.",
+          "11. Blue pottery canopy: Use a wide ivory base marked with short cobalt-blue strokes at steady intervals, much like classic hand-painted tableware. Keep the bottom edge almost flat while building extra height through the middle. Ask upfront how the arrangement will be mounted on your wall and confirm everything covered in the quoted price.",
+          "12. Guava pair: Cluster bright guava-pink balloons snugly together and slip a thin line of leaf green along just one edge of each bunch. Put one large rounded cluster on one side and a smaller matching one opposite, leaving the centre open. Mark one clear boundary on your wall photo so everyone quotes for the exact same area.",
+          "Setup takes 30-90 minutes. If building or hall entry starts late, confirm the realistic finish time with the team before telling guests when to arrive."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does a smaller design have a fixed lower price?",
+        "answer": "No, there is no separate listed rate for a smaller shape. Share your edited photo and wall size with the team and ask which package fits that revised plan before making a call."
+      },
+      {
+        "question": "Why does Luxury have a plus sign?",
+        "answer": "Rs 9,999+ is a starting rate because larger or more detailed setups vary a lot in size and balloon work. Always confirm the exact final figure for your chosen layout before calculating the 50% advance."
+      },
+      {
+        "question": "How do I narrow down a folder full of ideas?",
+        "answer": "Pick just one picture for the shape you like and a second picture for the colour palette. Label both clearly so nobody has to guess which parts you want to keep."
+      },
+      {
+        "question": "Can I swap the colours in an idea?",
+        "answer": "Yes, treat the shape and colour mix as two separate choices. Keep a similar contrast between light and dark shades so the pattern pops cleanly, then confirm shade availability with the team."
+      },
+      {
+        "question": "Do I need to be there for the whole setup?",
+        "answer": "Ask upfront what entry access or quick approvals the team needs at the beginning. If you have to step away, keep your phone handy and agree on who will check the finished setup."
+      },
+      {
+        "question": "Who takes care of clearing up afterwards?",
+        "answer": "Bring up removal and cleanup right when you confirm your plan. Agree clearly on who will collect the balloons and loose pieces and by what time the space needs to be completely clear again."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "best-balloon-decoration-in-bangalore",
+      "balloon-decoration-at-home-in-bangalore",
+      "balloon-decoration-ideas-for-birthday-at-home-in-bangalore",
+      "balloon-decoration-in-bangalore-near-me"
+    ]
+  },
+  {
+    "slug": "balloon-ring-decoration-ideas-in-bangalore",
+    "title": "Balloon Ring Decoration Ideas in Bangalore | 12 Layouts",
+    "excerpt": "See 12 balloon ring ideas in Bangalore, from a slim halo to opposite arcs. Plan the centre for portraits and check package prices.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon ring decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Balloon Ring Decoration Ideas in Bangalore | 12 Layouts",
+    "metaDescription": "See 12 balloon ring ideas in Bangalore, from a slim halo to opposite arcs. Plan the centre for portraits and check package prices.",
+    "keywords": [
+      "balloon ring decoration ideas in bangalore",
+      "balloon ring decoration ideas Bangalore",
+      "ring backdrop decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "In any balloon ring setup, the empty circle in the middle actually does most of the heavy lifting in your photos. If the balloons get too thick and eat into that centre opening, the birthday person or couple ends up squeezed awkwardly against the edges. Start by protecting that clear middle space. Pull up an existing photo of your living room or hall on your phone and sketch a rough circle around where people will stand. Mentally thicken one side at a time until you see where the ring starts feeling cramped — stop just before that point. Keep in mind that a ring frames a standing couple very differently from a seated child. Mark both heights on your room photo before choosing a layout. Spot the section of the ring that stays clearly visible in both kinds of photos, and place your favourite colour pop right there.",
+    "contentSections": [
+      {
+        "id": "12-balloon-ring-designs",
+        "heading": "12 balloon ring designs",
+        "level": 2,
+        "paragraphs": [
+          "1. Forest full circle: Build a lush, even spread of forest green softened along the outer border with sandy-beige balloons in varied sizes. Wrap the balloons all the way around the ring while keeping the inner rim clean and smooth so the central opening stays crisp and round.",
+          "2. Mango orbit: Put together plump clusters of mango yellow topped with two or three deep-green balloons on each bunch. Space separate small clusters neatly around the circle like hour marks on a minimalist clock. Remember to leave extra floor depth for the ring stand base when measuring your corner.",
+          "3. Orchid halo: Gather orchid-purple balloons into dainty sprays of three and fill the spaces between tips with warm cream. Wrap a slim continuous band right around the whole circle, then add a slightly fuller outer layer across the top third for gentle presence.",
+          "4. Clay side sweep: Pair a warm beige base with two graceful swirls of terracotta that narrow as they reach the ends. Start right at the top of the ring and sweep down the right side almost to the floor stand, tapering smoothly. Check how it looks in a square phone crop so none of the coloured arc gets sliced off.",
+          "5. Denim outer rim: Mix two shades of blue in bold bands with deeper denim blue lining the outer edge of each section. Keep all the balloons hugging the outside perimeter of the ring so the inner circle stays wide open and crisp all the way around.",
+          "6. Champagne opposite arcs: Keep most of the ring soft ivory and collect champagne gold into a bright highlight patch near each edge. Cover just two short arcs positioned directly opposite each other, leaving two clean matching gaps on the remaining sides.",
+          "7. Lemon ice three arcs: Border each lemon-yellow pocket with pale blue, leaving a few larger ice-blue balloons together at one end. Split the ring into three separate decorated arcs with equal open spaces between them, placing the widest arc directly over the centre. Sit in your main party chair and check where that top arc lands in your view.",
+          "8. Peacock diagonal: Surround small royal-blue centres with rich teal rings, repeating that pattern in two or three sizes. Build one fuller patch at the top right and a smaller echo at the bottom left to pull a sharp diagonal line across the circle. Leave plenty of clear centre width if two people will stand shoulder to shoulder.",
+          "9. Sunset clock face: Blend bright orange smoothly into coral across a short middle stretch, anchoring both ends in solid colour. Decorate the top curve roughly from ten o'clock to two o'clock, letting the lower metal rim stay clean around guests. Step back enough when clicking photos so the full ring gets a little wall breathing room around it.",
+          "10. Parrot crescent: Tuck a lively pop of fuchsia between two longer runs of parrot green, echoing a touch of pink near the far end. Pack the fuller balloons along the left half of the circle and taper both tips smoothly toward the top and bottom.",
+          "11. Monsoon sky open circle: Group soft white balloons like airy clouds with a slim streak of slate blue peeking between the bigger bunches. Fill almost the entire ring except for one deliberate open gap on the left, finishing both tips in neat round clusters. Check beforehand how the ring stand will be supported on your floor.",
+          "12. Watermelon horseshoe: Trace a thin green rim around a generous watermelon-pink spread, snug like a melon rind. Leave the very top edge completely bare and wrap balloons along the bottom curve climbing evenly up both sides. Hold your phone straight and level with the centre opening when testing the finished shot."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Pay a 50% advance to Event Wala Dost at booking and the rest after work is finished. Treat these layouts as clear starting ideas to discuss — confirm the exact colours, ring coverage, and final quote covered by your chosen package before paying.",
+          "Keep 30-90 minutes aside for setup. Share your party date and room access slot early so the team can plan smoothly."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a full circle necessary for the ring effect?",
+        "answer": "Not at all. Even covering one clear curve or two balanced arcs carries the round shape beautifully in photos. Ask upfront how the ring frame is supported and exactly how much coverage your chosen package includes."
+      },
+      {
+        "question": "How do I keep the ring round in pictures?",
+        "answer": "Stand straight in front of the ring and hold your phone facing the centre head-on. Stepping too far off to the left or right stretches the circle into a skinny oval in pictures."
+      },
+      {
+        "question": "What should I send with my first enquiry?",
+        "answer": "Send a wide phone photo of your corner, your party date, your Bangalore locality, and the time you want everything ready. Also flag any society entry rules or tight lift timings early."
+      },
+      {
+        "question": "Can I choose a single shade?",
+        "answer": "Yes, a one-colour ring looks super clean when you mix larger and smaller balloons. The natural dips and soft shadows between clusters give plenty of depth even without a second colour."
+      },
+      {
+        "question": "How much time should I keep for setup?",
+        "answer": "Set aside 30-90 minutes purely for setup. Work backwards from when you want photos to begin, leaving extra cushion for building entry and your own getting-ready time."
+      },
+      {
+        "question": "What should I check when the work is done?",
+        "answer": "Stand at your agreed camera spot and inspect the finished ring against your confirmed plan. Point out any small tweaks while the team is still there, then clear the remaining balance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-arch-decoration-ideas-in-bangalore",
+      "anniversary-decoration-ideas-at-home-in-bangalore",
+      "anniversary-decoration-in-bangalore",
+      "balloon-decoration-for-anniversary-at-home-in-bangalore"
+    ]
+  },
+  {
+    "slug": "best-balloon-decoration-in-bangalore",
+    "title": "How to Choose the Best Balloon Decoration in Bangalore",
+    "excerpt": "Choose a balloon design for your Bangalore celebration with 12 practical ideas, a guide to comparing photos and prices from Event Wala Dost.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "How to Choose the Best Balloon Decoration in Bangalore",
+    "metaDescription": "Choose a balloon design for your Bangalore celebration with 12 practical ideas, a guide to comparing photos and prices from Event Wala Dost.",
+    "keywords": [
+      "best balloon decoration in bangalore",
+      "balloon decoration in Bangalore",
+      "balloon decoration price Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Anyone can scroll through photos and tap the prettiest picture on screen. The real skill is figuring out which balloon layout will actually work with your specific wall, your guest count, and your party budget without looking awkward on the day. Start with one simple test before looking at a single price tag. Pick your main priority — maybe a clean full-family portrait behind the sofa, or a welcoming corner near the front door. Measure every saved reference picture against that single goal first. Also watch out for how tightly cropped online photos can trick your eye. If you are comparing a close-up shot of a packed arch with a wide room shot of a simpler wall curve, zoom in and crop the wide shot to match. Once both frames show the same scale, you can actually compare balloon spacing and fullness honestly without room furniture distracting you.",
+    "contentSections": [
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Keep in mind that Rs 9,999+ for Luxury is a starting figure. Always check which pieces of your saved photo fit your chosen package and lock the final total before confirming."
+        ]
+      },
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Lime soda fan: Edge a lively lime-green row with tiny white bubble clusters that space out wider near the outer ends. Spread three compact branches outward from one corner with slim gaps between them so every branch holds a crisp outline.",
+          "2. Denim fold: Combine two shades of blue in clean broad bands, using deeper denim blue along the outer edge of each section. Bend it into a shallow V with a soft centre dip kept safely above the tallest guest's head. Pick one exact wall spot and get a clear written note on what goes there.",
+          "3. Forest pair: Build a sturdy block of forest green softened along its border with sandy-beige balloons in varied sizes. Put one generous rounded bunch on one side and a smaller partner opposite, leaving the centre clear. Keep your colours fixed while checking how changing the width shifts your package tier.",
+          "4. Midnight crown: Break up deep midnight blue with tiny silver star clusters and one larger silver highlight near the end. Give the centre a gentle high peak flanked by two smaller rises and a level bottom edge. Sketch it inside the width of your existing table or sofa before even considering going wider.",
+          "5. Clay loop: Use a warm beige base swirled with two smooth sweeps of terracotta that narrow gently toward the edges. Curve the line back toward itself without closing the circle completely so both tips remain clearly visible.",
+          "6. Sandcastle corner: Layer sky blue on top and a wavy strip of warm beige below, tucking a few stray blue dots into the beige. Pull attention into the upper-left corner with the largest balloons at the bend and smaller ones trailing along the top. Confirm upfront how the display will be mounted and what your quote covers.",
+          "7. Candy shop ripple: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a playful striped look. Follow a relaxed wave shape with peaks spaced wide enough to show cleanly in full-room shots.",
+          "8. Jasmine crescent: Cluster crisp white balloons into little flower shapes and tuck subtle green only where the flowers meet. Keep one side rounded and full while tapering both ends gently around an open middle for portraits.",
+          "9. Berry outline: Start with a tight bunch of raspberry pink and wrap a deep-purple rim around it that widens as it curves. Run the balloons across the top and down just one side, like two thick frame strokes. Mark one clear boundary on your wall photo so everyone quotes the exact same coverage.",
+          "10. Blue pottery trail: Use a wide ivory base accented with short cobalt-blue strokes at steady intervals, like hand-painted dinnerware. Follow one generous main cluster with smaller bunches spaced wider apart until the last pair sits cleanly alone.",
+          "11. Snow bookends: Mix different sizes of white balloons in soft rounded clusters with one crisp silver accent section. Split the look into two upright columns of matching height with plain wall between them. If the silhouette matters most, tell the team which shades you are flexible on while discussing budget.",
+          "12. Monsoon sky cloud: Group airy white balloons like soft clouds with a slim ribbon of slate blue peeking between the bigger bunches. Gather everything into a wide uneven mound — gently bumpy on top and flatter below. Write down which extras from your reference picture you are happy to drop to keep this clean shape.",
+          "Plan for 30-90 minutes of setup time. Share your party date and available entry slot early so the team can make sure everything fits without rushing."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I judge a close up photo of a design?",
+        "answer": "Look closely at the spacing between balloons and how the colours blend, then ask for a wider room photo if available. Without seeing nearby doors or furniture, it is almost impossible to judge real size."
+      },
+      {
+        "question": "How do I choose between two designs I like equally?",
+        "answer": "Show both options to a friend or family member who knows your flat or hall well. Ask which one leaves more breathing room for cake cutting, seating, and whatever matters most to you that day."
+      },
+      {
+        "question": "How can I explain a design over the phone?",
+        "answer": "Explain the shape first, then name the colours, and say where the fullest bunch belongs. Right after the call, send a marked reference photo so there are zero misunderstandings."
+      },
+      {
+        "question": "What if the colours look too busy together?",
+        "answer": "Group each shade into a slightly bigger block instead of scattering tiny specks everywhere. Step back and view the layout from across the room before deciding if a shade actually needs to be dropped."
+      },
+      {
+        "question": "When should I plan the first picture?",
+        "answer": "Keep a short buffer after the agreed finish time so nobody feels rushed. Having close family ready early makes clicking the first clean photos effortless."
+      },
+      {
+        "question": "Who takes care of clearing up afterwards?",
+        "answer": "Bring up removal and cleanup while confirming your plan. Agree clearly on who will gather the balloons and loose pieces and by what time the space needs to be clear again."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-at-home-in-bangalore",
+      "balloon-decoration-ideas-for-birthday-at-home-in-bangalore",
+      "balloon-decoration-in-bangalore-near-me",
+      "balloon-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-at-home-in-bangalore",
+    "title": "Birthday Decoration at Home in Bangalore | A Family Guide",
+    "excerpt": "Planning a birthday at home in Bangalore? Try 12 ways to decorate around a busy dining table, with package prices and setup times.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Decoration at Home in Bangalore | A Family Guide",
+    "metaDescription": "Planning a birthday at home in Bangalore? Try 12 ways to decorate around a busy dining table, with package prices and setup times.",
+    "keywords": [
+      "birthday decoration at home in bangalore",
+      "birthday decoration Bangalore",
+      "birthday balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "During any birthday party at home in Bangalore, the dining table ends up doing triple duty. First it holds the birthday cake, half an hour later it turns into the snacks and samosa counter, and by the end of the night it is buried under gift bags and tissue boxes. Start your planning right at that busiest table in the house. Pull every single dining chair out as if guests are sitting down, and mime cutting and serving a slice of cake. Within thirty seconds you will see which end of the table stays uncluttered and needs to stay clear for photos. One handy house-party trick is to keep the cake strictly at one end of the table until the candles are blown out. Direct incoming guests to drop their presents on a separate bedroom bed or side console. That way your decorated end stays spotless for a second round of relaxed photos with grandparents and latecomers.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Marigold crescent: Set round bunches of marigold yellow beside smaller orange centres so the cheerful floral hint shows clearly from across the hall. Make one side rounded and full while tapering both ends smoothly toward an open centre where people stand for cake cutting.",
+          "2. Sandcastle steps: Keep sky blue on top and a wavy strip of warm beige below, tucking a few stray blue dots into the beige. Stack three compact tiers like neat steps, with each lower section slightly wider than the one above. This works nicely right above the longer arm of an L-shaped sofa where family chats.",
+          "3. Snow trail: Combine different sizes of white balloons in soft rounded bunches and highlight one crisp section in silver. Begin with one generous cluster followed by smaller bunches spaced wider apart until the last pair rests alone. Try this at the quieter end of the living room with two chairs facing the camera.",
+          "4. Orchid swoop: Gather rich orchid-purple balloons into dainty sprays of three and let soft cream fill the gaps between tips. Start high on the right side, dip gently across the middle, and turn the final balloons back upward on the left.",
+          "5. Rose garden ripple: Tuck a few wine-red balloons inside a broader dusty-pink patch so the darker centres look like tiny roses from across the dining room. Follow a gentle wave shape with wide peaks. Hanging it above a sideboard leaves the top clear for glasses, plates, and snacks.",
+          "6. Peacock loop: Surround small royal-blue centres with rich teal rings, repeating the pattern in two or three sizes. Curve the line back toward itself without closing the circle completely. Placed on the wall beside the dining table, the colours peek nicely into lunch or dinner photos too.",
+          "7. Cherry corner: Place cheerful cherry-red pairs at the ends of short cream sections for a clean repeating beat. Pull focus toward the upper-left corner with the biggest balloons at the bend and smaller ones trailing along the top. Follow the line beside your curtains without clipping onto the fabric or blocking the track.",
+          "8. Lavender fields fan: Pair two slender rows of lavender with smaller olive-green balloons peeking through the middle gap. Spread three compact branches outward from one anchor point with slim gaps between them. A stretch of plain paint between two bedroom doors keeps the wooden trim clean and open.",
+          "9. Ribbon crown: Weave a slim trail of soft gold through deep burgundy balloons, letting the gold dip briefly out of sight before reappearing. Build a clear high point in the centre flanked by two lower rises and a neat straight bottom edge.",
+          "10. Lime soda outline: Trim a bright lime-green line with tiny white bubble clusters that space out further near both ends. Run the balloons across the top and down just one side, like two thick brush strokes framing a bright home corner.",
+          "11. Monsoon sky border: Group soft white balloons like airy clouds with a narrow ribbon of slate blue showing between bigger bunches. Keep the border slim all along the wall and finish with a fuller cluster right where you want people to stand.",
+          "12. Lilac mist cloud: Begin with pale grey and gradually mix in lilac until the last section turns solid purple. Gather everything into a broad uneven mound — slightly bumpy on top and flatter below. Leave a tidy breathing gap above family photo frames so neither display crowds the other."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Pay a 50% advance to Event Wala Dost at booking and the rest after work is finished. Ask for the final amount for your home space along with a clear list of what it covers, because a package name alone can mean different things.",
+          "Setup takes 30-90 minutes. Share both the earliest time the team can enter the house and the exact time you want the room ready before guests arrive."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I leave the dining table against the wall?",
+        "answer": "Yes, as long as everyone can gather comfortably around the front for cake cutting. Put the fullest balloon colour on the side away from the kitchen door so people walking in with tea or snacks do not block photos."
+      },
+      {
+        "question": "Where should guests put presents at home?",
+        "answer": "Pick a clear shelf, console, or side table away from the cake corner. That way the birthday person can pose freely from either side even as gift bags pile up through the evening."
+      },
+      {
+        "question": "What measurements are useful before booking?",
+        "answer": "Note the clear width and height of your chosen wall patch. Send a wide photo showing nearby doors, switches, or furniture, and point out anything that needs to stay accessible during the party."
+      },
+      {
+        "question": "Can I choose a single shade?",
+        "answer": "Yes, easily. Mixing larger and smaller balloons in one shade creates natural dips and soft shadows so the shape still pops nicely on a plain wall."
+      },
+      {
+        "question": "What should I check just before work starts?",
+        "answer": "Do a quick two-minute walkthrough of the exact wall spot, colours, and finish time with the setup person. Point out delicate paint, switches, or doors that must stay clear."
+      },
+      {
+        "question": "What should I check when the work is done?",
+        "answer": "Stand at your agreed photo spot and check the finished wall against your confirmed plan. Mention any quick adjustments while the team is still there, then settle the balance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore",
+      "birthday-party-decoration-ideas-in-bangalore",
+      "birthday-party-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-ideas-for-boys-in-bangalore",
+    "title": "Birthday Decoration Ideas for Boys in Bangalore",
+    "excerpt": "Use hobbies, team colours and favourite stories to plan a boy’s birthday in Bangalore. Try 12 balloon designs and check package prices.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Boys birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Decoration Ideas for Boys in Bangalore",
+    "metaDescription": "Use hobbies, team colours and favourite stories to plan a boy’s birthday in Bangalore. Try 12 balloon designs and check package prices.",
+    "keywords": [
+      "birthday decoration ideas for boys in bangalore",
+      "birthday decoration ideas for boys Bangalore",
+      "boys birthday balloons Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "When you plan a boy's birthday at home, you do not always need a giant crowded cartoon scene. A kid who is crazy about trains often cares way more about the bright colour of his favourite engine than a full railway wall. Just ask him one simple question: which detail would he draw first? Use a hobby he actually talks about every day as your first rough sketch. Pull one simple shape out of that hobby and keep it clean. Bold racing stripes, ocean waves, or neat rows of bright circles all translate cleanly into balloon layouts without looking messy. Say he loves outer space. Try a rich dark-blue patch dotted with tiny white star clusters. Let him doodle his own little constellation on paper and pick one corner of his drawing to guide the balloons. Later, you can tuck his original sketch right beside the party photos in the family album.",
+    "contentSections": [
+      {
+        "id": "12-birthday-designs-to-try",
+        "heading": "12 birthday designs to try",
+        "level": 2,
+        "paragraphs": [
+          "1. Denim stripe: Combine two shades of blue in clean broad bands, using deeper denim blue along the outer edge of each section. Arrange it as a crisp horizontal band roughly matching the width of his friend group, with neatly rounded ends.",
+          "2. Lagoon trail: Layer a bright turquoise wave above a deep-blue base, letting lighter balloons spill gently over one end. Start with one generous cluster followed by smaller bunches spaced wider apart until the last pair sits alone. Let the birthday boy name the pattern so you can use it when calling friends over for photos.",
+          "3. Rainbow swoop: Move from red through orange, yellow, green, blue, and violet in short crisp blocks with clean joins. Start high on the right, dip gently across the middle, and lift the final balloons upward. Borrow one shade from his favourite jersey for a little detail only he will spot first.",
+          "4. Ink and paper fold: Set a sharp navy-blue stripe against a wide crisp white field so the contrast pops cleanly. Shape it into a shallow V with a gentle centre dip kept well above the tallest guest's head.",
+          "5. Monsoon sky bookends: Group soft white balloons like puffy clouds with a narrow ribbon of slate blue showing between the bigger bunches. Split the look into two matching upright columns with open wall between them. Put this on a wall well clear of party games so kids have plenty of room to run around.",
+          "6. Buttercup outline: Build a sunny patch of butter-yellow balloons with little white groups peeking out like petals. Run the colour across the top and down just one side, like two thick frame strokes. Crouch down and check the wall through your phone at his eye height before fixing how high the top edge sits.",
+          "7. Marigold oval: Place round marigold-yellow bunches beside smaller orange centres so the cheerful bursts show across the hall. Shape it into a stretched oval with a fuller belly and soft ends, leaving plain wall around it. Keep balloons high enough out of reach of toddlers and leave a clear spot for an adult to watch the games.",
+          "8. Sunset crown: Blend bright orange smoothly into coral across a short middle stretch, keeping solid colour on either end. Build a soft peak right in the centre flanked by two smaller rises and a clean level bottom edge.",
+          "9. Cherry spray: Place lively cherry-red pairs at the ends of short cream sections for an energetic repeating beat. Break the outer outline into several uneven arms of varied lengths, pointing the longest arm toward your main photo spot.",
+          "10. Apricot steps: Create a soft scalloped edge in warm white balloons and tuck small apricot clusters into the shallow dips. Stack three compact tiers like neat steps, each lower tier slightly wider than the one above. Keep everything comfortably out of reach and let him pick which shade gets the biggest share.",
+          "11. Lilac mist pair: Start with pale grey and gradually blend in lilac until the final section turns solid purple. Place one large rounded cluster on one side and a smaller partner opposite, leaving the centre clear for close shots. Tie one shade into the cake icing if he has already picked his flavour.",
+          "12. Ribbon ripple: Weave a slim trail of soft gold through deep burgundy balloons, letting the gold dip out of sight briefly before returning. Shape it into a relaxed wave with high points spaced wide enough to show cleanly in full-room shots."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to discuss — confirm the exact colours, size, and shape covered by your chosen package before making payment.",
+          "Allow 30-90 minutes for setup. If you want clean solo shots of the birthday boy before friends arrive, count backwards from that photo time when setting venue entry."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I include two different interests?",
+        "answer": "Pick one shared colour to link both hobbies and give each interest its own little corner. A blue ocean wave and a blue racing stripe sit happily together on the same wall without clashing."
+      },
+      {
+        "question": "What if he wants a sports theme without a team logo?",
+        "answer": "Pull the colours straight from his favourite kit and use them in bold wide bands. You can even echo the sleeve stripe pattern inside one compact section of the balloons."
+      },
+      {
+        "question": "How do I narrow down a folder full of ideas?",
+        "answer": "Choose one reference photo strictly for the shape and a second photo for the colour palette. Label both clearly so nobody has to guess which elements you want."
+      },
+      {
+        "question": "What if the colours look too busy together?",
+        "answer": "Group each colour into a slightly bigger block instead of mixing tiny dots everywhere. Step back and look from across the room before deciding whether to drop a shade completely."
+      },
+      {
+        "question": "Do I need to be there for the whole setup?",
+        "answer": "Ask upfront what entry access or quick approvals the team needs at the start. If you have to duck out to pick up the cake, stay reachable by phone and agree on who will check the finished wall."
+      },
+      {
+        "question": "Does a reference picture tell me which package to choose?",
+        "answer": "A reference image shows the look you enjoy, not exact wall dimensions or density. Ask the team which package matches your photo and get a clear note on what is covered before locking your spend."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "kids-birthday-decoration-in-bangalore",
+      "1st-birthday-balloon-decoration-ideas-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-ideas-for-girls-in-bangalore",
+    "title": "Birthday Decoration Ideas for Girls in Bangalore",
+    "excerpt": "Find 12 birthday decoration ideas for girls in Bangalore inspired by favourite colours, hobbies and drawings. Check prices and setup time.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Girls birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "6 min read",
+    "seoTitle": "Birthday Decoration Ideas for Girls in Bangalore",
+    "metaDescription": "Find 12 birthday decoration ideas for girls in Bangalore inspired by favourite colours, hobbies and drawings. Check prices and setup time.",
+    "keywords": [
+      "birthday decoration ideas for girls in bangalore",
+      "birthday decoration ideas for girls Bangalore",
+      "girls birthday balloons Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Skip guessing what she might like from a generic party catalogue and ask her directly to pull out a favourite storybook cover, an outfit she loves, or a recent notebook sketch. You might be surprised — instead of plain pink, she might be excited about a bright green dragon, a deep purple night sky, or a bold orange basketball. Start your plan around one detail she picked all by herself. Sketch out two quick wall layouts using the exact same colours in slightly different spots. Let her decide where the biggest pop of colour goes and which angle she wants behind the cake for photos. If she enjoys painting or colouring, ask her to blend two shades on a plain sheet of paper and invent a fun name for her mix. Keep that sheet handy when sharing colour references with the team. Seeing her own little colour study come alive on the birthday wall is half the fun.",
+    "contentSections": [
+      {
+        "id": "12-birthday-designs-to-try",
+        "heading": "12 birthday designs to try",
+        "level": 2,
+        "paragraphs": [
+          "1. Parrot steps: Place a cheerful burst of fuchsia between two longer runs of parrot green, repeating a touch of pink at the far end. Arrange three compact tiers rising like neat steps, making each lower section slightly wider than the one above it.",
+          "2. Berry fan: Start with a tight bunch of raspberry pink and wrap a deep-purple edge around it that widens as it curves. Spread three short branches outward from one anchor point with slim gaps between them. Keep everything safely out of reach and let her decide which shade gets the fullest patch.",
+          "3. Rainbow bookends: Flow from red through orange, yellow, green, blue, and violet in compact colour blocks with clean joins. Split the pattern into two upright columns of matching height with wide open wall between them. Crouch down and look through your phone at her height before locking how high the top sits.",
+          "4. Ink and paper corner: Set one sharp navy-blue stripe against a broad crisp white backdrop so the contrast stays clean and modern. Pull focus toward the upper-left wall bend with the largest balloons at the turn and smaller ones trailing along the top.",
+          "5. Buttercup pair: Build a relaxed patch of butter-yellow balloons with tiny white clusters peeking out like flower petals. Put one generous rounded bunch on one side and a smaller partner opposite, leaving the centre clear for close portraits. Echo one shade from her birthday cake if she already picked the icing.",
+          "6. Denim oval: Combine two shades of blue in clean broad bands, using deeper denim blue along the darker edge of each section. Shape it into a stretched oval with a fuller belly and soft ends, leaving plain wall visible all around so it stays fresh and tidy.",
+          "7. Candy shop drift: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively, playful stripe feel. Split the layout into three floating islands climbing gently from the left, leaving the widest open gap just before the final cluster.",
+          "8. Lemon ice crown: Border each pocket of lemon yellow with pale blue, leaving a few larger ice-blue balloons sitting together at one end. Give the centre a gentle high peak flanked by two smaller rises and a clean level bottom edge. Pick a wall well away from party games so kids have clear space to run.",
+          "9. Rose garden trail: Tuck a few wine-red balloons inside a broader dusty-pink spread so the dark centres look like tiny roses from across the hall. Start with one generous cluster followed by smaller bunches spaced wider apart until the last pair sits alone. Keep balloons out of reach of little hands and leave an easy spot for an adult to watch the games.",
+          "10. Lagoon cloud: Layer a turquoise wave above a deep-blue base, letting lighter balloons spill softly over one end. Gather the whole layout into a wide uneven mound — slightly bumpy on top and flatter below. Borrow one accent shade from her favourite sports jersey so she spots her personal touch right away.",
+          "11. Champagne outline: Keep most of the balloons soft ivory and gather champagne gold into a bright highlight patch near one edge. Run the balloons across the top and down just one side, like two thick frame strokes. Leave open floor space in front so friends can pose with arms stretched wide.",
+          "12. Monsoon sky swoop: Group soft white balloons like airy clouds with a slim streak of slate blue peeking between the bigger bunches. Start high on the right side, dip gently across the middle, and lift the final balloons back upward."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to discuss — confirm the exact colours, size, and shape covered by your chosen package before making payment.",
+          "Setup takes 30-90 minutes. Share both the earliest entry time at home or the venue and the exact time you want the room ready before friends arrive."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if she changes her favourite colour often?",
+        "answer": "Pick a calm base shade she has liked steadily for months, and keep the accent colour flexible until closer to booking. Confirm that final accent with her once right before locking the setup."
+      },
+      {
+        "question": "Can a teenager have a quieter birthday look?",
+        "answer": "Yes, definitely. Ask her to pick two shades from a favourite album cover or outfit, and go with a slim side border instead of a heavy full wall so her friends have clean space to pose together."
+      },
+      {
+        "question": "How do I describe a colour I saw online?",
+        "answer": "Share the reference picture along with plain words describing the shade you see. Phone screens shift colours noticeably, so always check which exact balloon shades are currently available before deciding."
+      },
+      {
+        "question": "What if the colours look too busy together?",
+        "answer": "Group each shade into a slightly bigger block instead of scattering tiny specks everywhere. Step back and look from across the room before deciding whether you actually need to drop a colour."
+      },
+      {
+        "question": "How do I avoid last minute confusion?",
+        "answer": "Put the final confirmed design photo, colour choices, and setup slot into one single message and share it with whoever is at the venue. That way earlier inspiration pictures never get mixed up with the confirmed choice."
+      },
+      {
+        "question": "Who takes care of clearing up afterwards?",
+        "answer": "Discuss removal and cleanup when confirming your plan. Agree clearly on who will gather the balloons and loose pieces and by what time the space needs to be completely clear again."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "kids-birthday-decoration-in-bangalore",
+      "1st-birthday-balloon-decoration-ideas-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-in-bangalore-price-list",
+    "title": "Birthday Decoration in Bangalore Price List | Three Packages",
+    "excerpt": "See the Bangalore birthday decoration price list for Silver, Gold and Luxury. Compare 12 ideas for the cake photo, setup time and payment terms.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Decoration in Bangalore Price List | Three Packages",
+    "metaDescription": "See the Bangalore birthday decoration price list for Silver, Gold and Luxury. Compare 12 ideas for the cake photo, setup time and payment terms.",
+    "keywords": [
+      "birthday decoration in bangalore price list",
+      "birthday decoration Bangalore",
+      "birthday balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Talking through a birthday budget at home gets way easier once the whole family can see all three package rates sitting side by side. The tricky part is matching what you picture behind the birthday cake with what each price tier realistically covers. Start with a quick written priority list before calling anyone. Write down the must-haves for your cake-cutting photo and note what you would happily skip. Keep that short list right next to the package rates while comparing options so you stay focused on what actually shows up in pictures. Take Silver at Rs 1,999 as a practical starting point. If that is the budget you want to stick to, show the team the exact patch of wall directly behind the cake table. Ask clearly what fits inside Silver on that spot before thinking about decorating extra doors or corners.",
+    "contentSections": [
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to set your target spend, and always confirm the exact design and final total with the team — especially if you are looking at Luxury, since Rs 9,999+ is a starting rate."
+        ]
+      },
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Mango crescent: Pair plump bunches of mango yellow with two or three deep-green balloons tucked on top of each bunch. Keep one side rounded and full while tapering both ends smoothly around an open middle for portraits. Pick one clear wall spot and ask for a plain note on what will go there.",
+          "2. Candy shop bookends: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively striped look. Split the layout into two upright columns of matching height with plain wall between them. Keep the colours fixed while checking how changing the width shifts your package tier.",
+          "3. Cherry steps: Place cheerful cherry-red pairs at the ends of short cream sections so the red forms a clean repeating rhythm. Stack three compact tiers rising like neat steps, with each lower section slightly wider than the one above it.",
+          "4. Lemon ice fan: Border each lemon-yellow pocket with pale blue, leaving a few larger ice-blue balloons together at one end. Spread three short branches outward from one corner with slim gaps between them. Mark one clear outline on your wall photo so everyone quotes the exact same space.",
+          "5. Peacock trail: Surround small royal-blue centres with rich teal rings, repeating the pattern in two or three sizes. Follow one generous anchor cluster with smaller bunches spaced wider apart until the last pair sits alone. Note down which extras from your saved photo you can skip to keep this clean shape on budget.",
+          "6. Peach orchard drift: Pair three sizes of peach balloons in relaxed bunches with an occasional pair of sage-green ones near both ends. Split the design into three floating islands climbing gently from the left, with the widest gap before the final island. Sketch it within your existing table width before considering a wider wall stretch.",
+          "7. Monsoon sky spray: Group soft white balloons like airy clouds with a slim ribbon of slate blue peeking between larger bunches. Break the outer edge into several uneven arms of varied lengths, pointing the longest arm neatly toward the centre of the photo spot.",
+          "8. Lagoon canopy: Layer a bright turquoise wave above a deep-blue base, letting lighter balloons spill softly over one end. Keep the bottom edge nearly straight while building extra height across the middle for a rounded overhead curve.",
+          "9. Midnight border: Break up deep midnight blue with tiny silver star clusters and one bigger silver accent near the edge. Keep the line slim across the wall and end with a fuller bunch right behind the cake. Ask upfront how it will be mounted and confirm everything covered in your quote.",
+          "10. Mint chip oval: Scatter tiny dark-brown pairs across a fresh mint-green base, leaving enough plain green between them for a clear dotted look. Shape it into a stretched oval with a fuller belly and soft ends, leaving plain wall visible all around.",
+          "11. Watermelon corner: Trace a thin green rim around a broad watermelon-pink patch, snug like a melon rind. Pull focus toward the upper-left corner with the largest balloons at the bend and smaller ones trailing along the top. Always use the same wall measurements and date when comparing quotes fairly.",
+          "12. Sea glass pair: Alternate uneven pools of sea green and light blue with a few smaller balloons crossing lightly between shades. Place one large rounded cluster on one side and a smaller partner opposite, leaving the centre open for close cake shots.",
+          "Allow 30-90 minutes for setup. If you want clean room photos before guests arrive, count backwards from your first photo time when planning entry."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I divide the package price by the number of guests?",
+        "answer": "You can do that mentally to check your own household budget, but keep in mind these listed rates are fixed package prices — there is no per-guest pricing here."
+      },
+      {
+        "question": "Can we set a maximum budget for a birthday?",
+        "answer": "Yes, share the upper figure you are comfortable spending right at the start before falling in love with giant reference photos. Ask which listed tier covers the exact cake-corner parts you care about most."
+      },
+      {
+        "question": "What if I only have a rough sketch?",
+        "answer": "That works completely fine. Sketch the outer outline, shade in where you want the fullest patch, draw a quick stick figure for scale, and send a real phone photo of your wall alongside it."
+      },
+      {
+        "question": "How many colours should I pick?",
+        "answer": "Two shades are usually the cleanest starting point. If you want a third accent, try it in just one small section and check whether it helps the silhouette stand out from across the hall."
+      },
+      {
+        "question": "What if the access time changes?",
+        "answer": "Message Event Wala Dost the moment you hear about any shift in venue or society entry timing. Confirm whether the full setup still fits cleanly before updating your guests."
+      },
+      {
+        "question": "What should I check when the work is done?",
+        "answer": "Stand at your agreed camera spot and compare the finished wall with your confirmed plan. Mention any quick tweaks while the team is still there, then clear the remaining balance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-in-bangalore",
+      "birthday-party-decoration-ideas-in-bangalore",
+      "birthday-party-decoration-in-bangalore",
+      "birthday-decoration-at-home-in-bangalore"
+    ]
+  },
+  {
+    "slug": "birthday-decoration-in-bangalore",
+    "title": "Birthday Decoration in Bangalore | 12 Ideas for Cake Time",
+    "excerpt": "Plan birthday decoration in Bangalore around the cake table. Get 12 balloon ideas, tips for family pictures and prices from Event Wala Dost.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Decoration in Bangalore | 12 Ideas for Cake Time",
+    "metaDescription": "Plan birthday decoration in Bangalore around the cake table. Get 12 balloon ideas, tips for family pictures and prices from Event Wala Dost.",
+    "keywords": [
+      "birthday decoration in bangalore",
+      "birthday decoration Bangalore",
+      "birthday balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "You know that exact second at every Bangalore birthday when someone lights the candles? Suddenly twenty relatives rush forward around the cake table, a tall cousin steps straight in front of the birthday person, and half your carefully planned balloons get cut right out of the phone frame. Avoid that scramble by starting right at the cake-cutting spot. Set an empty plate on the table where the cake will sit, ask someone to stand behind it, and look closely at the clear wall space above their shoulders and beside their elbows. That is the exact zone that will appear in every cake photo. For a sit-down birthday lunch at home, try putting the cake across the short end of your dining table instead of the middle. Friends and relatives can line up along both long sides while one person clicks photos cleanly from the far end. A neat curve of balloons on the back wall ties the whole frame together.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Mango drift: Pair plump clusters of mango yellow with two or three deep-green balloons tucked on top of each bunch. Split the shape into three floating islands climbing gently from the left, with the widest gap before the final cluster. Matching one shade to your party invite welcomes guests straight away.",
+          "2. Guava fold: Group bright guava-pink balloons snugly together and slip a thin touch of leaf green along just one edge of each bunch. Bend the layout into a shallow V with a gentle centre dip kept safely above the tallest guest's head. Check how much of the shape stays visible once friends gather in front.",
+          "3. Clay ripple: Use a warm beige base swirled with two smooth sweeps of terracotta that taper gently toward the edges. Follow a relaxed wave shape with peaks spaced wide enough to show cleanly in wide shots. Leave clear floor space in front so someone can step back for group pictures.",
+          "4. Watermelon steps: Trace a thin green rim around a wide watermelon-pink patch, snug like a melon rind. Stack three compact tiers rising like neat steps, with each lower section slightly wider than the one above. Centre the richest colour behind whoever is giving the toast, even if they stand near one end of a long table.",
+          "5. Blue pottery crown: Use a broad ivory base accented with crisp cobalt-blue strokes at steady intervals, inspired by classic hand-painted ceramics. Give the centre a soft high peak flanked by two smaller rises and a clean level bottom edge.",
+          "6. Orchid oval: Gather rich orchid-purple balloons in neat sprays of three and fill the spaces between tips with soft cream. Shape it into a stretched oval with a fuller belly and soft ends, leaving plain wall visible all around so it stays light and balanced.",
+          "7. Parrot trail: Place a bright burst of fuchsia between two longer runs of parrot green, echoing a hint of pink at the far end. Begin with one generous cluster followed by smaller bunches spaced wider apart until the last pair sits alone cleanly.",
+          "8. Cherry stripe: Place lively cherry-red pairs at the ends of short cream sections for a cheerful repeating beat. Arrange it as a clean horizontal band roughly matching your group width, with neatly rounded ends. It looks great behind friends posing quickly before lunch or snacks get served.",
+          "9. Plum fan: Use soft blush pink for the larger balloons and thread a delicate broken line of plum purple through the smaller gaps. Spread three short branches outward from one anchor point with slim gaps between them so every branch holds its own shape.",
+          "10. Poppy outline: Use bold scarlet red dotted with small black centres like poppies, keeping generous red around each dark spot. Run the balloons across the top and down just one side, like two thick frame strokes. Placed on its own clean wall, guests naturally stop there on their way in.",
+          "11. Berry border: Start with a tight bunch of raspberry pink and wrap a rich purple rim around it that widens as it curves. Keep the border slim across the wall and end with a fuller bunch where seated guests can still see the colour during a birthday toast.",
+          "12. Marigold cloud: Set round bunches of marigold yellow beside smaller orange centres so the cheerful floral hint shows clearly from across the hall. Gather everything into a broad uneven mound — slightly bumpy across the top and flatter below."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to discuss — confirm the exact colours, size, and shape covered by your chosen package before making payment.",
+          "Plan for 30-90 minutes of setup time. Share your party date and entry slot early so the team can make sure everything wraps up comfortably."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if two people share a birthday?",
+        "answer": "Let each birthday person pick one favourite shade, then blend both colours right above the cake table. That way both of them get equal spotlight in every family photo."
+      },
+      {
+        "question": "How do I show the cake clearly in pictures?",
+        "answer": "Place the fullest balloon colour slightly above or beside the cake rather than directly behind the candles. Crouch down to cake-table height and take a quick test shot to see what sits directly behind the top tier."
+      },
+      {
+        "question": "Do I need a professional photo of the space?",
+        "answer": "Not at all — a regular phone photo in normal daytime or indoor light works great for planning. Just step back far enough to capture both floor and ceiling so the wall proportions are clear."
+      },
+      {
+        "question": "How do I choose between warm and cool colours?",
+        "answer": "Look at your wall paint and what the family plans to wear. Pick a shade pairing that gives people's faces a clean outline under the actual room lighting you will have on the day."
+      },
+      {
+        "question": "What if the access time changes?",
+        "answer": "Inform Event Wala Dost as soon as you know about any timing change. Confirm whether the full setup still fits comfortably before shifting the time for guests."
+      },
+      {
+        "question": "Can I combine parts of two ideas?",
+        "answer": "Yes, easily. Take the silhouette from one idea and swap in the colour palette from another, then confirm the final layout and price with the team before paying the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-party-decoration-ideas-in-bangalore",
+      "birthday-party-decoration-in-bangalore",
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list"
+    ]
+  },
+  {
+    "slug": "birthday-party-decoration-ideas-in-bangalore",
+    "title": "Birthday Party Decoration Ideas in Bangalore",
+    "excerpt": "Find 12 birthday party decoration ideas in Bangalore that leave space for games, snacks and cake photos. Check timing and package prices.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Party Decoration Ideas in Bangalore",
+    "metaDescription": "Find 12 birthday party decoration ideas in Bangalore that leave space for games, snacks and cake photos. Check timing and package prices.",
+    "keywords": [
+      "birthday party decoration ideas in bangalore",
+      "birthday decoration Bangalore",
+      "birthday balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Any lively birthday party shifts gears every half hour. Early guests walk into an open, calm living room, twenty minutes later kids are sprinting across the floor for party games, and by cake time everyone packs tightly around one single table. The smartest way to plan is to pick the exact moment you want captured cleanly in photos. Trace the natural walking path on a rough sketch — from the main door to the snack counter, then over to the cake table. Find a wall spot where friends can pause for portraits without choking that walkway. Say you are running musical chairs right before cake cutting. The second the game wraps up, ten extra chairs suddenly need somewhere to go. Mark a neat corner on your plan to stack those chairs beforehand, so the moment the last round ends, your birthday backdrop is wide open and ready for pictures.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Peacock fan: Surround small royal-blue centres with rich teal rings, repeating that pattern in two or three sizes. Spread three compact branches outward from one anchor point with slim gaps between them so every branch holds a crisp shape.",
+          "2. Berry swoop: Start with a tight bunch of raspberry pink and wrap a deep-purple edge around it that widens as it curves. Begin high on the right side, dip gently across the middle, and lift the final balloons back upward.",
+          "3. Midnight loop: Break up deep midnight blue with small silver star clusters and one slightly larger silver accent near the edge. Curve the line gently back toward itself without closing the circle completely so both tips remain clearly visible.",
+          "4. Jasmine cloud: Cluster crisp white balloons into delicate floral shapes and slip hints of green only where the bunches meet. Gather the whole layout into a wide uneven mound — softly bumpy on top and flatter along the bottom edge.",
+          "5. Monsoon sky fold: Group soft white balloons like airy clouds with a slim streak of slate blue peeking between larger bunches. Shape it into a shallow V with a gentle centre dip kept safely above the tallest guest's head. Leave walking clearance on both sides for hosts stepping in with snack trays.",
+          "6. Lavender fields bookends: Pair two slender lines of lavender with smaller olive-green balloons peeking through the middle gap. Split the display into two upright columns of matching height with plain wall between them. Keep the busier colour away from the snacks table where plates already crowd the view.",
+          "7. Sunset crescent: Blend bright orange smoothly into coral across a short middle stretch, anchoring both ends in solid colour. Keep one side rounded and full while tapering both tips around an open middle. Let the serving counter edge cleanly divide the decor from the food line.",
+          "8. Cocoa stripe: Keep warm cream as the main backdrop and tuck small cocoa-brown clusters deep into the gaps between larger balloons. Arrange it as a clean horizontal band matching your group width, with softly rounded ends. Leave clear floor space in front so someone can step back for wide shots.",
+          "9. Mango spray: Pair plump clusters of mango yellow with two or three deep-green balloons tucked on top of each bunch. Break the outline into several uneven arms of varied lengths, pointing the longest arm toward your photo spot. It works great behind friends grabbing quick photos before snacks start.",
+          "10. Rainbow pair: Flow from red through orange, yellow, green, blue, and violet in short colour blocks with clean joins. Put one generous rounded cluster on one side and a smaller partner opposite, leaving the centre clear for close portraits.",
+          "11. Peach orchard steps: Pair three sizes of peach balloons in relaxed bunches with an occasional pair of sage-green ones near the ends. Stack three compact tiers like neat steps, with each lower section slightly wider than the one above. Test how much stays visible once a row of friends gathers in front.",
+          "12. Mint chip drift: Scatter tiny dark-brown pairs across a fresh mint-green base, leaving enough plain green between them for a crisp dotted look. Split the layout into three floating islands climbing gently from the left, with the widest gap before the final island. Place it where seated guests can enjoy the colours during a toast."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Pay a 50% advance to Event Wala Dost at booking and the rest after work is finished. Ask for the final quote for your specific space along with a clear list of what it covers, since a package name alone leaves room for mixed expectations.",
+          "Setup takes 30-90 minutes. If hall or flat entry starts late, check the realistic finish time with the team before confirming guest arrival timings."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can a games party have a clear photo spot?",
+        "answer": "Reserve one quieter wall edge strictly for photos and put your boldest balloon shades right there. Kids and guests naturally spot it between game rounds without tripping over chairs."
+      },
+      {
+        "question": "Should I make a separate entrance display?",
+        "answer": "Check what guests already see the second the door opens. If your main living room or hall wall sits directly in line with the doorway, that single setup often gives you all the welcome you need."
+      },
+      {
+        "question": "How do I describe a colour I saw online?",
+        "answer": "Share the picture along with plain words naming the shade you see. Phone screens shift tones constantly, so double-check which exact balloon shades are in stock before confirming."
+      },
+      {
+        "question": "How can I make a bold colour look quieter?",
+        "answer": "Keep the bright shade gathered into one compact area and let a softer neutral cover most of the wall. Even a modest touch of strong colour shows up cleanly from across the room."
+      },
+      {
+        "question": "When should I plan the first picture?",
+        "answer": "Build in a short breathing buffer after the agreed setup finish time. Having close family ready early makes taking the first clean pictures effortless before the crowd builds."
+      },
+      {
+        "question": "What if I already own some of the things in my reference photo?",
+        "answer": "Mark those items clearly on the photo and say where you plan to put them. Ask for a quote strictly covering the balloon work you actually want done."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-party-decoration-in-bangalore",
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "birthday-party-decoration-in-bangalore",
+    "title": "Birthday Party Decoration in Bangalore | A Host’s Checklist",
+    "excerpt": "Organise birthday party decoration in Bangalore with a host’s guide to hall access, cake photos, 12 balloon designs and package prices.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Party Decoration in Bangalore | A Host’s Checklist",
+    "metaDescription": "Organise birthday party decoration in Bangalore with a host’s guide to hall access, cake photos, 12 balloon designs and package prices.",
+    "keywords": [
+      "birthday party decoration in bangalore",
+      "birthday decoration Bangalore",
+      "birthday balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Here is a classic Bangalore party headache: the hall booking starts at 6 PM, the WhatsApp invite says 6 PM, and the family wants clean portraits at 5:30 PM. Catching that timing clash a few days early saves everyone from frantic phone calls and half-ready rooms. Start your checklist with the earliest minute the room genuinely needs to look finished. Count backwards from your very first family photo, not from the cake cutting. Note down when the caretaker hands over the keys, when the tables get arranged, and who on your side is making quick on-the-spot calls. Delegate two tiny jobs before party day so you are not running in circles. Ask one friend to round up close family for the first photo batch, and put another person in charge of keeping the cake safely out of the way until setup finishes. That stops everyone from crowding around the main wall while the team is still tying balloons.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Peach orchard corner: Pair three sizes of peach balloons in relaxed bunches with an occasional pair of sage-green ones near the ends. Pull focus into the upper-left wall bend with the biggest balloons at the turn and smaller ones trailing smoothly along the top.",
+          "2. Ribbon outline: Weave a slim trail of soft gold through deep burgundy balloons, letting the gold dip out of sight briefly before returning. Run the balloons across the top and down just one side, like two thick frame strokes framing a neat corner.",
+          "3. Rainbow oval: Flow from red through orange, yellow, green, blue, and violet in short colour blocks with clean joins. Shape it into a stretched oval with a fuller belly and soft ends, leaving plain wall visible around it. It works nicely behind friends gathering for quick shots before food gets served.",
+          "4. Clay trail: Use a warm beige base swirled with two smooth sweeps of terracotta that taper gently toward the edges. Begin with one generous cluster followed by smaller bunches spaced wider apart until the last pair sits cleanly alone.",
+          "5. Apricot loop: Build a soft scalloped edge in warm white balloons and tuck small apricot clusters into the shallow dips. Curve the line gently back toward itself without closing the circle completely. Place it where seated guests can see the colour clearly during a birthday toast.",
+          "6. Cocoa spray: Keep warm cream as the main backdrop and tuck tiny cocoa-brown clusters deep into the gaps between larger balloons. Break the outer outline into several uneven arms of varied lengths, pointing the longest arm toward your photo spot. Centre it behind whoever is giving the toast.",
+          "7. Monsoon sky steps: Group soft white balloons like airy clouds with a narrow ribbon of slate blue showing between larger bunches. Stack three compact tiers climbing like neat steps, each lower section slightly wider than the one above. Repeating one shade from your digital invite ties the whole space together.",
+          "8. Cherry cloud: Place lively cherry-red pairs at the ends of short cream sections for a cheerful repeating rhythm. Gather everything into a broad uneven mound — slightly bumpy across the top and flatter along the bottom edge.",
+          "9. Plum bookends: Use soft blush pink for the larger balloons and run a subtle broken line of plum purple through the smaller gaps. Split the layout into two matching upright columns with plenty of plain wall open between them.",
+          "10. Candy shop swoop: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively striped feel. Start high on the right, dip gently across the middle, and lift the final balloons back upward. Let the serving area edge cleanly mark where the decor ends and the snack queue begins.",
+          "11. Snow border: Combine mixed sizes of white balloons in soft rounded groups and highlight one crisp section in silver. Keep the outline slim across the wall and end with a fuller bunch where someone can step back cleanly for wide group photos.",
+          "12. Sunset stripe: Blend bright orange smoothly into coral across a short middle stretch, anchoring both ends in solid colour. Arrange it as a clean horizontal band matching your group width, with softly rounded ends. Keep the fuller side well away from the food counter where plates pile up quickly."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Ask for the final amount for your venue along with a clear list of what it covers, because a package name alone can leave room for mixed expectations.",
+          "Allow 30-90 minutes for setup. If you want relaxed family photos before guests arrive, count backwards from that photo time when locking venue access."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I decorate before the tables are arranged?",
+        "answer": "Lock the exact table positions first before a single balloon goes up. Shifting the cake table even three feet after setup can leave the birthday person standing completely off-centre in every photo."
+      },
+      {
+        "question": "Who should check the room before guests arrive?",
+        "answer": "Pick one host who has the final confirmed photo and schedule on their phone. Ask them to inspect the hall from two angles — straight from the front entrance and right behind the cake table."
+      },
+      {
+        "question": "What should I send with my first enquiry?",
+        "answer": "Send a wide phone photo of the hall or wall, your party date, your Bangalore locality, and the time you want setup done. Flag any society or hall access rules right away too."
+      },
+      {
+        "question": "Will pale colours show up in photos?",
+        "answer": "Check your wall paint first. Adding one medium contrast shade along an edge helps pale cream or pastel balloons pop cleanly against light walls, especially in small phone photos."
+      },
+      {
+        "question": "What should I check just before work starts?",
+        "answer": "Walk through the exact wall spot, colours, and finish time with the setup person for two minutes before they begin. Point out any wall switches, doors, or rules that need special care."
+      },
+      {
+        "question": "Can I combine parts of two ideas?",
+        "answer": "Yes, easily. Take the outer shape from one idea and pair it with the colour shades from another, then confirm the final layout and quote before paying the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore",
+      "birthday-party-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "birthday-room-decoration-in-bangalore",
+    "title": "Birthday Room Decoration in Bangalore | 12 Colour Plans",
+    "excerpt": "Pick birthday room colours in Bangalore with 12 balloon designs for plain walls, bright bedding and mirrored wardrobes. See costs and timing.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Birthday room balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Birthday Room Decoration in Bangalore | 12 Colour Plans",
+    "metaDescription": "Pick birthday room colours in Bangalore with 12 balloon designs for plain walls, bright bedding and mirrored wardrobes. See costs and timing.",
+    "keywords": [
+      "birthday room decoration in bangalore",
+      "birthday room decoration Bangalore",
+      "surprise room decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "In most Bangalore bedrooms, the biggest block of colour is already sitting right on the bed. A bold printed quilt or bright bedsheet can easily fight against a whole wall of birthday balloons if you do not plan around it. Before picking shades, pause and look at what is already in the room. Close the curtains, switch on your usual bedroom lights, and click one quick phone picture. Pick one calm shade from the bedding as your anchor and add one livelier shade for the birthday accent. Say your bed has a blue quilt with tiny yellow flowers. Try a soft cream backdrop with a cheerful patch of yellow and let the quilt handle the blue. You end up with a balanced three-colour room photo even though the balloons only need two simple shades.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Cherry loop: Tuck pairs of cherry red balloons at the ends of short cream sections so the red creates a steady, cheerful beat. Curve the line back toward itself and stop just short of closing the gap, keeping space at the foot of the bed for bags and a clear walk to the bathroom.",
+          "2. Midnight outline: Break up a rich midnight blue base with small silver clusters spaced like stars, ending with one fuller silver patch. Run the balloons along the top edge and down one side like two bold brush strokes framing a bedroom wall cleanly.",
+          "3. Lagoon fold: Layer a bright wave of turquoise over a deep blue base, letting lighter balloons spill softly past one end. Shape a shallow V with a gentle centre bend, keeping the lowest point comfortably above the tallest person's head.",
+          "4. Sunrise corner: Fan pale pink balloons around a bright golden yellow centre so warm light seems to peek through. Pull the eye toward the upper left bend with the biggest balloons, checking the view from the foot of the bed so bedding and balloons sit well together.",
+          "5. Berry spray: Start with a tight bunch of raspberry pink and sweep a deep purple edge that widens gradually along the curve. Break the silhouette into uneven arms pointing toward the middle on a clean wall safely away from tube lights, AC vents, and the ceiling fan.",
+          "6. Poppy swoop: Fill the shape with bright scarlet and a few well-spaced black centres to suggest cheerful poppies. Start high on the right, dip gently across the middle, and lift the final balloons upward where they catch nicely in a mirror without blocking the glass.",
+          "7. Mango trail: Pair plump bunches of mango yellow with two or three deep green balloons tucked at the top of each cluster. Follow one full bunch with smaller clusters spaced wider until a final pair sits alone on a wall that stays clear even with wardrobe doors open.",
+          "8. Buttercup border: Build a relaxed patch of butter yellow balloons with small white clusters peeking out between them like little petals. Keep the line slim from start to finish and end with a slightly fuller bunch where you want the eye to stop.",
+          "9. Lemon ice oval: Border each pocket of lemon yellow with pale blue and gather a few bigger ice blue balloons together at one end. Shape a stretched oval with soft ends and a thick centre, leaving a clean margin of bare wall visible all around.",
+          "10. Sandcastle fan: Spread three short branches outward from one anchor point with slim gaps between them so every arm holds its shape. Keep sky blue across the upper section and a wavy strip of warm beige below, leaving the window clear so you can open curtains for daylight shots.",
+          "11. Marigold stripe: Stretch a neat horizontal band roughly as wide as your photo group, keeping both ends smoothly rounded. Pair round clusters of marigold yellow beside smaller orange centres on a clear side wall so the bedside stays free for a phone and water glass.",
+          "12. Sea glass bookends: Alternate uneven pools of sea green and light blue with small balloons crossing the join. Split the layout into two upright columns of matching height with a generous stretch of bare wall open between them."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance to confirm your slot, with the rest paid after work is finished. Always ask for the final amount for your exact bedroom wall and a clear list of what is included, since a package name alone leaves room for different expectations.",
+          "Plan for 30-90 minutes of setup time. Share your party date and available entry window early so the team can make sure your chosen layout fits smoothly."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I avoid a reflection in the wardrobe?",
+        "answer": "Step slightly to one side and click a quick test shot before setup starts. Keep the brightest or fullest section of balloons away from the angle where the wardrobe mirror doubles it back into the camera."
+      },
+      {
+        "question": "Which colours work with bright printed bedding?",
+        "answer": "Spot the least common shade inside your bedsheet print and pair it with calm cream or crisp white. Keeping each shade grouped in a clean block on a side wall stops the room from looking busy."
+      },
+      {
+        "question": "What if I only have a rough sketch?",
+        "answer": "A rough sketch works great. Draw the outer shape on paper, shade where you want fuller colour, add a quick stick figure for height, and send it along with a real photo of your room."
+      },
+      {
+        "question": "Will pale colours show up in photos?",
+        "answer": "Check your wall paint first. Running a medium shade along one edge gives pale balloons a crisp outline against white or cream walls, especially in smaller phone pictures."
+      },
+      {
+        "question": "What if someone wants a different look on the day?",
+        "answer": "Pause and check with whoever confirmed the booking first. Always ask how a change affects setup timing and the final quote before agreeing on the spot."
+      },
+      {
+        "question": "How do I check what the price covers?",
+        "answer": "Ask for a short written message listing the colours, shape, and wall coverage included. Compare it beside your reference photo and clear up any gaps before paying the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore",
+      "birthday-party-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "car-decoration-for-birthday-surprise-in-bangalore",
+    "title": "Car Decoration for Birthday Surprise in Bangalore",
+    "excerpt": "Plan a birthday surprise with a parked car in Bangalore. Explore 12 balloon ideas for the boot and photos, plus package prices and timing.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Car balloon decoration for birthday surprise in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Car Decoration for Birthday Surprise in Bangalore",
+    "metaDescription": "Plan a birthday surprise with a parked car in Bangalore. Explore 12 balloon ideas for the boot and photos, plus package prices and timing.",
+    "keywords": [
+      "car decoration for birthday surprise in bangalore",
+      "car decoration for birthday surprise Bangalore",
+      "car boot balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "A parked car surprise happens fast. Your friend walks up expecting a normal drive, catches sight of the colours, and spins around grinning to spot who planned it. Before locking in colours, stand along the exact path your friend will walk from. Check which side of the parked car comes into view first. Always plan the setup strictly for a stationary car with the engine switched off, and clear every single balloon away before anyone drives. Decide ahead of time who brings the birthday person down and who stays by the car. If your friend usually takes the wheel, plan a relaxed pause before handing over the keys—click your photos, clear out the balloons cleanly, and only then head out.",
+    "contentSections": [
+      {
+        "id": "12-designs-for-a-parked-car",
+        "heading": "12 designs for a parked car",
+        "level": 2,
+        "paragraphs": [
+          "1. Peacock walk up: Place the arrangement in a permitted private spot a few steps ahead of the parked car so your friend sees the colours first. Surround small royal blue centres with rings of teal in mixed sizes, keeping the keys with the host until everything is cleared.",
+          "2. Midnight portrait: Break up a rich midnight blue base with small silver clusters spaced like stars and one fuller silver patch at the end. Build a slim separate backdrop beside the car with space for a friend to pose, keeping number plates out of public photos.",
+          "3. Marigold side view: Pair round clusters of marigold yellow beside smaller orange centres so the flower shapes stand out clearly. Set up a separate upright arrangement beside the parked car with a clear gap for the passenger door, shooting in daylight if basement lights look dim.",
+          "4. Rainbow double border: Frame the parked car from a comfortable distance using two separate balloon bunches placed on private ground well away from moving traffic. Move steadily from red through orange, yellow, green, and blue to violet in crisp short colour blocks.",
+          "5. Lemon ice back seat: For a quick reveal through an open rear door, tuck a neat contained bunch right onto the empty back seat and clear it completely before anyone climbs in. Frame each pocket of lemon yellow with pale blue and larger ice blue balloons at one end.",
+          "6. Sandcastle boot arc: Plan a shallow curve tucked cleanly within the open boot width, keeping the upper lip of the raised lid completely free. Use sky blue across the top curve and a gentle wavy band of warm beige underneath with stray blue dots.",
+          "7. Peach orchard profile: Mix three sizes of warm peach balloons in loose bunches with an occasional pair of sage green ones at the tips. Arrange a low, wide cluster on a separate surface beside the parked car so the roofline still shows cleanly behind it.",
+          "8. Sunrise side stripe: For crisp side-angle photos, position a slim upright column slightly beyond the far end of the car, totally separate from the vehicle. Fan pale pink balloons around a bright golden yellow centre, checking there is safe standing room for the camera inside private parking.",
+          "9. Lime soda rear corner: Edge a lively line of bright lime green with tiny white bubble-like clusters spaced wider toward the outer tips. Set a compact bunch beside one rear corner so the lines of the parked car naturally pull the eye toward the surprise.",
+          "10. Ocean foam close up: Tuck a rounded cluster into just one back corner of the open boot so it fits tightly in close-up portraits. Sweep cool aqua with a frothy row of smaller white balloons along the top, checking the view from your friend's exact walking direction.",
+          "11. Denim boot frame: Shape a light frame tucked just inside the open boot, staying well clear of latches, hinges, and moving joints. Mix two shades of blue in broad bands with darker denim on the outside, leaving space for your friend to turn around and spot everyone.",
+          "12. Ribbon open boot: Weave a fine trail of soft gold through rich burgundy balloons, letting the gold disappear briefly before reappearing. Group the balloons neatly in one half of the open boot and keep the other half clear for your own handwritten note in a quiet private spot."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Always ask for the exact final quote for your setup and a clear list of what is included, because a package name alone can mean different things to different people.",
+          "Allow 30-90 minutes for setup. If you want clean photos before everyone gathers around, count backwards from your reveal time when booking access."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can the car stay closed for the reveal?",
+        "answer": "Yes, easily. Set up a separate balloon arrangement right beside the parked car on private ground with permission, leaving the car paint, doors, and glass completely untouched."
+      },
+      {
+        "question": "What should happen before the car moves?",
+        "answer": "Clear the boot, seats, and surrounding spot completely before starting the engine. Double-check windows, mirrors, doors, foot pedals, and the ground around the tyres so no loose pieces remain."
+      },
+      {
+        "question": "Do I need a professional photo of the space?",
+        "answer": "Not at all—a normal phone photo in regular light is plenty for starting the conversation. Show the parking bay and nearby walls or pillars so the space is easy to judge."
+      },
+      {
+        "question": "Can I choose a single shade?",
+        "answer": "Yes, one colour looks neat and crisp. Mixing larger and smaller balloons creates natural dips and soft shadows, so the outline reads clearly even with a single shade."
+      },
+      {
+        "question": "What if someone wants a different look on the day?",
+        "answer": "Pause and check with whoever confirmed the booking first. Confirm how any change affects setup time and the final quote before agreeing to it on the spot."
+      },
+      {
+        "question": "How does the advance work?",
+        "answer": "You pay 50% upfront to block your slot and clear the remaining balance after work is done. Confirm the full amount for your agreed design first so both payments stay clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Car Decoration in Bangalore",
+        "href": "/bangalore/services/car-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "room-decoration-for-birthday-surprise-in-bangalore",
+      "birthday-room-decoration-in-bangalore",
+      "hotel-room-decoration-for-birthday-in-bangalore",
+      "birthday-decoration-at-home-in-bangalore"
+    ]
+  },
+  {
+    "slug": "corporate-decoration-in-bangalore",
+    "title": "Corporate Decoration in Bangalore | Office Event Ideas",
+    "excerpt": "Plan corporate decoration in Bangalore with 12 balloon designs for office events. Check brand colours, team photo layouts and package costs.",
+    "category": "Bangalore Corporate Events",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Corporate event balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Corporate Decoration in Bangalore | Office Event Ideas",
+    "metaDescription": "Plan corporate decoration in Bangalore with 12 balloon designs for office events. Check brand colours, team photo layouts and package costs.",
+    "keywords": [
+      "corporate decoration in bangalore",
+      "corporate decoration Bangalore",
+      "office event balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "One office launch photo often ends up everywhere—stretched wide across a company newsletter header and cropped into a tight square for LinkedIn or Slack. Planning a balloon layout that works cleanly in both frames saves your team an awkward crop later. Start by checking where those team photos will actually be shared. Take a quick test shot of your chosen wall and crop it both wide and square on your phone. Check where your company shades stay clearly visible and make sure any office signage stays readable. Hosting a welcome morning for new joiners? Picture the same wall behind two new hires and later behind a larger group of managers. Keeping a crisp touch of your brand colour near the centre and repeating it toward both outer ends makes both close and wide shots look cohesive.",
+    "contentSections": [
+      {
+        "id": "12-ideas-for-the-office",
+        "heading": "12 ideas for the office",
+        "level": 2,
+        "paragraphs": [
+          "1. Ink and paper outline: Set one bold stripe of navy blue against a wider field of clean white with a sharp dividing line. Trace the balloons along the top edge and down one side, keeping any office logo clear and readable even in smaller phone photos.",
+          "2. Midnight bookends: Split the setup into two upright columns of matching height with plenty of plain wall open between them. Break up a rich midnight blue base with small silver clusters spaced like stars and one fuller silver patch at the far end.",
+          "3. Rose garden oval: Tuck a few wine red balloons inside a wider patch of dusty pink so the deeper centres look like tiny flowers from across the floor. Shape a stretched oval with bare wall around it, lining up cleanly beside a noticeboard while keeping every notice visible.",
+          "4. Sandcastle loop: Curve the line back toward itself and pause just before closing the gap so both ends remain clearly visible. Keep sky blue across the upper stretch and a soft wavy strip of warm beige below with a few blue dots tucked into the beige.",
+          "5. Cocoa trail: Follow one generous cluster with progressively smaller bunches, widening the spaces between them until a final pair sits neatly alone. Let warm cream cover most of the outline, tucking small pockets of cocoa brown into the deeper gaps between balloons.",
+          "6. Lime soda canopy: Edge a lively line of bright lime green with tiny white bubble-like clusters spaced wider toward the tips. Keep the lower line mostly level while lifting the centre overhead on a shared wall where teams can gather without interrupting nearby calls.",
+          "7. Parrot crown: Drop a cheerful burst of fuchsia between two long stretches of parrot green and echo a hint of pink at the far edge. Lift the centre to a clear peak flanked by two smaller rises, leaving bare wall behind the speaker for clean short videos.",
+          "8. Mango fan: Spread three short branches outward from one starting point with slim gaps between them so every arm keeps its shape. Pair plump bunches of mango yellow with two or three deep green balloons tucked neatly at the top of each cluster.",
+          "9. Denim drift: Build three separate islands stepping gently upward from left to right, leaving the widest gap right before the last island. Mix two shades of blue in broad bands with darker denim on the outside, placed well away from shared presentation screens.",
+          "10. Sea glass corner: Pull the eye toward the upper left bend with the largest balloons anchored in the corner and smaller ones trailing across the top. Alternate uneven pools of sea green and light blue, testing a wide shot with colleagues standing at both ends.",
+          "11. Forest swoop: Build a broad block of forest green softened along its outer edge with sandy beige balloons in mixed sizes. Start high on the right, dip gently across the centre, and swap the main shade for a company brand colour if your team prefers.",
+          "12. Lagoon steps: Layer a bright wave of turquoise over a deep blue base, letting lighter balloons spill softly past one end. Arrange three compact clusters rising like neat steps, with each lower section slightly wider than the one resting above it."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to plan your event budget, and confirm the exact layout and total with the team upfront, especially if you are looking at Luxury.",
+          "Setup takes 30-90 minutes. If visitor badges or building access delay entry on the day, check the revised finish time with the team before inviting colleagues over."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can we keep a hybrid meeting in mind?",
+        "answer": "Switch on the actual conference room camera before choosing your wall. Keep screens, soundbars, and table mics completely clear, and check what remote teammates will see when someone stands up to speak."
+      },
+      {
+        "question": "What if the brand colours are difficult to match?",
+        "answer": "Share your approved brand colour guide with whoever coordinates the event. Confirm which exact balloon shades are in stock before booking, and check any close alternative with your brand team first."
+      },
+      {
+        "question": "How can I explain a design over the phone?",
+        "answer": "Start with the overall shape, then name the shades and point out where you want the fullest bunch. Follow up with a marked photo of the office wall so both sides stay aligned."
+      },
+      {
+        "question": "What makes a pattern easy to see from far away?",
+        "answer": "Broad colour blocks and clear, simple contrasts always stand out better across a large office floor. Keep finer details for eye-level areas where colleagues actually pause for close portraits."
+      },
+      {
+        "question": "How do I avoid last minute confusion?",
+        "answer": "Put your confirmed layout, shade list, and setup slot together in one clean message. Forward that same note to whoever is at reception or on the floor so older screenshots never cause mix-ups."
+      },
+      {
+        "question": "Are all the designs on this page part of one package?",
+        "answer": "No, these are 12 separate layouts to help you pick a style for your event. Choose your favourite and ask Event Wala Dost to confirm the matching package and final total for your office space."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Corporate Event Decoration in Bangalore",
+        "href": "/bangalore/services/corporate-events"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "party-decoration-in-bangalore",
+      "balloon-arch-decoration-ideas-in-bangalore",
+      "balloon-ring-decoration-ideas-in-bangalore",
+      "terrace-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "haldi-decoration-in-bangalore",
+    "title": "Haldi Decoration in Bangalore | Colours Around Yellow",
+    "excerpt": "Explore 12 haldi balloon designs in Bangalore that work with yellow outfits. Plan a dry photo area and compare decoration prices.",
+    "category": "Bangalore Wedding & Banquet Decor",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Haldi decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Haldi Decoration in Bangalore | Colours Around Yellow",
+    "metaDescription": "Explore 12 haldi balloon designs in Bangalore that work with yellow outfits. Plan a dry photo area and compare decoration prices.",
+    "keywords": [
+      "haldi decoration in bangalore",
+      "haldi decoration Bangalore",
+      "haldi ceremony decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Stand someone wearing bright yellow right in front of a yellow wall packed with yellow balloons, and half the outfit details vanish in photos. Slipping in fresh leaf green or crisp cream gives every yellow kurta and saree a sharp, flattering outline. Start by pulling out the actual haldi outfit before picking balloons. Hold the fabric up against the wall you plan to decorate and look for a second shade that keeps the sleeve and border clearly defined in a regular phone picture. Planning a morning haldi? Click one test shot of the outfit in direct daylight and another under the porch or indoor shade where rituals actually happen. A pale yellow that looks washed out in bright sun often turns warm and rich once everyone moves under cover.",
+    "contentSections": [
+      {
+        "id": "12-colour-combinations-for-the-haldi",
+        "heading": "12 colour combinations for the haldi",
+        "level": 2,
+        "paragraphs": [
+          "1. Marigold fold: Pair round clusters of marigold yellow beside smaller orange centres so the flower shapes read cleanly from across the hall. Shape a shallow V with a gentle centre bend, keeping the lowest point comfortably above the tallest head.",
+          "2. Jasmine swoop: Cluster crisp white balloons into small flower-like shapes with sparse touches of green where they meet. Start high on the right side, dip gently across the centre, and lift the final few balloons slightly upward for a fresh morning feel.",
+          "3. Mango crown: Lift the centre section to a clear peak flanked by two smaller rises over a smooth lower edge. Pair plump bunches of mango yellow with two or three deep green balloons at the top of each cluster so yellow outfits pop against quieter wall areas.",
+          "4. Buttercup trail: Build a relaxed patch of butter yellow balloons with small white clusters peeking out between them like little petals. Start with one generous cluster and follow it with progressively smaller bunches spaced wider until a final pair stands alone.",
+          "5. Sunrise pair: Fan pale pink balloons around a bright golden yellow centre so warm light seems to peek through. Place a fuller rounded bunch on one side and a smaller twin opposite, clicking seated family photos before haldi rituals begin so everyone sees the full backdrop.",
+          "6. Guava drift: Build three separate islands stepping softly upward from left to right, leaving the widest gap right before the last island. Pack vibrant guava pink balloons close together and tuck a thin strip of leaf green neatly along one edge of each bunch.",
+          "7. Berry canopy: Start with a tight cluster of raspberry pink and sweep a deep purple edge around it that widens gradually along the curve. Keep the bottom edge mostly level while lifting the centre overhead on the dry side of seating, away from turmeric paste and water.",
+          "8. Lime soda bookends: Edge a bright line of lime green with tiny white bubble-like clusters spaced wider toward the tips. Split the layout into two upright columns of matching height, checking the frame when two relatives lean in together to apply haldi.",
+          "9. Lemon ice ripple: Border each pocket of lemon yellow with pale blue and gather a few larger ice blue balloons together at one end. Follow a gentle wave outline with high crests spaced well apart so the curve reads cleanly in wide family shots.",
+          "10. Ocean foam spray: Sweep cool aqua across the wall with a frothy row of smaller white balloons following the highest curve. Break the silhouette into uneven arms pointing toward the middle while keeping a clear path between haldi bowls, the seat, and the wash area.",
+          "11. Candy shop steps: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively striped look. Arrange three compact clusters rising like neat steps, leaving the floor directly in front clear for relatives taking turns during the ceremony.",
+          "12. Midnight stripe: Stretch a tidy horizontal band roughly as wide as your photo group, keeping both ends smoothly rounded. Break up a rich midnight blue base with small silver clusters, echoing one shade from a saree border right beside the main colours."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Ask for the final amount for your space and a clear list of what is covered, because a package name alone leaves room for different expectations.",
+          "Allow 30-90 minutes for setup. If you want clean family photos before guests start arriving, count backwards from your first photo time when booking entry access."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should the balloons go during the ceremony?",
+        "answer": "Pick a dry wall well away from turmeric bowls, water buckets, and the busy circle where relatives gather to apply haldi. Keeping the walking route open avoids splashes and bumps."
+      },
+      {
+        "question": "Can a haldi look work without an all yellow background?",
+        "answer": "Yes, definitely—try crisp white and leaf green with just a smaller accent patch of yellow. The outfits and turmeric already bring plenty of warm yellow into every photo."
+      },
+      {
+        "question": "Should I include the surroundings in my reference picture?",
+        "answer": "Yes. A wide shot shows doorways, pillars, fans, and nearby furniture limits straight away. Send a second close-up photo if there is a particular curve or colour mix you want to highlight."
+      },
+      {
+        "question": "Can I swap the colours in an idea?",
+        "answer": "Yes—treat the balloon shape and colour mix as two separate choices. Keep a similar contrast between light and dark shades, then confirm which exact colours are in stock."
+      },
+      {
+        "question": "Can another person be there while I get ready?",
+        "answer": "Yes, assign one clear contact to handle entry access and quick layout questions. Share the final approved picture and confirmed details with them so nothing gets mixed up while you get dressed."
+      },
+      {
+        "question": "Who takes care of clearing up afterwards?",
+        "answer": "Discuss removal and disposal while confirming your booking. Agree clearly beforehand on who will collect the balloons and loose pieces, and by what time the space needs to be clear again."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Wedding Decoration in Bangalore",
+        "href": "/bangalore/services/wedding-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "mehndi-decoration-in-bangalore",
+      "party-decoration-in-bangalore",
+      "terrace-decoration-in-bangalore",
+      "balloon-arch-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "home-decoration-in-bangalore",
+    "title": "Home Decoration in Bangalore | 12 Balloon Ideas",
+    "excerpt": "Choose home decoration in Bangalore with 12 balloon ideas inspired by rugs, curtains and furniture. See prices and how to plan the layout.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
+    "imageAlt": "Home balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Home Decoration in Bangalore | 12 Balloon Ideas",
+    "metaDescription": "Choose home decoration in Bangalore with 12 balloon ideas inspired by rugs, curtains and furniture. See prices and how to plan the layout.",
+    "keywords": [
+      "home decoration in bangalore",
+      "home decoration Bangalore",
+      "balloon decoration at home Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Plenty of lived-in Bangalore homes already carry lots of colour. Between a lively carpet, printed curtains, and a shelf full of family photos, throwing another loud colour scheme onto the wall can make the room feel crowded fast. Start with just one familiar item already sitting in the room—a sofa cushion, a favourite ceramic bowl, or a rug border. Pick one colour from it to repeat above eye level, giving all the other patterns in the room space to breathe. Say your living room has a deep green sofa and a patterned rug. Pull the lightest neutral shade from the rug onto the wall balloons and repeat the deep green in a few small accent bunches. Suddenly your sofa feels like the planned anchor of the whole celebration.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Snow swoop: Start high on the right side, dip gently across the centre, and turn the final few balloons slightly upward. Mix different sizes of crisp white balloons in soft rounded bunches with a compact touch of silver on a plain stretch between two door frames.",
+          "2. Ribbon oval: Picture a stretched oval with soft ends and a thick centre, leaving a clean margin of bare wall visible all around. Weave a fine line of soft gold through burgundy balloons, letting a bookcase edge naturally mark where the balloons end.",
+          "3. Peach orchard fan: Spread three short branches outward from one starting point with slim gaps between them so every arm holds its shape. Pair three sizes of warm peach balloons in relaxed bunches with an occasional pair of sage green ones at the outer tips.",
+          "4. Parrot crescent: Drop a cheerful burst of fuchsia between two long stretches of parrot green and echo a hint of pink at the far edge. Build one side full and rounded, then taper both ends smoothly toward an open centre where family members pose.",
+          "5. Ink and paper crown: Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge. Set one crisp, bold stripe of navy blue against a wider field of clean white with a sharp dividing line between them.",
+          "6. Berry corner: Pull the eye toward the upper left corner with the biggest balloons tucked into the bend and smaller ones trailing across the top. Start with raspberry pink and sweep a deep purple edge around it on a wall facing the front door.",
+          "7. Mint chip outline: Trace the balloons along the top edge and down one side like two bold brush strokes framing a corner. Scatter tiny dark brown pairs across a cool mint green base along the wall beside your dining area so colours show in lunch photos.",
+          "8. Blue pottery bookends: Split the setup into two upright columns of matching height with plenty of plain wall open between them. Use a wide stretch of calm ivory punctuated with short strokes of cobalt blue like the trim on a classic ceramic plate.",
+          "9. Ocean foam canopy: Keep the bottom edge mostly straight while lifting the middle gently overhead into a rounded canopy. Sweep cool aqua with a frothy row of smaller white balloons along the curve, leaving clean breathing room above any framed family photos nearby.",
+          "10. Lagoon pair: Layer a bright wave of turquoise above a deep blue base, letting lighter balloons spill softly past one end. Put one fuller rounded bunch on one side and a smaller twin opposite, keeping the middle wall open for close portraits.",
+          "11. Rose garden steps: Tuck a few wine red balloons inside a wider patch of dusty pink so the deeper centres read like little flowers from across the room. Arrange three compact clusters rising like neat steps behind a small bench for seated elder portraits.",
+          "12. Clay spray: Pair a warm beige base with two generous swirls of terracotta narrowing gently toward the edge. Break the outline into uneven arms pointing toward the middle, echoing the clean line of your curtains without touching the fabric or blocking the track."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to plan your spend, and check the exact design and final quote with the team upfront, especially if you are considering Luxury.",
+          "Setup takes 30-90 minutes. If building access starts later than planned, check the updated finish time with the team before messaging guests when to arrive."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to move the furniture?",
+        "answer": "Not usually. Look for a clean stretch of wall that already sits open above a cabinet, sofa, or beside a bookshelf—keep heavy furniture right where it is if the frame looks balanced."
+      },
+      {
+        "question": "Can one colour work throughout the house?",
+        "answer": "Yes, easily. Repeat one shade already present in your living room and mix balloon sizes for depth, letting existing cushions or table runners carry that tone into nearby rooms."
+      },
+      {
+        "question": "Do I need a professional photo of the space?",
+        "answer": "No—a quick phone photo taken in normal indoor light is plenty to start with. Try to show both the floor and ceiling so room proportions are easy to judge."
+      },
+      {
+        "question": "How many colours should I pick?",
+        "answer": "Two shades are a reliable starting point. If you want a third colour, tuck it into one compact accent spot and check whether it makes the outline read better from across the room."
+      },
+      {
+        "question": "What if someone wants a different look on the day?",
+        "answer": "Pause and check with whoever confirmed the booking first. Confirm how any change affects setup time and the final quote before saying yes on the spot."
+      },
+      {
+        "question": "What should I check when the work is done?",
+        "answer": "Step back to your main photo spot and compare the finished wall with your agreed plan. Mention any quick tweaks while the team is still there, then settle the remaining balance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "balloon-decoration-at-home-in-bangalore",
+      "balloon-decoration-ideas-for-birthday-at-home-in-bangalore",
+      "balloon-decoration-in-bangalore-near-me",
+      "balloon-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "hotel-room-decoration-for-birthday-in-bangalore",
+    "title": "Hotel Room Decoration for Birthday in Bangalore | Guest Guide",
+    "excerpt": "Planning a hotel room birthday in Bangalore? Check guest access, try 12 balloon arrangements and review package prices and setup time.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Hotel room birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Hotel Room Decoration for Birthday in Bangalore | Guest Guide",
+    "metaDescription": "Planning a hotel room birthday in Bangalore? Check guest access, try 12 balloon arrangements and review package prices and setup time.",
+    "keywords": [
+      "hotel room decoration for birthday in bangalore",
+      "hotel room decoration for birthday Bangalore",
+      "surprise hotel room setup Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "With a hotel birthday surprise in Bangalore, check-in timing often decides whether the whole plan works smoothly. Even if you booked the stay weeks ago, most hotels only hand out the actual room number once you arrive at the desk. Before choosing balloon colours, call the hotel front desk and ask about their room access rules. Find out clearly who is allowed inside to decorate, which wall surfaces are permitted, and the exact time the room will be handed over. Travelling with the birthday person? Plan ahead where you will spend an hour while the room is prepared—a relaxed lunch or coffee nearby works nicely once the hotel approves entry. Keep the room number private and follow the property's standard check-in rules.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Marigold spray: Pair round clusters of marigold yellow beside smaller orange centres so the flower shapes stand out cleanly across the room. Break the outline into uneven arms pointing toward the centre, checking the line from the foot of the bed so bedding and balloons match well.",
+          "2. Blue pottery stripe: Use a wide stretch of calm ivory with short strokes of cobalt blue spaced evenly like the trim on a classic ceramic plate. Run a tidy horizontal band where it catches neatly in the room mirror without blocking the glass itself.",
+          "3. Champagne loop: Let calm ivory fill most of the shape and gather champagne gold into one bright patch near the edge. Curve the line back toward itself and pause just before closing on a plain wall well away from lights, AC vents, and ceiling fans.",
+          "4. Sandcastle fold: Keep sky blue across the upper stretch and a soft wavy strip of warm beige below with a few stray blue dots. Shape a shallow V with a gentle centre bend, keeping the lowest point comfortably above the tallest head.",
+          "5. Forest border: Build a broad block of forest green softened along its outer edge with sandy beige balloons in mixed sizes. Keep the line slim from start to finish on a wall patch that stays clear even when every wardrobe door swings open.",
+          "6. Monsoon sky drift: Gather white balloons into soft uneven clouds with a slim run of slate blue peeking between larger bunches. Arrange three separate islands rising gently from left to right, leaving the hotel window completely clear so you can open curtains for daylight shots.",
+          "7. Lilac mist oval: Start with pale grey and blend in more lilac along the run until the final section turns solid purple. Shape a stretched oval with bare wall around it, facing the entrance so the open door reveals the whole arrangement straight away.",
+          "8. Guava crown: Pack vibrant guava pink balloons close together and tuck a thin strip of leaf green along one edge of each bunch. Lift the centre to a clear peak flanked by two smaller rises over a smooth, tidy lower edge.",
+          "9. Berry cloud: Start with a tight bunch of raspberry pink and sweep a deep purple edge around it that widens gradually along the curve. Gather the balloons into a broad uneven mound with gentle bumps along the top and a steadier line below.",
+          "10. Ribbon canopy: Keep the bottom edge mostly level while lifting the centre gently overhead into a rounded canopy. Weave a fine line of soft gold through rich burgundy balloons, letting the gold disappear briefly before coming back into view.",
+          "11. Rose garden swoop: Start high on the right side, make a shallow dip across the middle, and lift the final balloons upward. Nest wine red balloons inside dusty pink on a clear side wall, leaving the bedside table free for phones and a glass of water.",
+          "12. Sunrise steps: Arrange three compact clusters rising like neat steps, with each lower tier slightly wider than the one resting above it. Fan pale pink balloons around a bright golden yellow centre so warm light seems to peek through the pink."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Treat the 12 ideas here as starting points to talk through, and confirm the exact colours, size, and shape covered by your chosen tier before making a payment.",
+          "Setup takes 30-90 minutes. Share the exact time you want the hotel room ready alongside the earliest moment the decorators can check in and enter."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the hotel does not allow outside decorators?",
+        "answer": "Always respect the property's policy. Ask the hotel whether another approved area is available for a quick celebration, or plan the balloon surprise at home before leaving for your stay."
+      },
+      {
+        "question": "What if we only get the room key late?",
+        "answer": "Message Event Wala Dost the moment you hear about a check-in delay. Confirm whether the shorter slot still fits your full design before promising a reveal time to anyone."
+      },
+      {
+        "question": "What measurements are useful before booking?",
+        "answer": "Note the rough clear width and height of your target wall if you have it. Send a room photo showing doors, mirrors, and furniture, pointing out anything that must remain accessible."
+      },
+      {
+        "question": "Can I choose a single shade?",
+        "answer": "Yes, a single colour looks clean and modern in a hotel room. Mixing larger and smaller balloons creates natural dips and soft shadows so the shape still reads clearly."
+      },
+      {
+        "question": "What should I check just before work starts?",
+        "answer": "Do a quick two-minute walkthrough of the exact wall position, colours, and finish time with whoever handles setup. Point out AC vents, framed art, or walls the hotel keeps off-limits."
+      },
+      {
+        "question": "What should I check when the work is done?",
+        "answer": "Step back to the main viewing spot and compare the finished setup with your agreed plan. Raise any quick tweaks while the team is still there, then settle the remaining balance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "room-decoration-for-birthday-surprise-in-bangalore",
+      "birthday-room-decoration-in-bangalore",
+      "room-decoration-in-bangalore",
+      "room-decoration-for-anniversary-in-bangalore"
+    ]
+  },
+  {
+    "slug": "kids-birthday-decoration-in-bangalore",
+    "title": "Kids Birthday Decoration in Bangalore | Play and Photos",
+    "excerpt": "Find 12 kids’ birthday balloon ideas in Bangalore. Give children room for games, plan a group photo and check decoration package prices.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Kids birthday balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Kids Birthday Decoration in Bangalore | Play and Photos",
+    "metaDescription": "Find 12 kids’ birthday balloon ideas in Bangalore. Give children room for games, plan a group photo and check decoration package prices.",
+    "keywords": [
+      "kids birthday decoration in bangalore",
+      "kids birthday decoration Bangalore",
+      "kids balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Ask any child where the birthday party actually starts and they will point straight to the games corner. Ask the parents and they will point straight to the cake table. A smart home or hall layout leaves plenty of space for both. Start by marking out the edge of the kids' play zone. Picture where children will run, spin, or chase each other during musical chairs or passing the parcel. Keep all balloon setups well outside that active path and out of reach, with an adult keeping an eye on the area. Before the first game kicks off and everyone gets sweaty, ask the kids to pick one fun pose for their group photo. Leave enough wall width for the wildest version of that pose—a broad band of colour sitting high stays clearly visible even when ten pairs of hands shoot up in the air.",
+    "contentSections": [
+      {
+        "id": "12-birthday-designs-to-try",
+        "heading": "12 birthday designs to try",
+        "level": 2,
+        "paragraphs": [
+          "1. Rainbow spray: Move steadily from red through orange, yellow, green, and blue to violet in crisp short colour blocks. Break the outline into uneven arms pointing toward the middle, leaving plenty of floor space in front for friends to pose with their arms wide.",
+          "2. Lime soda oval: Edge a lively line of bright lime green with tiny white bubble-like clusters spaced wider toward the outer tips. Shape a stretched oval with bare wall around it, and let the birthday child invent a fun name for it when calling friends for photos.",
+          "3. Peacock steps: Surround small royal blue centres with rings of teal repeated in two or three balloon sizes. Arrange three compact clusters rising like neat steps, with each lower section slightly wider than the one resting above it.",
+          "4. Monsoon sky pair: Place one fuller rounded cluster on one side and a smaller twin opposite, keeping the middle open for close birthday portraits. Gather white balloons into soft uneven clouds with a slim streak of slate blue peeking between larger bunches.",
+          "5. Rose garden fan: Spread three short branches outward from one anchor point with slim gaps between them so every arm keeps its shape. Nest a few wine red balloons inside dusty pink, matching one small detail to the birthday cake if your child has already picked the flavour.",
+          "6. Poppy fold: Shape a shallow V with a gentle centre bend, keeping the lowest point comfortably above the tallest head. Fill the arrangement with bright scarlet and well-spaced black centres, keeping everything safely out of reach while letting your child choose the main shade.",
+          "7. Parrot stripe: Stretch a neat horizontal band roughly as wide as the kids' group photo, keeping both ends smoothly rounded. Drop a lively burst of fuchsia between two long stretches of parrot green and repeat a hint of pink at the far edge.",
+          "8. Plum border: Use blush pink for the larger balloons and trace a slim broken line of plum purple through the smaller gaps. Keep the outline narrow from start to finish, borrowing a tiny accent colour from a favourite sports jersey the birthday child loves.",
+          "9. Blue pottery ripple: Follow a gentle wave outline with high crests spaced wide enough to show cleanly in group shots. Pair calm ivory with steady strokes of cobalt blue, checking the camera angle from a child's eye level before locking in the wall height.",
+          "10. Midnight crescent: Break up a rich midnight blue base with small silver clusters spaced like stars and one fuller silver patch at the end. Keep one side full and rounded, tapering both ends smoothly toward an open middle space where kids stand.",
+          "11. Orchid bookends: Gather orchid purple balloons into light sprays of three and soften the gaps between tips with warm cream. Split the design into two upright columns of matching height with plenty of plain wall open between them.",
+          "12. Clay swoop: Start high on the right side, dip gently across the centre, and turn the final balloons upward. Pair warm beige with two smooth swirls of terracotta, keeping balloons safely away from little hands with a clear spot for an adult supervising games."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is done. Treat these 12 layouts as ideas to discuss, and confirm the exact colours, size, and shape covered by your chosen tier before paying.",
+          "Setup takes 30-90 minutes. If hall or flat entry starts later than planned, confirm the revised finish time with the team before messaging other parents when to drop kids off."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I involve children in choosing the look?",
+        "answer": "Hand them plain paper and crayons a few days before and let them sketch their dream party wall. Pick one fun shade or shape from their drawing while adults handle all balloon decisions and safety."
+      },
+      {
+        "question": "What if a balloon breaks during the games?",
+        "answer": "Move children away immediately while an adult gathers and throws away every torn piece right away. Always keep spare uninflated balloons locked out of kids' reach and supervise the room throughout."
+      },
+      {
+        "question": "What measurements are useful before booking?",
+        "answer": "Note the rough clear width and height of your target wall. Send a wide photo showing doorways, fans, and furniture, pointing out anything that needs to stay easy to reach."
+      },
+      {
+        "question": "Will pale colours show up in photos?",
+        "answer": "Check your wall paint first. Putting a medium colour along one edge helps pale balloons stand out cleanly against light walls, especially in smaller phone pictures."
+      },
+      {
+        "question": "How much time should I keep for setup?",
+        "answer": "Keep 30-90 minutes aside for the setup itself. Count backwards from when you want the space completely ready, leaving separate buffer time for entry access and party prep."
+      },
+      {
+        "question": "Can I combine parts of two ideas?",
+        "answer": "Yes, easily. Take the wall shape you like from one idea and pair it with the colour mix from another—just get the final combined plan and quote confirmed before paying."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "1st-birthday-balloon-decoration-ideas-in-bangalore",
+      "birthday-decoration-ideas-for-boys-in-bangalore",
+      "birthday-decoration-ideas-for-girls-in-bangalore",
+      "birthday-decoration-at-home-in-bangalore"
+    ]
+  },
+  {
+    "slug": "mehndi-decoration-in-bangalore",
+    "title": "Mehndi Decoration in Bangalore | Ideas for Seated Guests",
+    "excerpt": "Choose mehndi decoration in Bangalore with 12 balloon ideas for seated photos. Leave room for the artist and check package prices.",
+    "category": "Bangalore Wedding & Banquet Decor",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Mehndi decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Mehndi Decoration in Bangalore | Ideas for Seated Guests",
+    "metaDescription": "Choose mehndi decoration in Bangalore with 12 balloon ideas for seated photos. Leave room for the artist and check package prices.",
+    "keywords": [
+      "mehndi decoration in bangalore",
+      "mehndi decoration Bangalore",
+      "mehndi ceremony decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "When both hands are covered in fresh mehndi paste, even shifting sideways to let a cousin squeeze past becomes tricky. That is why every comfortable mehndi setup at home starts with proper seating and generous elbow room. Begin with the exact spot beside the mehndi artist. Place two chairs facing each other and actually sit down to test resting your forearms comfortably. Check whether good light falls across the palms, and leave enough floor space for a friend to sit right beside you for company. In a cosy home mehndi gathering, think about the guest who finishes first too. Set up a comfortable second seat where they can rest their hands and chat while others take their turn—adding a splash of balloon colour behind that spot creates an easy corner for candid photos.",
+    "contentSections": [
+      {
+        "id": "12-designs-for-the-mehndi",
+        "heading": "12 designs for the mehndi",
+        "level": 2,
+        "paragraphs": [
+          "1. Parrot oval: Shape a stretched oval with soft ends and a thick centre, leaving a clean margin of bare wall visible all around. Place a bright burst of fuchsia between two long stretches of parrot green and echo a hint of pink at the far end.",
+          "2. Peacock crown: Surround small royal blue centres with rings of teal repeated in two or three sizes. Lift the centre section to a clear peak flanked by two smaller rises over a smooth lower edge for a rich, festive backdrop.",
+          "3. Jasmine corner: Pull the eye toward the upper left bend with the biggest balloons tucked in the corner and smaller ones trailing along the top. Cluster white balloons into small flower shapes with sparse hints of green, keeping the artist's working side completely unobstructed.",
+          "4. Marigold outline: Pair round clusters of marigold yellow beside smaller orange centres so the flower shapes read cleanly across the room. Trace the line along the top edge and down one side, checking the view from a seated angle with forearms resting forward.",
+          "5. Lavender fields loop: Run two slender rows of lavender with smaller olive green balloons showing through the middle gap. Curve the line back toward itself and pause just before closing behind a separate portrait chair so the next guest starts right on time.",
+          "6. Berry trail: Start with a tight bunch of raspberry pink and sweep a deep purple edge that widens gradually along the curve. Follow one full cluster with smaller bunches spaced wider, repeating a colour from a bangle or dupatta in the smaller accents.",
+          "7. Poppy ripple: Fill the layout with bright scarlet and a few well-spaced black centres to suggest cheerful poppies. Follow a gentle wave outline with high crests spaced well apart so the rhythm reads cleanly in wider family shots.",
+          "8. Sandcastle border: Keep sky blue across the upper stretch and a soft wavy strip of warm beige underneath with a few stray blue dots. Keep the line narrow from end to end and finish with a fuller bunch where the eye rests.",
+          "9. Forest steps: Build a broad block of forest green softened along its outer edge with sandy beige balloons in mixed sizes. Arrange three compact clusters rising like neat steps, with each lower section slightly wider than the one above it.",
+          "10. Blue pottery pair: Use a wide stretch of calm ivory with short strokes of cobalt blue spaced evenly like trim on a plate. Place a fuller cluster on one side and a smaller twin opposite, leaving a clear gap for the artist's small supply table.",
+          "11. Lilac mist swoop: Start with pale grey and blend in more lilac along the run until the last section turns solid purple. Start high on the right and dip gently across a wall facing natural light, checking for harsh shadows across the palms first.",
+          "12. Monsoon sky stripe: Stretch a neat horizontal band roughly as wide as your photo group, keeping both ends smoothly rounded. Cluster white balloons into soft clouds with slate blue peeking through behind the seats so it frames hands held up together."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Because Rs 9,999+ for Luxury is a starting rate, check which elements of your chosen photo fit your package and get the final quote confirmed beforehand.",
+          "Plan for 30-90 minutes of setup time. Share your mehndi date and available entry window early so the team can confirm your chosen layout fits smoothly."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I get a close photo of the mehndi with balloons behind it?",
+        "answer": "Yes—angle the camera slightly from the side with a soft patch of balloons sitting a few feet back. Keep focus sharp on the painted hands so the colours softly blur behind them."
+      },
+      {
+        "question": "Should the photo seat be beside the artist?",
+        "answer": "Give the mehndi artist plenty of uncluttered working room first. Setting up a separate portrait chair a few feet away lets finished guests show off their hands without delaying the next person."
+      },
+      {
+        "question": "What should I send with my first enquiry?",
+        "answer": "Send a clear phone photo of your space, the mehndi date, your Bangalore locality, and target finish time. Mention any society gate or entry timing rules right away."
+      },
+      {
+        "question": "Can I choose a single shade?",
+        "answer": "Yes, one colour looks clean and deliberate. Mixing larger and smaller balloons creates natural dips and light shadows so the overall outline still stands out in photos."
+      },
+      {
+        "question": "How much time should I keep for setup?",
+        "answer": "Keep 30-90 minutes aside for the setup itself. Count backwards from when you want the room ready, leaving separate buffer time for entry access and setting up chairs."
+      },
+      {
+        "question": "What should I check when the work is done?",
+        "answer": "Look at the finished wall from the seated photo angle and compare it with your confirmed plan. Mention any small adjustments while the team is still there, then settle the balance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Wedding Decoration in Bangalore",
+        "href": "/bangalore/services/wedding-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "haldi-decoration-in-bangalore",
+      "party-decoration-in-bangalore",
+      "terrace-decoration-in-bangalore",
+      "balloon-ring-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "party-decoration-in-bangalore",
+    "title": "Party Decoration in Bangalore | 12 Ways to Plan the Room",
+    "excerpt": "Get 12 party decoration ideas in Bangalore for farewells, reunions and dinners. Plan group photos and food queues, then compare prices.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Party balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Party Decoration in Bangalore | 12 Ways to Plan the Room",
+    "metaDescription": "Get 12 party decoration ideas in Bangalore for farewells, reunions and dinners. Plan group photos and food queues, then compare prices.",
+    "keywords": [
+      "party decoration in bangalore",
+      "party decoration Bangalore",
+      "party balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Every gathering moves differently once the music starts. At a farewell dinner, almost everyone queues up to take one memorable picture with the guest of honour. At a college reunion, old friends break into smaller clusters and keep drifting between snacks and sofas. Start by picturing how your crowd will naturally move around the room. Sketch a quick rough map and dot where groups will gather—then pick a photo wall that two different groups can take turns using without blocking the food table or drinks queue. Hosting a college reunion? Plan one big group shot with everyone standing together and casual smaller shots of old classmates seated side by side. Letting a bold sweep of balloons stretch slightly past the chairs keeps both wide and close photos visually linked.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Berry ripple: Start with a tight bunch of raspberry pink and sweep a deep purple edge that widens gradually along the curve. Follow a gentle wave outline with high crests spaced well apart, leaving comfortable side clearance for guests walking past with plates or trays.",
+          "2. Cherry outline: Tuck pairs of cherry red balloons at the ends of short cream sections for a crisp repeating beat. Trace the balloons along the top edge and down just one side like two bold brush strokes framing a clean party corner.",
+          "3. Buttercup fold: Build a loose patch of butter yellow balloons with small white clusters peeking out between them like little petals. Shape a shallow V comfortably above the tallest head—great behind friends grabbing quick photos before dinner service starts.",
+          "4. Mango loop: Pair plump bunches of mango yellow with two or three deep green balloons tucked neatly at the top of each cluster. Curve the line back toward itself on a dedicated wall where arriving guests can pause easily on their way inside.",
+          "5. Poppy drift: Build three separate islands stepping softly upward from left to right, leaving the widest gap right before the final island. Fill the arrangement with bright scarlet and a few well-spaced black centres to suggest cheerful poppies.",
+          "6. Orchid fan: Gather orchid purple balloons in light sprays of three and soften the spaces between tips with warm cream. Spread three short branches outward from one starting point with slim gaps between them so every arm keeps its crisp shape.",
+          "7. Lemon ice border: Keep the line narrow from end to end and finish with a fuller bunch where the eye rests. Frame each pocket of lemon yellow with pale blue, checking how much of the band stays visible once a full row of friends stands in front.",
+          "8. Guava swoop: Start high on the right side, dip gently across the centre, and turn the final balloons upward. Pack vibrant guava pink close together with leaf green along one edge in a spot guests can see clearly from their seats during a toast.",
+          "9. Denim corner: Mix two shades of blue in broad bands with darker denim framing the outer edge. Anchor the biggest balloons in the upper left bend, leaving open floor space in front so someone can step back far enough for wide group shots.",
+          "10. Monsoon sky crown: Lift the middle section to a clear peak flanked by two smaller rises over a smooth bottom edge. Cluster white balloons in soft uneven clouds with slate blue peeking through, echoing one shade from your party invite so guests recognise the theme instantly.",
+          "11. Lagoon stripe: Layer a bright wave of turquoise above a deep blue base, letting lighter balloons spill softly past one end. Stretch it into a tidy horizontal band roughly as wide as your photo group, rounding off both ends cleanly.",
+          "12. Snow oval: Mix different sizes of crisp white balloons in soft rounded bunches and pick out one compact patch in silver. Shape a stretched oval with soft ends and a thick centre, leaving a neat margin of bare wall visible all around."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to discuss, and confirm the exact colours, size, and shape covered by your chosen tier before sending payment.",
+          "Plan for 30-90 minutes of setup time. Share your party date and available entry window early so the team can confirm your chosen design fits comfortably."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can the same look suit a farewell and a reunion?",
+        "answer": "Yes—choose colours tied to the group, such as old college shades or team colours. Keeping the middle stretch open lets different batches of friends rotate easily through the same photo wall."
+      },
+      {
+        "question": "How can we keep the dance area clear?",
+        "answer": "Put the balloon backdrop along a separate wall with space for a small photo queue. Walk straight from the seating area to the dance floor before setup to make sure the path stays open."
+      },
+      {
+        "question": "Should I include the surroundings in my reference picture?",
+        "answer": "Yes. A wide room photo shows doors, light fixtures, and nearby furniture clearly. Send a second close-up image if there is one specific colour mix or curve you want to match."
+      },
+      {
+        "question": "How can I make a bold colour look quieter?",
+        "answer": "Keep the deeper shade gathered in one compact section and give most of the wall to a calmer neutral. Even a small pop of rich colour stands out nicely from across the hall."
+      },
+      {
+        "question": "Do I need to be there for the whole setup?",
+        "answer": "Ask beforehand what gate entry and quick decisions the team will need. If you step away for errands, stay reachable on phone and assign someone at the venue to inspect the finished work."
+      },
+      {
+        "question": "Are all the designs on this page part of one package?",
+        "answer": "No, these are 12 separate looks to help you pick a style for your gathering. Choose your favourite and ask Event Wala Dost to confirm the matching package and final cost."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore",
+      "birthday-party-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "proposal-decoration-in-bangalore",
+    "title": "Proposal Decoration in Bangalore | A Private Setting",
+    "excerpt": "Plan a private proposal in Bangalore with 12 balloon ideas. Choose a quiet spot, leave space for two and check prices and setup time.",
+    "category": "Bangalore Romantic Decoration",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Proposal balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Proposal Decoration in Bangalore | A Private Setting",
+    "metaDescription": "Plan a private proposal in Bangalore with 12 balloon ideas. Choose a quiet spot, leave space for two and check prices and setup time.",
+    "keywords": [
+      "proposal decoration in bangalore",
+      "proposal decoration Bangalore",
+      "romantic proposal setup Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "You have probably gone over what you want to say a dozen times in your head. Before the big evening, spend five quiet minutes thinking about the exact few feet of floor where the two of you will stand when you say it. Pick a calm spot where you can hear each other clearly without street noise or chatter. Stand face to face in the room and check what sits behind each person, choosing a wall placement that keeps eye contact natural and movement easy. Picture the moment the answer is yes—the very first thing you will both want is a big hug. Leave enough clear space to step forward comfortably without bumping into a dining chair or side table. A soft balloon curve placed slightly off to one side keeps the space between you completely free.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Apricot corner: Create a soft scalloped edge using warm white balloons and tuck small pops of apricot into the shallow dips. Pull the eye toward the upper left bend, adding a tiny detail in a colour you both wore on an earlier date as a private nod.",
+          "2. Lavender fields fold: Run two slender rows of lavender with smaller olive green balloons showing through the middle gap. Shape a shallow V with a gentle centre bend, keeping the lowest point comfortably above the tallest head.",
+          "3. Parrot outline: Drop a cheerful burst of fuchsia between two long stretches of parrot green and repeat a hint of pink at the far edge. Trace the balloons along the top edge and down just one side like two bold brush strokes framing a cosy corner.",
+          "4. Denim bookends: Split the setup into two upright columns of matching height with plenty of plain wall open between them. Mix two shades of blue in broad bands with darker denim on the outside, testing how the tones read under your normal evening dinner lights.",
+          "5. Sea glass swoop: Start high on the right side, dip gently across the centre, and lift the final balloons slightly upward. Alternate uneven pools of sea green and light blue, keeping the middle wall open so the pattern sits behind your faces in close photos.",
+          "6. Lemon ice loop: Border each pocket of lemon yellow with pale blue and gather a few bigger ice blue balloons together at one end. Curve the line back toward itself and pause just before closing—echo one shade with a small framed couple photo on a nearby shelf.",
+          "7. Lagoon ripple: Follow a gentle wave outline with high crests spaced well apart so the curve shows cleanly in photos. Layer turquoise above deep blue on the wall beyond two armchairs if you plan to sit down together for a long, relaxed evening talk.",
+          "8. Lime soda pair: Place one fuller rounded bunch on one side and a smaller twin opposite, keeping the middle open for close portraits. Edge a lively line of bright lime green with tiny white bubble-like clusters spaced wider toward the outer ends.",
+          "9. Orchid canopy: Gather orchid purple balloons in light sprays of three and soften the spaces between tips with warm cream. Keep the bottom edge mostly level while lifting the middle overhead on the wall your partner sees first when walking in.",
+          "10. Rose garden cloud: Gather balloons into a broad uneven mound with gentle bumps along the top and a flatter bottom line. Tuck a few wine red balloons inside dusty pink to frame your table for two while keeping the tabletop clear for dinner.",
+          "11. Berry crown: Start with a tight bunch of raspberry pink and sweep a deep purple edge around it that widens gradually along the curve. Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge.",
+          "12. Sunset spray: Blend warm orange into soft coral across the middle while keeping solid blocks of colour firmly anchored at both ends. Break the outline into slim arms of varying lengths, letting the longest arm point gently toward the centre of your photo spot."
+        ]
+      },
+      {
+        "id": "how-to-budget-for-the-balloons",
+        "heading": "How to budget for the balloons",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Focus on the part of the room that matters most to your reveal and confirm clearly what fits your agreed price, keeping in mind Rs 9,999+ for Luxury is a starting rate.",
+          "Plan for 30-90 minutes of setup time. Share your date and available entry window early so the team can make sure everything is ready quietly before your partner arrives."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can the proposal stay private at a family gathering?",
+        "answer": "Yes—pick a quiet room slightly away from the main living area if your partner prefers privacy. Let relatives know ahead of time that the two of you will step out together once you are ready."
+      },
+      {
+        "question": "Should I include the question in the background?",
+        "answer": "If you want to ask in your own spoken words, a clean colour backdrop keeps the spotlight on the two of you. Think honestly about whether your partner would enjoy a bold sign or a quieter reveal first."
+      },
+      {
+        "question": "Do I need a professional photo of the space?",
+        "answer": "Not at all—a quick phone photo taken in regular evening or room light is plenty to start planning. Include both floor and ceiling so room proportions stay easy to read."
+      },
+      {
+        "question": "How do I choose between warm and cool colours?",
+        "answer": "Consider what outfits you both plan to wear along with your existing walls and curtains. Pick shades that flatter faces naturally under the exact evening light you expect."
+      },
+      {
+        "question": "What if the access time changes?",
+        "answer": "Message Event Wala Dost the moment your timing shifts. Double-check whether the full design still fits in the updated slot before adjusting your dinner or arrival plans."
+      },
+      {
+        "question": "Can I combine parts of two ideas?",
+        "answer": "Yes, easily. Take the wall shape you prefer from one idea and pair it with the colour mix from another—just confirm the final design and total price before paying the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "room-decoration-for-anniversary-in-bangalore",
+      "anniversary-room-decoration-ideas-in-bangalore",
+      "anniversary-decoration-ideas-at-home-in-bangalore",
+      "anniversary-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "room-decoration-for-anniversary-in-bangalore",
+    "title": "Room Decoration for Anniversary in Bangalore",
+    "excerpt": "Plan anniversary room decoration in Bangalore for two seats and a quiet evening. Compare 12 balloon designs, package prices and timing.",
+    "category": "Bangalore Romantic Decoration",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Anniversary room balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Room Decoration for Anniversary in Bangalore",
+    "metaDescription": "Plan anniversary room decoration in Bangalore for two seats and a quiet evening. Compare 12 balloon designs, package prices and timing.",
+    "keywords": [
+      "room decoration for anniversary in bangalore",
+      "anniversary room decoration Bangalore",
+      "romantic room decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Two people relaxing side by side on a sofa or bed look at a completely different wall than someone standing at the bedroom door. Before locking in your anniversary room setup, think about the view you will actually enjoy long after the first quick photo. Start with the sightline from your two favourite seats. Sit down together and look straight ahead—if a clean patch of wall above a dresser or TV console naturally draws your eye, test a modest balloon curve there before deciding to cover an entire wall. Have your regular morning tea or evening coffee together in that room a few days before. Notice where each of you sets down a mug and which way you turn when talking—the wall sitting comfortably in both your lines of sight is the smartest place to decorate.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Lemon ice stripe: Frame each pocket of lemon yellow with pale blue and gather a few bigger ice blue balloons together at one end. Run a tidy horizontal band roughly as wide as the two of you, echoing a small shade from an earlier date outfit as a private touch.",
+          "2. Rose garden crown: Tuck a few wine red balloons inside a wider patch of dusty pink so the deeper centres look like tiny flowers from across the room. Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge.",
+          "3. Peach orchard pair: Put one fuller rounded bunch on one side and a smaller twin opposite, keeping the middle wall open for close couple portraits. Combine three sizes of warm peach balloons in loose clusters with an occasional pair of sage green ones at the tips.",
+          "4. Ink and paper oval: Set one crisp, bold stripe of navy blue against a wider field of clean white with a sharp dividing line. Shape a stretched oval with bare wall around it, checking how the contrast looks under your normal evening dinner lights.",
+          "5. Forest cloud: Build a broad block of forest green softened along its outer edge with mixed sizes of sandy beige balloons. Gather the whole group into a wide uneven mound with soft bumps along the top and a steadier bottom edge.",
+          "6. Cocoa bookends: Let warm cream cover most of the outline and tuck small pockets of cocoa brown into the deeper gaps. Split the design into two upright columns of matching height, leaving the centre space open behind your faces in close couple photos.",
+          "7. Lagoon drift: Layer a bright wave of turquoise above a deep blue base, letting lighter balloons spill softly past one end. Arrange three separate islands stepping gently upward from left to right, leaving the widest gap right before the final cluster.",
+          "8. Sandcastle swoop: Start high on the right side, dip gently across the centre, and lift the final balloons slightly upward. Keep sky blue across the upper stretch and a soft wavy strip of warm beige below where both of you fit with colour showing on either side.",
+          "9. Midnight steps: Build three compact clusters rising like neat steps, each lower tier slightly wider than the one above. Break up rich midnight blue with small silver clusters, letting a framed couple photo on a nearby shelf pick up one matching shade.",
+          "10. Lilac mist fan: Spread three short branches outward from one starting point with slim gaps between them so every arm holds its shape. Blend pale grey gradually into lilac and solid purple on the wall your partner sees first when walking in.",
+          "11. Sea glass outline: Alternate uneven pools of sea green and light blue with small balloons crossing the join. Trace the line along the top edge and down one side to frame your table for two while keeping the tabletop completely free for dinner.",
+          "12. Lavender fields ripple: Follow a gentle wave outline with high crests spaced well apart so the curve shows cleanly in photos. Run two slender rows of lavender with smaller olive green balloons peeking cleanly through the middle gap."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to fix your budget, and confirm the exact design and final quote with the team upfront, especially if you are considering Luxury.",
+          "Allow 30-90 minutes for setup. If you want relaxed couple photos before dinner starts or family drops by, count backwards from your first photo time when booking room access."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we use a room with very dark furniture?",
+        "answer": "Yes—go with a lighter base colour paired with one rich accent shade that complements dark wood cleanly. Snap a quick reference check with your usual warm bedside lamps switched on."
+      },
+      {
+        "question": "Where can we put our own anniversary card?",
+        "answer": "Set it on a bedside table or clean shelf within easy reach. Keeping the wall behind the card plain and picking up one shade from the envelope nearby makes it stand out nicely."
+      },
+      {
+        "question": "Should I include the surroundings in my reference picture?",
+        "answer": "Yes. A wide room shot shows curtains, mirrors, doors, and furniture clearly. Send a second close-up photo if there is a particular curve or colour mix you want the team to match."
+      },
+      {
+        "question": "Can I swap the colours in an idea?",
+        "answer": "Yes—treat the balloon shape and colour mix as two separate choices. Keep a similar contrast between light and dark shades, then double-check which exact shades are in stock."
+      },
+      {
+        "question": "Can another person be there while I get ready?",
+        "answer": "Yes, pick one trusted person to handle door entry and quick questions. Share the final approved picture and confirmed details with them in one message so nothing gets mixed up."
+      },
+      {
+        "question": "Who takes care of clearing up afterwards?",
+        "answer": "Discuss takedown and clearing up while confirming your booking. Agree clearly beforehand on who collects the balloons and loose pieces, and when the room needs to be clear again."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "anniversary-decoration-ideas-at-home-in-bangalore",
+      "anniversary-decoration-in-bangalore",
+      "balloon-decoration-for-anniversary-at-home-in-bangalore",
+      "room-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "room-decoration-for-birthday-surprise-in-bangalore",
+    "title": "Room Decoration for Birthday Surprise in Bangalore",
+    "excerpt": "Plan a birthday room surprise in Bangalore around the first view through the door. Browse 12 layouts, package prices and setup tips.",
+    "category": "Bangalore Birthday Ideas",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Birthday room balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Room Decoration for Birthday Surprise in Bangalore",
+    "metaDescription": "Plan a birthday room surprise in Bangalore around the first view through the door. Browse 12 layouts, package prices and setup tips.",
+    "keywords": [
+      "room decoration for birthday surprise in bangalore",
+      "birthday room decoration Bangalore",
+      "surprise room decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "With a birthday room surprise, that very first glance through a half-open door does all the heavy lifting. Put your balloons on the wall hidden behind the door leaf, and the birthday person might walk halfway across the room before even noticing them. Start right at the doorway. Push the bedroom door open just as far as people normally swing it, click one quick phone photo from the passage, and see which wall corner jumps into view first. Picture the birthday person coming back from work or college carrying a backpack or shopping bag. Leaving one clear chair right inside the door gives them a spot to drop their stuff, while placing your first burst of colour right beyond it catches their eye the second they turn.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Peacock corner: Surround small royal blue centres with rings of teal repeated across two or three sizes. Pull the eye toward the upper left bend by anchoring the largest balloons in the corner and trailing smaller ones lightly along the top edge.",
+          "2. Lilac mist crown: Lift the middle section to a clear peak flanked by two smaller rises over a smooth lower edge. Blend pale grey gradually into lilac and solid purple on the wall facing the entrance so the open door reveals the whole look straight away.",
+          "3. Plum stripe: Stretch a tidy horizontal band roughly as wide as your photo group, keeping both ends smoothly rounded. Pair blush pink with a thin broken trail of plum purple along a wall patch that stays clear even when every wardrobe door swings open.",
+          "4. Sandcastle outline: Trace the balloons along the top edge and down one side like two thick brush strokes framing a picture. Keep sky blue across the upper stretch and a soft wavy strip of warm beige underneath with stray blue dots.",
+          "5. Ribbon loop: Curve the line back toward itself and pause just before closing the gap so both tips stay easy to see. Weave a fine trail of soft gold through rich burgundy balloons, letting the gold disappear briefly before reappearing along the run.",
+          "6. Cherry fold: Shape a shallow V with a gentle centre bend comfortably above the tallest head. Tuck pairs of cherry red balloons at the ends of short cream sections on a clean wall safely away from tube lights, AC vents, and the ceiling fan.",
+          "7. Poppy crescent: Build one side full and rounded, then taper both ends smoothly toward an open middle space where people stand for pictures. Fill the shape with bright scarlet and a few well-spaced black centres to suggest cheerful poppies.",
+          "8. Champagne ripple: Let calm ivory cover most of the design and gather champagne gold into a bright accent patch near the edge. Follow a gentle wave outline while leaving space at the foot of the bed for bags and a clear walk to the bathroom.",
+          "9. Mango border: Pair plump bunches of mango yellow with two or three deep green balloons tucked neatly at the top of each cluster. Keep the line narrow from end to end, finishing with one fuller bunch where you want the eye to stop.",
+          "10. Snow cloud: Mix different sizes of crisp white balloons in soft rounded bunches and highlight one compact section with silver. Gather the balloons into a broad uneven mound on a clean side wall so the bedside stays free for a phone and water glass.",
+          "11. Lemon ice spray: Border each pocket of lemon yellow with pale blue and cluster a few bigger ice blue balloons at one end. Break the silhouette into uneven arms where the colours reflect nicely in a room mirror without blocking the glass itself.",
+          "12. Cocoa canopy: Keep the bottom edge mostly level while lifting the centre overhead into a rounded canopy. Let warm cream cover most of the outline with cocoa brown tucked into deeper pockets, leaving the window free so curtains can open for daylight photos."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to fix your budget, and check the exact design and total with the team upfront, especially if you are considering Luxury.",
+          "Setup takes 30-90 minutes. If keeping the birthday person away from the room takes longer to coordinate, confirm the revised finish time with the team before inviting friends over."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Who should let the decorator in for a surprise?",
+        "answer": "Pick one trusted person—a sibling, flatmate, or partner—who has keys and knows the exact layout. Agree on a private text code so they can signal cleanly the moment the room is ready."
+      },
+      {
+        "question": "How do I keep the surprise hidden during a video call?",
+        "answer": "Keep the balloons on a wall completely outside your normal desk or bed camera angle. Check wardrobe mirrors and balcony glass reflections before anyone joins a video call from inside the room."
+      },
+      {
+        "question": "What measurements are useful before booking?",
+        "answer": "Note the rough clear width and height of your target wall. Send a wide photo showing doors, mirrors, and furniture, pointing out anything that must remain completely accessible."
+      },
+      {
+        "question": "Will pale colours show up in photos?",
+        "answer": "Look at your wall paint first. Putting a medium colour along one edge helps pale balloons stay crisp against light walls, especially in smaller phone pictures."
+      },
+      {
+        "question": "How much time should I keep for setup?",
+        "answer": "Keep 30-90 minutes aside for the setup itself. Count backwards from when you want the room ready, leaving separate buffer time for entry access and hiding gift bags."
+      },
+      {
+        "question": "Can I combine parts of two ideas?",
+        "answer": "Yes, easily. Take the wall shape you prefer from one idea and match it with the colours from another—just confirm the final plan and price before paying the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list",
+      "birthday-decoration-in-bangalore",
+      "birthday-party-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "room-decoration-in-bangalore",
+    "title": "Room Decoration in Bangalore | 12 Ways to Use a Wall",
+    "excerpt": "Use the space between doors, shelves and windows for room decoration in Bangalore. Compare 12 balloon layouts, package costs and setup time.",
+    "category": "Bangalore Romantic Decoration",
+    "featuredImage": "/images/services/home/room-decoration-card.webp",
+    "imageAlt": "Room balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Room Decoration in Bangalore | 12 Ways to Use a Wall",
+    "metaDescription": "Use the space between doors, shelves and windows for room decoration in Bangalore. Compare 12 balloon layouts, package costs and setup time.",
+    "keywords": [
+      "room decoration in bangalore",
+      "room decoration Bangalore",
+      "home room balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Between a bedroom door, a switchboard, and a wide window, most Bangalore rooms end up split into several smaller stretches of wall. The good news is you rarely need a massive blank hall—even one of those clean patches is plenty for a proper celebration. Start by scanning for the longest unbroken stretch of wall in the room. Let your eyes move slowly from left to right and stop at anything you actually need to swing open or switch on, then plan your balloons comfortably inside what remains. Try treating one room corner as a clean dividing line. Dedicate one wall to the balloons and move daily clutter to the opposite side—any photo snapped toward the decorated corner keeps the rest of the room neatly out of sight.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Rose garden outline: Trace the balloons along the top edge and down just one side like two bold brush strokes framing a picture. Nest a few wine red balloons inside dusty pink so the deeper centres read like little flowers from across the room.",
+          "2. Buttercup crown: Lift the middle section to a clear peak flanked by two smaller rises over a smooth bottom edge. Build a loose patch of butter yellow balloons with small white clusters peeking out, leaving room at the foot of the bed for bags and bathroom access.",
+          "3. Rainbow border: Move steadily from red through orange, yellow, green, and blue to violet in crisp short colour blocks. Keep the line narrow from end to end facing the entrance so the open door leaves the whole bright pattern cleanly visible.",
+          "4. Ink and paper fan: Spread three short branches outward from one anchor point with slim gaps between them so every arm holds its shape. Pair navy blue cleanly against white, checking the line from the foot of the bed so bedding and balloons match well.",
+          "5. Cherry ripple: Follow a gentle wave outline with high crests spaced wide enough to show cleanly in photos. Tuck pairs of cherry red balloons at the ends of short cream sections on a plain wall well away from tube lights, AC vents, and ceiling fans.",
+          "6. Ocean foam corner: Sweep cool aqua across the wall with a frothy row of smaller white balloons following the highest curve. Pull the eye toward the upper left bend with the biggest balloons anchored in the corner and smaller ones trailing across the top.",
+          "7. Snow drift: Build three separate islands stepping softly upward from left to right, leaving the widest gap right before the last island. Mix crisp white balloons with a small touch of silver, keeping the window free so curtains can open for extra daylight.",
+          "8. Sunrise cloud: Gather balloons into a broad uneven mound with gentle bumps along the top and a flatter bottom line. Fan pale pink around bright golden yellow on a clear side wall so the bedside stays free for a phone and water glass.",
+          "9. Blue pottery loop: Use a wide stretch of calm ivory with short strokes of cobalt blue spaced evenly like trim on a plate. Curve the line back toward itself on a wall patch that stays completely clear even when every wardrobe door swings open.",
+          "10. Apricot crescent: Build one side full and rounded, then taper both ends smoothly toward an open middle space where people stand for portraits. Form a soft scalloped edge with warm white balloons and tuck small pops of apricot into the dips.",
+          "11. Ribbon steps: Arrange three compact clusters rising like neat steps, with each lower tier slightly wider than the one resting above it. Weave a fine trail of soft gold through rich burgundy balloons, letting the gold disappear briefly before reappearing.",
+          "12. Watermelon swoop: Wrap a thin green line around a wide patch of watermelon pink like a melon rind. Start high on the right side, dip gently across the centre, and turn the final few balloons slightly upward for a lively room backdrop."
+        ]
+      },
+      {
+        "id": "event-wala-dost-package-prices",
+        "heading": "Event Wala Dost package prices",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to talk through, and confirm the exact colours, size, and shape covered by your chosen tier before paying.",
+          "Allow 30-90 minutes for setup. If you want relaxed room photos before friends or family drop in, count backwards from your first photo time when setting entry access."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I keep a work desk usable during a party?",
+        "answer": "Leave the desk surface, monitor, and power sockets completely unobstructed. Decorate a separate nearby wall visible from your chair so the room still feels celebratory even during a quick work break."
+      },
+      {
+        "question": "Can a rented room still have a decorated corner?",
+        "answer": "Yes—just check your landlord's or PG's wall rules before choosing a layout. Tell Event Wala Dost about any restricted paint or surfaces upfront so the setup stays within those limits."
+      },
+      {
+        "question": "How can I explain a design over the phone?",
+        "answer": "Start by naming the overall shape, then the colour mix and where you want the fullest bunch. Follow up immediately with a marked phone photo of your room so both sides stay aligned."
+      },
+      {
+        "question": "How can I make a bold colour look quieter?",
+        "answer": "Keep the strong shade gathered into one compact patch and give most of the wall to a calmer neutral. Even a small touch of rich colour stands out nicely across a bedroom."
+      },
+      {
+        "question": "How do I avoid last minute confusion?",
+        "answer": "Put your confirmed design photo, colour list, and setup slot together in one single message. Forward that same note to whoever is at the room so old screenshots never cause confusion."
+      },
+      {
+        "question": "What if I already own some of the things in my reference photo?",
+        "answer": "Point out any items you already have at home and say where you plan to keep them. Ask Event Wala Dost for a quote focused strictly on the balloon work you actually want."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "birthday-room-decoration-in-bangalore",
+      "room-decoration-for-birthday-surprise-in-bangalore",
+      "anniversary-room-decoration-ideas-in-bangalore",
+      "room-decoration-for-anniversary-in-bangalore"
+    ]
+  },
+  {
+    "slug": "terrace-decoration-in-bangalore",
+    "title": "Terrace Decoration in Bangalore | 12 Sheltered Layouts",
+    "excerpt": "Plan terrace decoration in Bangalore with 12 balloon designs for sheltered spaces. Check the weather backup, setup time and package costs.",
+    "category": "Bangalore Decoration Guides",
+    "featuredImage": "/images/services/home/wedding-decoration-card.webp",
+    "imageAlt": "Terrace balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Terrace Decoration in Bangalore | 12 Sheltered Layouts",
+    "metaDescription": "Plan terrace decoration in Bangalore with 12 balloon designs for sheltered spaces. Check the weather backup, setup time and package costs.",
+    "keywords": [
+      "terrace decoration in bangalore",
+      "terrace decoration Bangalore",
+      "rooftop balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Anyone who hosts on a Bangalore terrace knows how quickly the mood shifts once the sun dips behind the next apartment block. The exact corner that felt calm and sunny at noon can turn breezy by tea time. Begin by hunting for a sheltered wall well inside the terrace rather than right beside the railing. Visit the spot around your actual party hour, keep every part of the plan well away from open edges, and keep an indoor backup ready in case Bangalore weather suddenly changes. If your terrace connects to an indoor lounge or living room, treat that indoor room as Plan B right from day one. Click photos of both spaces and note the wall width they share—that way you have one clean layout that shifts indoors easily if rain or wind shows up.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Guava steps: Pack vibrant guava pink balloons close together with a slim edge of leaf green along each bunch. Arrange three compact clusters rising like neat steps, checking the view straight through the terrace door from indoors before picking which side carries the colour.",
+          "2. Lime soda spray: Edge a lively line of bright lime green with tiny white bubble-like clusters spaced wider toward the tips. Break the outline into uneven arms pointing toward the middle, keeping every piece well inside the boundary and clear of railings or overhead wires.",
+          "3. Lilac mist canopy: Start with soft pale grey and blend in more lilac along the run until the final section turns solid purple. Keep the lower line mostly straight while lifting the middle gently overhead into a rounded canopy for group shots.",
+          "4. Champagne cloud: Gather balloons into a broad uneven mound with gentle bumps along the top and a flatter bottom line. Let calm ivory cover most of the look while collecting champagne gold in one bright accent patch near the outer edge.",
+          "5. Marigold corner: Pull the eye toward the upper left bend with the biggest balloons tucked into the corner and smaller ones trailing along the top. Pair round clusters of marigold yellow beside smaller orange centres so the flower shapes stand out cleanly outdoors.",
+          "6. Sea glass ripple: Alternate uneven pools of sea green and light blue with small balloons crossing the join. Follow a gentle wave outline, making sure steps or changes in terrace floor level stay completely clear when picking where guests stand for photos.",
+          "7. Plum loop: Curve the line back toward itself and pause just before closing the gap so both tips remain visible. Pair blush pink with a thin broken trail of plum purple against a sheltered inner wall well away from the open terrace edge.",
+          "8. Lavender fields oval: Run two slender rows of lavender with smaller olive green balloons showing through the middle gap. Shape a stretched oval with soft ends and a thick centre, leaving a neat border of bare wall visible all around.",
+          "9. Rainbow outline: Trace the balloons along the top edge and down one side like two bold brush strokes framing a corner. Move smoothly from red through orange, yellow, green, and blue to violet inside a covered recess only when conditions are calm and approved.",
+          "10. Apricot pair: Form a soft scalloped edge with warm white balloons and tuck small pops of apricot into the dips. Set one fuller rounded bunch on one side and a smaller twin opposite, keeping the centre open for close evening portraits.",
+          "11. Blue pottery crescent: Use a wide stretch of calm ivory with short strokes of cobalt blue spaced evenly like trim on a plate. Build one side full and taper both ends toward an open middle, picking an indoor wall of similar width as your backup.",
+          "12. Clay border: Pair a warm beige base with two generous swirls of terracotta narrowing gently toward the edges. Keep the line slim from start to finish, checking afternoon sun direction so guests stand comfortably in the shade while posing."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Focus on the sheltered wall that matters most and confirm clearly what fits your agreed price, keeping in mind Rs 9,999+ for Luxury is a starting rate.",
+          "Setup takes 30-90 minutes. Share the exact time you want the terrace ready along with the earliest moment the decorators can access the space."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the terrace has no sheltered wall?",
+        "answer": "Shift the balloon setup just indoors near the terrace doorway instead. Keep exposed windy sections completely clear and always follow your apartment or venue rules for outdoor spaces."
+      },
+      {
+        "question": "Can we release balloons at the end?",
+        "answer": "No—keep every balloon contained and collect them all once the party wraps up. Do a quick sweep of the terrace floor and planters for torn bits before handing back the space."
+      },
+      {
+        "question": "What if I only have a rough sketch?",
+        "answer": "A rough sketch works fine. Draw the outer outline, shade where you want fuller colour, add a person for height, and send it alongside real photos of both your terrace and backup indoor wall."
+      },
+      {
+        "question": "How do I choose between warm and cool colours?",
+        "answer": "Look at the clothes guests plan to wear along with your terrace walls and evening lighting. Pick a mix that keeps faces bright and clear once daylight shifts into dusk."
+      },
+      {
+        "question": "What if someone wants a different look on the day?",
+        "answer": "Pause and check with whoever confirmed the booking first. Always ask how a change affects setup timing and the final quote before agreeing on the spot."
+      },
+      {
+        "question": "Can I combine parts of two ideas?",
+        "answer": "Yes, easily. Take the wall shape from one idea and match it with the colours from another—just get the final combined plan and total confirmed before paying."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "Birthday Decoration in Bangalore",
+        "href": "/bangalore/services/birthday-decoration"
+      },
+      {
+        "title": "Anniversary Decoration in Bangalore",
+        "href": "/bangalore/services/anniversary-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "party-decoration-in-bangalore",
+      "home-decoration-in-bangalore",
+      "birthday-decoration-at-home-in-bangalore",
+      "birthday-decoration-in-bangalore-price-list"
+    ]
+  },
+  {
+    "slug": "welcome-baby-balloon-decoration-ideas-in-bangalore",
+    "title": "Welcome Baby Balloon Decoration Ideas in Bangalore",
+    "excerpt": "Explore 12 welcome baby balloon ideas in Bangalore for a first family picture. Plan the background, compare packages and check setup time.",
+    "category": "Bangalore Baby Celebrations",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Welcome baby balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Welcome Baby Balloon Decoration Ideas in Bangalore",
+    "metaDescription": "Explore 12 welcome baby balloon ideas in Bangalore for a first family picture. Plan the background, compare packages and check setup time.",
+    "keywords": [
+      "welcome baby balloon decoration ideas in bangalore",
+      "welcome baby decoration Bangalore",
+      "welcome baby balloon setup Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "On the day a newborn comes home from the hospital, everyone is tired and happy at the same time—you might only click one or two quick family pictures all afternoon. Adding a clean, gentle band of balloon colour behind the parents gives that first photo a lovely sense of occasion. Start by checking the exact wall behind an adult holding the baby. Have someone stand or sit in that spot before the family arrives from the hospital, making sure every single balloon stays well away from the newborn and any sleeping corner. Picture that classic frame with the baby, new parents, and proud grandparents together. Fit all the adults comfortably into the phone screen first, note where the baby's face will rest, and keep nearby colours soft so eyes go straight to the family.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Candy shop crescent: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a cheerful striped look. Keep one side full and taper both ends toward an open centre, leaving room on the side for an older sibling to hop in for a photo.",
+          "2. Lemon ice outline: Frame each pocket of lemon yellow with pale blue and cluster a few bigger ice blue balloons at one end. Run the balloons along the top and down one side, taking a quick test photo with a seated parent to check shoulder height.",
+          "3. Peacock drift: Build three separate islands stepping gently upward from left to right, leaving the widest gap right before the last island. Surround royal blue centres with rings of teal, keeping the closest doorway completely clear for whoever walks in carrying the baby.",
+          "4. Mint chip bookends: Split the setup into two upright columns of matching height with plenty of plain wall open between them. Scatter tiny dark brown pairs across mint green, picking a wall safely away from the cot, feeding chair, and baby's resting spot.",
+          "5. Plum canopy: Use blush pink for the larger balloons and trace a thin broken line of plum purple through smaller gaps. Keep the bottom edge level while lifting the centre gently overhead, checking the view from a grandparent's chair before setting final height.",
+          "6. Ink and paper cloud: Set one bold stripe of navy blue against a wider stretch of clean white with a sharp dividing line. Gather the balloons into a broad uneven mound with gentle bumps along the top and a flatter, steady line below.",
+          "7. Sunset steps: Arrange three compact clusters rising like neat steps, with each lower tier slightly wider than the one above. Blend warm orange into coral near the centre, letting adults stand a couple of steps ahead with plenty of room to hold the baby comfortably.",
+          "8. Guava fan: Spread three short branches outward from one anchor point with slim gaps between them so every arm holds its shape. Group vibrant guava pink balloons close together and tuck a thin touch of leaf green along just one edge of each bunch.",
+          "9. Buttercup corner: Pull the eye toward the upper left bend with the biggest balloons anchored in the corner and smaller ones trailing along the top. Build a relaxed patch of butter yellow balloons with small white clusters peeking out like little petals.",
+          "10. Berry pair: Set one fuller rounded bunch on one side and a smaller twin opposite, keeping the middle wall open for close family portraits. Start with raspberry pink and sweep a deep purple edge around it that widens gradually along the curve.",
+          "11. Lime soda border: Edge a lively line of bright lime green with tiny white bubble-like clusters spaced wider toward the tips. Keep the outline narrow from start to finish, finishing with one fuller bunch where you want the eye to stop.",
+          "12. Parrot ripple: Drop a cheerful burst of fuchsia between two long stretches of parrot green and echo a hint of pink at the far edge. Follow a gentle wave outline, repeating one tiny shade from the baby's coming-home outfit so it appears twice in the photo."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to fix your budget, and confirm the exact layout and total with the team upfront, especially if you are considering Luxury.",
+          "Setup takes 30-90 minutes. Give the team your target ready time alongside the earliest time someone at home can open the door."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can we celebrate twins with one design?",
+        "answer": "Try two matching small curves meeting gently above the adults. Reversing the same two colour shades on each side gives each baby a sweet detail while keeping one unified family frame."
+      },
+      {
+        "question": "What colours work with a white baby blanket?",
+        "answer": "Soft sky blue, warm peach, or muted sage green behind the adults work beautifully. A little gentle contrast makes the edges of a white baby blanket show clearly in phone photos."
+      },
+      {
+        "question": "Do I need a professional photo of the space?",
+        "answer": "Not at all—a normal phone photo taken in regular room light is plenty to start planning. Show both the floor and ceiling so proportions stay clear."
+      },
+      {
+        "question": "Will pale colours show up in photos?",
+        "answer": "Check your living room paint first. Adding a medium shade along one outer edge helps pale balloons stand out cleanly against light walls, especially in smaller phone pictures."
+      },
+      {
+        "question": "What if the access time changes?",
+        "answer": "Hospital discharge timings shift all the time—just message Event Wala Dost the moment your timing changes. Confirm whether the full plan still fits before updating family members."
+      },
+      {
+        "question": "How do I check what the price covers?",
+        "answer": "Ask for a short written message listing the colours, shape, and wall coverage included. Compare it beside your chosen photo and clear up any gaps before paying the advance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-bangalore",
+      "baby-shower-decoration-ideas-at-home-in-bangalore",
+      "baby-shower-decoration-in-bangalore",
+      "baby-shower-decoration-price-in-bangalore"
+    ]
+  },
+  {
+    "slug": "welcome-baby-decoration-at-home-in-bangalore",
+    "title": "Welcome Baby Decoration at Home in Bangalore | Coming Home",
+    "excerpt": "Plan a quiet welcome for a baby coming home in Bangalore. Explore 12 balloon designs, family photo tips, prices and setup details.",
+    "category": "Bangalore Baby Celebrations",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Welcome baby balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Welcome Baby Decoration at Home in Bangalore | Coming Home",
+    "metaDescription": "Plan a quiet welcome for a baby coming home in Bangalore. Explore 12 balloon designs, family photo tips, prices and setup details.",
+    "keywords": [
+      "welcome baby decoration at home in bangalore",
+      "welcome baby decoration Bangalore",
+      "welcome baby balloon setup Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "The very first thing tired new parents want when walking back into their Bangalore flat from the hospital is a comfortable place to sit down. Hospital bags drop onto the nearest chair, someone fetches warm water, and nobody wants a crowded hallway blocking the door. Start with that first comfortable sofa or armchair inside. Do a quick test walk through the front door with a bag in each hand, and pick a living room wall you spot naturally on the way to the sofa without clogging up the entrance. If an older brother or sister is waiting excitedly at home, ask them to draw a welcome picture of the whole family. Prop that drawing up on a shelf near the adult photo wall—it gives the older child something proud and personal to show mum and dad once everyone rests.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Peach orchard outline: Pair three sizes of warm peach balloons in relaxed clusters with an occasional pair of sage green ones at the tips. Run the line along the top and down one side, snapping a test shot with a seated parent to check height above their shoulders.",
+          "2. Monsoon sky fan: Cluster white balloons into soft uneven clouds with a slim streak of slate blue peeking between bigger bunches. Spread three short branches outward from one anchor point, checking the height from a grandparent's chair before fixing placement.",
+          "3. Cherry drift: Build three separate islands stepping gently upward from left to right, leaving the widest gap right before the last island. Tuck pairs of cherry red balloons at the ends of short cream sections so the red forms a crisp repeating rhythm.",
+          "4. Clay cloud: Gather balloons into a broad uneven mound with gentle bumps along the top and a flatter bottom line. Pair a calm warm beige base with two generous swirls of terracotta narrowing gently toward the outer edges for a cosy living room look.",
+          "5. Watermelon bookends: Trace a thin green band around a wide patch of watermelon pink like a melon rind. Split the layout into two upright columns of matching height on a separate background wall safely beyond reach of the baby and visiting kids.",
+          "6. Buttercup oval: Shape a stretched oval with soft ends and a thick centre, leaving a clean border of bare wall around it. Build a loose patch of butter yellow with white petal-like clusters, echoing a shade from the baby's outfit in smaller accents.",
+          "7. Marigold swoop: Pair round clusters of marigold yellow beside smaller orange centres so the flower shapes stand out cleanly. Start high on the right and dip gently across the centre while keeping the nearest doorway completely clear for whoever carries the baby in.",
+          "8. Lemon ice steps: Arrange three compact clusters rising like neat steps, with each lower section slightly wider than the one resting above it. Frame each pocket of lemon yellow with pale blue and gather a few bigger ice blue balloons at one end.",
+          "9. Lagoon crescent: Layer a bright wave of turquoise over a deep blue base, letting lighter balloons spill softly past one end. Build one side full and taper both tips toward an open centre, letting adults stand comfortably ahead with room to hold the baby.",
+          "10. Guava spray: Pack vibrant guava pink balloons close together with a slim edge of leaf green along one side of each bunch. Break the silhouette into uneven arms of varying lengths, letting the longest one point gently toward the middle of your frame.",
+          "11. Cocoa ripple: Let warm cream cover most of the arrangement and tuck small clusters of cocoa brown into deeper gaps. Follow a gentle wave outline with crests spaced wide enough to show cleanly in wider family shots.",
+          "12. Rainbow fold: Move steadily from red through orange, yellow, green, and blue to violet in crisp short blocks. Shape a shallow V comfortably above the tallest head on a wall safely away from the cot, feeding chair, and the baby's quiet resting space."
+        ]
+      },
+      {
+        "id": "what-does-the-decoration-cost",
+        "heading": "What does the decoration cost?",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Decide which wall matters most to your welcome moment and confirm clearly what fits your agreed tier, keeping in mind Rs 9,999+ for Luxury is a starting rate.",
+          "Setup takes 30-90 minutes. Share your preferred ready time along with the earliest moment someone at home can open the flat for setup."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should we plan a photo at the front door?",
+        "answer": "Only if the new parents are keen on it. Keeping the balloons indoors gives parents a calm moment to settle onto the sofa first and leaves the doorway clear for relatives and bags."
+      },
+      {
+        "question": "Is the nursery a good place for the display?",
+        "answer": "Keep the balloon setup in an adult living area well away from where the baby sleeps. Always keep balloons, ribbons, and any broken bits completely out of reach of children."
+      },
+      {
+        "question": "How can I explain a design over the phone?",
+        "answer": "Start with the overall shape, then name the colours and point out where you want the fullest bunch. Follow up quickly with a marked photo of your living room so both sides stay aligned."
+      },
+      {
+        "question": "Can I swap the colours in an idea?",
+        "answer": "Yes—treat the balloon shape and colour mix as two separate choices. Keep a similar contrast between light and dark tones, then check which exact shades are in stock."
+      },
+      {
+        "question": "When should I plan the first picture?",
+        "answer": "Leave comfortable breathing room after the agreed setup finish time—and after the parents have rested. Having grandparents and siblings ready first makes clicking one sweet photo quick and calm."
+      },
+      {
+        "question": "Does a reference picture tell me which package to choose?",
+        "answer": "A reference image shows the style you prefer, not the exact quote. Ask Event Wala Dost which package matches that look and get a clear written note on what is covered first."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-bangalore",
+      "baby-shower-decoration-ideas-at-home-in-bangalore",
+      "baby-shower-decoration-in-bangalore",
+      "baby-shower-decoration-price-in-bangalore"
+    ]
+  },
+  {
+    "slug": "welcome-baby-decoration-in-bangalore",
+    "title": "Welcome Baby Decoration in Bangalore | A Family Plan",
+    "excerpt": "Choose welcome baby decoration in Bangalore with 12 balloon ideas for a family visit. Include siblings, plan photos and see package prices.",
+    "category": "Bangalore Baby Celebrations",
+    "featuredImage": "/images/services/home/custom-theme-decoration-card.webp",
+    "imageAlt": "Welcome baby balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-19",
+    "updatedDate": "2026-12-19",
+    "readingTime": "5 min read",
+    "seoTitle": "Welcome Baby Decoration in Bangalore | A Family Plan",
+    "metaDescription": "Choose welcome baby decoration in Bangalore with 12 balloon ideas for a family visit. Include siblings, plan photos and see package prices.",
+    "keywords": [
+      "welcome baby decoration in bangalore",
+      "welcome baby decoration Bangalore",
+      "welcome baby balloon setup Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "When a new baby comes home, older siblings almost always want an important job of their own. Letting them pick one of the balloon colours for the family welcome wall is a simple, joyful way to involve them before the big day arrives. Start right there with a shade chosen by the family. Show older kids two or three simple colour swatches on paper so the choice feels fun and easy, while an adult takes charge of keeping all balloons and loose pieces well out of children's reach. A welcome visit with relatives often lasts just fifteen minutes before everyone heads out to let mum and baby sleep. Give relatives a gentle heads-up if parents want a quiet arrival—the cheerful colours stay up for the parents to enjoy even if photos happen later.",
+    "contentSections": [
+      {
+        "id": "12-balloon-design-ideas",
+        "heading": "12 balloon design ideas",
+        "level": 2,
+        "paragraphs": [
+          "1. Clay oval: Pair a warm beige base with two generous swirls of terracotta narrowing gently toward the edges. Shape a stretched oval with bare wall around it, snapping a practice photo with a seated parent to check how the colours sit above their shoulders.",
+          "2. Ocean foam ripple: Follow a gentle wave outline with high crests spaced wide enough to show cleanly in group shots. Sweep cool aqua with a frothy row of smaller white balloons along the curve, leaving space at the side for an older sibling to hop in.",
+          "3. Sea glass fan: Alternate uneven pools of sea green and light blue with small balloons crossing the join. Spread three short branches outward from one anchor point on a separate background wall safely beyond reach of the baby and visiting kids.",
+          "4. Peach orchard border: Keep the line narrow from end to end and finish with one fuller bunch where you want the eye to stop. Mix three sizes of warm peach balloons in loose bunches with an occasional pair of sage green ones at the tips.",
+          "5. Candy shop trail: Alternate rounded blocks of bubblegum pink and sky blue in even widths for a lively striped look. Follow one full cluster with smaller bunches spaced wider, letting adults stand a few steps forward with plenty of room to hold the baby.",
+          "6. Rose garden fold: Tuck a few wine red balloons inside a wider patch of dusty pink so the deeper centres read like little flowers from across the room. Shape a shallow V with a soft centre bend comfortably above the tallest head.",
+          "7. Orchid stripe: Gather orchid purple balloons into light sprays of three and soften the gaps between tips with warm cream. Run a tidy horizontal band across the wall, keeping the closest doorway completely clear for whoever walks in carrying the baby.",
+          "8. Mint chip corner: Pull the eye toward the upper left bend with the biggest balloons tucked into the corner and smaller ones trailing along the top. Scatter tiny dark brown pairs across mint green, repeating a small shade from the baby's outfit so it echoes in photos.",
+          "9. Lime soda swoop: Start high on the right side, dip gently across the centre, and turn the final few balloons slightly upward. Edge bright lime green with tiny white bubble-like clusters, checking the wall height from a grandparent's chair before fixing placement.",
+          "10. Rainbow drift: Move steadily from red through orange, yellow, green, and blue to violet in crisp short blocks. Build three separate islands stepping softly upward from left to right, leaving the widest breathing space right before the final island.",
+          "11. Lemon ice pair: Place one fuller rounded bunch on one side and a smaller twin opposite, keeping the middle wall open for close family portraits. Border each pocket of lemon yellow with pale blue and gather a few bigger ice blue balloons at one end.",
+          "12. Ink and paper crescent: Build one side full and rounded, then taper both ends smoothly toward an open middle space where family members gather. Set one crisp, bold stripe of navy blue cleanly against a much wider stretch of fresh white."
+        ]
+      },
+      {
+        "id": "decoration-cost-and-payment",
+        "heading": "Decoration cost and payment",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999",
+          "Gold Rs 4,999",
+          "Luxury Rs 9,999+",
+          "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Always ask for the exact final amount for your space and a clear list of what is covered, because a package name alone leaves room for different expectations.",
+          "Setup takes 30-90 minutes. If hospital discharge or family arrival shifts the schedule, check the revised finish time with the team before inviting relatives over."
+        ]
+      },
+      {
+        "id": "bangalore-areas",
+        "heading": "Bangalore areas",
+        "level": 2,
+        "paragraphs": [
+          "Koramangala, Indiranagar, Whitefield, HSR Layout, Electronic City, JP Nagar, BTM Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road and Bellandur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can relatives save the celebration for a later visit?",
+        "answer": "Of course—pick a relaxed weekend that actually suits the new parents and keep visits short. The family welcome photo can easily wait until everyone feels rested and ready."
+      },
+      {
+        "question": "How do we include grandparents who cannot visit?",
+        "answer": "Record a short, warm family video once the parents feel comfortable sitting together. Frame the brightest section of balloons behind you on the phone screen and send the clip straight to them."
+      },
+      {
+        "question": "How do I narrow down a folder full of ideas?",
+        "answer": "Pick just one reference photo for the balloon shape and one for the colour shades. Label each clearly in your message so nobody has to guess which part you want to keep."
+      },
+      {
+        "question": "Can I swap the colours in an idea?",
+        "answer": "Yes—treat the wall shape and colour mix as two separate choices. Keep a similar contrast between light and dark shades, then double-check which exact colours are available."
+      },
+      {
+        "question": "Do I need to be there for the whole setup?",
+        "answer": "Check ahead what flat access and quick decisions the team will need. If you are at the hospital, stay reachable on phone and assign a family member at home to review the finished wall."
+      },
+      {
+        "question": "Who takes care of clearing up afterwards?",
+        "answer": "Discuss takedown and clearing up while confirming your booking. Agree clearly beforehand on who collects the balloons and loose pieces, and when the living room needs to be clear again."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Baby Shower Decoration in Bangalore",
+        "href": "/bangalore/services/baby-shower-decoration"
+      },
+      {
+        "title": "Room Decoration in Bangalore",
+        "href": "/bangalore/services/room-decoration"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "baby-shower-balloon-decoration-themes-in-bangalore",
+      "baby-shower-decoration-ideas-at-home-in-bangalore",
+      "baby-shower-decoration-in-bangalore",
+      "baby-shower-decoration-price-in-bangalore"
+    ]
+  },
 ];
 
 export function getAllBlogPosts() {
