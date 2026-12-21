@@ -76789,6 +76789,10907 @@ export const blogPosts: BlogPost[] = [
       "christmas-party-decoration-at-home-in-visakhapatnam"
     ]
   },
+  {
+    "slug": "new-year-backdrop-decoration-in-ahmedabad",
+    "title": "New Year Backdrop Decoration in Ahmedabad",
+    "excerpt": "New Year Backdrop Decoration in Ahmedabad. Explore 12 ideas including half a ring in reflection, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad New Year Backdrops",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year gold sequin backdrop and balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Backdrop Decoration in Ahmedabad | 2027 Ideas",
+    "metaDescription": "New Year Backdrop Decoration in Ahmedabad. Explore 12 ideas including half a ring in reflection, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year backdrop decoration in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A large mirror behind the dining table makes your room look spacious, until you take party pictures in front of it. Suddenly your phone shows two cameras and backwards numbers behind everyone's head. With New Year Eve falling on 31 December 2026 to welcome 2027, you do not have to avoid that wall. If you are planning New Year Backdrop Decoration in Ahmedabad around a mirror, work with the solid space next to the glass and let the reflection help. Here are twelve practical designs to try.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. Copper and white fan display: Start with one tight balloon cluster at the bottom corner and fan out three slim copper and white bands like an open hand fan. Keep the neatest part inside a square profile crop, and write one highlight from 2026 along each fold.",
+          "2. Lantern string in indigo and white: Hang oval balloons along a gentle dip and add tiny paper caps on top like festive lanterns. Keep indigo strong at one end and white at the other. Let guests write one word for the next twelve months on each lantern, leaving a plain gap at face height.",
+          "3. Half a ring in reflection: Build a neat half-circle of balloons right beside the mirror edge so the reflection visually finishes the full ring. Check the look from your exact camera spot. Put the 2027 numbers on a separate solid board facing the room so they never flip backwards.",
+          "4. Paper sparkler in copper and indigo: Make a tight central cluster and send thin card strips shooting outwards like a lit sparkler. A touch of indigo near the base balances the copper tones well. Hang a plain curtain behind it if your wall has busy paint lines, and name each burst after a favourite moment from the past year.",
+          "5. Photo strip edged in copper and indigo: Line up three printed snapshots from 2026 vertically and border them with small indigo balloons and touches of copper. Add a handwritten note under the last photo about what comes next. Turn off the flash for a quick test shot to check for glare.",
+          "6. Indigo and white speech bubble for 2027: Outline a wide speech bubble around 2027 and shape a small balloon triangle as the pointed tail. Guests can stand right underneath so it looks like they are announcing the new year. Hold the camera at eye level to verify space above taller guests.",
+          "7. White daisy wall with indigo touches: Group five round white balloons around a smaller centre to form daisies, repeating the flower at another height with small indigo touches. Leave extra width on the sides for friends leaning in at the last second, and ask everyone what they want to see grow in 2027.",
+          "8. Drifting paper kite against white: Place four balloon clusters around a paper diamond against white and trail a looping line of tiny bows. When clicking a close photo of two people, have them step slightly forward for a softer background.",
+          "9. Hourglass shape in indigo and white: Bring two balloon triangles together at their tips with a slim line of small dots running through the middle. Give the lower half slightly more fullness as midnight approaches, and leave a plain patch open if you want room for an online caption.",
+          "10. Copper bow tie backdrop: Arrange two small balloon fans on either side of a single round centre, using copper accents for warmth. Have a friend wearing pale clothes stand in front during testing so you can spot wall shadows early.",
+          "11. First sunrise with white highlights: Shape a rising half-circle of balloons with short paper sunbeams spreading out from the middle. Add a simple card reading First Morning of 2027 for photos you can share the next morning, and check both seated and standing heights.",
+          "12. Vintage film reel against white: Frame a row of square snapshots with dark paper tabs and round indigo balloons gathered around one solid patch of white. Check your phone screen edges so nothing gets cut off, and ask guests to suggest a film title for the ending year."
+        ]
+      },
+      {
+        "id": "prices-for-new-year-backdrop-decoration-in-ahmedabad",
+        "heading": "Prices for New Year Backdrop Decoration in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "When decorating near a mirror, one photo rarely tells you everything covered in a package. Pick one favourite design and a simpler second option, then go over the inclusions with Event Wala Dost before confirming.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pay a 50% advance to confirm your booking and settle the balance after work. Event Wala Dost handles balloon decoration across Ahmedabad. Send a photo showing the mirror edge when planning your layout."
+        ]
+      },
+      {
+        "id": "getting-the-backdrop-set-up",
+        "heading": "Getting the backdrop set up",
+        "level": 2,
+        "paragraphs": [
+          "Choose your wall and send a photo with rough measurements. Discuss colours and arrival timing ahead of the date. When the decorators arrive, point out anything that needs to stay reachable during setup. Step sideways until your phone disappears from the mirror reflection, and keep all writing on a solid surface facing the camera. Setup generally takes 30-90 minutes, so keep a little buffer for a final look before guests walk in."
+        ]
+      },
+      {
+        "id": "book-your-new-year-setup",
+        "heading": "Book your New Year setup",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year Backdrop Decoration in Ahmedabad for 31 December 2026? Call Event Wala Dost on 9602060414 to discuss your space. December slots fill up quickly, so booking ahead helps. Ask about half a ring in reflection or describe your own layout idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I stop myself from showing up in the mirror?",
+        "answer": "Step slightly to the left or right with your phone until your own reflection drops outside the photo frame."
+      },
+      {
+        "question": "Why do the 2027 numbers look doubled or backwards?",
+        "answer": "The mirror is catching the front of the lettering. Shift the digits onto the solid side wall so they appear only once."
+      },
+      {
+        "question": "Can we intentionally use the reflection in a portrait?",
+        "answer": "Yes, try clicking a side profile with a neat reflected background while keeping the person holding the camera out of sight."
+      },
+      {
+        "question": "What if an overhead bulb reflects right behind faces?",
+        "answer": "Raise or lower your phone slightly and check the preview before shifting any balloons or furniture."
+      },
+      {
+        "question": "Which way should the party message face?",
+        "answer": "Point the lettering directly towards the main camera so guests can read it cleanly without mirror flip."
+      },
+      {
+        "question": "How do we hide clutter that only appears in the mirror?",
+        "answer": "Stand at the photo spot, look straight into the glass, and clear anything sitting on the opposite side of the room."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-arch-decoration-in-ahmedabad",
+      "new-year-balloon-decoration-ideas-in-ahmedabad",
+      "new-year-decoration-for-house-party-in-ahmedabad",
+      "new-year-decoration-in-ahmedabad",
+      "new-year-decoration-price-in-ahmedabad",
+      "new-year-eve-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "new-year-backdrop-decoration-in-bangalore",
+    "title": "New Year Backdrop Decoration in Bangalore",
+    "excerpt": "New Year Backdrop Decoration in Bangalore. Explore 12 ideas including a square inside the photo, plus package prices and setup tips for 2027.",
+    "category": "Bangalore New Year Backdrops",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year gold sequin backdrop and balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Backdrop Decoration in Bangalore | 2027 Ideas",
+    "metaDescription": "New Year Backdrop Decoration in Bangalore. Explore 12 ideas including a square inside the photo, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year backdrop decoration in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "At most house parties, friends ask for their photos on WhatsApp right after posing. Nobody wants to waste the next morning cropping out messy corners. A wall planned for a regular phone camera saves you all that editing. On 31 December 2026, everyone will be counting down to welcome 2027, giving New Year Eve a natural photo theme. If you want New Year Backdrop Decoration in Bangalore made for quick candid phone shots, pick one of these twelve ideas to match how your guests spend the night.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. Countdown steps with coral highlights: Set three balloon bunches stepping down from tall to short with bold paper numbers for 3, 2, and 1. Leave extra room near the last cluster for a bright Happy New Year sign, and hang a plain curtain behind everything to hide busy wall lines.",
+          "2. Ocean blue bubble ribbon: Run a loose wave of small ocean blue balloon clusters across the wall, leaving little gaps like pauses in a song. Ask a guest in light-coloured clothes to test the spot so you can check for harsh wall shadows.",
+          "3. A square inside the photo: Place four small balloon corners around a plain centre, tucking 2027 just inside the top edge. Snap a normal picture and test a square profile crop right away. If any edge gets sliced off, bring the corners slightly closer in.",
+          "4. Citrus slice in white and coral: Build a bright semicircle of white and coral balloons with thin paper lines radiating from the centre to the rim. Keep the neatest part inside a square crop, and add a small card asking guests to name the first food they want to eat in January.",
+          "5. Coral and ocean blue falling star: Start with one foil star and trail smaller balloons in a relaxed diagonal, shifting from coral into ocean blue as you go right. End the tail cleanly before the next colour patch, and allow extra width for friends leaning in at the last moment.",
+          "6. White ice cream scoops stack: Pile three shades into a rounded balloon cluster over a paper cone with a crisscross pattern. Keep the main body white and save ocean blue for tiny accents. Check your phone screen edges so nothing gets cut off, and name each scoop after a flavour to try in January.",
+          "7. Split 2027 blocks with coral accents: Pair the first two digits and give the last two their own block beside them on the same line, highlighted with coral touches. Two friends can stand side by side pointing at one half each. Leave a clean gap at face height for whoever stands closest.",
+          "8. White and coral vinyl record sleeve: Draw faint circles on a dark paper disc and frame one quarter with mixed-size white and coral balloons. Write a favourite party song right in the middle, and take a flash-free trial photo to spot glare points.",
+          "9. Wishbone branch in ocean blue and white: Begin with one balloon stem and split it into two equal branches—one for an old habit to keep and one for something new to try in 2027. Have couples step slightly forward for a softer background in close portraits.",
+          "10. Bright comet with white tail bands: Give one large round balloon a sweeping tail of three narrowing bands with strips of bare wall between them. Take an eye-level portrait to check the headroom above taller guests.",
+          "11. Planet orbit in white and ocean blue: An even blend of white and ocean blue gives the wall a lively rhythm from across the room. Place varied round balloons along a gently curved paper orbit around a central sun, giving one planet a slim paper ring. Test both seated and standing shots.",
+          "12. Open heart outline against coral: Bring two rounded balloon curves towards each other with a slight gap at the bottom point. Try one straight-on photo from the middle and another angle beside your main light to compare skin tones."
+        ]
+      },
+      {
+        "id": "pricing-for-new-year-backdrop-decoration-in-bangalore",
+        "heading": "Pricing for New Year Backdrop Decoration in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "Use these package rates as a starting guide for a candid phone backdrop. Discuss your exact design with Event Wala Dost first—including any paper bits you plan to make yourself—and confirm the final quote and inclusions together.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirming a slot takes a 50% advance, with the rest paid after work. Service is available across Bangalore. Share an example of the crop you like when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-the-setup-works-on-party-day",
+        "heading": "How the setup works on party day",
+        "level": 2,
+        "paragraphs": [
+          "Send a wide shot of the chosen wall along with your guest arrival time. Agree on the design and entry timing with the team, and clear the floor space on the day so decorators can work smoothly. Test your normal camera with zero filters, checking frame edges for stray bags or chair backs before tweaking colours. Most setups take 30-90 minutes, leaving time for a quick test shot."
+        ]
+      },
+      {
+        "id": "lock-in-your-december-slot",
+        "heading": "Lock in your December slot",
+        "level": 2,
+        "paragraphs": [
+          "Ready to plan New Year Backdrop Decoration in Bangalore for 31 December 2026? Call Event Wala Dost on 9602060414 with your favourite reference picture handy. December dates fill quickly, so booking early helps. Ask about a square inside the photo or share your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we get clean photos without editing later?",
+        "answer": "Clear clutter from the corners of the frame and check that faces catch steady room light before the first shot."
+      },
+      {
+        "question": "What fixes bright glare on foil numbers?",
+        "answer": "Move the phone slightly off centre until the light bounces away from the lettering."
+      },
+      {
+        "question": "Do we need portrait mode for quick candid shots?",
+        "answer": "No, the standard camera works well when the wall is tidy and faces are evenly lit."
+      },
+      {
+        "question": "Can 2027 fit neatly into a square profile picture?",
+        "answer": "Keep the digits close to where people stand and preview a square crop before finalizing the height."
+      },
+      {
+        "question": "Where should guests leave bags during photos?",
+        "answer": "Set aside one chair outside the camera view so bags never creep into the background between groups."
+      },
+      {
+        "question": "What helps guests give relaxed, natural smiles?",
+        "answer": "Ask friends to share one favourite moment from 2026 while someone snaps candid frames."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-arch-decoration-in-bangalore",
+      "new-year-balloon-decoration-ideas-in-bangalore",
+      "new-year-decoration-for-house-party-in-bangalore",
+      "new-year-decoration-in-bangalore",
+      "new-year-decoration-price-in-bangalore",
+      "new-year-eve-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "new-year-backdrop-decoration-in-chandigarh",
+    "title": "New Year Backdrop Decoration in Chandigarh",
+    "excerpt": "New Year Backdrop Decoration in Chandigarh. Explore 12 ideas including a pair of expanding brackets, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh New Year Backdrops",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year gold sequin backdrop and balloon decoration in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Backdrop Decoration in Chandigarh | 2027 Ideas",
+    "metaDescription": "New Year Backdrop Decoration in Chandigarh. Explore 12 ideas including a pair of expanding brackets, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year backdrop decoration in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "One photo wall has to work surprisingly hard at a family party. A couple looks tiny against a long empty wall, yet five minutes later six cousins squeeze into the same spot and suddenly it feels cramped. Mark 31 December 2026 for New Year Eve—your first midnight clicks will kick off 2027. If you are planning New Year Backdrop Decoration in Chandigarh, a flexible wall that handles both close couple portraits and full family groups makes life much easier. Here are twelve practical ways to put it together.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. Rose gold and white bookends: Place two upright balloon columns with softly rounded tops on either side of a short greeting. Show Goodbye December before midnight and switch to Hello January after twelve. A plain curtain behind the columns hides textured wall lines cleanly.",
+          "2. Wishing pocket with mauve highlights: Fold a large paper pocket onto the wall with balloons floating up from the opening like bubbles. Framing a small patch of rose gold near the centre with mauve gives clean contrast. Let guests drop in notes to open at the end of 2027, and run a no-flash test photo to catch glare.",
+          "3. A pair of expanding brackets: Put two tight paper brackets close around a compact 2027 card in the centre, then place two wider balloon brackets near the far wall ends. Couples fit cleanly inside the inner marks, while large family groups spread out to the outer brackets.",
+          "4. Mauve scalloped border: Join tiny downward curves of balloons in a horizontal row like a festive tablecloth edge, starting in white on the left and shifting smoothly into mauve on the right. Write a short wish under each dip, and test photos from straight ahead as well as beside the main room light.",
+          "5. Rose gold and mauve snow globe: Outline a clear circle using small rose gold balloons over a wide plain card base, adding tiny white paper flecks inside like snow. Leave empty background space beside the globe if you plan to add a caption when sharing photos.",
+          "6. Confetti burst against rose gold: Scatter tiny round shapes around three larger balloon clusters so it looks like freshly tossed confetti. Build in extra side width for friends and relatives who lean into the frame at the last second.",
+          "7. Giant exclamation mark in mauve and white: Shape a tall column tapering towards the bottom with a separate round dot underneath, using mauve for broad sections and white for smaller accents. Add We Made It beside the line for the first group shot after twelve, and ask someone in a pale outfit to check for shadows.",
+          "8. Piano keys with white balloon notes: Alternate long pale strips with short dark ones across the wall, placing round balloon notes above the keys spaced like a familiar chorus. Check both a seated photo and a standing shot before finalizing.",
+          "9. Rose gold and mauve angel wings: Spread two balloon wings outwards from an open middle with longer rows near the top, keeping the best details inside a square profile crop. Ask each guest where they would fly first in 2027 while clicking their portrait.",
+          "10. Stacked gift boxes with white bows: Sketch a few gift boxes of different heights on plain card and top each box with two small balloon loops like bows. Leave a plain breathing gap at face height for whoever stands nearest the wall.",
+          "11. Ladder stepping into January: Arrange short horizontal balloon rows with even gaps like ladder rungs, accented with mauve, using small paper numbers counting up towards the new year. Glance at the sides of your phone screen to see where anything gets cropped out.",
+          "12. Checkerboard wall with white accents: Alternate square paper patches with round white balloons in a compact game-board grid. Take an eye-level test portrait to confirm comfortable space above everyone's head."
+        ]
+      },
+      {
+        "id": "package-options-for-new-year-backdrop-decoration-in-chandigarh",
+        "heading": "Package options for New Year Backdrop Decoration in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "Before picking a package for your flexible portrait wall, tell Event Wala Dost which part of the setup matters most. These ideas are starting points, so confirm the exact items and final cost for your space beforehand.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Booking requires a 50% advance, with the rest paid after work. The team works across Chandigarh. Mention the biggest group size you expect when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-runs-on-the-day",
+        "heading": "How setup runs on the day",
+        "level": 2,
+        "paragraphs": [
+          "Record a short phone walk through your room and share the clip to finalize colours, details, and arrival time. Keep someone available to show the decorators the exact wall. Mark the centre for couples and the outer edges for full family shots, keeping enough detail in the middle so solo pictures still feel complete. Most setups take 30-90 minutes, so review the finished wall together once done."
+        ]
+      },
+      {
+        "id": "reserve-your-new-year-date",
+        "heading": "Reserve your New Year date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year Backdrop Decoration in Chandigarh for 31 December 2026? Call Event Wala Dost on 9602060414 and share the look you want. Book early because December dates fill fast. Ask about a pair of expanding brackets or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do couples know where to stand in the middle?",
+        "answer": "Use a simple floor reference like a rug edge or tile line that both people can spot right away."
+      },
+      {
+        "question": "Can a group of eight fit against a modest wall?",
+        "answer": "Arrange guests in two staggered rows and double-check that every face has a clear view to the lens."
+      },
+      {
+        "question": "Where should the main decorative highlight sit for close portraits?",
+        "answer": "Keep it slightly above shoulder level on one side right where a couple naturally stands."
+      },
+      {
+        "question": "Will a wide wall feel empty with just one guest?",
+        "answer": "Step closer with your phone and frame that person right beside the central detail."
+      },
+      {
+        "question": "How can we stop outfits from clashing with the wall?",
+        "answer": "Share your main outfit shades while picking colours and leave a neutral space in the middle."
+      },
+      {
+        "question": "Which family portrait should we finish first?",
+        "answer": "Take the seated group shot first before anyone starts shifting chairs around."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-arch-decoration-in-chandigarh",
+      "new-year-balloon-decoration-ideas-in-chandigarh",
+      "new-year-decoration-for-house-party-in-chandigarh",
+      "new-year-decoration-in-chandigarh",
+      "new-year-decoration-price-in-chandigarh",
+      "new-year-eve-decoration-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "new-year-backdrop-decoration-in-jaipur",
+    "title": "New Year Backdrop Decoration in Jaipur",
+    "excerpt": "New Year Backdrop Decoration in Jaipur. Explore 12 ideas including a carved border in paper, plus package prices and setup tips for 2027.",
+    "category": "Jaipur New Year Backdrops",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year gold sequin backdrop and balloon decoration in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Backdrop Decoration in Jaipur | 2027 Ideas",
+    "metaDescription": "New Year Backdrop Decoration in Jaipur. Explore 12 ideas including a carved border in paper, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year backdrop decoration in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "A carved wooden door looks great in photos until someone swings it open right in the middle of your family shot. Leaving the moving door alone and decorating the fixed wall panel beside it solves that headache immediately. New Year Eve lands on 31 December 2026 as we get ready to welcome 2027. If you are planning New Year Backdrop Decoration in Jaipur next to a carved door, use the woodwork as warm side texture alongside your balloons. Here are twelve ways to dress up the fixed space you already have.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. Bronze and forest green winding road: Curve two fine lines of small bronze balloons together around a paper sign reading Next Stop 2027. Add a tiny milestone marker for the end of December just before the last bend, and leave a plain gap at face height for guests standing closest.",
+          "2. Open paper envelope against bronze: Cut the flap of an open envelope and cluster small balloons floating out from inside. For a clean two-tone balance, let forest green cover roughly half as much space as bronze. Check headroom with an eye-level shot, and ask friends for the opening line of a letter to themselves next December.",
+          "3. A carved border in paper: Copy one simple curve from your wooden door onto plain paper and repeat it down the panel edge with a tiny balloon between each repeat. Leave a strip of the real carved door visible next to it so guests spot where the pattern came from.",
+          "4. Forest green and ivory split circle: Build two halves of a balloon ring and nudge one half slightly higher, using the gap between them for a single line of text. Try a straight-on shot from the middle first, then test an angle beside the main light.",
+          "5. Ivory and bronze city skyline at night: Place large blocks of ivory next to bronze for bold contrast, cutting uneven paper rooftops with pale balloons suggesting a rising moon. Drawing tiny windows helps the skyline show clearly in photos, and empty space above leaves room for captions.",
+          "6. Paper plane trail with forest green accents: Fold a paper plane, draw a dotted curling flight path behind it, and follow the curve with balloon pairs. Add a handwritten midnight boarding time underneath, and test both seated and standing portraits.",
+          "7. Bronze crescent moon curve: Build a fuller middle on a balloon arc and let both ends taper down to neat points against bronze tones. Ask a friend in pale clothes to stand in front so you can check for wall shadows early.",
+          "8. Ring of memories with forest green touches: Place small photo prints from 2026 in a circle, tucking balloon pairs between pictures and putting a shared wish for 2027 in the middle. Leave a little extra width on the sides for friends leaning in at the last moment.",
+          "9. Calendar flip page in ivory and bronze: Write 1 January on a square card and add two small balloon pairs across the top like calendar rings. Fold one corner up to reveal a short goodbye to 2026 underneath, keeping the key detail inside a square profile crop.",
+          "10. Initials mosaic with ivory details: Draw big block letters on card and trace parts of them with little balloon dots using the initials of a shared New Year wish so friends can guess the words. Hang a plain curtain behind it to hide busy wall textures.",
+          "11. Satin fabric fold with forest green touches: Let the natural fold of draped cloth guide a line of balloons in growing sizes, showing bits of fabric between clusters. Use a broad bronze band between two forest green sections, and click a flash-free test shot to check for glare.",
+          "12. Lucky seven with forest green highlights: Highlight the final digit of 2027 with a trail of small bubbles following its sloping stroke. Have two people step slightly forward in close portraits for a softer background behind them."
+        ]
+      },
+      {
+        "id": "budgeting-for-new-year-backdrop-decoration-in-jaipur",
+        "heading": "Budgeting for New Year Backdrop Decoration in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "When setting up a portrait panel near a carved door, point out what furniture or woodwork already sits there. Ask Event Wala Dost to confirm exact package items and total pricing before paying.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirm your booking with a 50% advance and pay the rest after work. In Jaipur, service is available in areas including Durgapura and Vidhyadhar Nagar. Share a photo of the fixed panel when discussing your layout."
+        ]
+      },
+      {
+        "id": "how-setup-happens-at-your-home",
+        "heading": "How setup happens at your home",
+        "level": 2,
+        "paragraphs": [
+          "Send your date, address, and a wide photo taken from across the room. Once the layout is agreed, let the team know who will open the door, and keep furniture positioned before balloon work starts. Leaving a narrow strip of wood visible along one edge ties the setup naturally to the room. Setup usually takes 30-90 minutes, giving you time to inspect the view from the entrance."
+        ]
+      },
+      {
+        "id": "book-early-for-december",
+        "heading": "Book early for December",
+        "level": 2,
+        "paragraphs": [
+          "Ready to arrange New Year Backdrop Decoration in Jaipur for 31 December 2026? Book early with Event Wala Dost on 9602060414 because December dates fill quickly. Ask about a carved border in paper or describe your own layout idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How much of the carved door should show?",
+        "answer": "One slim vertical strip usually adds nice texture without stealing focus from people's faces."
+      },
+      {
+        "question": "Can the door still open normally all evening?",
+        "answer": "Yes, keep every balloon and paper accent on the fixed wall strictly outside the door's swing path."
+      },
+      {
+        "question": "Will wood grain look too busy behind portraits?",
+        "answer": "Put a plain solid colour next to the wood and keep small lettering on a clean background."
+      },
+      {
+        "question": "How should couples pose next to the panel?",
+        "answer": "Angle their shoulders slightly towards the open side of the room so both faces get balanced light."
+      },
+      {
+        "question": "What if the door handle appears in every shot?",
+        "answer": "Shift the camera slightly towards the decorated panel and crop a bit tighter before moving furniture."
+      },
+      {
+        "question": "Should the greeting curve like the wood carving?",
+        "answer": "A straight line stays much easier to read beside busy woodwork curves."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-arch-decoration-in-jaipur",
+      "new-year-balloon-decoration-ideas-in-jaipur",
+      "new-year-decoration-for-house-party-in-jaipur",
+      "new-year-decoration-in-jaipur",
+      "new-year-decoration-price-in-jaipur",
+      "new-year-eve-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "new-year-backdrop-decoration-in-pune",
+    "title": "New Year Backdrop Decoration in Pune",
+    "excerpt": "New Year Backdrop Decoration in Pune. Explore 12 ideas including a portrait inside a landscape, plus package prices and setup tips for 2027.",
+    "category": "Pune New Year Backdrops",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year gold sequin backdrop and balloon decoration in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Backdrop Decoration in Pune | 2027 Ideas",
+    "metaDescription": "New Year Backdrop Decoration in Pune. Explore 12 ideas including a portrait inside a landscape, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year backdrop decoration in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "Hold your phone vertically for a quick reel and both ends of a wide party banner vanish. Flip the phone sideways and suddenly half the shot is bare ceiling paint. When friends are shooting clips all night on New Year Eve, 31 December 2026, to welcome 2027, your wall has to cooperate with both screens. If you are planning New Year Backdrop Decoration in Pune with short videos and family photos in mind, start by building a layout that works upright and wide. Below are twelve fresh ideas you can fit into your room.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. Silver and black theatre curtain: Arrange two flowing balloon swags pulled back from the centre like stage drapes right before curtain rise, shifting smoothly from silver on the left into black on the right. Pin a card reading Opening Night of 2027 between the folds, keeping the best details inside a square profile crop.",
+          "2. Midnight postcard in black and gold: Letter a cheerful greeting across a crisp rectangle on the wall and cluster tiny black balloons in the top corner like a postage stamp, paired with warm gold touches. Invite guests to sign the card before midnight, and check both seated and standing frames beforehand.",
+          "3. A portrait inside a landscape: Place a slim inner balloon frame nested right inside two wider outer stripes. Put 2027 inside the inner frame and split a short message outside each outer stripe. That way upright videos capture the year cleanly while horizontal group photos grab the full greeting.",
+          "4. Turning pinwheel with silver details: Spiral four short curved balloon arms around a tight circular centre so each arm displays one digit of 2027 in order. Hanging a plain backdrop cloth behind the pinwheel hides uneven plaster or wall switches in close clips.",
+          "5. Paper boat on gold waves: Fold a generous paper boat with 2027 written across its sail like a destination, then build two gentle waves of small balloons below the hull. Keep mostly gold clusters punctuated by a single silver balloon every few pieces, testing both straight-on and side-lit angles.",
+          "6. Silver and black fireworks burst: Cluster small star accents around a larger balloon and repeat the burst in two different sizes so the wall feels lively. Tuck a single bold 2027 in the open pocket between bursts, and ask someone wearing light clothes to stand in front to check shadows.",
+          "7. Pair of cherries in silver and black: Pair two round silver balloons beneath curved black paper stems joining at the top, labelling them December and January for a fun two-friend pose. Leave extra breathing room on either side for guests who jump into videos unexpectedly.",
+          "8. Gold footprints with black hints: Combine one oval balloon with tiny round dots to form footprints stepping into January, then write one small goal for the new month right beneath them. Film an eye-level clip to make sure nobody's hair brushes the top edge.",
+          "9. Midnight clock at twelve: Space twelve small balloon dots around an invisible clock face with paper hands pointing straight up to midnight, finished with silver highlights. At twelve, gather everyone beneath the dial with both arms raised like clock hands, and step couples slightly forward for softer portrait depth.",
+          "10. Paper crown in silver and black: Separate two silver sections with a sharp black band and line up three bold triangles, capping every high point with a tiny round balloon. Leave the zone at face height clear, and snap a fun clip crowning whichever guest recalls the funniest story from 2026.",
+          "11. Fluffy cloud and raindrops against black: Gather pale balloons into a soft cloud outline over a dark backdrop with small paper raindrops hanging underneath. Preview the setup through your phone camera edges so no raindrop gets clipped off.",
+          "12. Accordion rosette with black accents: Pleat a long strip of card like a folding fan and open it into a crisp rosette tucked behind a tight balloon cluster. Leave an open band of plain wall beside it if you plan to add text overlays on short videos."
+        ]
+      },
+      {
+        "id": "costs-for-new-year-backdrop-decoration-in-pune",
+        "heading": "Costs for New Year Backdrop Decoration in Pune",
+        "level": 2,
+        "paragraphs": [
+          "Jot down a quick wish list for your video-friendly wall and circle the single element you care about most. Walk through that list with Event Wala Dost so you get a clear final price and know exactly what is included.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Locking your date requires a 50% advance, with the rest paid after work. Bookings are open across Pune. Mention whether you shoot mostly vertical clips or wide shots when discussing the design."
+        ]
+      },
+      {
+        "id": "how-the-setup-gets-done",
+        "heading": "How the setup gets done",
+        "level": 2,
+        "paragraphs": [
+          "Call with the hour you need everything ready, describe the room, and send a quick picture showing nearby furniture and doors. Once you settle on the layout and entry timing, clear the floor while the team works. Sketch a tall central rectangle first so your greeting stays safely inside vertical shots while outer details act as extras for wide frames. Most setups run 30-90 minutes, leaving time for a walk-through before guests arrive."
+        ]
+      },
+      {
+        "id": "plan-before-december-fills-up",
+        "heading": "Plan before December fills up",
+        "level": 2,
+        "paragraphs": [
+          "Need support with New Year Backdrop Decoration in Pune for 31 December 2026? Ring Event Wala Dost on 9602060414 with your venue and preferred date. December schedules tighten quickly, so early booking helps. Ask about a portrait inside a landscape or share your own concept."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should we film upright or sideways first?",
+        "answer": "Shoot upright first if friends want quick reels, then rotate the phone horizontally for full group pictures."
+      },
+      {
+        "question": "How much empty wall should sit above people's heads?",
+        "answer": "Keep a small breathing gap above everyone's hair while making sure the top greeting stays fully inside the shot."
+      },
+      {
+        "question": "Can a long banner still look good in vertical videos?",
+        "answer": "Keep a short punchy core phrase right in the middle so it still makes complete sense if the outer sides crop out."
+      },
+      {
+        "question": "Where should guests stand for full-length party clips?",
+        "answer": "Pick a straight unobstructed path back from the wall and double-check that shoes stay visible on screen."
+      },
+      {
+        "question": "Does the wall have to be completely symmetrical?",
+        "answer": "Not necessarily—a heavier decorative cluster on one side looks great when the person poses slightly towards the quieter side."
+      },
+      {
+        "question": "How do we leave clean space for on-screen captions?",
+        "answer": "Keep one calm strip of plain wall visible either just above or right beside the main subject."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-arch-decoration-in-pune",
+      "new-year-balloon-decoration-ideas-in-pune",
+      "new-year-decoration-for-house-party-in-pune",
+      "new-year-decoration-in-pune",
+      "new-year-decoration-price-in-pune",
+      "new-year-eve-decoration-in-pune"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-arch-decoration-in-ahmedabad",
+    "title": "New Year Balloon Arch Decoration in Ahmedabad",
+    "excerpt": "New Year Balloon Arch Decoration in Ahmedabad. Explore 12 ideas including an arch with a distant centre, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad New Year Balloon Arches",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year black and gold balloon arch decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Arch Decoration in Ahmedabad | 2027 Ideas",
+    "metaDescription": "New Year Balloon Arch Decoration in Ahmedabad. Explore 12 ideas including an arch with a distant centre, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon arch decoration in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "When guests walk down a long passage towards your living room, they see your party decor long before they step inside. From twenty feet away, a balloon arch sits very differently than it looks when you stand right underneath it. Circle 31 December 2026 for New Year Eve—those first clicks right after midnight will open 2027. If you are thinking through New Year Balloon Arch Decoration in Ahmedabad for a hall with a long entrance sightline, these twelve ideas help you design a curve that welcomes people from down the corridor.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. Emerald green and gold hourglass: Meet two triangular balloon clusters at their tips with a slim trail of small dots running straight through the centre. Place this hourglass motif as a tidy accent tucked inside the upper curve of your arch.",
+          "2. City skyline at night with gold accents: Cut jagged paper rooftops along the lower edge and float pale balloons overhead like a midnight moon, adding the first date of January below the roofs. Sweep a bold half-arch rising up from the right side to pull eyes straight towards the skyline.",
+          "3. An arch with a distant centre: Walk to the far end of your corridor while a family member holds a paper star where the room looks centred from that spot. Plan the peak of your emerald arch around that visual midpoint, then double-check walking clearance once you step inside.",
+          "4. Paper plane trail in white and gold: Fold a crisp paper aeroplane, trace a dotted curving flight line behind it, and pair small balloons along the turn. If your arch marks the doorway connecting two rooms, sketch how it looks from both sides before fixing positions.",
+          "5. Giant exclamation mark with emerald green touches: Build a tall vertical strip narrowing towards the base with a crisp round dot sitting beneath it, paired with a brief handwritten cheer. Position this bold graphic right on the inner wall framed through the middle of your arch.",
+          "6. Stack of ice cream scoops in gold and emerald green: Notice how a thin ribbon of emerald green sharpens a rich field of gold. Stack three rounded shades atop a crisscross paper cone, labelling each scoop with a flavour to taste in January, and tuck it just past the shorter end of a deep one-sided arch.",
+          "7. Fireworks burst against crisp white: Arrange tiny paper stars around a fuller central balloon at two distinct scales, adding stray paper dots like drifting sparks. Wrap the whole scene inside a slim arch tracing the outline of your wall cleanly.",
+          "8. Pearl necklace dip with white accents: String nearly identical balloons along a soft swooping curve like pearls resting on a tabletop, placing one oversized round balloon in the middle like a pendant. Leave a narrow ribbon of bare wall between the motif and the arch's inner rim.",
+          "9. Wishbone split in gold and emerald green: Start a single line of balloons and branch it smoothly into two equal arms—using small gold runs broken up by one emerald green balloon every few spots—with a separate 2027 wish at each tip. Anchor it near the bottom of one side under a gentle arch overhead.",
+          "10. Initials mosaic with white highlights: Sketch bold block letters on card and outline selected strokes with tiny balloon dots representing the initials of a shared New Year wish so guests can guess it. A wide, low arch curving overhead suits walls with lower ceilings.",
+          "11. Midnight bell with white details: Form a curved upper dome widening out towards the bottom row of balloons, finished with one small round clapper hanging below the centre. Position the highest point of your arch just slightly left of the bell for casual balance.",
+          "12. Festive party hat against white: Taper balloons into a sharp triangle topped with a round pompom and a big numeral 7 pinned on front like a badge for the upcoming year. Pair smooth white balloons with touches of emerald green, tucking a compact version against the fuller side of an uneven arch."
+        ]
+      },
+      {
+        "id": "pricing-guide-for-new-year-balloon-arch-decoration-in-ahmedabad",
+        "heading": "Pricing guide for New Year Balloon Arch Decoration in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Treat these package figures as a practical baseline while mapping out your long hallway view. Review the full design with Event Wala Dost—especially if you plan to add handmade paper details—and confirm exact inclusions and final cost upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirming your arch takes a 50% advance upfront, and you clear the balance once installation finishes. Event Wala Dost serves homes and venues across Ahmedabad. Send a straight-on photograph taken down the passage while planning your curve."
+        ]
+      },
+      {
+        "id": "how-your-arch-gets-installed",
+        "heading": "How your arch gets installed",
+        "level": 2,
+        "paragraphs": [
+          "Share your party date, address, and one photo snapped from the far side of the room. Once the layout is agreed, tell the team who will open up and put furniture in place before balloons go up. Click two test views—one from the far end of the corridor and one right at the doorway—so the arch peak lines up cleanly. Most setups take 30-90 minutes, leaving time for a quick check together once finished."
+        ]
+      },
+      {
+        "id": "book-your-new-year-arch",
+        "heading": "Book your New Year arch",
+        "level": 2,
+        "paragraphs": [
+          "Ready to organize New Year Balloon Arch Decoration in Ahmedabad for 31 December 2026? Speak with Event Wala Dost on 9602060414 soon, since late December slots fill quickly. Ask about an arch with a distant centre or share your own layout."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What catches a guest's eye first from down the hall?",
+        "answer": "Usually the outer silhouette of the curve. Take a photo from the far corridor end to check whether that outline reads cleanly."
+      },
+      {
+        "question": "How do we align the arch peak with our entryway?",
+        "answer": "Snap a straight view right down the passage and mark where the visual centre lands on your photo."
+      },
+      {
+        "question": "Can small greeting text be read from twenty feet away?",
+        "answer": "Stick to one short word in thick, bold lettering and test legibility from the far end of the corridor."
+      },
+      {
+        "question": "Does a thick, deep arch work inside a narrow passage?",
+        "answer": "Check remaining walking width first—a flatter arch tucked neatly against the room wall is often far more comfortable."
+      },
+      {
+        "question": "What if a bedroom or kitchen door opens halfway down the corridor?",
+        "answer": "Keep that door's full swing area completely unobstructed and set your balloon arch past that point."
+      },
+      {
+        "question": "Should we take group photos inside the passage itself?",
+        "answer": "Shift larger groups inside the main room so guests walking in never get stuck in the hallway."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-ahmedabad",
+      "new-year-decoration-for-house-party-in-ahmedabad",
+      "new-year-decoration-in-ahmedabad",
+      "new-year-decoration-price-in-ahmedabad",
+      "new-year-eve-decoration-in-ahmedabad",
+      "new-year-party-decoration-at-home-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-arch-decoration-in-bangalore",
+    "title": "New Year Balloon Arch Decoration in Bangalore",
+    "excerpt": "New Year Balloon Arch Decoration in Bangalore. Explore 12 ideas including a book spine arch, plus package prices and setup tips for 2027.",
+    "category": "Bangalore New Year Balloon Arches",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year black and gold balloon arch decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Arch Decoration in Bangalore | 2027 Ideas",
+    "metaDescription": "New Year Balloon Arch Decoration in Bangalore. Explore 12 ideas including a book spine arch, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon arch decoration in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Two tall bookshelves on either side of a living room wall create a natural alcove right in the middle. Instead of hiding all your books behind heavy drapes, a gentle balloon curve across that gap can frame the upcoming year cleanly. New Year Eve arrives on 31 December 2026 as we close out the year and welcome 2027. If you are planning New Year Balloon Arch Decoration in Bangalore between two bookcases, these twelve ideas turn that built-in niche into a warm party focal point.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. Coffee brown and ivory piano keys: Break up rich coffee brown stretches with crisp spots of ivory by alternating long pale paper strips and short dark keys, topped with round balloon notes spelling the opening bars of your favourite countdown track. Repeat a tiny hint of the pattern at the opposite end of your arch to balance both sides.",
+          "2. Lantern string with ivory accents: Space oval coffee brown balloons along an easy curve and cap each with a small paper top so they look like glowing lanterns, each carrying one handwritten word for the next twelve months. Keep a slim ribbon of plain wall separating the lanterns from the inside edge of the arch.",
+          "3. A book spine arch: Line the inner edge of a coffee brown balloon curve with paper book spines, writing a real family memory from 2026 on each title. Finish right between the two real shelves with one crisp blank spine marked 2027 ready to be written.",
+          "4. Scalloped border against copper: Connect tiny downward balloon dips across the space like a trimmed festive cloth, setting one contrasting dot where each curve meets. Nest a smaller version comfortably against the fuller side of an uneven arch.",
+          "5. Ivory and coffee brown split circle: Build two halves of a balloon ring offset slightly in height, balancing ivory and coffee brown evenly for lively rhythm from across the hall. Mark 31 December on one side and 1 January on the other, framed inside a slim arch tracing the wall outline.",
+          "6. Paper crown with ivory highlights: Place three neat triangles side by side with a tiny round balloon crowning each peak, and crown whichever guest remembers the funniest stories from 2026. Sweep a graceful half-arch rising up from the right to guide eyes straight towards the crown.",
+          "7. Copper and ivory confetti stream: Scatter tiny round shapes around three larger clusters as if someone tossed confetti into the air. Tuck this playful detail just past the shorter tail of an arch that curves deeply on the opposite side.",
+          "8. Satin drape fold with copper touches: Follow the gentle swoop of draped fabric with graduated balloons stepping from small to large, keeping 2027 right on the smoothest section so every digit stays readable. Use it as a subtle highlight inside the arch's top bend.",
+          "9. Citrus slice with coffee brown accents: Create a bright balloon semicircle lined with thin paper spokes reaching from centre to rim, adding two little paper leaves on the outer tip. Place this fresh detail near the base of one leg beneath a calmer arch overhead.",
+          "10. Dots and dashes in coffee brown and copper: Alternate a round balloon with a short paper dash along a crisp horizontal strip. Topping this simple rhythm with a wide, shallow arch works neatly when vertical ceiling clearance is modest.",
+          "11. Countdown steps against copper: Arrange three clusters stepping down alongside paper numerals 3, 2, and 1, pairing a bold copper patch at one end with coffee brown at the other. Position the arch peak slightly to the left, and click three rapid shots as friends point down each number before cheering.",
+          "12. First sunrise with copper details: Shape a half-circle of balloons with short paper sunbeams spreading outwards, paired with a card reading First Morning of 2027 for next-day family messages. Place the sunrise right on the centre wall visible through the middle of your arch."
+        ]
+      },
+      {
+        "id": "budget-planning-for-new-year-balloon-arch-decoration-in-bangalore",
+        "heading": "Budget planning for New Year Balloon Arch Decoration in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "When decorating between two bookcases, mention what shelving or lighting already occupies that wall. Check with Event Wala Dost to confirm exact inclusions and total pricing before paying.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "A 50% advance secures your booking, and the remaining balance is paid after work. Bookings are available across Bangalore. Share the narrowest gap between your shelves while planning the curve."
+        ]
+      },
+      {
+        "id": "how-the-team-sets-up-between-shelves",
+        "heading": "How the team sets up between shelves",
+        "level": 2,
+        "paragraphs": [
+          "Call with your target finish time, explain the wall space, and send a photo showing nearby doors and furniture. Confirm your layout and entry timing, then clear the floor area on party day. Measure the tightest distance between bookcases so every shelf remains usable and the balloon curve stays cleanly off the woodwork. Setup usually takes 30-90 minutes, leaving a buffer for a final look before guests knock."
+        ]
+      },
+      {
+        "id": "reserve-your-december-booking",
+        "heading": "Reserve your December booking",
+        "level": 2,
+        "paragraphs": [
+          "Need assistance with New Year Balloon Arch Decoration in Bangalore for 31 December 2026? Ring Event Wala Dost on 9602060414 with your date and venue details. December slots fill fast, so early booking pays off. Ask about a book spine arch or share your own wall idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I measure accurately between uneven bookshelves?",
+        "answer": "Measure the width at bottom, middle, and top heights, then share the tightest number with the decorators."
+      },
+      {
+        "question": "Can the balloon arch lean directly on the wooden shelves?",
+        "answer": "It is better to keep balloons off your furniture and agree on a proper standalone support with the team."
+      },
+      {
+        "question": "What if colourful book spines distract from the 2027 lettering?",
+        "answer": "Step slightly closer with your camera so only a narrow edge of books frames the left and right borders."
+      },
+      {
+        "question": "Where does a greeting sit cleanly beneath a shallow arch?",
+        "answer": "Centre one short line halfway between the arch's peak and the heads of seated guests."
+      },
+      {
+        "question": "Will we still be able to open lower cupboard doors?",
+        "answer": "Yes, leave small side clearance on both legs and swing any cabinet doors open once during planning to test."
+      },
+      {
+        "question": "How can we brighten a recessed alcove between tall shelves?",
+        "answer": "Aim one existing floor or table lamp gently towards the gap and check your screen for dark shadows behind the balloons."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-bangalore",
+      "new-year-decoration-for-house-party-in-bangalore",
+      "new-year-decoration-in-bangalore",
+      "new-year-decoration-price-in-bangalore",
+      "new-year-eve-decoration-in-bangalore",
+      "new-year-party-decoration-at-home-in-bangalore"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-arch-decoration-in-chandigarh",
+    "title": "New Year Balloon Arch Decoration in Chandigarh",
+    "excerpt": "New Year Balloon Arch Decoration in Chandigarh. Explore 12 ideas including a curve that follows the seat, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh New Year Balloon Arches",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year black and gold balloon arch decoration in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Arch Decoration in Chandigarh | 2027",
+    "metaDescription": "New Year Balloon Arch Decoration in Chandigarh. Explore 12 ideas including a curve that follows the seat, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon arch decoration in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "Put a tall, perfectly round balloon arch straight behind a low sofa and every close-up photo ends up looking like your guests are wearing giant halos. Nudge the seating slightly and flatten the curve, and the entire frame suddenly clicks into place. The big countdown falls on 31 December 2026 as we welcome 2027 on New Year Eve. If you are planning New Year Balloon Arch Decoration in Chandigarh around a living room settee, these twelve seated-portrait ideas make your couch the best photo spot in the house.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. Black and gold bookends: Set two vertical balloon clusters with softly rounded tops framing a compact greeting on either side. Placing a wide, low curve above this pairing works wonderfully when wall height above the sofa is limited.",
+          "2. Paper sparkler in black and gold: Use black for the bold core shapes and pick out slim details in gold, surrounding a tight centre with thin card strips bursting outwards like a sparkler. Name each burst after a favourite 2026 highlight, and if the arch bridges two rooms, sketch the curve from both directions first.",
+          "3. A curve that follows the seat: Begin the arch just outside both arms of your settee and soften the top into a wide, relaxed sweep instead of a sharp dome. Leave a calm neutral area directly above the middle cushion, and click your opening shot with two friends leaning towards each other.",
+          "4. Ladder climbing to January with gold highlights: Build horizontal rows of balloons spaced evenly like ladder rungs, marking ten seconds left at the base and midnight right at the top. Sweep a sleek half-arch upward from the right side to draw attention straight towards the countdown ladder.",
+          "5. Champagne and gold bow tie: Balance two compact balloon fans on either side of a smooth round centre—letting champagne carry the bulk while gold acts like a neat trim—and wrap a plain band around the middle like a crisp knot. Tuck this piece near one lower leg under a quieter arch above.",
+          "6. Footprint trail with black touches: Pair an oval balloon with tiny round dots stepping towards January, angling the second footprint slightly outward for lively movement. Keep a narrow strip of plain wall showing between the footprints and the inner rim of your arch.",
+          "7. Drifting paper kite against black: Place four clusters around a crisp paper diamond with a loose trailing string of tiny bows, writing a fresh 2027 hope on every bow. Wrap the entire scene inside a slim arch that follows your wall outline neatly.",
+          "8. Falling star in gold and champagne: Start with one bright foil star and trail smaller gold balloons softly behind it on a slow diagonal against warm champagne tones. Repeat one subtle element at the far end of your arch so both sides feel balanced.",
+          "9. Bubble ribbon with black accents: Run a relaxed wave of small round black clusters punctuated by brief pauses like rests in music, letting the fullest bunch mark the highest crest. Set it just beyond the shorter end of a deep one-sided curve.",
+          "10. Angel wings with black details: Spread two symmetrical groups outwards from an open central gap with longer top rows, and ask guests where they would love to fly first in 2027. Nest a scaled-down pair cleanly against the broader wing of an asymmetric arch.",
+          "11. Champagne paper boat with gold accents: Put big blocks of gold right beside champagne for crisp contrast, folding a wide paper boat named after a destination your group hopes to visit next year over two low waves of tiny balloons. Tuck it neatly inside the arch's upper curve.",
+          "12. Pleated rosette with champagne touches: Fold a paper strip accordion-style and fan it open behind a tidy balloon cluster, turning the centre into a playful badge for the funniest story told in 2026. Position it cleanly on the wall visible through the arch's open middle."
+        ]
+      },
+      {
+        "id": "package-rates-for-new-year-balloon-arch-decoration-in-chandigarh",
+        "heading": "Package rates for New Year Balloon Arch Decoration in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "For a seated settee arch, pick your favourite concept plus one simpler backup, then confirm exact inclusions with Event Wala Dost. One reference image alone never lists every item in a tier.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "A 50% advance confirms your slot, with the rest paid after work. Service is available across Chandigarh. Share your settee's width when discussing the arch layout."
+        ]
+      },
+      {
+        "id": "getting-your-seated-arch-set-up",
+        "heading": "Getting your seated arch set up",
+        "level": 2,
+        "paragraphs": [
+          "Send a wide photo of the sofa wall along with guest arrival times, then lock in colours and entry timing with the team. Clear clutter around the seating on party day so decorators have room to work. Test the curve height against your tallest seated guest and pull the settee slightly forward until there is comfortable breathing space above every head. Setup usually runs 30-90 minutes, leaving time for a quick check before friends arrive."
+        ]
+      },
+      {
+        "id": "book-your-new-year-setup",
+        "heading": "Book your New Year setup",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year Balloon Arch Decoration in Chandigarh for 31 December 2026? Call Event Wala Dost on 9602060414 with your favourite reference picture ready. December dates go fast, so early booking helps. Ask about a curve that follows the seat or describe your own layout."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we stop the arch from looking like a halo behind heads?",
+        "answer": "Slide the sofa slightly forward from the wall and verify a clean visual gap between the curve and the tallest seated guest."
+      },
+      {
+        "question": "Can a low settee pair well with a fairly tall arch?",
+        "answer": "Yes—for family portraits, have a second row of relatives stand behind the sofa to fill the upper height naturally."
+      },
+      {
+        "question": "Where should the arch legs sit beside the sofa arms?",
+        "answer": "Leave comfortable space on both ends so guests can stand up or walk past without brushing balloons."
+      },
+      {
+        "question": "Does the whole arch fit into a tight close-up shot?",
+        "answer": "Save the full sweep for wide shots, and let close-up couple photos feature one neat section of the curve."
+      },
+      {
+        "question": "Does our sofa fabric need to match the balloon colours?",
+        "answer": "Not at all—tossing one matching cushion onto the settee ties the colours together effortlessly."
+      },
+      {
+        "question": "What if our settee has a tall side arm or corner backrest?",
+        "answer": "Build the fuller, heavier side of your balloon arch on the opposite end to keep the visual weight balanced."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-chandigarh",
+      "new-year-decoration-for-house-party-in-chandigarh",
+      "new-year-decoration-in-chandigarh",
+      "new-year-decoration-price-in-chandigarh",
+      "new-year-eve-decoration-in-chandigarh",
+      "new-year-party-decoration-at-home-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-arch-decoration-in-jaipur",
+    "title": "New Year Balloon Arch Decoration in Jaipur",
+    "excerpt": "New Year Balloon Arch Decoration in Jaipur. Explore 12 ideas including a welcome curve beyond the doors, plus package prices and setup tips for 2027.",
+    "category": "Jaipur New Year Balloon Arches",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year black and gold balloon arch decoration in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Arch Decoration in Jaipur | 2027 Ideas",
+    "metaDescription": "New Year Balloon Arch Decoration in Jaipur. Explore 12 ideas including a welcome curve beyond the doors, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon arch decoration in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Double wooden main doors look grand when closed, which makes it tempting to map out an arch right around the outer frame. The trouble starts the moment both shutters swing inwards and squash half your balloons. On 31 December 2026, families and friends will count down together to welcome 2027, giving New Year Eve a clear party focus. If you are planning New Year Balloon Arch Decoration in Jaipur around double entry doors, building the feature just past the shutter swing keeps every balloon safe. Explore these twelve smart options.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. Gold and cream stacked presents: Sketch gift parcels onto plain card and cap each box with two small balloon loops like ribbon bows. Frame the entire arrangement inside a slim arch tracing the room's outer wall neatly.",
+          "2. Wishing pocket with gold highlights: Fold a roomy paper pocket onto the wall and float cream balloons out from the top like light bubbles, letting guests slip in wishes to open at the end of 2027. Tuck this interactive piece cleanly inside the upper bend of your arch.",
+          "3. A welcome curve beyond the doors: Set the tallest peak of your arch over the very first clear wall stretch inside the foyer, tapering black and gold balloons towards a sharp silver 2027. That way the full curve reveals itself dramatically right as the second wooden shutter opens.",
+          "4. Wine red and gold daisy garden: Balance gold heavily on the left against rich wine red on the right, forming blooms with five round balloons circling a compact centre and finishing each flower with two simple paper leaves. If the arch marks a passage between two rooms, plan how it looks from both approaches.",
+          "5. Turning pinwheel in wine red and gold: Sweep four short curved balloon arms around a small circular middle so each spoke holds one digit of 2027 in sequence. Rest this playful graphic at the base of one leg beneath a quieter, lighter arch overhead.",
+          "6. Two halves of 2027 against gold: Group 20 and 27 into separate matching blocks side by side with just a thin break so the year reads instantly. Draw a sweeping half-arch upward from the right to guide eyes straight across both blocks.",
+          "7. Record sleeve with cream touches: Draw fine concentric grooves on a dark paper disc, surround one corner with varied bubble clusters, and write the song you want playing at midnight on the centre label. A wide, shallow curve overhead works well where ceiling clearance is tight.",
+          "8. Hand fan in gold and cream: Spread three sleek colour bands out from one shared cluster like an open fan, pairing a slim stripe of cream against generous gold. Write a favourite 2026 memory along every fold and keep the arch's peak slightly left of centre.",
+          "9. Gold and wine red shooting comet: Pair one oversized round balloon with a sweeping tail built from three narrowing strips in warm gold and deep wine red. Nestle a compact version of this comet neatly against the fuller leg of an asymmetric arch.",
+          "10. Ring of memories with wine red details: Arrange small photo prints in a full circle separated by neat balloon pairs, noting the month each photo was clicked right underneath. Position the circle squarely on the wall visible through the middle of your arch.",
+          "11. Snow globe against wine red: Ring a clean circle with petite balloons atop a broad plain card base, using deep wine red along the rim and warm cream drawing eyes inward. Write 31 December 2026 across the base like a party keepsake, and mirror one tiny detail at the opposite arch end for balance.",
+          "12. Speech bubble for 2027 with wine red accents: Draw a bold rounded oval framing 2027 with a crisp balloon triangle forming its pointed tail so guests look like they are announcing the new year aloud. Tuck it just outside the shorter leg of an arch that sweeps deeply on the opposite side."
+        ]
+      },
+      {
+        "id": "picking-a-package-for-new-year-balloon-arch-decoration-in-jaipur",
+        "heading": "Picking a package for New Year Balloon Arch Decoration in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "List the top details you want near your double doors and underline the single must-have piece. Share that shortlist with Event Wala Dost to lock in exact inclusions and final pricing.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Securing your slot takes a 50% advance, with the rest paid after work. In Jaipur, service is available in areas including Malviya Nagar and Bani Park. Mention the clear space behind both open shutters while planning."
+        ]
+      },
+      {
+        "id": "how-setup-runs-around-double-doors",
+        "heading": "How setup runs around double doors",
+        "level": 2,
+        "paragraphs": [
+          "Walk through the entryway with your phone camera, send the clip, and confirm colours and arrival timing. Ensure someone is home to guide the decorators. Swing both wooden doors wide open first and trace the leftover wall area on a rough sketch—an arch on the neighbouring wall welcomes everyone cleanly. Most setups run 30-90 minutes, leaving room for a quick test picture before guests knock."
+        ]
+      },
+      {
+        "id": "book-ahead-of-december-rush",
+        "heading": "Book ahead of December rush",
+        "level": 2,
+        "paragraphs": [
+          "Want to arrange New Year Balloon Arch Decoration in Jaipur for 31 December 2026? Call Event Wala Dost on 9602060414 and share your doorway photo. December dates fill fast, so booking early keeps your slot safe. Ask about a welcome curve beyond the doors or suggest your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can a balloon arch sit safely past inward-swinging shutters?",
+        "answer": "Yes—simply pick the next clean section of wall once you verify how far both wooden doors travel when fully opened."
+      },
+      {
+        "question": "Which entry measurement should I send first?",
+        "answer": "Share the tightest clear opening width with both doors completely open alongside the available wall height."
+      },
+      {
+        "question": "Will placing the arch on one side look lopsided?",
+        "answer": "Pair it with a crisp greeting or light detail on the opposite side of the entryway to keep visual balance."
+      },
+      {
+        "question": "Do both legs of the arch need to match identically?",
+        "answer": "Not at all—one fuller column frames the arrival nicely while preserving generous walking room for guests."
+      },
+      {
+        "question": "What should we do about an overhead hydraulic door closer?",
+        "answer": "Make sure it appears in your reference photo so the decorators keep moving hardware well clear of balloons."
+      },
+      {
+        "question": "How can we check whether guests will bump the balloons?",
+        "answer": "Walk through holding a serving tray while another family member steps in from outside to test clearance."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-jaipur",
+      "new-year-decoration-for-house-party-in-jaipur",
+      "new-year-decoration-in-jaipur",
+      "new-year-decoration-price-in-jaipur",
+      "new-year-eve-decoration-in-jaipur",
+      "new-year-party-decoration-at-home-in-jaipur"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-arch-decoration-in-pune",
+    "title": "New Year Balloon Arch Decoration in Pune",
+    "excerpt": "New Year Balloon Arch Decoration in Pune. Explore 12 ideas including a painted gap between curves, plus package prices and setup tips for 2027.",
+    "category": "Pune New Year Balloon Arches",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year black and gold balloon arch decoration in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Arch Decoration in Pune | 2027 Ideas",
+    "metaDescription": "New Year Balloon Arch Decoration in Pune. Explore 12 ideas including a painted gap between curves, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon arch decoration in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "If your home already has a rounded plaster archway between the living hall and dining area, half the styling work is done for you. The trick is deciding how much of that built-in curve you want peeking through your balloons. New Year Eve arrives on 31 December 2026 as everyone prepares to welcome 2027. When planning New Year Balloon Arch Decoration in Pune around a curved doorway, echoing the existing architecture feels fresh and uncluttered. Here are twelve ways to dress that opening.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. White and silver film reel: Ease from crisp white on the left into cool silver towards the right while framing square photo prints with dark paper sprocket tabs and round balloon borders. Ask guests to dream up a funny movie title for 2026, and top it with a wide, low arch where ceiling space is modest.",
+          "2. Mint green and white photo strip: Line up three favourite prints from the past year and frame the strip with petite mint green balloons against crisp white. Place the tallest curve of your arch slightly left of the photo strip for an effortless layout.",
+          "3. A painted gap between curves: Run a slim inner row of pale balloons parallel to a fuller outer curve in mint green so the original painted archway shows right between them like neat piping on a pillow. Snap one straight-on photo to double-check even spacing at the highest point.",
+          "4. Silver and mint green theatre curtain: Drape two rounded balloon swags drawn back like stage curtains right before showtime. Position this classic framing right on the inner wall visible cleanly through your rounded opening.",
+          "5. Winding road with silver highlights: Curve two narrow lines of small white balloons together around a paper sign reading Next Stop 2027, tucking a tiny December milestone right before the final turn. Anchor a scaled-down copy against the broader wing of an uneven arch.",
+          "6. Pair of cherries in mint green and white: Join two plump white balloons underneath long curved stems meeting at the top, echoing the fruit in miniature as a light trim. Nestle it as a charming accent inside the arch's top bend.",
+          "7. Lucky seven against mint green: Highlight the last numeral of 2027 with a trail of small bubbles climbing its angled stroke so friends can point right at it for their first January photo. Sketch the arch from both the hall and dining room since guests see both faces.",
+          "8. Crescent moon in silver and white: Use cool silver for the fuller body of a curving crescent and crisp white for delicate details tapering to sharp ends, placing a petite 2027 inside the hollow like a sky map. Outline the whole scene with a trim arch hugging the doorway wall.",
+          "9. Clock striking twelve with silver accents: Arrange twelve small balloon dots in an open ring with sharp paper hands pointing straight up so everyone can pose at midnight with arms raised skyward. Echo one small element at the far end of the arch to tie both sides together.",
+          "10. Fluffy cloud and raindrops with silver hints: Cluster pale balloons into a breezy cloud with paper raindrops floating beneath, writing one new skill you hope to learn in 2027 on a drop. Tuck this piece near the lower end of one leg beneath a calmer arch overhead.",
+          "11. Open heart outline against silver: Separate two silver sections with a crisp white band and curve two generous balloon bunches towards one another, leaving a tiny open notch at the tip for playful portraits looking straight through. Set it just beyond the shorter tail of a deep one-sided arch.",
+          "12. Open envelope with mint green touches: Cut the lifted flap of a crisp envelope so petite mint green balloons appear to spill out, lettering To Our Future Selves across the front. Keep a clean band of bare wall between the envelope and the arch's inner rim."
+        ]
+      },
+      {
+        "id": "pricing-for-new-year-balloon-arch-decoration-in-pune",
+        "heading": "Pricing for New Year Balloon Arch Decoration in Pune",
+        "level": 2,
+        "paragraphs": [
+          "Before choosing a package for a layered curve around a rounded archway, tell Event Wala Dost which part of the doorway you want highlighted. Treat these ideas as inspiration and verify exact items and final rates for your home.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "You pay a 50% advance to lock in the date and pay the remaining half once the arch is complete. Event Wala Dost provides balloon decoration across Pune. Mention the height where your doorway begins curving when discussing the plan."
+        ]
+      },
+      {
+        "id": "how-setup-works-around-a-curved-opening",
+        "heading": "How setup works around a curved opening",
+        "level": 2,
+        "paragraphs": [
+          "Pick your wall, share rough sizes with a clear photo, and finalize shades and timing upfront. Show the decorators any light switches or walkways needing clear access once they arrive. Tracing the existing arch on your phone screen helps keep a crisp strip of bare paint visible between balloon lines. Setup generally runs 30-90 minutes, leaving time to check the sightline from the hall."
+        ]
+      },
+      {
+        "id": "lock-in-your-new-year-slot",
+        "heading": "Lock in your New Year slot",
+        "level": 2,
+        "paragraphs": [
+          "Have a look picked out for New Year Balloon Arch Decoration in Pune on 31 December 2026? Ring Event Wala Dost on 9602060414 early, as December dates fill quickly. Ask about a painted gap between curves or share your own concept."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we let the built-in plaster arch stay visible?",
+        "answer": "Leave an even sliver of painted wall showing all around the cleanest curve of the opening."
+      },
+      {
+        "question": "Do both curves need to share the exact same centre?",
+        "answer": "No—offsetting the balloon arch slightly gives one side extra visual presence without crowding headroom."
+      },
+      {
+        "question": "Which measurements help most for a rounded doorway?",
+        "answer": "Note both the centre ceiling height and the exact height from the floor where the straight wall begins to curve."
+      },
+      {
+        "question": "Can we decorate only the upper curved rim?",
+        "answer": "Check ceiling clearance and safe fixing points with the decorators before committing to a top-only curve."
+      },
+      {
+        "question": "How can we photograph the double curve cleanly?",
+        "answer": "Step back into the adjoining dining room and click straight on so both side pillars stay in frame."
+      },
+      {
+        "question": "Should 2027 hang right inside the archway opening?",
+        "answer": "Placing the year on the far wall visible through the arch keeps everyone's headroom completely clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-pune",
+      "new-year-decoration-for-house-party-in-pune",
+      "new-year-decoration-in-pune",
+      "new-year-decoration-price-in-pune",
+      "new-year-eve-decoration-in-pune",
+      "new-year-party-decoration-at-home-in-pune"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-ahmedabad",
+    "title": "New Year Balloon Decoration Ideas in Ahmedabad",
+    "excerpt": "New Year Balloon Decoration Ideas in Ahmedabad. Try a cushion pattern on a bigger scale and 11 more ideas. See prices and setup tips.",
+    "category": "Ahmedabad New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Ahmedabad | 2027",
+    "metaDescription": "New Year Balloon Decoration Ideas in Ahmedabad. Try a cushion pattern on a bigger scale and 11 more ideas. See prices and setup tips.",
+    "keywords": [
+      "new year balloon decoration ideas in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Living rooms full of colourful embroidered cushions can feel tricky to match with party balloons—until you realise those fabrics already picked your colour scheme for you. Lay three or four favourite covers side by side and notice which shade keeps repeating. As 31 December 2026 arrives for New Year Eve, everyone is getting ready to welcome 2027 with fresh colours. If you want New Year Balloon Decoration Ideas in Ahmedabad inspired by the textiles already in your room, here are twelve warm, home-friendly concepts to try.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. Peacock blue and gold split 2027: Place 20 and 27 as two distinct side-by-side blocks along one clean line so two friends can pose pointing at one half each. Inspect the seams from the main sofa angle where most relatives will sit during the night.",
+          "2. Planet orbit with gold highlights: Run round balloons of mixed sizes along a curved paper orbit circling a bright sun, dividing two gold stretches with a wide band of pink. Label each orbit after a month and ask guests which month excites them most, spacing outer balloons slightly apart for a breezy border.",
+          "3. A cushion pattern on a bigger scale: Borrow a crisp diamond shape right off a favourite cushion cover and recreate it across the wall in pink and blue balloons with small gold paper diamonds tucked in every centre. Hold the actual cushion up during photos so everyone spots the matching pattern immediately.",
+          "4. Garden of daisies in gold and peacock blue: Sketch quick proportions with coloured pencils first so gold and peacock blue stay balanced, grouping five round balloons around a neat middle at two heights. Mix small and medium balloons before placing any oversized ones, and ask guests what they hope to grow in 2027.",
+          "5. Pink and gold open heart: Curve two lush balloon groups towards each other with an open notch at the bottom, leaving clean wall space inside for the date of your first 2027 group portrait. Check that the silhouette stays crisp even when shrunk to a tiny WhatsApp thumbnail.",
+          "6. Confetti scatter with gold touches: Dot tiny round accents around three fuller balloon clusters like newly tossed confetti concentrated near the outside rim. Keep balloons closest to your lettering uniform in size so the greeting reads sharply.",
+          "7. Bookends framing gold: Set two upright rounded columns guarding both ends of a short New Year greeting, leaving tiny breathing slivers of wall visible so each group keeps its crisp outline.",
+          "8. Bow tie with peacock blue details: Build two neat balloon fans flanking a smooth round centre—keeping a calm finish if your sofas already carry lively prints—and pin a small drawn midnight invite right across the knot.",
+          "9. Lucky seven in peacock blue and gold: Highlight the final digit of 2027 with small bubbles trailing along its slope, letting gold hold the broad shape while peacock blue adds crisp detail so friends can point at the seven in January portraits. Check a test balloon beside your drapes so colours do not blend together.",
+          "10. Initials mosaic with gold touches: Draw chunky block letters on sturdy card and follow key lines with small balloon dots. Map out the spacing on paper beforehand so you pick the right size for your largest balloons.",
+          "11. Pleated rosette in gold and pink: Fold a long paper strip like a classic fan and open it into a bold rosette behind a tight balloon cluster, setting 2027 on a neat front disc. Test glossy balloons directly under your overhead bulb before committing to shiny finishes.",
+          "12. Photo strip with gold accents: Line up three 2026 photo prints edged with small peacock blue balloons and gold highlights, using tiny balloons around sharp turns so nothing covers the frame. Write the dates beside all three pictures and end with a note asking where everyone expects to be next December."
+        ]
+      },
+      {
+        "id": "costs-for-new-year-balloon-decoration-ideas-in-ahmedabad",
+        "heading": "Costs for New Year Balloon Decoration Ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "When planning a fabric-inspired balloon wall, pick your top choice plus one simpler backup, then review every inclusion with Event Wala Dost. One reference snapshot never shows the full package breakdown.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirm your slot with a 50% advance and pay the rest after work. Event Wala Dost sets up home and party decorations throughout Ahmedabad. Share a close-up of your favourite cushion or textile detail while planning."
+        ]
+      },
+      {
+        "id": "how-setup-runs-in-your-living-room",
+        "heading": "How setup runs in your living room",
+        "level": 2,
+        "paragraphs": [
+          "Pick the main wall, share rough sizes with a photo, and finalize shades and arrival hours upfront. Point out any switches or doorways needing clear access once decorators arrive. Snap all your favourite cushions lined up together, lift one simple geometric detail to scale up, and keep bare paint separating the fabric from the wall design. Setup mostly takes 30-90 minutes, leaving time for a calm check before guests arrive."
+        ]
+      },
+      {
+        "id": "book-your-new-year-decor",
+        "heading": "Book your New Year decor",
+        "level": 2,
+        "paragraphs": [
+          "Excited to plan New Year Balloon Decoration Ideas in Ahmedabad for 31 December 2026? Call Event Wala Dost on 9602060414 early, because December dates fill up fast. Ask about a cushion pattern on a bigger scale or pitch your own wall idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I pull one colour out of a busy printed cushion?",
+        "answer": "Spot a secondary shade that repeats across two or three cushions and test that single tone against your plain wall."
+      },
+      {
+        "question": "Do striped upholstery fabrics clash with round balloons?",
+        "answer": "Give the stripes a calm patch of wall space and echo their main colour in neat, simple round clusters."
+      },
+      {
+        "question": "What if none of my living room cushions match each other?",
+        "answer": "Gather the closest tones together on one sofa first and use that mini palette as your guide."
+      },
+      {
+        "question": "Should I send fabric photos taken in morning sunlight?",
+        "answer": "Send both a daylight close-up and an evening shot taken under the warm lights you switch on after dinner."
+      },
+      {
+        "question": "How can we feature one treasured embroidered cover?",
+        "answer": "Rest it front and centre on the main sofa while keeping the balloon work directly behind it clean and understated."
+      },
+      {
+        "question": "Do we have to buy balloons in every single colour from the fabric?",
+        "answer": "Two shades pulled from the print are more than enough to create a sharp, cohesive pattern."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-for-house-party-in-ahmedabad",
+      "new-year-decoration-in-ahmedabad",
+      "new-year-decoration-price-in-ahmedabad",
+      "new-year-eve-decoration-in-ahmedabad",
+      "new-year-party-decoration-at-home-in-ahmedabad",
+      "office-new-year-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-bangalore",
+    "title": "New Year Balloon Decoration Ideas in Bangalore",
+    "excerpt": "New Year Balloon Decoration Ideas in Bangalore. Explore 12 ideas including a new leaf for January, plus package prices and setup tips for 2027.",
+    "category": "Bangalore New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Bangalore | 2027",
+    "metaDescription": "New Year Balloon Decoration Ideas in Bangalore. Explore 12 ideas including a new leaf for January, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon decoration ideas in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "If a row of lush indoor plants already hugs your window wall, you might worry there is barely enough empty plaster left for party decor. Actually, those rich green leaves give lighter balloons a gorgeous natural backdrop right out of the gate. Everyone will be counting down on 31 December 2026 to welcome 2027 on New Year Eve. If you are browsing New Year Balloon Decoration Ideas in Bangalore for a plant-filled home, these twelve breezy designs work smoothly around your pots instead of shoving them into another room.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. Winding road with leaf green details: Run two slim, evenly spaced balloon lines curving around a sign reading Next Stop 2027, gathering small cream balloons around one bold leaf green anchor. Keeping balloons near the lettering identical in size gives the text a sharp edge.",
+          "2. Light peach and cream split circle: Build two halves of a balloon ring shifted slightly off-level, marking 31 December on one side and 1 January on the other. Leave tiny gaps of bare wall peeking through so each cluster keeps a crisp shape.",
+          "3. A new leaf for January: Trace the shape of a favourite houseplant leaf onto card, enlarge it beside your real pots, and run pale peach balloons straight up the centre vein. Invite guests to write one small January goal inside each open space between side veins.",
+          "4. Piano keys in light peach and leaf green: Let soft peach carry the bulk while leaf green acts like a crisp border trim, alternating long pale strips with shorter dark keys topped by round balloon notes spelling your countdown song. Compare colour swatches beside your curtains so shades stay distinct.",
+          "5. Cream and leaf green falling star: Pin one crisp foil star high up and trail smaller cream balloons diagonally behind it, writing a 2027 wish along the path in tidy block letters. Inspect the balloon joins from the main sofa angle where guests spend most of the evening.",
+          "6. Speech bubble for 2027 with light peach accents: Outline a wide oval around 2027 with a tiny balloon triangle pointing straight towards whoever poses underneath. Check how shiny foil reacts directly under your room ceiling light before locking the finish.",
+          "7. Theatre curtain with light peach highlights: Sweep two balloon swags parted cleanly from the middle like stage drapes, fastening each gathering bend with a crisp contrasting knot. Blend small and medium sizes first before deciding where larger balloons belong.",
+          "8. Midnight bell against leaf green: Curve a rounded top widening into a fuller lower rim of balloons so the silhouette reads instantly as a bell, relying on tiny balloons around tight corners so crisp edges stay sharp.",
+          "9. Checkerboard grid against cream: Alternate square paper tiles with round balloons like a crisp game board, tucking the four digits of 2027 inside separate squares for guests to spot. Compare cream and leaf green under warm evening bulbs and test how cleanly the grid shows in small photo thumbnails.",
+          "10. Midnight postcard with light peach accents: Letter a brief greeting onto a plain rectangle and bunch petite light peach balloons into the upper corner like a postage stamp, spacing outer balloons slightly apart for an airy finish against the wall.",
+          "11. Dots and dashes in leaf green and light peach: Alternate round balloons with tidy paper dashes across a clean border, tucking four compact year digits inside the open spaces. Sketch rough sizing on paper first so the biggest balloons never overwhelm the dash line.",
+          "12. Open paper envelope with light peach touches: Cut the lifted flap of an envelope so petite leaf green balloons float out like loose notes, blending matte and glossy finishes for gentle visual depth. Ask guests to suggest the first sentence of a note to themselves next December."
+        ]
+      },
+      {
+        "id": "package-pricing-for-new-year-balloon-decoration-ideas-in-bangalore",
+        "heading": "Package pricing for New Year Balloon Decoration Ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "Treat these rates as a practical guide while shaping a plant-friendly indoor display. Review your chosen design with Event Wala Dost upfront—including any paper pieces you plan to prep yourself—so exact items and total cost stay crystal clear.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Securing a date takes a 50% advance, with the rest paid after work. Service covers Bangalore. Mention how tall your indoor plants stand when discussing layout height."
+        ]
+      },
+      {
+        "id": "how-setup-happens-around-indoor-plants",
+        "heading": "How setup happens around indoor plants",
+        "level": 2,
+        "paragraphs": [
+          "Send a wide photo of the window wall along with guest arrival timing, lock in your design and entry slot, and clear loose floor clutter before decorators arrive. Keep your pots resting comfortably where they belong while setting the balloon support just beside them so green leaves still peek between colour clusters. Most setups take 30-90 minutes, giving you time for a quick test picture."
+        ]
+      },
+      {
+        "id": "reserve-your-december-date",
+        "heading": "Reserve your December date",
+        "level": 2,
+        "paragraphs": [
+          "Ready to sort out New Year Balloon Decoration Ideas in Bangalore for 31 December 2026? Call Event Wala Dost on 9602060414 with a quick photo of your space ready. December dates book out fast, so calling early pays off. Ask about a new leaf for January or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can all my plants remain right in their usual pots?",
+        "answer": "Yes—simply arrange visible planters tidily together while keeping the balloon framework on its own separate stand."
+      },
+      {
+        "question": "Will soft pastel balloons show up clearly next to big green leaves?",
+        "answer": "Hold one cream or light peach sample right beside your darkest leaves to test contrast before finalizing shades."
+      },
+      {
+        "question": "How do we keep foliage completely safe from tape or marks?",
+        "answer": "Keep every balloon support separate from branches and leave comfortable reach space to water each pot."
+      },
+      {
+        "question": "Could tall potted leaves block the bottom balloon border?",
+        "answer": "Click a quick picture from your seated sofa height and position the border slightly higher where foliage thins out."
+      },
+      {
+        "question": "Should I slide my tallest planter straight into the middle?",
+        "answer": "Try anchoring it near one outer corner first so the central backdrop stays open for guest faces."
+      },
+      {
+        "question": "What if leaf shadows land right over 2027?",
+        "answer": "Move the numerals onto a clean solid section or angle your nearest floor lamp slightly differently."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-for-house-party-in-bangalore",
+      "new-year-decoration-in-bangalore",
+      "new-year-decoration-price-in-bangalore",
+      "new-year-eve-decoration-in-bangalore",
+      "new-year-party-decoration-at-home-in-bangalore",
+      "office-new-year-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-chandigarh",
+    "title": "New Year Balloon Decoration Ideas in Chandigarh",
+    "excerpt": "New Year Balloon Decoration Ideas in Chandigarh. Explore 12 ideas including silver against a shadow, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Chandigarh | 2027",
+    "metaDescription": "New Year Balloon Decoration Ideas in Chandigarh. Explore 12 ideas including silver against a shadow, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon decoration ideas in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "Silver balloons always look striking inside a dim party shop, yet once you hang them under bright cool tube lights at home, they can wash out almost completely into pale white. Pairing silver with rich charcoal gives every curve real contrast again. Circle 31 December 2026 for New Year Eve—those midnight snapshots will be your very first memories of 2027. If you are exploring New Year Balloon Decoration Ideas in Chandigarh built around silver and charcoal, here are twelve sharp setups that hold up beautifully under bright hall lighting.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. Bright comet with pearl white trails: Anchor one generous round balloon and sweep three slim narrowing bands behind it, highlighting the playful core in charcoal surrounded by soft pearl white. Tuck a brief January message inside the liveliest strip, keeping balloons beside any words equal in size for crisp edges.",
+          "2. Pearl white and charcoal scalloped trim: Link tiny downward balloon dips across the wall like the hem of a celebration cloth, letting just enough bare paint show to outline each cluster. Write a short New Year wish beneath every dip for guests to read as they mingle.",
+          "3. Silver against a shadow: Cut bold oversized 2027 figures out of deep charcoal card and layer crisp silver digits slightly in front so the dark paper peeks out along the lower right like a clean drop shadow. Under harsh ceiling lights, this simple offset keeps every number sharp and readable.",
+          "4. Paper sparkler in pearl white and charcoal: Frame a small dark charcoal hub inside crisp pearl white balloons, then fan slender card strips of staggered lengths outward like a sparkler caught mid-flash. Test rough sizing on scrap paper first so the biggest balloons stay neatly balanced.",
+          "5. City skyline after dark with silver accents: Cut jagged paper roofs across the lower edge with pale balloons floating above like a glowing midnight moon, noting 1 January underneath. Check the wall joins from the side sofa where most guests sit during the party.",
+          "6. Footprint trail in charcoal and silver: Pair oval balloons with small round dots to mimic footprints stepping boldly into January, writing one tiny new-year step right beneath them. Mixing matte and glossy surfaces gives round shapes lively visual depth.",
+          "7. Pearl necklace dip with silver highlights: Curve balloons of uniform size in a relaxed dip like a strand of pearls laid across velvet, hanging a crisp 2027 tag right at the lowest swoop. A smooth matte finish looks especially clean if your living room already has patterned upholstery.",
+          "8. Paper plane trail against pearl white: Fold a sharp paper glider and run paired balloons along a dotted curving flight path—placing pearl white along the outside with silver pulling eyes inward—so the plane nose points into clear space. Preview the design shrunk to a tiny thumbnail to check clarity.",
+          "9. Countdown steps against charcoal: Stack three balloon bunches stepping down beside bold paper numerals 3, 2, and 1 against rich charcoal. Hold a sample shade right next to your living room drapes beforehand to confirm the two tones stay distinct.",
+          "10. Record sleeve with pearl white trim: Draw thin grooves onto a dark circular card and hug one quarter with varied balloons, choosing tiny sizes around curved edges so the crisp disc shape never disappears.",
+          "11. Ladder climbing into January: Space short horizontal rows evenly up the wall in silver and charcoal, marking ten seconds left at the bottom rung and midnight right at the top. Set outer balloons slightly apart for an airy finish along the edge.",
+          "12. Paper crown with charcoal touches: Line up three crisp triangles with a taller centre peak, capping every point with a tiny round balloon. Test metallic pieces under your normal ceiling bulb before locking in shiny finishes."
+        ]
+      },
+      {
+        "id": "package-tiers-for-new-year-balloon-decoration-in-chandigarh",
+        "heading": "Package tiers for New Year Balloon Decoration in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "Before picking a package for your silver and charcoal setup, let Event Wala Dost know which single highlight matters most. Treat these twelve concepts as starting ideas and verify exact items and total cost for your hall upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirming a booking requires a 50% advance, with the rest paid after work. The team covers venues across Chandigarh. Mention the exact surface finish you want on 2027 when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-happens-in-your-hall",
+        "heading": "How setup happens in your hall",
+        "level": 2,
+        "paragraphs": [
+          "Walk through your party room while recording a quick phone video, then finalize colours, design details, and arrival timing. Ensure someone is available to guide decorators on the day. Click one test photo of any shiny object against your wall under regular room lights to judge how much dark charcoal contrast you need. Setup generally runs 30-90 minutes, leaving time for a shared walkthrough once complete."
+        ]
+      },
+      {
+        "id": "save-your-december-slot",
+        "heading": "Save your December slot",
+        "level": 2,
+        "paragraphs": [
+          "Ready to book New Year Balloon Decoration Ideas in Chandigarh for 31 December 2026? Ring Event Wala Dost on 9602060414 and share your wall ideas. December dates fill rapidly, so calling early helps. Ask about silver against a shadow or describe a look of your own."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Why do metallic silver balloons wash out to white in my room?",
+        "answer": "Direct overhead glare flattens metallic sheen. Switching to gentler side lighting brings silver tones right back."
+      },
+      {
+        "question": "How much dark charcoal is actually needed?",
+        "answer": "Begin with a crisp narrow outline and check on your phone whether silver curves stand out clearly."
+      },
+      {
+        "question": "Will guests wearing black outfits disappear into charcoal?",
+        "answer": "Keep a lighter pearl white zone directly behind shoulder height so dark sleeves remain cleanly separated."
+      },
+      {
+        "question": "Does silver clash with warm yellow LED bulbs?",
+        "answer": "Run a quick trial photo first, since warm bulbs tend to lend silver balloons a soft champagne tint."
+      },
+      {
+        "question": "Where do silver 2027 digits read sharpest?",
+        "answer": "Setting all four numerals directly over one calm, solid charcoal strip keeps the year legible in one glance."
+      },
+      {
+        "question": "What if our hall paint itself has a glossy sheen?",
+        "answer": "Lean heavier on matte balloons and keep reflective foil pieces angled away from direct light fixtures."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-for-house-party-in-chandigarh",
+      "new-year-decoration-in-chandigarh",
+      "new-year-decoration-price-in-chandigarh",
+      "new-year-eve-decoration-in-chandigarh",
+      "new-year-party-decoration-at-home-in-chandigarh",
+      "office-new-year-decoration-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-chennai",
+    "title": "New Year Balloon Decoration Ideas in Chennai",
+    "excerpt": "New Year Balloon Decoration Ideas in Chennai for a night sky. Try ink blue and silver, compare prices and plan your countdown.",
+    "category": "Chennai New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Chennai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Chennai | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Chennai for a night sky. Try ink blue and silver, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in chennai",
+      "new year decoration Chennai",
+      "new year balloon decoration Chennai",
+      "Event Wala Dost Chennai"
+    ],
+    "introduction": "Place one oversized balloon inside a cluster of tiny ones and it instantly reads like a planet with small moons. Leave plenty of open wall around it and you already have the look of a calm night sky. These New Year balloon decoration ideas in Chennai draw from a simple ink blue and silver night sky palette. New Year’s Eve falls on 31 December 2026 as we get ready to welcome 2027. Switch on your evening lamps and pull the curtains before picking shades—deep colours often look different once daylight fades.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chennai",
+        "heading": "12 New Year decoration ideas in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "1. Big polka dots in silver and ink blue: Space individual round balloons evenly across a clear wall using a balanced mix of silver and ink blue. The open grid looks like bold wrapping paper and stays crisp even in wide group shots with friends standing side by side.",
+          "2. A broad shallow arch with silver accents: Stretch a gentle balloon arch along your longest bare wall so guests can pose shoulder to shoulder underneath. Vary balloon sizes along the curve for natural texture, letting silver catch the room lights. Keep the hinge side clear if a door opens nearby.",
+          "3. A year in two rows in silver and ink blue: Stack 20 neatly above 27 in a compact square, framing the outline with silver against ink blue accents. Step back a few paces and you will see how cleanly it fits a tall, narrow wall. Sketch the size on plain paper first before locking in the numbers.",
+          "4. A glowing outline with silver accents: Trace a wide border of fairy lights outside a compact balloon shape so the open gap between them glows softly. Add a few shiny silver balloons to pick up small reflections, and check whether any nearby mirror throws glare back into your phone lens.",
+          "5. A hello at eye level: Fix a neat balloon wreath beside the front entrance at face height so arrival snaps feel festive straight away. Small touches of colour soften a boxy doorway—just leave enough room for guests to pause and greet each other comfortably.",
+          "6. Three loose islands in silver: Split a single garland into three separate silver clusters with clear air between them so the eye naturally joins the pieces. A handful of ink blue balloons stands out nicely against the silver. Hold a piece of string along the wall beforehand to judge the full width.",
+          "7. A frame for two seats in ink blue: Build an upside-down U frame above two chairs placed side by side, leading with ink blue and trimming the edges with silver. Pairs of guests get a cosy portrait spot, while you keep a clear lane open for anyone carrying trays across the room.",
+          "8. A name in lights with a touch of ink blue: Start with a calm single-tone wall and wrap one curved balloon sweep around a short LED name board. Ink blue along the border helps the glowing letters stand out clearly. Walk to the back row of chairs and check that every letter reads cleanly.",
+          "9. A scalloped border: Repeat three soft loops across the top of a plain wall so the upper edge resembles a theatre curtain. Tuck smaller balloons along the inside rim to keep the scallops smooth, then test both a tight selfie and a full-height group photo.",
+          "10. Ten steps to midnight with a touch of silver: Echo the night sky theme by lining up ten bunches from largest to smallest across the wall so everyone can point down the row during the countdown. A small gold planet makes a fun finishing detail—just agree where everyone looks when the count hits zero.",
+          "11. A spiral column in silver: Build an upright silver column, rotating each balloon ring slightly as it rises so a tidy spiral shows from across the room. Glance at it from the side angle too so the base does not feel bulky in a narrow passage.",
+          "12. A blank last space with silver accents: Keep balloon shades gentle around printed keepsakes. Edge a short photo row with silver accents and leave one blank slot at the end for your very first photo of 2027. Print spare copies in case a friend wants to take one home."
+        ]
+      },
+      {
+        "id": "package-prices-for-new-year-balloon-decoration-ideas-in-chennai",
+        "heading": "Package prices for New Year Balloon Decoration Ideas in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "If you like pieces from two separate designs, circle them on your reference pictures and confirm the exact total for your mix before booking. Every concept is only a starting point, so check what items the quoted price covers."
+        ]
+      },
+      {
+        "id": "from-your-balloon-idea-to-the-finished-setup",
+        "heading": "From your balloon idea to the finished setup",
+        "level": 2,
+        "paragraphs": [
+          "Send gate or building entry notes ahead of time. Once the team arrives, show them where guests will pose and where the camera will stand. Review the finished outline and shades against your picture before wrapping up. Most setups take 30-90 minutes. Booking works with a 50% advance and the balance after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To discuss New Year balloon decoration ideas in Chennai, call Event Wala Dost on 9602060414. Service is available across Chennai. Book early for 31 December because December dates fill fast."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What shape works behind a speaker?",
+        "answer": "A calm patch of colour works best. Shift wording to one side so the speaker never covers it while turning, and check legibility from the last row."
+      },
+      {
+        "question": "Which shade suits a bold painted wall?",
+        "answer": "Factor the paint colour in right away. Hold a neutral tone next to it and preview both on your phone screen."
+      },
+      {
+        "question": "How can number balloons show clearly on a video call?",
+        "answer": "Check the camera preview on the exact device you plan to use. Bring digits closer if the edges clip them, and confirm with someone on the call."
+      },
+      {
+        "question": "What design fits a long hall?",
+        "answer": "Use the far wall as your backdrop and shoot lengthwise down the hall, keeping spare chairs clear of the camera end."
+      },
+      {
+        "question": "How high should the main balloon highlight sit?",
+        "answer": "Click two quick shots from the same angle—seated and standing—so both rows have breathing room."
+      },
+      {
+        "question": "Can a balloon trail end halfway down a wall?",
+        "answer": "Yes. Ending at a natural line like a sofa back looks tidy and keeps more floor visible in full-length photos."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chennai",
+        "href": "/chennai"
+      },
+      {
+        "title": "Custom Theme Decoration in Chennai",
+        "href": "/chennai/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-chennai",
+      "new-year-decoration-price-in-chennai",
+      "new-year-party-decoration-at-home-in-chennai",
+      "office-new-year-decoration-in-chennai"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-delhi-ncr",
+    "title": "New Year Balloon Decoration Ideas in Delhi NCR",
+    "excerpt": "New Year Balloon Decoration Ideas in Delhi NCR for a fizzy bubble theme. Try silver and ice blue, compare prices and plan your countdown.",
+    "category": "Delhi NCR New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year balloon decoration ideas in Delhi NCR",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Delhi NCR | 2027",
+    "metaDescription": "New Year Balloon Decoration Ideas in Delhi NCR for a fizzy bubble theme. Try silver and ice blue, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in delhi ncr",
+      "new year decoration Delhi NCR",
+      "new year balloon decoration Delhi NCR",
+      "Event Wala Dost Delhi NCR"
+    ],
+    "introduction": "Cluster silver balloons closely near the bottom and widen the spacing as they climb, and your wall suddenly resembles fizzy bubbles rising from a bottle. Smart spacing does almost all the work. These New Year balloon decoration ideas in Delhi NCR centre on a fresh fizzy bubble theme in silver and ice blue. New Year’s Eve falls on 31 December 2026 as everyone counts down to 2027. Before choosing a wall, stand in the doorway and click one wide picture showing the floor and nearby furniture—it guides sizing far better than a close-up.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-delhi-ncr",
+        "heading": "12 New Year decoration ideas in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "1. A waterfall edge with ice blue accents: Run a fuller garland down one edge of the wall and step the sizes down gradually so the final ice blue balloons fall like tiny droplets. Trace your planned curve across a photo of the wall with your finger first to see how it balances the room.",
+          "2. A pair of pairs with silver accents: Use one finish for the twos and another for the zero and seven, leaving a finger's gap between 20 and 27. That slight break keeps the year crisp even in front of busy walls. Test the scale on rough paper before choosing final digit heights.",
+          "3. A corner that wraps around in silver: Let silver lead by guiding a narrow balloon band from the entry wall right onto the adjoining wall so guests see the welcome from two sides. Double-check that the front door opens cleanly even when people linger near the entrance.",
+          "4. The last five seconds: Build five small balloon bases for the last five countdown numbers so five friends can each stand beside a digit. Mix a metallic tone into the bases to catch light as everyone moves, and snap one clear picture before hands shoot into the air.",
+          "5. A slim doorway curve in silver: Trace your door frame with a sleek band of silver balloons dotted with ice blue highlights. The doorway keeps its familiar clean outline while feeling festive. Keep the thicker cluster away from the busy walking side.",
+          "6. A banner with a bend in ice blue and silver: Balance ice blue and silver evenly on both ends of a curved paper greeting so the words seem to float above the crowd. Preview the text on a phone screen beforehand to make sure the letters stay legible in casual shots.",
+          "7. A bright centre: Leave the brightest middle stretch of a lit wall empty and cluster your balloons around the outer border instead. Faces stay evenly lit, glossy balloons catch small glints along the sides, and light cords stay tucked safely along the skirting board.",
+          "8. A narrow exclamation mark with silver accents: Stack a tidy vertical strip above one lone round balloon to form a crisp exclamation mark for 2027. Place larger balloons along the broadest section, and keep the layout flatter against the wall if your floor area is compact.",
+          "9. A spot for the toast in ice blue: Shape a star of balloon clusters behind the person leading the midnight toast, using ice blue as the main shade and silver at the tips. If your dining backdrop looks crowded, move the toast corner to the closest plain wall.",
+          "10. A scalloped border in silver and ice blue: Loop three gentle arcs across the upper wall using silver for the outer outline and ice blue behind it so the top looks like a stage curtain. Leave spare bare wall at both ends for friends leaning into wider group shots.",
+          "11. A bold stripe with a touch of ice blue: Cut horizontally through a wider balloon panel with one thick ice blue stripe that pulls eyes across the room. Tuck in a clear balloon as a subtle fizzy touch, and always view the shades under your actual midnight lighting.",
+          "12. A blank last space with a touch of ice blue: Edge a neat strip of favourite 2026 photos using one base tone and ice blue border touches, leaving one clean open spot at the end for your first 2027 shot. Leave room in front so two guests can pause and chat."
+        ]
+      },
+      {
+        "id": "package-prices-for-new-year-balloon-decoration-ideas-in-delhi-ncr",
+        "heading": "Package prices for New Year Balloon Decoration Ideas in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Request the planned width and spread in writing before confirming, since tight phone photos hide true scale. Each idea here serves as a starting reference, so confirm exactly which items your package covers."
+        ]
+      },
+      {
+        "id": "turning-your-idea-into-the-finished-setup",
+        "heading": "Turning your idea into the finished setup",
+        "level": 2,
+        "paragraphs": [
+          "Point out switches, shelves, and doors that must stay reachable. View the arrangement from the far end of the room and compare the shape and shades against your chosen photo. Most setups finish in 30-90 minutes. Confirm with a 50% advance and pay the rest after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To discuss New Year balloon decoration ideas in Delhi NCR, call Event Wala Dost on 9602060414. Service is available across Delhi NCR. Book early for 31 December as December dates fill fast."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Who should guide the team on setup day?",
+        "answer": "Pick one person who knows the final design, carries the latest reference image, and knows whom to contact if small adjustments come up."
+      },
+      {
+        "question": "Which angle works for a countdown wall?",
+        "answer": "Turn the display slightly toward the main seating if possible, checking sightlines from both outer chairs. Shift the focus inward if the last digit gets blocked."
+      },
+      {
+        "question": "How do I check the finished layout?",
+        "answer": "Read any dates or words carefully, match key details to your picture, and walk the guest path to verify every door opens smoothly."
+      },
+      {
+        "question": "How do I explain a balloon idea over the phone?",
+        "answer": "Share a wide photo of the room with the chosen wall marked, plus note any props or lights you already own."
+      },
+      {
+        "question": "Can words sit beside large number balloons?",
+        "answer": "Yes—let one piece lead and keep the other modest. Testing a quick paper mockup helps balance both."
+      },
+      {
+        "question": "What if I cannot sketch my idea?",
+        "answer": "Describe the first picture you want—who stands in it, where they face, your room size, and preferred shades."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Delhi NCR",
+        "href": "/delhi-ncr"
+      },
+      {
+        "title": "Custom Theme Decoration in Delhi NCR",
+        "href": "/delhi-ncr/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-delhi-ncr",
+      "new-year-decoration-price-in-delhi-ncr",
+      "new-year-party-decoration-at-home-in-delhi-ncr",
+      "office-new-year-decoration-in-delhi-ncr"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-gurgaon",
+    "title": "New Year Balloon Decoration Ideas in Gurgaon",
+    "excerpt": "New Year Balloon Decoration Ideas in Gurgaon for a soft metallic mix. Try peach and pearl white, compare prices and plan your countdown.",
+    "category": "Gurgaon New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Gurgaon",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Gurgaon | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Gurgaon for a soft metallic mix. Try peach and pearl white, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in gurgaon",
+      "new year decoration Gurgaon",
+      "new year balloon decoration Gurgaon",
+      "Event Wala Dost Gurgaon"
+    ],
+    "introduction": "Have you ever clicked a photo in front of an all-foil wall and spotted your own phone staring back from every single balloon? Mixing in gentle matte tones gives shiny balloons space to breathe instead of turning into mirrors. These New Year balloon decoration ideas in Gurgaon follow a calm soft metallic mix of peach and pearl white. On 31 December 2026, everyone gathers to ring in 2027. Picture the exact first shot you want to share with friends on 1 January, then choose your shades backwards from that frame.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-gurgaon",
+        "heading": "12 New Year decoration ideas in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "1. A rising arch in peach: Begin your arch close to floor level on the left and sweep it upward past eye height on the right so the tallest bend shelters the group. Lead with warm peach and soften the border with pearl white, keeping the heaviest cluster clear of the main walking lane.",
+          "2. A map of happy moments in peach and pearl white: Pin favourite snapshots from 2026 across a spare wall and link them with a gentle winding ribbon marked at each stop by tiny pairs of peach and pearl white balloons. Guests naturally trace the story of the year—just leave comfortable standing space so pairs can stop and reminisce.",
+          "3. A line of fairy lights with pearl white accents: Run a slender strand of warm fairy lights along the wall slightly behind your balloon garland so soft sparkles peek through the spaces. Glossy pearl white pieces catch faint glints nicely. Glance at skin tones on your phone screen before dimming the overhead lights.",
+          "4. A pair of bookends with pearl white accents: Place two matching balloon columns at opposite ends of a clean wall, using larger balloons through the fullest middle curve and pearl white highlights along the edge. The open gap in between becomes a ready frame for group photos—a bare stretch of paint makes the symmetry unmistakable.",
+          "5. A banner with a bend in pearl white and peach: Hang a curved paper greeting anchored by pearl white and peach clusters at each tip so the message floats cleanly above guests' heads. Keep clear breathing room between the lettering and the closest balloons, then check readability from the furthest row of seats.",
+          "6. A scatter of confetti with a touch of pearl white: Start with one tight anchor bunch and send tiny balloon clusters drifting outward with wider gaps between them like tossed confetti frozen in midair. Add a copper balloon or two to match the soft metallic mix, keeping the overall outline light enough to sketch in seconds.",
+          "7. A hello at eye level with a touch of pearl white: Keep the entry simple with a single base shade and pearl white touches shaped into a compact wreath beside the front door at face height. Even a quick arrival click feels celebratory—just keep light switches and the door handle unobstructed.",
+          "8. A diagonal backdrop in pearl white: Cut cleanly across your main photo wall from corner to corner using a slim trail of pearl white balloons accented by small bursts of peach. Both halves of the frame pick up distinct colour blocks. Leave spare wall on the outer margins for friends leaning in.",
+          "9. Ten steps to midnight: Arrange ten balloon groups along a long stretch of wall, stepping smoothly down from big to small while weaving in a subtle metallic tone to bounce room light. Ask one upbeat guest to call out the countdown so everyone points down the row in sync.",
+          "10. A pair of pairs in pearl white and peach: Give 20 and 27 a clean finger's width of separation and trace the frame in pearl white paired with peach. Step back several paces and the year reads sharply even in a lively room. Ask a friend to stand in front beforehand so you know where heads sit.",
+          "11. A spot for the toast in peach: Put peach out front by arranging a crisp star burst of balloons behind the person raising the midnight glass. It gives whoever speaks a neat visual anchor without crowding the room. Test the view from a chair directly across the floor.",
+          "12. Three loose islands with pearl white accents: Divide a regular garland into three floating pockets with clear air between them so the eye fills in the path across the wall. Step balloon sizes gently from cluster to cluster and trace the line with your finger over a room photo first."
+        ]
+      },
+      {
+        "id": "pricing-and-packages-for-new-year-balloon-decoration-ideas-in-gurgaon",
+        "heading": "Pricing and packages for New Year Balloon Decoration Ideas in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Measure the actual wall you have before picking a reference image. Check how much of your preferred look fits that width and request the confirmed quote for that exact scale. Every idea here is a starting base, so verify the included pieces before locking in."
+        ]
+      },
+      {
+        "id": "how-setup-runs-from-booking-to-finish",
+        "heading": "How setup runs from booking to finish",
+        "level": 2,
+        "paragraphs": [
+          "Lock down your wall spot and colour mix ahead of time. Once the decorators arrive, show them the cleared working space along with your reference photo, then inspect the finished silhouette and tones together. Most setups wrap up in 30-90 minutes. Bookings confirm with a 50% advance, and the rest is paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To plan New Year balloon decoration ideas in Gurgaon, call Event Wala Dost on 9602060414. Service runs across Gurgaon. December dates fill fast, so call early to hold your preferred slot."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does every package come with an LED sign?",
+        "answer": "Never assume from a sample photo. Confirm the exact wording, placement, and whether the lit board is listed inside your quoted package before paying."
+      },
+      {
+        "question": "Will a mirrored wall ruin our pictures?",
+        "answer": "Shift the camera to a mild side angle until the photographer vanishes from the glass and watch for stray bulb reflections. If double images still show, switch walls."
+      },
+      {
+        "question": "Can guests keep using the rest of the room during setup?",
+        "answer": "Check with the team beforehand. If people need to dine or chat nearby, keep one clean zone cordoned off for setup or pick an earlier slot."
+      },
+      {
+        "question": "How should we pose a larger crowd?",
+        "answer": "Seat the front row on chairs or cushions and line everyone else standing behind, snapping a quick burst of photos in case someone blinks."
+      },
+      {
+        "question": "Do peach and pearl white hold up both before and after sunset?",
+        "answer": "Check your chosen shades near natural window light first and again under evening bulbs, making sure the year stays crisp in both settings."
+      },
+      {
+        "question": "How can we keep consistent framing across multiple group shots?",
+        "answer": "Mark one steady spot for the photographer and invite small groups up in order, starting with guests who plan to head out early."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Gurgaon",
+        "href": "/gurgaon"
+      },
+      {
+        "title": "Custom Theme Decoration in Gurgaon",
+        "href": "/gurgaon/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-gurgaon",
+      "new-year-decoration-price-in-gurgaon",
+      "new-year-party-decoration-at-home-in-gurgaon",
+      "office-new-year-decoration-in-gurgaon"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-hyderabad",
+    "title": "New Year Balloon Decoration Ideas in Hyderabad",
+    "excerpt": "New Year Balloon Decoration Ideas in Hyderabad for a jewel colour party. Try emerald green and pale pink, compare prices and plan your countdown.",
+    "category": "Hyderabad New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year balloon decoration ideas in Hyderabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Hyderabad | 2027",
+    "metaDescription": "New Year Balloon Decoration Ideas in Hyderabad for a jewel colour party. Try emerald green and pale pink, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in hyderabad",
+      "new year decoration Hyderabad",
+      "new year balloon decoration Hyderabad",
+      "Event Wala Dost Hyderabad"
+    ],
+    "introduction": "Pick one bright shade from the outfit you plan to wear on New Year night and set its opposite behind you on the wall. That single contrast is often all you need to anchor an entire balloon look. These New Year balloon decoration ideas in Hyderabad lean into a rich jewel colour party theme built on emerald green and pale pink. We count down to 2027 on 31 December 2026. Before picking a layout, hold your phone vertically toward the wall and check what fits inside the screen—most party snaps happen upright.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-hyderabad",
+        "heading": "12 New Year decoration ideas in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "1. A speech bubble with a touch of pale pink: Cut out an oversized paper speech bubble and edge its curve with balloons touched in pale pink so anyone standing beneath appears to shout Happy New Year. Slip in a small gold diamond detail to nod to the jewel palette, and check that the text reads clearly from the back seats.",
+          "2. A pool of warm light in pale pink: Let pale pink lead right beside an existing floor or wall lamp that casts a gentle glow across the paint. Soft side shadows give round balloons pleasant depth without harsh glare. Route all lamp cables tightly along the skirting board so guests walk safely.",
+          "3. A split screen: Divide one wide backdrop into two twin photo nooks separated by a slim upright balloon pillar so two circles of friends can pose simultaneously in a single shot. Tuck smaller balloons along the inside rim for cleaner edges, and preview both tight selfies and full-height clicks.",
+          "4. Numbers on a slope: Lift each digit of 2027 slightly above the one before it so the final seven looks poised to leap upward. Mix one finish for the twos with another finish for the zero and seven, stepping back until the entire rising year fits inside an upright phone screen.",
+          "5. A trail from the entrance in emerald green and pale pink: Link the front door to the main living space with small repeating wall bunches outlined in emerald green and softened with pale pink. Guests naturally follow the colour trail inside. Keep switches and door handles unobstructed along the way.",
+          "6. A frozen minute with pale pink accents: Cut two slim clock hands out of card, hold them steady at 11:59 inside a balloon ring accented with pale pink, and sprinkle a metallic sheen around the circle to bounce evening light. Do one quick countdown practice before the speakers get turned up.",
+          "7. Two separate halves in pale pink: Shape a grand arch across your wall but leave an intentional open space right at the top centre so a sliver of ceiling peeks between the left and right halves. Emerald green balloons pop brightly against a pale pink base—just check ceiling clearance for your tallest guest.",
+          "8. A games scoreboard with a touch of pale pink: Keep the wall tidy in one main tone and anchor a large paper score sheet at all four corners with small balloon clusters touched in pale pink. Friends can track trivia or party scores right from the sofa; sit down once to test sightlines across the room.",
+          "9. A string of beads with emerald green accents: Alternate one large round balloon with three petite ones along a flowing garland so the rhythm recalls beads strung on a necklace. Step the sizes smoothly along emerald green highlights, then peek down the wall sideways to verify the garland does not jut too far out.",
+          "10. A scatter of confetti in emerald green and pale pink: Blend equal parts emerald green and pale pink, starting from one bold base cluster and letting tiny groups float farther apart across the paint like drifting confetti. If the room already has busy printed curtains, keep this pattern on the plainest wall.",
+          "11. A narrow exclamation mark in emerald green: Stand a slim upright row of emerald green balloons directly above a single round balloon with pale pink borders so the wall displays a crisp exclamation point. A clean, clutter-free stretch of paint helps the graphic shape stand out immediately.",
+          "12. A blank last space with pale pink accents: Keep colours gentle around personal keepsakes by edging a neat row of favourite snapshots with pale pink highlights and leaving one blank spot at the end for your first 2027 picture. Set a pen and spare blank cards close by for guests who want to add a note."
+        ]
+      },
+      {
+        "id": "package-costs-for-new-year-balloon-decoration-ideas-in-hyderabad",
+        "heading": "Package costs for New Year Balloon Decoration Ideas in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Decide early how much of your wall you want covered in the final portrait, then ask for a quote matching that exact spread. Every look above acts as a starting reference, so confirm the exact items included in your chosen tier."
+        ]
+      },
+      {
+        "id": "how-setup-happens-on-party-day",
+        "heading": "How setup happens on party day",
+        "level": 2,
+        "paragraphs": [
+          "Let the team know which walkways will get busy once guests show up, and keep the chosen wall completely clear until installation wraps up. Step back together to match the finished colours and outline against your sample photo. Plan on 30-90 minutes for setup in most cases. Booking takes a 50% advance, with the rest paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To discuss New Year balloon decoration ideas in Hyderabad, call Event Wala Dost on 9602060414. Service covers Hyderabad. Book early since December dates fill fast."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we get two totally different photo moods from one backdrop?",
+        "answer": "Definitely—click a calm group portrait early in the evening and a loud cheering shot at midnight from the exact same camera spot so both frames line up."
+      },
+      {
+        "question": "How many colours should go into a single garland?",
+        "answer": "Stick to one hero shade plus one contrasting partner, and glance at any curtains or sofas nearby so nothing clashes."
+      },
+      {
+        "question": "When is the smartest time to photograph the untouched display?",
+        "answer": "Pick a fixed window while everyone is gathered with empty hands, and ask one friend to round the group up quickly."
+      },
+      {
+        "question": "How should a friend group agree on one design?",
+        "answer": "Let one coordinator collect everybody's top picks first and drop the final confirmed summary in the group chat so everyone sees the same plan."
+      },
+      {
+        "question": "Can we do two rounds of the countdown?",
+        "answer": "Yes—host an early rehearsal round while every guest is still present, and tell everyone the exact time beforehand."
+      },
+      {
+        "question": "What if our house rules ban sticking tape directly on paint?",
+        "answer": "Share any adhesive restrictions right at the beginning along with a clear photo of the wall surface so the team plans accordingly."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Hyderabad",
+        "href": "/hyderabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Hyderabad",
+        "href": "/hyderabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-hyderabad",
+      "new-year-decoration-price-in-hyderabad",
+      "new-year-party-decoration-at-home-in-hyderabad",
+      "office-new-year-decoration-in-hyderabad"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-jaipur",
+    "title": "New Year Balloon Decoration Ideas in Jaipur",
+    "excerpt": "New Year Balloon Decoration Ideas in Jaipur. Explore 12 ideas including a blue curtain tieback effect, plus package prices and setup tips for 2027.",
+    "category": "Jaipur New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Jaipur | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Jaipur. Explore 12 ideas including a blue curtain tieback effect, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon decoration ideas in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Gold balloons always catch your eye online—until you glance at your own living room and realise the curtains are already shimmering gold. Hanging another wide patch of the same colour right beside them simply melts into the drapery folds. New Year Eve arrives on 31 December 2026 as everyone gets set to welcome 2027. If you are planning New Year Balloon Decoration Ideas in Jaipur around golden curtains, deep midnight blue paired with cream brings instant richness without clashing. Explore twelve easy setups built around what you already own.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. Satin fold line with gold touches: Use a natural fabric swoop to guide a cascading line of graduated balloons, keeping 2027 over the smoothest section so numerals stay crisp. Grounding a rich gold field with a hint of midnight blue near the bottom—and sticking to matte textures—keeps things calm next to patterned curtains.",
+          "2. Midnight blue and cream lantern string: Space oval midnight blue balloons along an easy curve topped with tiny paper caps and short paper tassels below each lantern. Check how shiny accents behave directly under your living room bulbs before finalizing.",
+          "3. A blue curtain tieback effect: Cinch a sweeping run of deep blue balloons into a trim waist beside your drapes, letting top and bottom flare out like an oversized curtain tieback. Anchor everything securely on the wall so curtains still slide freely, echoing their golden folds with slim paper fringe.",
+          "4. Gold and midnight blue film reel: Arrange square 2026 snapshots bordered by dark paper tabs and round balloon ends, leaving the final frame blank for a picture clicked at midnight. Mixing glossy and matte balloons adds subtle depth to each round shape.",
+          "5. Fireworks bursts with cream accents: Surround fuller central balloons with petite star clusters at two different sizes, setting a sharp 2027 inside the widest open gap. Keep balloons bordering the text identical in size so the numbers stay tidy.",
+          "6. Turning pinwheel against cream: Curve four sleek balloon arms in matching motion around a compact circular hub, letting outermost balloons sit slightly apart for an airy border along the wall.",
+          "7. Paper boat against midnight blue: Fold a wide paper boat named after a trip your group dreams of taking in 2027, floating it atop two gentle balloon waves with cream clustered left and deep blue right. Test sizing on scrap paper before finalizing the largest balloon sizes.",
+          "8. Fluffy cloud and raindrops with midnight blue touches: Cluster pale balloons into a gentle cloud above small paper drops carrying hopes of what everyone wants to learn in 2027, leaving tiny breathing gaps of wall paint so shapes stay crisp.",
+          "9. Crescent moon with cream highlights: Build a fuller midsection on a curved balloon arc tapering smoothly to slim points, choosing small balloons around tight tips so the sharp crescent edge never blurs.",
+          "10. Tilted party hat in cream and midnight blue: Taper balloons into a crisp cone crowned with one round pompom and angle the whole hat slightly sideways for lively photos. Hold a colour swatch next to your curtains first to ensure shades contrast nicely.",
+          "11. Midnight blue and cream angel wings: Edge rich midnight blue with a crisp cream trim so the silhouette pops cleanly off the wall, fanning two wings outward with longer upper rows so guests can pose right inside the middle gap. Inspect the joins from the side sofa where most relatives sit.",
+          "12. Ice cream scoops stack with cream details: Pile three complementary tones into a rounded cluster atop a crisscross paper cone crowned with a tiny cherry on top. Shrink a quick test snap down to thumbnail size to make sure the playful shape stays clear."
+        ]
+      },
+      {
+        "id": "budgeting-for-new-year-balloon-decoration-ideas-in-jaipur",
+        "heading": "Budgeting for New Year Balloon Decoration Ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "When designing a deep blue setup beside golden drapes, let Event Wala Dost know what curtains or wall hangings already sit there. Confirm exact package inclusions and final rates before confirming your booking.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "A 50% advance secures your slot, with the rest paid after work. In Jaipur, service is available in areas including Mansarovar and Jagatpura. Share a close picture of your curtain shade while planning."
+        ]
+      },
+      {
+        "id": "how-setup-runs-beside-heavy-drapes",
+        "heading": "How setup runs beside heavy drapes",
+        "level": 2,
+        "paragraphs": [
+          "Send your date, full address, and one wide shot taken from across the hall. Confirm who will open up on party day and keep sofas in their exact spots before balloon work begins. Pull the curtains fully shut before locking in your blue tone, because fabric looks noticeably different under evening lamps than in bright noon light. Setup usually runs 30-90 minutes, leaving time for a doorway inspection."
+        ]
+      },
+      {
+        "id": "book-ahead-of-december-rush",
+        "heading": "Book ahead of December rush",
+        "level": 2,
+        "paragraphs": [
+          "All set for New Year Balloon Decoration Ideas in Jaipur on 31 December 2026? Call Event Wala Dost on 9602060414 early, because December dates fill rapidly. Ask about a blue curtain tieback effect or share your own room concept."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Will deep navy or midnight blue overpower golden drapes?",
+        "answer": "Test a small cluster first—a rich blue actually makes golden fabric stand out cleanly without competing."
+      },
+      {
+        "question": "Should I photograph the curtains open or drawn shut?",
+        "answer": "Send an evening photo with the drapes hanging exactly how you plan to keep them during the party."
+      },
+      {
+        "question": "Do we need extra metallic balloons alongside shiny curtains?",
+        "answer": "No—your drapes already supply plenty of sheen, so calm matte shades carry the design effortlessly."
+      },
+      {
+        "question": "How can we keep an intricate curtain pattern visible?",
+        "answer": "Leave a generous bare strip on one side where the fabric motif repeats uninterrupted."
+      },
+      {
+        "question": "Can a matching sofa cushion help tie the room together?",
+        "answer": "Yes, placing one blue or gold cushion on a nearby chair bridges the curtain colour right into seated photos."
+      },
+      {
+        "question": "What if the wall stretch beside the window is very narrow?",
+        "answer": "Opt for a slim vertical layout with one crisp highlight positioned right at standing eye level."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-for-house-party-in-jaipur",
+      "new-year-decoration-in-jaipur",
+      "new-year-decoration-price-in-jaipur",
+      "new-year-eve-decoration-in-jaipur",
+      "new-year-party-decoration-at-home-in-jaipur",
+      "office-new-year-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-kolkata",
+    "title": "New Year Balloon Decoration Ideas in Kolkata",
+    "excerpt": "New Year Balloon Decoration Ideas in Kolkata for a graphic party wall. Try red and white, compare prices and plan your countdown.",
+    "category": "Kolkata New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Kolkata",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Kolkata | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Kolkata for a graphic party wall. Try red and white, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in kolkata",
+      "new year decoration Kolkata",
+      "new year balloon decoration Kolkata",
+      "Event Wala Dost Kolkata"
+    ],
+    "introduction": "Bold stripes, oversized dots, and crisp grids work just as cleanly with balloons as they do in print. Pick one strong geometric motif big enough to read clearly from the opposite side of the hall. These New Year balloon decoration ideas in Kolkata use a punchy red and white graphic party wall palette. On 31 December 2026, we count down together to welcome 2027. Before locking anything in, doodle a quick floor plan on scrap paper showing where guests will stand and sit—five minutes of sketching avoids awkward cramping later.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-kolkata",
+        "heading": "12 New Year decoration ideas in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "1. A patchwork wall with a touch of red: Start with one calm base tone and organize balloons into neat rectangular blocks of varying sizes, outlining key edges in red so the wall recalls a cheerful quilt. Check how the red holds up under your real midnight room lights before finalizing.",
+          "2. A picture inside a picture: Hang one beloved framed photograph from earlier in the year right at the centre of a tidy balloon ring, keeping the surrounding shades understated so the print stays front and centre. Give family and friends a quiet moment to look closely before gathering everyone for the big shot.",
+          "3. A fan in the corner with a touch of white: Open up an overlooked corner by radiating three clean balloon strands outward from one low base point, accented with crisp white and a single black dot to echo the graphic theme. Stand right at the room doorway to inspect the full silhouette.",
+          "4. A backdrop for dessert in red: Sweep a wide red balloon rainbow across the wall right behind your sweet table, trimming the outer edge with white so the counter itself stays clutter-free for plates and cups. Check the composition from a chair across the room.",
+          "5. A zigzag trail with white accents: Send a trim garland across a plain wall with two sharp graphic bends, stepping balloon sizes smoothly alongside white touches to bring crisp energy into a straight space. Trace the zigzag across a photo of your wall with a finger first.",
+          "6. A bright centre in white: Put white in charge around the outer edges of a well-lit wall while keeping the bright central patch clear right behind your guests. Record a three-second phone clip alongside a still snap to make sure faces stay evenly lit.",
+          "7. Numbers on a slope: Step each digit of 2027 slightly higher than the last so the final seven seems ready to lift off. Use one finish for both twos and a second for the zero and seven, checking that no harsh lamp reflection cuts across the middle of a number.",
+          "8. A diagonal backdrop in white and red: Split your photo wall along a clean slant using equal parts white and red balloons so each side of the frame gets a crisp triangle of colour. Check the look in both a tight selfie and a full-height portrait.",
+          "9. A banner with a bend in white and red: String a curved paper greeting anchored by red and white clusters at both ends, leaving clean air between the text and the nearest balloons so the greeting appears to hover overhead. Double-check both spelling and the year 2027 before taping anything up.",
+          "10. A frozen minute in red and white: Cut two slim paper clock hands fixed at 11:59 inside a crisp balloon ring outlined in red against white. Leave a bit of extra elbow room along the sides so latecomers can squeeze right into the countdown frame.",
+          "11. A broad shallow arch with white accents: Run a wide, gentle arch across your longest clear wall, mixing big and small balloons along the bend with white accents for crisp depth. Friends can pose side by side comfortably—just test clearance above your tallest guest's head.",
+          "12. A hello at eye level in white: Set a tidy white balloon wreath dotted with bold red highlights beside the front entrance at face height so arrival snaps feel festive immediately. Walk through the doorway while another person walks out to confirm nobody bumps into it."
+        ]
+      },
+      {
+        "id": "budget-and-packages-for-new-year-balloon-decoration-ideas-in-kolkata",
+        "heading": "Budget and packages for New Year Balloon Decoration Ideas in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Jot down the exact final look you choose—especially if you compared two or three options—and verify the quoted price against that written list before paying. Each concept here is a starting base, so confirm what items your chosen package covers."
+        ]
+      },
+      {
+        "id": "how-setup-works-on-party-day",
+        "heading": "How setup works on party day",
+        "level": 2,
+        "paragraphs": [
+          "Choose a time window when the room can stay clear, shift loose chairs or decor out of the way, and keep your approved reference shot open on your phone. Inspect the final outline and shades once the team finishes. Most setups take 30-90 minutes, with a 50% advance to confirm and the rest after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To talk through New Year balloon decoration ideas in Kolkata, call Event Wala Dost on 9602060414. Service is available across Kolkata. December dates fill fast, so book early for your chosen time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should the 2027 number balloons sit for easy selfies?",
+        "answer": "Place the year slightly off to one side of the person holding the phone, then snap a test shot at arm's length to confirm all four digits fit cleanly."
+      },
+      {
+        "question": "Can balloons go neatly around our living room TV?",
+        "answer": "Switch the TV on first so you mark the full screen edge clearly, and run a quick video test before locking in balloon placement."
+      },
+      {
+        "question": "What is the best spot for filming the midnight countdown?",
+        "answer": "Prop the phone on a solid shelf facing the group, note the left and right edges of the frame, and keep the walking path to the phone clear."
+      },
+      {
+        "question": "Can we decorate while leaving the centre floor open for dancing?",
+        "answer": "Tape off or mark the dance patch early and hug all balloon shapes tightly along the surrounding walls so the floor stays completely clear."
+      },
+      {
+        "question": "How do we keep the backdrop visible once guests shift chairs?",
+        "answer": "Anchor the main photo wall in one fixed zone and move chairs in small sets, checking that front-row seats never hide the year."
+      },
+      {
+        "question": "Do balloon designs still look sharp under a low ceiling beam?",
+        "answer": "Yes—stretch the shape sideways and flat along the wall, placing the year beside the group when overhead space is tight, and show the ceiling in your planning photo."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Kolkata",
+        "href": "/kolkata"
+      },
+      {
+        "title": "Custom Theme Decoration in Kolkata",
+        "href": "/kolkata/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-kolkata",
+      "new-year-decoration-price-in-kolkata",
+      "new-year-party-decoration-at-home-in-kolkata",
+      "office-new-year-decoration-in-kolkata"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-mumbai",
+    "title": "New Year Balloon Decoration Ideas in Mumbai",
+    "excerpt": "New Year Balloon Decoration Ideas in Mumbai for a countdown in motion. Try black and gold, compare prices and plan your countdown.",
+    "category": "Mumbai New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year balloon decoration ideas in Mumbai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Mumbai | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Mumbai for a countdown in motion. Try black and gold, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in mumbai",
+      "new year decoration Mumbai",
+      "new year balloon decoration Mumbai",
+      "Event Wala Dost Mumbai"
+    ],
+    "introduction": "Picture the final ten seconds of the year like a quick flipbook of frames. Adding a sense of direction to your balloon outline naturally carries everyone's eyes from the first digit all the way to the final seven. These New Year balloon decoration ideas in Mumbai run on a lively countdown-in-motion look in black and gold. Mark 31 December 2026 on your calendar as you prepare to welcome 2027. Treat these twelve looks like a menu—lock in one strong main photo wall first, then decide whether the room even needs a second touch.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-mumbai",
+        "heading": "12 New Year decoration ideas in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "1. A tall and short pair with a touch of black: Balance a high upright balloon column on one side with a low knee-height cluster on the other so the steep diagonal drop injects motion across the wall. Tie into the theme with a small red arrow accent, and ask how each piece stands securely before picking the corner.",
+          "2. A straight date line: Rest the bottom edges of all four 2027 number balloons along one crisp horizontal line so every shape reads like a clean headline. Mix one finish for the twos with another for the zero and seven, and have a friend stand in front to verify where heads fall.",
+          "3. A little tea corner with gold accents: Carve out a relaxed spot near your kettle or snacks using a compact gold-accented balloon ring that echoes your main wall pattern. Even casual mug-in-hand shots feel tied into the party—just use the calmest nearby wall if shelves look cluttered.",
+          "4. An arch within an arch with gold accents: Build one fuller outer arch and nest a slender inner curve right inside it, varying balloon sizes along both sweeps with warm gold highlights for clean layered depth. Walk under the arch carrying a shoulder bag to confirm the opening feels roomy.",
+          "5. A midnight burst in gold: Send short balloon rays shooting outward from a central hub so the wall looks like a golden firework paused mid-spark, sharpened by crisp black accents. Keep generous open floor space nearby so friends arriving slightly late can jump into the shot.",
+          "6. A long gentle dip in gold and black: Combine black and gold evenly in a garland that dips smoothly across the centre before rising back up at both ends like a wide smile. Tweaking the bend slightly helps you dodge wall shelves or frames cleanly.",
+          "7. A trail from the entrance in gold: Guide guests straight from the front door toward the living room using small repeating wall clusters led by gold and trimmed with black. Check that the entrance door opens fully without nudging the first cluster when guests pause together.",
+          "8. A glowing outline in black and gold: Trace a neat fairy-light frame slightly outside a compact balloon shape outlined in black and warmed with gold so the wall gap between them lights up softly. Switch on your regular evening lamps after dark to test the glow before guests arrive.",
+          "9. A bold stripe with a touch of gold: Start with a calm single tone across a wider balloon panel and cut straight through its middle with one bold gold stripe that pulls attention across the hall. Keep the pattern straightforward enough to rough out on paper in seconds.",
+          "10. A banner with a bend in gold and black: Suspend a paper greeting in a light curved sweep between black and gold anchor bunches, leaving clean air on both sides of the words so the text floats cleanly above the group.",
+          "11. A scalloped border in gold: Let gold shine along the upper edge of a plain wall by looping three smooth curves like a stage curtain. Mark one subtle floor spot for the camera person before the room fills up so every portrait catches the whole border.",
+          "12. A blank last space: Edge a tidy sequence of favourite snapshots from the past year with understated balloons, keeping the prints at comfortable reading height and leaving the very last slot open for your first picture of 2027."
+        ]
+      },
+      {
+        "id": "pricing-and-packages-for-new-year-balloon-decoration-ideas-in-mumbai",
+        "heading": "Pricing and packages for New Year Balloon Decoration Ideas in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep a short checklist beside you while discussing your design and tick off only the items the team confirms inside your chosen tier. Every concept is a starting point, so confirm exact package inclusions before booking."
+        ]
+      },
+      {
+        "id": "how-setup-runs-from-booking-to-finish",
+        "heading": "How setup runs from booking to finish",
+        "level": 2,
+        "paragraphs": [
+          "Clear the chosen wall before the decorators reach your flat and point out the closest doorway. Walk through the exact placement together and compare the completed outline and colours against your approved image. Expect the team to need 30-90 minutes for installation. You book with a 50% advance and settle the remaining sum after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To discuss New Year balloon decoration ideas in Mumbai, call Event Wala Dost on 9602060414. Service is available across Mumbai. Late December slots go quickly, so reaching out ahead of New Year’s Eve helps lock in your time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if our housing society requires a gate pass?",
+        "answer": "Confirm entry rules and approval contacts with your society office ahead of time, share those instructions with the team, and keep the gate phone number handy."
+      },
+      {
+        "question": "How do we tie two separate balloon corners together?",
+        "answer": "Echo one crisp detail—such as a matching trio of balloons—across both the doorway and the main backdrop while keeping one zone noticeably bigger as the primary gathering spot."
+      },
+      {
+        "question": "How can we capture the setup nicely in a short party reel?",
+        "answer": "Record one slow sweep of the untouched room while it is calm, then stitch in short close clips of guests cheering as midnight hits."
+      },
+      {
+        "question": "Can one backdrop serve guests all night long?",
+        "answer": "Yes—have your main photo wall ready before the first bell rings so early visitors get great pictures even if they leave before twelve."
+      },
+      {
+        "question": "What should we double-check before putting balloons outdoors?",
+        "answer": "Look for overhead cover and notice how strong the evening breeze feels, making the final indoor-or-outdoor call early enough to prep properly."
+      },
+      {
+        "question": "Can an entrance arch also work as a selfie spot?",
+        "answer": "Ask two friends to pose inside the arch while someone else walks through, and check whether there is room for a brief line if several guests arrive at once."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Mumbai",
+        "href": "/mumbai"
+      },
+      {
+        "title": "Custom Theme Decoration in Mumbai",
+        "href": "/mumbai/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-mumbai",
+      "new-year-decoration-price-in-mumbai",
+      "new-year-party-decoration-at-home-in-mumbai",
+      "office-new-year-decoration-in-mumbai"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-noida",
+    "title": "New Year Balloon Decoration Ideas in Noida",
+    "excerpt": "New Year Balloon Decoration Ideas in Noida for a wave of colour. Try aqua and deep blue, compare prices and plan your countdown.",
+    "category": "Noida New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Noida",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Noida | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Noida for a wave of colour. Try aqua and deep blue, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in noida",
+      "new year decoration Noida",
+      "new year balloon decoration Noida",
+      "Event Wala Dost Noida"
+    ],
+    "introduction": "A straight row of balloons feels cheerfully old-school, yet adding one smooth curve through the middle turns that same line into a rolling wave. Changing the outline alone brings fresh energy to a room. These New Year balloon decoration ideas in Noida play around a wave-of-colour concept built on aqua and deep blue. On New Year’s Eve, 31 December 2026, everyone gathers to welcome 2027. Begin with the main seating area—any wall display that looks neat from the sofa usually works just as well for quick portraits.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-noida",
+        "heading": "12 New Year decoration ideas in Noida",
+        "level": 2,
+        "paragraphs": [
+          "1. A circle around the zero with aqua accents: Wrap the zero in 2027 inside a soft halo of tiny aqua balloons so the rounded loop softens the sharp angles of the other digits. Pair one finish for the twos with a contrasting finish for the zero and seven, testing the proportions on rough paper before choosing final heights.",
+          "2. A tiny greeting in aqua: Let aqua carry the wall by placing a crisp Hello 2027 card right between two small balloon clusters. Because the wording stays compact, it fits neatly inside tight selfies—just leave a little blank margin at both sides of the letters.",
+          "3. A stack of circles: Shape a cheerful tower silhouette by piling round balloon bunches that narrow as they climb toward the ceiling, almost like stacked festive laddoos. Place bigger balloons along the wider bottom layers and ask how the stand anchors safely before choosing its corner.",
+          "4. A chessboard pattern with a touch of aqua: Start with a calm single tone, then arrange short alternating blocks of balloons that flip order on each row below so crisp squares build a clean chessboard. Add aqua highlights along the border and inspect the shades under your actual midnight lighting.",
+          "5. A welcome on the turn: Tuck a curved cluster right around the first bend leading into your living area so guests spot the festive greeting the moment they turn the corner. A few rounded bursts soften hard walls—just leave room for hugs and greetings without crowding the doorway.",
+          "6. Two separate halves in deep blue: Shape a classic arch in deep blue speckled with aqua, then leave a clear open break right at the crown so a bit of ceiling peeks between the left and right wings. If a bedroom or balcony door sits nearby, keep the hinge side free.",
+          "7. A zigzag trail in deep blue: Send a short deep blue garland trimmed with aqua making two brisk turns across a plain wall so a flat stretch gains liveliness. Whenever the wall width feels tight, tighten the bends gently near both edges.",
+          "8. A scalloped border with a touch of aqua: Tie back into the wave theme with three sweeping downward loops along the top of a plain backdrop, finished with aqua hints and a soft pearl balloon detail. Test the spacing with two friends standing slightly apart to verify the framing.",
+          "9. A little tea corner in aqua and deep blue: Frame your chai and snacks counter using a trim balloon circle outlined in aqua against deep blue so even quick cup-in-hand photos feel part of the night. Move extra chairs away from the kettle zone to keep walkways relaxed.",
+          "10. A midnight burst with deep blue accents: Radiate short balloon lines outward from a central cluster accented in deep blue, weaving in a subtle metallic tone so the burst catches light as people cheer. Decide in advance which camera everyone faces when the clock reaches zero.",
+          "11. A glowing outline in deep blue and aqua: Mix deep blue and aqua evenly inside a compact central cluster, then sketch a slightly wider border of fairy lights around it so the bare wall between them glows warmly. Keep every wire pressed close to the skirting board away from shoes.",
+          "12. A blank last space with aqua accents: Use quiet aqua edges around a short wall strip of 2026 snapshots, leaving one empty spot at the far end ready for your very first photo of 2027. Give friends a relaxed moment to browse the prints before rounding everyone up."
+        ]
+      },
+      {
+        "id": "package-costs-for-new-year-balloon-decoration-ideas-in-noida",
+        "heading": "Package costs for New Year Balloon Decoration Ideas in Noida",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Before calling, separate items you already have at home from the pieces you want quoted so the conversation stays clear and quick. Every design above serves as a starting base—confirm which exact items your package includes."
+        ]
+      },
+      {
+        "id": "moving-from-plan-to-ready-setup",
+        "heading": "Moving from plan to ready setup",
+        "level": 2,
+        "paragraphs": [
+          "Factor in society entry time and moving a sofa or coffee table out of the way. Double-check the 2027 digits and the wall direction with the team as they begin, then inspect the finished silhouette and tones against your sample picture. Most installations wrap up in 30-90 minutes, with a 50% advance to confirm and the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To talk through New Year balloon decoration ideas in Noida, call Event Wala Dost on 9602060414. Service is available across Noida. Book early as December dates fill fast."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which wall shows off balloons best in a living room?",
+        "answer": "Inspect the wall from both the front door and a regular chair, choosing a stretch where guests can stand for photos without blocking walkways."
+      },
+      {
+        "question": "Which way should the main backdrop face?",
+        "answer": "Take quick test clicks at two candidate walls with your normal room bulbs on, then pick whichever spot gives cleaner faces and fewer stray objects behind people."
+      },
+      {
+        "question": "How do we take clean photos of metallic foil?",
+        "answer": "Switch your phone flash off and lean on soft room lamps instead; shiny foil looks much richer paired beside matte balloons."
+      },
+      {
+        "question": "What wall measurements should we send the team?",
+        "answer": "Measure clear width and height stopping at any switchboard, shelf, or doorway, and send a photo noting furniture that cannot move."
+      },
+      {
+        "question": "Where does a wish box fit neatly near balloons?",
+        "answer": "Set cards and a box on a nearby side table with elbow room to write, deciding ahead of time whether anyone will read the wishes aloud."
+      },
+      {
+        "question": "Do balloon walls photograph well in late afternoon sun?",
+        "answer": "Angle the group slightly toward the window and watch for harsh sunlit streaks on faces—then re-check the lighting once evening bulbs switch on."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Noida",
+        "href": "/noida"
+      },
+      {
+        "title": "Custom Theme Decoration in Noida",
+        "href": "/noida/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-noida",
+      "new-year-decoration-price-in-noida",
+      "new-year-party-decoration-at-home-in-noida",
+      "office-new-year-decoration-in-noida"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-pune",
+    "title": "New Year Balloon Decoration Ideas in Pune",
+    "excerpt": "New Year Balloon Decoration Ideas in Pune. Explore 12 ideas including a patch of sunshine, plus package prices and setup tips for 2027.",
+    "category": "Pune New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Pune | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Pune. Explore 12 ideas including a patch of sunshine, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year balloon decoration ideas in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "Pairing a crisp white wall with a bold yellow sofa sounds easy until you try choosing balloon shades that do not clash or look washed out. Treating that bright sofa as your room's main block of colour instantly simplifies every choice. The countdown arrives on 31 December 2026—how do you want to welcome 2027 on New Year Eve? If you are looking into New Year Balloon Decoration Ideas in Pune built around a cheerful yellow sofa corner, here are twelve warm designs that tie right into your seating.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. Mustard and ivory hourglass: Meet two triangular clusters point-to-point with a slim line of small dots running through the middle, lettering December above the waist and January beneath to mark passing time. Sketch proportions on paper beforehand so your biggest balloons fit smoothly.",
+          "2. Pair of cherries with navy touches: Join two round balloons beneath long curved stems meeting overhead, labelling them December and January for a cheerful two-friend snap. Pick matte navy for broad contrast and warm ivory for close details, testing a balloon sample beside curtains so colours stay sharp.",
+          "3. A patch of sunshine: Let your bright yellow sofa act as the lower half of a rising sun while fanning cream and yellow balloons neatly above the backrest. Add sleek navy paper rays separating lighter clusters from white paint, and click your test shot with someone seated squarely in the middle.",
+          "4. Ring of memories in mustard and navy: Gather petite navy accents around a warm mustard focal patch, ringing printed 2026 snapshots with neat balloon pairs and labelling each print with its month. Combine small and medium balloons first before deciding where larger pieces fit best.",
+          "5. First sunrise in mustard and navy: Form a bright balloon half-circle with slender paper sunbeams radiating from the centre, tucking a friendly greeting to January inside the open space. Check a quick test photo shrunk to thumbnail size so the clean silhouette holds up.",
+          "6. Wishbone branch with mustard details: Start with one vertical balloon stem dividing neatly into two matching arms—one for a habit from 2026 worth keeping and the other for something new to try in 2027. Blending glossy and matte pieces lends soft depth to every cluster.",
+          "7. Giant exclamation mark with navy highlights: Build a tall vertical strip narrowing towards the bottom over one crisp round dot, setting We Made It beside the shape for that celebratory post-midnight group snap. Check all balloon joins from the side angle where most guests sit.",
+          "8. Drifting kite against navy: Frame a crisp paper diamond with four balloon clusters and a gently tilted looping string of tiny bows like a kite catching winter wind, edged with a thin ivory outline so dark navy stays sharp. Keep balloons nearest any lettering uniform in size.",
+          "9. Calendar flip page against mustard: Letter 1 January across a crisp square card accented by two small balloon pairs across the top like spiral rings. Test shiny metallic finishes directly under your ceiling light before confirming.",
+          "10. Snow globe with mustard accents: Outline a tidy circle with petite mustard balloons sitting on a sturdy plain card base, spacing outermost balloons slightly apart so the rim looks airy against white paint.",
+          "11. Stacked gifts in mustard and navy: Sketch parcels on plain card topped with twin balloon loops like ribbon bows, jotting one good wish for 2027 onto every parcel. Smooth matte balloons keep the corner calm if the rest of the room has busy patterns.",
+          "12. Wishing pocket with ivory touches: Fold a roomy paper pocket with mustard balloons bubbling up from the opening and wish cards peeking neatly above the rim, leaving tiny wall gaps so each cluster stays clearly outlined."
+        ]
+      },
+      {
+        "id": "cost-planning-for-new-year-balloon-decoration-ideas-in-pune",
+        "heading": "Cost planning for New Year Balloon Decoration Ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "Jot down a brief list for your bright sofa corner and underline the single element you care about most. Run that shortlist past Event Wala Dost so exact package items and total pricing stay clear upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Reserve your date by paying a 50% advance, then settle the rest once setup wraps up. Service is available across Pune. Share a wide shot showing your full sofa while discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-runs-around-your-sofa",
+        "heading": "How setup runs around your sofa",
+        "level": 2,
+        "paragraphs": [
+          "Call with the hour you need everything ready, describe the room, and send a photo showing nearby doors and furniture. Keep the area clear on party day once timing and layout are set. Include a sofa cushion inside your colour reference photo—it gives decorators far better guidance than a blank wall shot. Most setups run 30-90 minutes, leaving time for a quick walkthrough before friends knock."
+        ]
+      },
+      {
+        "id": "book-before-schedules-tighten",
+        "heading": "Book before schedules tighten",
+        "level": 2,
+        "paragraphs": [
+          "Looking for help with New Year Balloon Decoration Ideas in Pune on 31 December 2026? Call Event Wala Dost on 9602060414 with your date and address. December dates book up fast, so early planning helps. Ask about a patch of sunshine or share your own layout."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which balloon tones pair nicely with a mustard sofa?",
+        "answer": "Soft cream cools down bright contrast while crisp navy outlines the yellow sharply against white paint."
+      },
+      {
+        "question": "Should every single balloon match our yellow upholstery?",
+        "answer": "No—echo the sofa yellow in neat highlights and let ivory or navy cover the wider areas."
+      },
+      {
+        "question": "Can patterned throw pillows remain on the sofa during photos?",
+        "answer": "Park one patterned pillow at each armrest and line plain solid cushions between them for a tidy centre."
+      },
+      {
+        "question": "How high above the sofa back should balloons hang?",
+        "answer": "Have someone sit straight up and verify comfortable clearance right above their head before hanging."
+      },
+      {
+        "question": "Must the sofa sit strictly flat against the wall?",
+        "answer": "Angling a deep couch slightly can make seated family snapshots feel warmer and more relaxed."
+      },
+      {
+        "question": "What if phone cameras turn our yellow sofa bright orange?",
+        "answer": "Shoot under regular room lights with warm filters switched off and compare briefly against natural daylight."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-for-house-party-in-pune",
+      "new-year-decoration-in-pune",
+      "new-year-decoration-price-in-pune",
+      "new-year-eve-decoration-in-pune",
+      "new-year-party-decoration-at-home-in-pune",
+      "office-new-year-decoration-in-pune"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-sikar",
+    "title": "New Year Balloon Decoration Ideas in Sikar",
+    "excerpt": "New Year Balloon Decoration Ideas in Sikar for a kite tail pattern. Try bright blue and lemon yellow, compare prices and plan your countdown.",
+    "category": "Sikar New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year balloon decoration ideas in Sikar",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Sikar | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Sikar for a kite tail pattern. Try bright blue and lemon yellow, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in sikar",
+      "new year decoration Sikar",
+      "new year balloon decoration Sikar",
+      "Event Wala Dost Sikar"
+    ],
+    "introduction": "Sketch a simple kite on scrap paper and let its tail wind lazily across the page. That loose, lively curve makes a surprisingly natural guide for balloons, even along an uneven room wall. These New Year balloon decoration ideas in Sikar follow a bright blue and lemon yellow kite-tail palette. Our New Year’s Eve plan for 31 December 2026 is all about welcoming 2027 together with warmth and easy colour. Pick the shape that feels right for your room.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-sikar",
+        "heading": "12 New Year decoration ideas in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "1. A colour fade in lemon yellow: Let lemon yellow open the wall in a solid cheerful block, then gradually blend bright blue balloons into the trail as it stretches across so the colour shift feels gentle from across the room. Keep the outline straightforward enough to sketch in seconds.",
+          "2. A pocket for wishes in lemon yellow: Line up neat paper envelopes along a spare wall beneath small lemon yellow markers accented with bright blue. Guests can slip private hopes for 2027 inside through the night—set out spare prints or cards if anyone wants a keepsake.",
+          "3. A window on the wall with lemon yellow accents: Frame a tall rectangular patch of bare wall with four crisp runs of balloons trimmed in lemon yellow, tucking smaller pieces along the inner border so the open middle works like a ready portrait window. Take a test snap with two friends standing slightly apart.",
+          "4. A hello at eye level with a touch of lemon yellow: Echo the kite-tail spirit right at the doorway with a face-height balloon wreath touched in lemon yellow and a small paper kite detail. Step outside and walk back through the door once to check what greets guests first.",
+          "5. A straight date line in bright blue and lemon yellow: Align the bases of all four 2027 digits across one steady horizontal line framed in bright blue and warmed with lemon yellow so the year reads crisply at a glance. Use your standard rear phone camera to verify none of the numbers flip.",
+          "6. A long gentle dip in lemon yellow: Run a lemon yellow garland speckled with bright blue across the wall, allowing the centre to swoop slightly downward before lifting toward both ends like a warm smile. Check the wall from a side angle so you see how far the bunches project.",
+          "7. A round frame with lemon yellow accents: Curve both bottom tips of an arch gently inward toward each other, varying balloon sizes with lemon yellow highlights until the opening reads like a circular portrait frame. Test top clearance with your tallest family member standing underneath.",
+          "8. A games scoreboard: Border a crisp paper score sheet at all four corners with compact balloon bunches echoing your main room shades so players read the tally easily from their seats. Snap a quick photo from an opposite chair to check visibility.",
+          "9. The last five seconds with lemon yellow accents: Give numbers 5 through 1 their own small lemon yellow bases laced with a touch of metallic shine so five friends can stand beside their countdown digits. Click one tidy photo before everyone raises their arms at twelve.",
+          "10. A pair of bookends in bright blue and lemon yellow: Balance bright blue and lemon yellow evenly across two identical balloon columns flanking a blank central wall so the middle stays open for large family portraits. Glance sideways to ensure neither column looks too bulky.",
+          "11. A glowing outline: Draw a clean ring of fairy lights slightly outside a smaller balloon cluster so the open paint between them lights up warmly. Glossy balloons pick up soft glints—shoot a short clip alongside a photo to judge evening brightness.",
+          "12. A banner with a bend in bright blue and lemon yellow: Start with a clean base tone, hang a curved paper greeting held up by balloon clusters at both ends, and outline the edges in bright blue so the message floats cleanly. Preview the lettering on a small phone screen to verify sizing."
+        ]
+      },
+      {
+        "id": "package-prices-for-new-year-balloon-decoration-ideas-in-sikar",
+        "heading": "Package prices for New Year Balloon Decoration Ideas in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Highlight the single detail you care about most and ask the team how that section scales to your actual wall width. Every look here is a starting point, so confirm the exact inclusions covered inside your quoted package."
+        ]
+      },
+      {
+        "id": "how-setup-runs-from-start-to-finish",
+        "heading": "How setup runs from start to finish",
+        "level": 2,
+        "paragraphs": [
+          "Pick one household contact who can open the door and answer quick questions. Approve the exact wall spot before inflation begins, then review the completed outline and shades against your chosen photo. Setup usually takes 30-90 minutes, with a 50% advance to confirm and the rest settled after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To discuss New Year balloon decoration ideas in Sikar, call Event Wala Dost on 9602060414. Service is available across Sikar. Call ahead to lock in your time since December slots fill quickly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How early should we clear the chosen wall?",
+        "answer": "Count backward from when your first guests arrive, agree on an entry slot with the team, and clear the space beforehand with extra time left for a relaxed final check."
+      },
+      {
+        "question": "How close can decorations sit beside the food counter?",
+        "answer": "Set the buffet slightly off to one side of the photo backdrop so plates move freely and warm dishes stay safely clear of balloons."
+      },
+      {
+        "question": "What makes a balloon pattern pop cleaner in party photos?",
+        "answer": "Scan all four corners of your camera screen before shooting and tuck away handbags, cardboard boxes, and stray papers along the borders."
+      },
+      {
+        "question": "How many decorated corners does one room really need?",
+        "answer": "Nail your primary photo backdrop first and see how balanced the room feels; add a second spot only if it serves a fresh purpose like games or wishes."
+      },
+      {
+        "question": "Can shy guests participate without posing for photos?",
+        "answer": "Yes—invite them to drop a short memory or 2027 wish into the cards or envelopes so everyone feels included without pressure."
+      },
+      {
+        "question": "Which balloon shades photograph well behind black outfits?",
+        "answer": "Keep lighter shades like lemon yellow around shoulder height and push deeper bright blue toward the outer frame so dark shoulders never blend into the wall."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Sikar",
+        "href": "/sikar"
+      },
+      {
+        "title": "Custom Theme Decoration in Sikar",
+        "href": "/sikar/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-sikar",
+      "new-year-decoration-price-in-sikar",
+      "new-year-party-decoration-at-home-in-sikar",
+      "office-new-year-decoration-in-sikar"
+    ]
+  },
+  {
+    "slug": "new-year-balloon-decoration-ideas-in-udaipur",
+    "title": "New Year Balloon Decoration Ideas in Udaipur",
+    "excerpt": "New Year Balloon Decoration Ideas in Udaipur for a ripple pattern. Try sea green and pearl white, compare prices and plan your countdown.",
+    "category": "Udaipur New Year Balloon Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-01.webp",
+    "imageAlt": "New Year balloon decoration ideas in Udaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Balloon Decoration Ideas in Udaipur | 2027 Ideas",
+    "metaDescription": "New Year Balloon Decoration Ideas in Udaipur for a ripple pattern. Try sea green and pearl white, compare prices and plan your countdown.",
+    "keywords": [
+      "new year balloon decoration ideas in udaipur",
+      "new year decoration Udaipur",
+      "new year balloon decoration Udaipur",
+      "Event Wala Dost Udaipur"
+    ],
+    "introduction": "Watch evening lights shimmering across calm water and you notice short, broken bands of colour instead of one solid wall. Borrowing that gentle ripple rhythm with small gaps between rows gives a balloon wall real freshness. These New Year balloon decoration ideas in Udaipur build around a soothing ripple palette in sea green and pearl white. On 31 December 2026, families and friends gather to ring in 2027. Pick a shape that suits your room layout and lighting.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-udaipur",
+        "heading": "12 New Year decoration ideas in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. A shelf for the year with pearl white accents: Run a flat horizontal ledge of petite balloons right beneath your 2027 numbers, trimmed with pearl white so the four digits appear to rest neatly on a tiny shelf. Use contrasting finishes for the twos versus the zero and seven, checking head height with a friend first.",
+          "2. A music corner in pearl white and sea green: Cut a bold paper musical note and anchor its bottom with an even mix of pearl white and sea green balloons so guests immediately spot where to gather when the first track plays. Leave comfortable elbow room clear of the primary photo wall.",
+          "3. A word for January: Choose one hopeful word for 2027—like Peace, Travel, or Smile—and spell it in clean block capitals on paper above a soft balloon border, leaving clear air between letters and balloons so it sparks easy conversation.",
+          "4. A waterfall edge with a touch of pearl white: Echo the ripple mood by letting a fuller garland cascade down one wall edge and gradually narrow into delicate pearl white drops, finished with a small silver droplet accent. Trace the falling path lightly across a photo of your wall first.",
+          "5. A picture with open sides in pearl white and sea green: Frame only the ceiling border and floor edge of your photo zone with pearl white outlining sea green accents, leaving both sides wide open so friends can step in easily from left or right. Check both tight selfies and full-length shots.",
+          "6. A welcome on the turn with a touch of sea green: Keep the entry crisp in a single base tone accented with sea green by placing a curved balloon cluster just past the first hallway turn. Guests catch the festive greeting immediately—save lengthier posed portraits for a calmer corner inside.",
+          "7. A map of happy moments in sea green: Connect printed snapshots from across 2026 using a gentle meandering line punctuated by tiny pairs of sea green balloons edged in pearl white. Always check with friends or relatives before pinning up personal photos or handwritten notes.",
+          "8. A line of fairy lights with sea green accents: Drape a delicate strand of fairy lights along the wall slightly behind your sea green balloon clusters so tiny points of glow shine between glossy accents. Confirm beforehand that no nearby mirror throws harsh glare back into the lens.",
+          "9. A bold stripe in sea green: Slice horizontally through a wider sea green balloon wall using one assertive band popped with pearl white highlights to carry eyes smoothly across the room. View both tones under the exact indoor lamps you will keep switched on at midnight.",
+          "10. An arch within an arch in pearl white: Put pearl white out front by shaping one wide outer arch and tucking a slim second curve neatly inside it for crisp dimensional depth. Keep the hinge side unobstructed whenever a door opens close to the arch.",
+          "11. A spiral column: Build a freestanding upright pillar, rotating each layer gently as it climbs so a smooth spiral pattern shows from across the hall. Place fuller balloons along the broadest curves and leave comfortable space behind nearby chair backs.",
+          "12. A midnight burst with pearl white accents: Spread short balloon streaks outward from a central hub accented in pearl white, threading a subtle metallic gleam through the rays like paused fireworks. Rehearse the ten-second shout once before the playlist gets loud."
+        ]
+      },
+      {
+        "id": "package-costs-for-new-year-balloon-decoration-ideas-in-udaipur",
+        "heading": "Package costs for New Year Balloon Decoration Ideas in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep your favourite reference photo open while discussing pricing so you can review exact silhouette, shades, and any lettering together. Every idea here is a starting point—verify every specific item covered inside your package."
+        ]
+      },
+      {
+        "id": "how-setup-runs-on-new-year-eve",
+        "heading": "How setup runs on New Year Eve",
+        "level": 2,
+        "paragraphs": [
+          "Share one wide room shot ahead of time along with any house guidelines on wall adhesives, and keep the space free at the agreed start slot. Review the completed shape and shades against your approved picture before wrapping up. Plan for 30-90 minutes of setup time in most cases. Confirm with a 50% advance and settle the remaining balance after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To discuss New Year balloon decoration ideas in Udaipur, call Event Wala Dost on 9602060414. Service is available across Udaipur. Confirm ahead of time as December bookings fill up fast."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does sending a reference picture automatically decide my package tier?",
+        "answer": "No—it simply shows the style you enjoy. Ask what your quoted figure covers, compare that list against the picture, and confirm the display size."
+      },
+      {
+        "question": "How should I decide between a wall garland and a full arch?",
+        "answer": "Picture both options scaled realistically on your actual wall, weighing remaining floor space alongside the confirmed cost for each setup."
+      },
+      {
+        "question": "Can we change balloon shades after confirming a layout?",
+        "answer": "Reach out with your updated colour request promptly to check availability, and keep the newest approved image handy on setup day."
+      },
+      {
+        "question": "What is an easy way to set up a guest book corner?",
+        "answer": "Leave a dated thick card and dark-ink pen on a steady surface beside the photo wall so signatures read clearly in photos."
+      },
+      {
+        "question": "Can printed family snapshots work alongside balloons?",
+        "answer": "Yes—select a tight handful of photos with a shared story, add short captions underneath, and display copies while keeping originals safely tucked in albums."
+      },
+      {
+        "question": "What simple prop pairs well with a clean balloon border?",
+        "answer": "Write an inside joke or warm line on card matching your party colours and pass it around during portraits for easy, relaxed smiles."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Udaipur",
+        "href": "/udaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Udaipur",
+        "href": "/udaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-udaipur",
+      "new-year-decoration-price-in-udaipur",
+      "new-year-party-decoration-at-home-in-udaipur",
+      "office-new-year-decoration-in-udaipur"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-for-house-party-in-ahmedabad",
+    "title": "New Year Decoration for House Party in Ahmedabad",
+    "excerpt": "New Year Decoration for House Party in Ahmedabad. Explore 12 ideas including a scoreboard in four suits, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad New Year House Parties",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year house party balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration for House Party in Ahmedabad | 2027",
+    "metaDescription": "New Year Decoration for House Party in Ahmedabad. Explore 12 ideas including a scoreboard in four suits, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration for house party in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "When friends show up carrying decks of cards, board games, and enough bowls of snacks to bury the coffee table, you already have a natural house-party theme. Leaning into a little playful team rivalry keeps everyone laughing straight through to midnight. On 31 December 2026, everyone will be counting down together to welcome 2027 on New Year Eve. If you are planning New Year Decoration for House Party in Ahmedabad around a lively game night, these twelve black, red, and white setups bring fun energy without crowding your snack tables.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. Black and red bubbly toast: Sketch two tilted celebration glasses with clusters of small black and red balloons spilling right where the rims clink. For a funny memory, ask friends to line up in the exact order they arrived at your house for a goofy group snap.",
+          "2. Turning pinwheel in white and red: Sweep four short curved balloon spokes around a crisp circular middle, placing one digit of 2027 along each arm. Have guests invent silly photo captions and read the funniest entries aloud over dessert.",
+          "3. A scoreboard in four suits: Draw hearts, spades, diamonds, and clubs onto four distinct card squares bordered with neat red or black balloons. Let guests pick their team suit early in the evening, keeping a bold running tally underneath every square so friends lounging on the couch can cheer along.",
+          "4. Paper boat in red and white: Group mostly red balloons broken up by one crisp white piece every few spots, building two playful waves below a wide paper boat labelled 2027 on its sail. Snap smaller team shots first, then squeeze the entire party into one packed frame.",
+          "5. Giant exclamation mark with red highlights: Pair matte black for main shapes with crisp red accents close up, tapering a tall bar above a round dot beside a card reading We Made It for the midnight victory snap. Carry the same colours onto a handwritten snack menu so nobody hunts for dips.",
+          "6. Angel wings in black and white: Fan two balanced balloon wings outward from a clear centre with longer upper rows, asking each friend where they would travel first in 2027. Set this photo wall somewhere guests can huddle without blocking the front door.",
+          "7. Hourglass shape with black touches: Meet two balloon triangles point-to-point with a slim centre trail of dots, letting the bottom half feel fuller as midnight nears. Echo the exact same shades on the little paper chits you draw to pick game teams.",
+          "8. Bookends framing crisp white: Anchor two rounded upright clusters on either side of a greeting—displaying Goodbye December before twelve and Hello January afterwards—leaving comfortable room nearby for whichever friend always directs everyone into position.",
+          "9. Confetti burst with red details: Scatter petite dots around three fuller clusters with black focused left and red right, sneaking tiny paper sevens into the mix for guests to hunt in photos. Set up a clear standing corner away from the snack table for friends waiting their turn.",
+          "10. Paper crown with black accents: Join three sharp triangles crowned with tiny round balloons to honour the night's reigning game champion. Keep floor space right in front free of purses once guests start wandering around after dinner.",
+          "11. Cloud and raindrops against white: Gather pale balloons into a soft cloud above paper drops carrying handwritten wishes from guests. Hang it within easy view of the main couch so even quieter friends watching from the sidelines feel right inside the celebration.",
+          "12. Bright comet in black and red: Sweep three slim narrowing strips behind one large round balloon with neat gaps of plain wall between bands. Place this graphic behind the living room floor space if friends plan a quick dance or skit after dinner."
+        ]
+      },
+      {
+        "id": "package-costs-for-new-year-decoration-for-house-party-in-ahmedabad",
+        "heading": "Package costs for New Year Decoration for House Party in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Before settling on a tier for your cards and board-game party, tell Event Wala Dost which pieces matter most for your room. Treat these twelve designs as flexible inspiration and verify exact inclusions and final cost upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirming your date takes a 50% advance, with the rest paid after work. Bookings are available across Ahmedabad. Mention which wall you are reserving for team scores while planning the design."
+        ]
+      },
+      {
+        "id": "how-setup-runs-inside-your-home",
+        "heading": "How setup runs inside your home",
+        "level": 2,
+        "paragraphs": [
+          "Ring with your target ready time, describe the hall, and share a photo showing doors and dining tables. Lock in layout and entry timing, then clear the floor while decorators work. Assign each team its colour, hang the scorecard where spectators can read it cleanly, and keep one uncluttered backdrop open for winning team portraits. Most setups take 30-90 minutes, leaving time for a quick test photo."
+        ]
+      },
+      {
+        "id": "reserve-your-house-party-date",
+        "heading": "Reserve your house party date",
+        "level": 2,
+        "paragraphs": [
+          "Want support with New Year Decoration for House Party in Ahmedabad on 31 December 2026? Call Event Wala Dost on 9602060414 with your venue and date ready. December slots book fast, so early planning helps. Ask about a scoreboard in four suits or share your own theme."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the easiest way to track which team leads?",
+        "answer": "Pin up a large handwritten scoreboard matching the team colours and update points openly after every round."
+      },
+      {
+        "question": "Can one dining table host two board games simultaneously?",
+        "answer": "Spread both boards out beforehand with room for cards and elbows so you can verify seating comfort."
+      },
+      {
+        "question": "Where should we keep extra dice, pens, and game tokens?",
+        "answer": "Set small bowls right on the game table so tiny counters never roll under sofas or vanish."
+      },
+      {
+        "question": "How can friends waiting between matches stay involved?",
+        "answer": "Let spectators pick funny victory poses for winners or announce the next round's matchup."
+      },
+      {
+        "question": "Do champions need their own separate winner backdrop?",
+        "answer": "Not at all—one shared photo wall works nicely when the winning crew simply holds up its team colour."
+      },
+      {
+        "question": "What happens if the final game stretches past midnight?",
+        "answer": "Pause for the 2027 countdown, snap a quick photo of the board and scores, and pick right back up afterwards."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-ahmedabad",
+      "new-year-decoration-price-in-ahmedabad",
+      "new-year-eve-decoration-in-ahmedabad",
+      "new-year-party-decoration-at-home-in-ahmedabad",
+      "office-new-year-decoration-in-ahmedabad",
+      "terrace-new-year-party-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-for-house-party-in-bangalore",
+    "title": "New Year Decoration for House Party in Bangalore",
+    "excerpt": "New Year Decoration for House Party in Bangalore. Explore 12 ideas including a chorus in big letters, plus package prices and setup tips for 2027.",
+    "category": "Bangalore New Year House Parties",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year house party balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Decoration for House Party in Bangalore | 2027",
+    "metaDescription": "New Year Decoration for House Party in Bangalore. Explore 12 ideas including a chorus in big letters, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration for house party in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Every group has two kinds of people on New Year Eve: the ones who grab the mic the second a familiar track plays, and the ones who prefer clapping along from the sofa. Setting up a small singing spot gives both halves of the room a clear view. If you are planning New Year Decoration for House Party in Bangalore, starting with a living-room singalong makes decorating much easier. New Year Eve lands on 31 December 2026, and as everyone counts down to welcome 2027, a neat backdrop pulls the whole room together. Here are twelve balloon and paper ideas using gold, cherry red, and black.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. A bow tie with cherry red touches: Place two small fans of balloons on either side of one round centre balloon so it reads like a neat bow tie. Cherry red accents keep the shape crisp on camera. This fits well behind the singing spot when friends put on a mini show after dinner.",
+          "2. A chorus in big letters: Write the hook everyone loves singing across the wall in big rounded letters, and trace the final letter using red balloons. Hand out small paper cues so the room knows when to join in, then click a wide photo once the whole sofa sings along with the lead.",
+          "3. A string of black and gold lanterns: Hang oval black balloons along a soft curve and tape small paper caps on top so they resemble lanterns. Let guests write one word for the next twelve months onto each lantern. You can repeat that black-and-gold pairing on the paper chits used to split game teams.",
+          "4. A calendar page in gold and black: Write 1 January on a square card and attach two tiny balloon pairs at the top edge like binding rings. Fold one corner up slightly to show a small goodbye to 2026 underneath. Put this where guests who only know each other from the group chat can easily meet and talk.",
+          "5. A winding road with gold highlights: Run two slim lines of small balloons side by side so they bend around a paper sign reading Next Stop 2027, with a small late-December milestone before the last turn. Let cherry red lead while gold catches the eye, and ask friends to invent funny photo captions to read over dessert.",
+          "6. Gold and cherry red daisy blooms: Place five round gold balloons around a smaller middle balloon to make a daisy, then add a second flower at another height with cherry red touches. Start with smaller friend circles in front of the wall before squeezing the whole guest list into one big shot.",
+          "7. A city skyline after dark with black details: Cut uneven dark paper rooftops along the lower edge and float pale balloons higher up like a rising moon. A few drawn windows help the skyline pop in phone photos. Place this within sight of the sofa so quieter guests stay part of the fun.",
+          "8. A wishbone split against gold: Start one clean run of balloons and divide it into two equal arms set against a gold highlight. Let one branch stand for a habit worth keeping and the other for something new to try in 2027. Pick a wall where people can gather without blocking the doorway.",
+          "9. A gold and black falling star: Start with one foil star and trail smaller gold balloons behind it in a relaxed diagonal alongside black accents. Finish the tail well before the next patch of colour. Leave open standing room nearby so people waiting for photos stay clear of the snack table.",
+          "10. A fan of colour with gold details: Open three slim bands from one base cluster like a hand fan, keeping gold in a soft matt finish and using cherry red for close-up details. Write a favourite moment from 2026 along each fold, and move bags away from the front once people mingle after dinner.",
+          "11. The year inside a black and gold speech bubble: Draw a generous oval around 2027 and form the pointed tail using a small triangle of balloons. Carry those black and gold colours onto a handwritten snack menu so guests find favourites quickly. Snap a photo with the bubble right above a guest announcing the new year.",
+          "12. Gold and cherry red ice cream scoops: Pair gold and cherry red balloons in little duos with spaces between them, then stack a rounded three-colour cluster over a crisscrossed paper cone. Name each scoop after a flavour you want to try in January, and pose friends in the order they arrived for a silly group photo."
+        ]
+      },
+      {
+        "id": "choosing-a-package-for-new-year-decoration-for-house-party-in-bangalore",
+        "heading": "Choosing a package for New Year Decoration for House Party in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "For a hall singalong, pick one favourite look and a simpler second option before calling. A photo alone never shows everything covered, so verify details with Event Wala Dost first.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pay a 50% advance to confirm your booking, with the balance due after work. The team works across Bangalore—remember to point out the singer's spot when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Record a brief phone walkthrough of your hall, share the details you want, and pick an entry slot. Have someone ready to show decorators the right wall. Beforehand, test reading lyrics from the farthest chair, leave clean wall space behind the singer, and keep the screen easy to see. Most setups take 30-90 minutes, leaving time to check the finished view from the entrance."
+        ]
+      },
+      {
+        "id": "ready-for-2027",
+        "heading": "Ready for 2027?",
+        "level": 2,
+        "paragraphs": [
+          "To lock in New Year Decoration for House Party in Bangalore, reach Event Wala Dost on 9602060414 and describe the corner you want dressed. Late-December slots disappear quickly, so getting on the calendar early helps. Ask about a chorus in big letters or pitch a look of your own."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should the singer look for lyrics?",
+        "answer": "Keep the screen near the audience so the performer can look up and see friends easily."
+      },
+      {
+        "question": "Can two friends sing in the same frame?",
+        "answer": "Test standing side by side with enough space for both people to move their arms comfortably."
+      },
+      {
+        "question": "What should we put behind the performer?",
+        "answer": "One clean broad shape reads nicely on video without distracting from the singer's face."
+      },
+      {
+        "question": "Where should people queue for a turn?",
+        "answer": "Leave the song list with a friend seated on the sofa so they can call the next singer."
+      },
+      {
+        "question": "How can shy guests join the music?",
+        "answer": "Invite the whole room to sing the chorus together right from their seats."
+      },
+      {
+        "question": "When do we take a picture of all the singers?",
+        "answer": "Pull everyone together right after the last song while the singing corner is still clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-bangalore",
+      "new-year-decoration-price-in-bangalore",
+      "new-year-eve-decoration-in-bangalore",
+      "new-year-party-decoration-at-home-in-bangalore",
+      "office-new-year-decoration-in-bangalore",
+      "terrace-new-year-party-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-for-house-party-in-chandigarh",
+    "title": "New Year Decoration for House Party in Chandigarh",
+    "excerpt": "New Year Decoration for House Party in Chandigarh. Explore 12 ideas including a dance step diagram, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh New Year House Parties",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year house party balloon decoration in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration for House Party in Chandigarh | 2027",
+    "metaDescription": "New Year Decoration for House Party in Chandigarh. Explore 12 ideas including a dance step diagram, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration for house party in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "Your speakers are ready, the playlist is sorted, and one friend has already promised to teach everyone a hook step. All that is missing now is an open patch of floor and a lively wall behind it. Thinking about New Year Decoration for House Party in Chandigarh? Planning around a living-room dance party uses the room you already have. New Year Eve falls on 31 December 2026, when everyone says goodbye to the old year and welcomes 2027. Here are twelve bright ideas in silver, purple, and pink.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. A theatre curtain against purple: Drape two balloon swags pulled apart like stage curtains right before a show, backed by purple tones. Tuck a card reading Opening Night of 2027 between the folds. Choose a wall where guests can pause for pictures without blocking the doorway route.",
+          "2. A dance step diagram: Draw the first four moves of a favourite step onto card with clear left and right arrows. Add a neat balloon pair on the wall to mark the starting spot. Invite the first two dancers to walk everyone else through the moves.",
+          "3. A purple and silver ladder to January: Build short horizontal rows of balloons spaced evenly like rungs climbing upward. Slip small paper numbers between rows to count the climb into the new year. Echo those purple and silver tones on a handwritten snack menu so guests spot favourites fast.",
+          "4. Silver and pink paper sparklers: Build a tight balloon centre and fan slim strips of card outward in every direction like a glowing sparkler. Ask friends to invent funny captions for their poses and read the best lines aloud over dessert.",
+          "5. A crescent moon with silver touches: Shape a plump middle on a curved balloon arc and narrow both ends into tiny points with silver touches. Place this away from the snack counter so friends waiting for photos do not crowd anyone picking up food.",
+          "6. Two halves of 2027 in purple and silver: Group the first two digits together and give the second pair its own clean block along the same line. Click two friends pointing to each half of the year, then photograph smaller circles before packing everyone into one big frame.",
+          "7. A scallop border in silver and purple: Join small downward balloon curves in a neat row like a festive tablecloth edge. Write a quick wish beneath each dip for people to read as they walk past. Keep it within view of the sofa so guests resting between tracks enjoy it too.",
+          "8. A folded envelope with silver accents: Draw the open flap of an envelope on card and float tiny balloons upward from inside. Pair a generous patch of silver with a slim stripe of pink. Ask friends for the opening line of a letter to themselves next December, then snap a silly group photo in arrival order.",
+          "9. A record sleeve with purple highlights: Draw grooves inside a dark round paper disc and surround one quarter with varied balloon bubbles, pairing silver and purple in tidy duos with gaps between. Write a favourite song across the middle and keep it behind any post-dinner performances.",
+          "10. A party hat against pink: Taper balloons into a tall triangle topped with one round pompom shape against pink tones. Add a bold seven across the front like a badge for the new year. This bright corner doubles as an easy meeting spot for guests who only know each other from the group chat.",
+          "11. A drifting kite with silver details: Arrange four tidy balloon groups around a paper diamond and trail a wavy string with tiny bows. Write a hope for 2027 on every bow along the tail. Carry the same colours onto the folded slips you use to pick game teams.",
+          "12. The lucky seven in purple and silver: Keep the bottom half mostly purple and lift into silver higher up. Trace the sloping stroke of the final digit of 2027 with small balloon bubbles while leaving the other three numbers plain and readable. Keep bags clear of the front once dinner wraps up."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-for-house-party-in-chandigarh",
+        "heading": "What to budget for New Year Decoration for House Party in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "Write a quick list for your living-room dance setup and underline the one piece you care about most. Run that list past Event Wala Dost and confirm the exact total and inclusions upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Booking requires a 50% advance, with the rest paid after work. Event Wala Dost serves customers across Chandigarh. Point out the patch of floor reserved for dancing while planning your layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Share your party date, address, and a clear photo taken from the far side of the room. Once the layout is agreed, tell the team who will open the door and shift your furniture beforehand. Test your widest dance step with chairs in their party spots, and keep photos on the spectator side. Most setups take 30-90 minutes, leaving time for a quick check before guests arrive."
+        ]
+      },
+      {
+        "id": "before-the-guest-list-grows",
+        "heading": "Before the guest list grows",
+        "level": 2,
+        "paragraphs": [
+          "Want to sort out New Year Decoration for House Party in Chandigarh ahead of the rush? Call Event Wala Dost on 9602060414 early since year-end dates get booked up quickly. Mention a dance step diagram or share whatever idea you have saved."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How much room should we leave for dancing?",
+        "answer": "Have two friends try the broadest move together and leave generous clear space around them."
+      },
+      {
+        "question": "Where can spectators get a clear view?",
+        "answer": "Line chairs neatly along one side with an opening for anyone jumping into the next track."
+      },
+      {
+        "question": "Should we take photos before the dance starts?",
+        "answer": "Yes, click your tidy posed pictures early and save candid action shots for later."
+      },
+      {
+        "question": "What if a dance clip catches the hallway?",
+        "answer": "Turn the dance line slightly so the decorated wall fills the frame instead of the corridor."
+      },
+      {
+        "question": "Can friends use the same space for a solo?",
+        "answer": "Pick one noticeable spot on the wall as a centre mark so every solo starts neatly in frame."
+      },
+      {
+        "question": "Where do we put the chairs we remove?",
+        "answer": "Tuck extra seating into a spare room ahead of time and keep normal walking paths open."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-chandigarh",
+      "new-year-decoration-price-in-chandigarh",
+      "new-year-eve-decoration-in-chandigarh",
+      "new-year-party-decoration-at-home-in-chandigarh",
+      "office-new-year-decoration-in-chandigarh",
+      "terrace-new-year-party-decoration-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-for-house-party-in-jaipur",
+    "title": "New Year Decoration for House Party in Jaipur",
+    "excerpt": "New Year Decoration for House Party in Jaipur. Explore 12 ideas including a map of how we met, plus package prices and setup tips for 2027.",
+    "category": "Jaipur New Year House Parties",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year house party balloon decoration in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration for House Party in Jaipur | 2027 Ideas",
+    "metaDescription": "New Year Decoration for House Party in Jaipur. Explore 12 ideas including a map of how we met, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration for house party in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Inviting three separate friend circles usually starts with polite small talk until everyone warms up. Putting old snapshots on a shared wall breaks the ice right away because early arrivals always gather around laughing at throwback photos. When friends ask about New Year Decoration for House Party in Jaipur, building a friendship gallery gives the whole night an easy focal point. The big night falls on New Year Eve, 31 December 2026, as everyone gets ready to welcome 2027. Browse these twelve white, cherry red, and pink ideas and keep the touches that suit your crowd.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. The first sunrise with white touches: Shape a wide half-circle of balloons with slim paper rays spreading out from the middle. Add the phrase First Morning of 2027 for a cheerful photo ready to share the next day. Set this up as a natural meeting spot for guests who have only chatted online so far.",
+          "2. A map of how we met: Pin a photo of each friend group onto a big sheet and draw lines linking everyone who already knows one another. Mark those shared connections with balloon pairs. Leave a pencil hanging nearby so new friendships formed tonight can go straight on the map before midnight.",
+          "3. A big open heart in cherry red and pink: Curve two full balloon bunches toward each other, leaving a small gap right at the bottom tip. Use the space between the curves for the date of your first group snapshot in 2027. Keep it away from the snack counter so friends waiting for photos do not block food refills.",
+          "4. A film reel with pink highlights: Line up square photo prints framed with dark paper sprocket tabs and rounded balloon ends, keeping white forward while pink peeks from behind. Ask everyone for a movie title summing up 2026, then line guests up in arrival order for a funny group shot.",
+          "5. A satin fold in white and cherry red: Follow the gentle bend of a draped fabric fold using balloons stepping from large to small, letting hints of cloth show between clusters. Pick a wall where clusters of guests can gather without cutting off access to the doorway.",
+          "6. A countdown in steps with cherry red accents: Arrange three balloon bunches at descending heights paired with bold paper cutouts reading 3, 2, and 1. Keep extra space right beside it for the friend who always enjoys directing everyone into position for the big midnight shot.",
+          "7. Cherry red and pink clock at twelve: Arrange twelve small balloon dots around an imaginary face with paper hands pointing straight up. Carry those cherry red and pink shades onto a handwritten menu so guests can spot their favourite snacks easily.",
+          "8. A row of pearls against cherry red: Follow a soft dip with evenly sized balloons resembling a necklace laid out gently, anchored by cherry red tones. Hang a bold date tag at the lowest curve. Invite guests to write funny photo captions and read the winners aloud over dessert.",
+          "9. A stack of presents in white and cherry red: Draw gift boxes on plain card and top each box with two tiny balloon loops like ribbon bows, staggering the heights for a lively line. Click each friend group individually first, then squeeze everyone together into one big frame.",
+          "10. A band of piano keys against pink: Alternate long pale strips with short dark keys and float round balloon music notes just above, spaced like a familiar chorus. Repeat those shades on the folded chits you draw to split game teams later.",
+          "11. A pair of cherries with white accents: Cluster two round balloons beneath long curved paper stems meeting at the top, highlighting the playful detail in pink while keeping surrounding balloons crisp white. Label the pair December and January for two-friend portraits, and keep bags clear of the floor once dinner finishes.",
+          "12. A split circle in cherry red and pink: Let cherry red carry the main ring while pink adds a bright finishing touch. Build two halves of a balloon circle with one side lifted slightly higher, placing one clean line of text across the gap. It works nicely behind the action if friends plan a quick after-dinner act."
+        ]
+      },
+      {
+        "id": "how-much-does-new-year-decoration-for-house-party-in-jaipur-cost",
+        "heading": "How much does New Year Decoration for House Party in Jaipur cost?",
+        "level": 2,
+        "paragraphs": [
+          "Use these package figures as a starting point for your friendship gallery. Go through the design with Event Wala Dost first—including anything you plan to put up yourself—and confirm the final items and total together.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Booking takes a 50% advance, with the rest settled after work. Across Jaipur, service covers areas including Sanganer and Raja Park. Share your plans for hanging friendship photos while working out the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Pick your wall, share its rough width alongside a photo, and confirm colours and timing early. When decorators arrive, point out doors or switches that need to stay clear. Ask each group beforehand for a funny throwback picture and mix the years so guests enjoy guessing when each shot happened. Setup usually takes 30-90 minutes, leaving time for one final walk-through before the party starts."
+        ]
+      },
+      {
+        "id": "save-your-party-date",
+        "heading": "Save your party date",
+        "level": 2,
+        "paragraphs": [
+          "Already picturing your New Year Decoration for House Party in Jaipur? Dial 9602060414 to chat directly with Event Wala Dost before the late-December schedule fills up. Ask about a map of how we met or walk them through your own wall concept."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How many old photos should friends bring?",
+        "answer": "Start with one picture from each circle and add more only where the wall looks bare."
+      },
+      {
+        "question": "What makes a good conversation starter?",
+        "answer": "Pick photos with a clear story behind them, like a trip where everyone missed the train."
+      },
+      {
+        "question": "Should the dates go under the pictures?",
+        "answer": "Write them on the back until guests finish guessing when each photo was clicked."
+      },
+      {
+        "question": "Can new friends join the gallery?",
+        "answer": "Keep one blank spot open for a group portrait taken during the night."
+      },
+      {
+        "question": "How do we protect original prints?",
+        "answer": "Pin copies on the wall and tuck original prints safely away before guests arrive."
+      },
+      {
+        "question": "Can we share pictures of the whole wall?",
+        "answer": "Check with everyone shown in the photos before posting a full wall shot outside the group."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-jaipur",
+      "new-year-decoration-price-in-jaipur",
+      "new-year-eve-decoration-in-jaipur",
+      "new-year-party-decoration-at-home-in-jaipur",
+      "office-new-year-decoration-in-jaipur",
+      "terrace-new-year-party-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-for-house-party-in-pune",
+    "title": "New Year Decoration for House Party in Pune",
+    "excerpt": "New Year Decoration for House Party in Pune. Explore 12 ideas including a recipe exchange wall, plus package prices and setup tips for 2027.",
+    "category": "Pune New Year House Parties",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year house party balloon decoration in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration for House Party in Pune | 2027 Ideas",
+    "metaDescription": "New Year Decoration for House Party in Pune. Explore 12 ideas including a recipe exchange wall, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration for house party in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "When every guest promises to bring one dish, that tidy empty sideboard disappears fast under foil lids, hot bowls, and serving spoons. Your decorations work best when they plan around the food instead of competing with it. For New Year Decoration for House Party in Pune, starting with a potluck supper keeps both dinner and photos running smoothly. Mark 31 December 2026 for New Year Eve, because those first post-midnight clicks will open 2027. Pick whichever of these twelve orange, cream, and pink ideas matches how your friends spend the evening.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. A midnight postcard in orange and pink: Write a warm greeting across a plain rectangular card and cluster little orange balloons in one corner like a postage stamp. Have everyone sign the panel before the first snapshot of the new year. Pick a wall where guests can gather without cutting off the doorway path.",
+          "2. A recipe exchange wall: Give every cook a small card to write their dish name and one ingredient they swear by. Arrange the cards around a neat balloon circle like details around a plate. Guests can photograph the finished menu before packing up anything to take home.",
+          "3. Cream and orange midnight bell: Anchor one end with bold cream and let warm orange carry the other. Shape a curved top widening into a fuller base of balloons like a bell, adding a paper clapper marked with midnight for January's first chime. Set it within sight of the sofa so quiet guests stay part of the mood.",
+          "4. A burst of fireworks in orange and cream: Cluster tiny star shapes around a central balloon and repeat the burst at two different scales. Drop a crisp 2027 right into the open space between bursts. Echo those colours on the folded slips you use to draw game teams.",
+          "5. A slice of citrus against orange: Form a bright semicircle of balloons with slim paper lines fanning from centre to rim. Pin a small card asking everyone to name the first food they want to eat in January. Leave room nearby for the friend who likes organizing everyone into the right pose.",
+          "6. A ribbon of bubbles with pink details: Guide clusters of round balloons along a loose wave with brief pauses like beats in a tune, sketching rough orange and pink lines first to check proportions. Write tiny January wishes on the trailing bubbles and use this spot to help group-chat guests strike up conversations.",
+          "7. A pocket of wishes with pink accents: Fold a roomy paper pocket and arrange balloons rising like fizz from the top. For a balanced two-tone finish, let orange cover roughly half as much space as pink, and echo the palette on a handwritten snack menu. Ask everyone to tuck in a note to open on the last day of 2027.",
+          "8. A cream and pink photo strip: Line up three favourite photos from 2026 and border the strip with compact cream balloons paired with soft pink notes. Place this crisp frame behind the open space if friends plan a short game or act after supper.",
+          "9. A trail of footprints against orange: Pair a large oval balloon with tiny circles to suggest footprints stepping boldly into January. Write one small step you plan to take next month underneath. Ask guests to invent funny photo captions and read the winners aloud over dessert.",
+          "10. A pleated rosette with cream highlights: Fold a strip of card like an accordion and fan it open behind a tidy balloon cluster touched with warm cream. It adds crisp texture without eating up floor room—just keep handbags clear of the front once dinner wraps up.",
+          "11. A ring of memories with cream details: Arrange small snapshots around a circle and fill gaps between prints with neat balloon pairs touched with cream. Place one shared wish for 2027 in the centre. Keep it away from the potluck spread so folks waiting for pictures do not stall the food line.",
+          "12. A mosaic of initials in cream and orange: Draw chunky block initials on card and trace select strokes with compact balloon dots in cream and orange. Use the opening letters of a shared New Year wish so friends can guess the phrase. Photograph smaller groups first before squeezing everybody into one big frame."
+        ]
+      },
+      {
+        "id": "package-prices-for-new-year-decoration-for-house-party-in-pune",
+        "heading": "Package prices for New Year Decoration for House Party in Pune",
+        "level": 2,
+        "paragraphs": [
+          "While planning a potluck supper, tell the team what decor items you already own at home. Always confirm the exact items covered and total cost with Event Wala Dost before paying.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Booking requires a 50% advance, with the rest paid after work finishes. Service covers Pune, so point out where the potluck spread will sit while planning your layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Send a wide photo of the room and note when guests start arriving so you can confirm the design and entry time. Clear the chosen wall ahead of arrival so decorators can set up cleanly. Keep a separate surface for lids and bags, and give each dish a handwritten label echoing one balloon colour. Most setups take 30-90 minutes, leaving time for a quick check together once finished."
+        ]
+      },
+      {
+        "id": "plan-ahead-for-december",
+        "heading": "Plan ahead for December",
+        "level": 2,
+        "paragraphs": [
+          "Ring Event Wala Dost at 9602060414 to talk over New Year Decoration for House Party in Pune while December time slots are still open. Keep your favourite reference shot ready, and ask about a recipe exchange wall or a custom look."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we label food at a potluck?",
+        "answer": "Ask each cook to write the dish name plus any key ingredients guests should know."
+      },
+      {
+        "question": "Where do empty boxes go after serving?",
+        "answer": "Keep one dedicated kitchen corner or shelf strictly for empty containers and matching lids."
+      },
+      {
+        "question": "Can the host pose with each cook?",
+        "answer": "Snap a quick picture as each dish arrives before the serving counter gets crowded."
+      },
+      {
+        "question": "What if two people bring dessert?",
+        "answer": "Group all sweets together and give every dish its own neat handwritten card."
+      },
+      {
+        "question": "How do we keep the sideboard tidy?",
+        "answer": "Stand extra serving spoons in one jar and tuck foil wraps away from the display wall."
+      },
+      {
+        "question": "Should the food wall double as a photo wall?",
+        "answer": "Only if guests have a clear separate way to reach the dishes during group snapshots."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-in-pune",
+      "new-year-decoration-price-in-pune",
+      "new-year-eve-decoration-in-pune",
+      "new-year-party-decoration-at-home-in-pune",
+      "office-new-year-decoration-in-pune",
+      "terrace-new-year-party-decoration-in-pune"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-ahmedabad",
+    "title": "New Year Decoration in Ahmedabad",
+    "excerpt": "New Year Decoration in Ahmedabad. Explore 12 ideas including a still picture of a swing, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Ahmedabad | 2027 Ideas",
+    "metaDescription": "New Year Decoration in Ahmedabad. Explore 12 ideas including a still picture of a swing, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Walk into most living rooms and you can tell straight away which seat everyone claims first: the swing. Because every visitor sits there for at least five minutes, the fixed wall right next to it naturally turns into the photo hub of the evening. If New Year Decoration in Ahmedabad is on your to-do list, planning a portrait corner beside the swing keeps your room tidy and lively. The big celebration falls on New Year Eve, 31 December 2026, just before everyone welcomes 2027. Here are twelve terracotta, cream, and gold designs you can adapt for your home.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. A cluster of planets against cream: Arrange round balloons of varying widths along a curving paper orbit wrapped around a bright central sun, set on a light cream theme. Step over to the first chair guests usually pick and check how the whole orbit reads from a seated angle.",
+          "2. A still picture of a swing: Sketch two crisp vertical ropes down a plain wall right beside your real jhoola and join them with a row of terracotta balloons like a wooden seat. Guests can pose standing in line with the artwork for a fun visual trick while the moving swing itself stays completely clear.",
+          "3. A big open heart with terracotta touches: Bring two curved balloon clusters together into a generous open heart with a clean gap at the bottom point, blending terracotta and cream evenly for lively rhythm from afar. Put the date of your first 2027 snapshot between the curves, and line it up with any connecting doorway so both rooms share the view.",
+          "4. A calendar page in cream and gold: Write 1 January neatly onto a square card and fasten two small balloon pairs along the top edge like calendar rings. Fold one bottom corner back slightly to reveal a cheeky farewell note to 2026 hiding underneath, and let the kids invent a nickname for this photo spot.",
+          "5. A stream of confetti with terracotta accents: Toss tiny balloon dots and miniature paper sevens among three fuller clusters so it feels like celebratory paper just fell from the ceiling. Mirror one tiny piece of that confetti motif on the digital or paper invite you share with relatives and friends.",
+          "6. A falling star in cream and terracotta: Anchor one metallic foil star high up and run smaller cream balloons diagonally behind it with warm terracotta notes. Finish the tail early so it never crowds nearby decor, and hang this on the very first wall guests face when stepping inside.",
+          "7. A fan of colour with terracotta highlights: Spread three slender strips outward from one shared base cluster like a folding hand fan touched with terracotta. Carry a matching accent across to the dining area by sketching a tiny fan onto handwritten place cards.",
+          "8. The lucky seven against gold: Let the final digit of 2027 steal attention by running a line of tiny balloon bubbles down its slanted edge while keeping the first three numerals clean and simple. Pair soft matt gold with cream close-up touches, and keep this the single bold element greeting people at the front door.",
+          "9. A ring of memories in terracotta and gold: Pin small photo prints around a wide circle and fill the spaces between snapshots with neat balloon pairs, letting one small gold accent mark a turning point among the terracotta. Tuck a joint family wish for 2027 inside the middle and position it by one arm of your longest sofa.",
+          "10. The midnight bell with cream accents: Form a domed balloon arch opening into a broader lower row so it reads clearly like a bell, complete with a paper clapper marked with midnight for January's opening chime. Click one arrival portrait right here and recreate the exact frame after twelve.",
+          "11. A film reel in gold and cream: Line up square snapshots along a horizontal strip edged with dark paper frames and rounded balloon ends in gold and cream. Ask everyone to pitch a funny film title for 2026 while taking your first dressed-up pre-dinner photos.",
+          "12. A terracotta and cream midnight postcard: Letter a warm greeting across a plain card rectangle and cluster compact terracotta balloons into one upper corner like a stamp. Even a compact doorway wall fits a scaled-down version beside your welcome note—just ask every guest to sign before midnight."
+        ]
+      },
+      {
+        "id": "choosing-a-package-for-new-year-decoration-in-ahmedabad",
+        "heading": "Choosing a package for New Year Decoration in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "While designing a portrait nook next to your swing, tell the team which props or frames you already have at home. Confirm exact package inclusions and the final figure with Event Wala Dost before transferring payment.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirming a booking requires a 50% advance, and the remaining balance is due after work wraps up. The team serves venues across Ahmedabad—remember to point out the exact fixed wall near your swing during layout talks."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-venue",
+        "heading": "How setup works at your venue",
+        "level": 2,
+        "paragraphs": [
+          "Walk through the living room recording a brief phone clip, send your preferred ideas, and lock in an entry slot. Have someone available to guide the decorators on site. Check the swing's full forward and backward arc so every balloon stays safely outside its path, choosing a steady nearby wall visible from seats opposite. Setup usually takes 30-90 minutes, leaving time for one calm check before guests ring the bell."
+        ]
+      },
+      {
+        "id": "plan-ahead-for-december",
+        "heading": "Plan ahead for December",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year Decoration in Ahmedabad? Phone Event Wala Dost on 9602060414 and talk through the backdrop you picture before December availability tightens up. Ask about a still picture of a swing or share your own sketch."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we tie the balloons to the swing?",
+        "answer": "No, leave the moving seat and chains free, and decorate the fixed wall next to it instead."
+      },
+      {
+        "question": "How do we find the swing's full reach?",
+        "answer": "Watch it rock normally from the side and allow extra clearance beyond both ends of its travel."
+      },
+      {
+        "question": "Which way should the person on the swing face?",
+        "answer": "Ask them to sit still and angle slightly toward the brightest room light."
+      },
+      {
+        "question": "Will the chains hide the greeting?",
+        "answer": "Preview the shot on your phone through the gap and shift any text outside the chain line."
+      },
+      {
+        "question": "What about guests waiting for their turn?",
+        "answer": "Set up chairs across from the photo wall, comfortably clear of the swing's motion."
+      },
+      {
+        "question": "Can we fit a family around the swing?",
+        "answer": "Hold the seat steady and arrange everyone neatly alongside it for a group click."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-price-in-ahmedabad",
+      "new-year-eve-decoration-in-ahmedabad",
+      "new-year-party-decoration-at-home-in-ahmedabad",
+      "office-new-year-decoration-in-ahmedabad",
+      "terrace-new-year-party-decoration-in-ahmedabad",
+      "new-year-backdrop-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-bangalore",
+    "title": "New Year Decoration in Bangalore",
+    "excerpt": "New Year Decoration in Bangalore. Explore 12 ideas including a view from the chopping board, plus package prices and setup tips for 2027.",
+    "category": "Bangalore New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Bangalore | 2027 Ideas",
+    "metaDescription": "New Year Decoration in Bangalore. Explore 12 ideas including a view from the chopping board, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "In an apartment with an open kitchen, the host spends half the night flipping snacks while chatting straight across the breakfast counter. Nobody wants to stare at a blank patch of wall while everyone else enjoys the party backdrop. When friends ask about New Year Decoration in Bangalore, designing around an open-kitchen gathering ensures both the cook and the sofa crowd share the same view. Mark 31 December 2026 for New Year Eve, because those first post-midnight clicks will kick off 2027. Take a look at these twelve peach, gold, and warm grey concepts and keep the details that match your flat.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. A countdown in steps in gold and warm grey: Arrange three balloon bunches stepping downward in height beside crisp paper numerals reading 3, 2, and 1. Give the lowest cluster extra breathing room for a bold Happy New Year greeting. Tucked beside one end of your main sofa, it frames seated group photos effortlessly.",
+          "2. A view from the chopping board: Stand right behind your kitchen prep counter and spot the wall clearly visible over the ledge. Curve peach balloons into a wide cheerful smile topped with twin gold stars, then let whoever is cooking play photographer from behind the bar.",
+          "3. A giant exclamation mark against warm grey: Build a tall vertical balloon column tapering gently toward the base above one separate round dot against warm grey tones. If your hall connects directly to a dining nook or study, align this bold mark with the opening so both spaces catch the view.",
+          "4. A border of scallops with warm grey accents: String tiny downward balloon loops in a tidy row resembling a scalloped table edge. Scribble short New Year wishes beneath each curve for guests walking past, and test how the whole line looks from the nearest guest armchair.",
+          "5. A party hat with warm grey touches: Shape balloons into a neat cone capped with a single round pompom, weaving bits of warm grey at even intervals across gold so the eye glides smoothly. Pin a bold number 7 across the front like a new-year badge for early dressed-up portraits.",
+          "6. A checkerboard against peach: Alternate square card tiles with round balloons inside a compact grid styled like a board game, pairing soft matt peach with crisp gold highlights. Hide the four digits of 2027 across separate squares for friends to hunt down, and repeat one miniature square detail on your digital party invite.",
+          "7. A winding road in peach and gold: Sweep two slim trails of small peach balloons around a card sign saying Next Stop 2027, placing a tiny December milestone just before the final curve. Echo that peach-and-gold pairing on handwritten place cards along your dining spread.",
+          "8. The hourglass with warm grey highlights: Join two crisp balloon triangles point to point with a vertical stream of tiny dots running through the waist. Click one welcome portrait right when guests step inside and repeat the exact frame minutes after twelve.",
+          "9. A wishbone curve with gold accents: Run one neat column of balloons before branching it evenly into two matching arms touched with gold. Dedicate one fork to a good habit worth keeping and the other to a brand-new goal for 2027—even a compact doorway wall handles a smaller version easily.",
+          "10. A trail of footprints in gold and warm grey: Pair one larger oval balloon with tiny circles above it to look like footprints stepping straight into January. Jot down one realistic first step for next month beneath the trail, choosing an uncluttered stretch of wall if your room already uses printed curtains or cushions.",
+          "11. The year in a speech bubble in warm grey and peach: Outline a roomy oval around 2027 and form a crisp speech pointer using a tiny triangle of balloons, leaving thin strips of bare wall showing between warm grey and peach clusters. Make this the single bold sight visible from the entrance and snap friends standing right beneath the bubble.",
+          "12. A pile of presents in peach and gold: Sketch simple parcel outlines on plain card and crown every box with twin small balloon loops shaped like bows. Vary the box heights so the silhouette stays playful, placing this bright grouping on the main wall facing anyone entering the hall."
+        ]
+      },
+      {
+        "id": "how-much-does-new-year-decoration-in-bangalore-cost",
+        "heading": "How much does New Year Decoration in Bangalore cost?",
+        "level": 2,
+        "paragraphs": [
+          "Draft a quick shortlist for your open-kitchen get-together and highlight the single element you care about most. Walk Event Wala Dost through your list so you confirm exact items and total pricing upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Booking needs a 50% advance, with the rest paid after work completes. Event Wala Dost handles balloon decoration across Bangalore—just share a snapshot taken directly from your kitchen counter while discussing layout options."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-venue",
+        "heading": "How setup works at your venue",
+        "level": 2,
+        "paragraphs": [
+          "Pick your main wall, send a clear room snapshot with rough dimensions, and lock in colours and arrival timing. Once decorators step inside, flag any kitchen pass-throughs or cupboards that need to remain reachable. Stand at the chopping counter to verify both the cook and seated friends have an open sightline. Most setups wrap up in 30-90 minutes, giving you time to inspect the result together."
+        ]
+      },
+      {
+        "id": "before-the-guest-list-grows",
+        "heading": "Before the guest list grows",
+        "level": 2,
+        "paragraphs": [
+          "Got a wall picked out for New Year Decoration in Bangalore? Give Event Wala Dost a ring on 9602060414 soon, because slots for late December go fast. Ask about a view from the chopping board or describe another style you like."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we give the cook a good view?",
+        "answer": "Stand right at your prep slab and choose the very first clear wall directly across the hall."
+      },
+      {
+        "question": "Can the kitchen counter appear in party photos?",
+        "answer": "Keep one end tidy strictly for plating and angle your camera away from the sink area."
+      },
+      {
+        "question": "Where should guests wait for fresh snacks?",
+        "answer": "Create a casual hangout spot on the hall side so nobody hovers near hot pans."
+      },
+      {
+        "question": "Should the balloons go near the hob?",
+        "answer": "Keep all balloon setups strictly in the living zone, far away from burners and heat."
+      },
+      {
+        "question": "What connects the kitchen with the sitting area?",
+        "answer": "Tie both areas together by repeating your main backdrop hue in a serving napkin or snack menu card."
+      },
+      {
+        "question": "How can the host get into the first photo?",
+        "answer": "Schedule a five-minute pause between snack batches and have a friend round everyone up ahead of time."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-price-in-bangalore",
+      "new-year-eve-decoration-in-bangalore",
+      "new-year-party-decoration-at-home-in-bangalore",
+      "office-new-year-decoration-in-bangalore",
+      "terrace-new-year-party-decoration-in-bangalore",
+      "new-year-backdrop-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-chandigarh",
+    "title": "New Year Decoration in Chandigarh",
+    "excerpt": "New Year Decoration in Chandigarh. Explore 12 ideas including a spot for the photographer, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Chandigarh | 2027 Ideas",
+    "metaDescription": "New Year Decoration in Chandigarh. Explore 12 ideas including a spot for the photographer, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "Scroll through almost any party album and you will notice the same person missing from every big group shot—the one who stayed behind the phone clicking pictures. Setting up a dedicated phone stand before guests arrive finally puts everybody inside the frame. My favourite starting angle for New Year Decoration in Chandigarh is building a neat timer photo station. New Year Eve falls on 31 December 2026, right before we welcome 2027. Browse these twelve white, navy, and gold layouts to see which look matches your living room.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. A snow globe in gold and white: Trace a crisp circle using small gold balloons perched atop a wide cutout card base, scattering light white paper flecks inside like gentle winter snow. Position it aligned with a connecting doorway if two rooms open onto each other so guests catch the display from either side.",
+          "2. A spot for the photographer: Tape a cute miniature balloon arrow on the wall pointing straight toward the end-of-row spot saved for whoever taps the shutter. Hit the phone countdown, dash across the carpet, and print the chaotic blur alongside your tidy formal portrait.",
+          "3. A paper boat against navy: Fold a wide sturdy paper boat and float two gentle rows of small navy balloons like waves rolling under the hull. Because the footprint stays trim, a mini version tucks comfortably right beside a hallway welcome note when wall space is tight.",
+          "4. A theatre curtain in white and navy: Sweep two full balloon swags parted gently toward each edge like velvet curtains opening before a play, placing a crisp sign reading Opening Night of 2027 right in the gap. Hang this on the primary wall visible the moment guests step inside.",
+          "5. A paper plane trail in navy and white: Fold a crisp paper aeroplane and sketch a looping dotted flight track behind it accented with tidy balloon pairs. Write a hand-lettered midnight boarding time beneath the curve, letting this single bold piece greet everyone arriving through the front door.",
+          "6. A turning pinwheel in white and gold: Curve four compact balloon arms spinning in one direction around a neat round hub, letting clean wall strips show between white and gold segments. Label the four blades with the digits 2, 0, 2, and 7 in sequence and place it beside one end of your main couch.",
+          "7. A bright comet with navy accents: Pair one oversized round balloon with a sweeping tail built from three narrowing strips accented with deep navy. Repeat one miniature comet outline on the party invite you message out to family and friends.",
+          "8. A pocket of wishes with white accents: Fold a roomy card pocket onto the wall and float clusters of white balloons rising from its top opening. Ask guests to slip in handwritten notes meant to be opened on the last night of 2027, clicking both an arrival snapshot and a midnight repeat in this exact spot.",
+          "9. A sparkler in paper with navy touches: Build a snug balloon core bursting outward with thin strips of card, contrasting a slim stripe of navy against broad gold areas. Label each burst after a favourite highlight from 2026, using a plain wall section if your curtains or sofas already carry strong patterns.",
+          "10. Dots and dashes with navy accents: Alternate round balloons with short paper bars along a clean horizontal trim, repeating the rhythm three times before shifting scale. Invite younger guests in the room to coin a playful nickname for this feature corner.",
+          "11. A city after dark against white: Cut an uneven skyline of paper rooftops along the lower margin and float pale balloons overhead like a glowing moon, giving gold slightly more room on whichever side catches less lamp light. Add small drawn windows for crisp photos and carry one tiny skyline detail onto handwritten table place cards.",
+          "12. A toast in bubbles in gold and white: Sketch two leaning glasses clinking together and let compact gold balloons fizz upward where the rims meet. Gather the entire room here for the first toast after twelve, checking beforehand how the view looks from the seat guests pick first."
+        ]
+      },
+      {
+        "id": "planning-the-cost-of-new-year-decoration-in-chandigarh",
+        "heading": "Planning the cost of New Year Decoration in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "Start with these three standard ranges while planning your timer photo corner. Review your chosen design with Event Wala Dost first—noting anything you intend to set up yourself—and lock in the exact items and final price together.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Locking in your slot takes a 50% advance upfront, with the balance cleared once work wraps up. Bookings cover venues across Chandigarh, so let the team know the exact horizontal width your camera timer shot covers."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-venue",
+        "heading": "How setup works at your venue",
+        "level": 2,
+        "paragraphs": [
+          "Call ahead with your target completion time, describe your room layout, and text a clear photo showing nearby furniture and doors. Once agreed, arrange home access and keep the chosen stretch tidy while decorators work. Run a dry timer test from the farthest chair so the photographer can jog into the back row without tripping over legs. Most setups take 30-90 minutes, leaving time to verify the view from the front door."
+        ]
+      },
+      {
+        "id": "save-your-party-date",
+        "heading": "Save your party date",
+        "level": 2,
+        "paragraphs": [
+          "Need a hand sorting New Year Decoration in Chandigarh? Reach Event Wala Dost on 9602060414 with your timing and address before late-December slots run out. Ask about a spot for the photographer or tell them your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should the phone sit for a timer shot?",
+        "answer": "Rest it on a firm flat surface roughly level with the middle row of faces."
+      },
+      {
+        "question": "How long does the photographer need to join?",
+        "answer": "Walk from the phone stand to your mark once and pick a countdown long enough to settle calmly."
+      },
+      {
+        "question": "Who should check the first picture?",
+        "answer": "Have a guest standing near the outer edge glance at both borders to confirm nobody got cropped."
+      },
+      {
+        "question": "How do we know where the camera ends?",
+        "answer": "Place two dining chairs along the left and right edges during a quick test snap to mark boundaries."
+      },
+      {
+        "question": "Can we get a candid picture on a timer?",
+        "answer": "Tell everyone to turn toward the funniest person in the room right before the second shot fires."
+      },
+      {
+        "question": "What keeps the phone from getting bumped?",
+        "answer": "Keep your stand away from food-carrying paths and announce loudly whenever the timer begins."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-price-in-chandigarh",
+      "new-year-eve-decoration-in-chandigarh",
+      "new-year-party-decoration-at-home-in-chandigarh",
+      "office-new-year-decoration-in-chandigarh",
+      "terrace-new-year-party-decoration-in-chandigarh",
+      "new-year-backdrop-decoration-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-chennai",
+    "title": "New Year Decoration in Chennai",
+    "excerpt": "Planning a retro music night? Explore new year decoration in Chennai with 12 looks, prices and booking tips for 2027.",
+    "category": "Chennai New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Chennai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Chennai | 2027 Ideas",
+    "metaDescription": "Planning a retro music night? Explore new year decoration in Chennai with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in chennai",
+      "new year decoration Chennai",
+      "new year balloon decoration Chennai",
+      "Event Wala Dost Chennai"
+    ],
+    "introduction": "One classic track can set the mood for an entire gathering. Borrow the bold energy of vintage vinyl sleeves, pair two punchy shades, and carve out a dedicated dance corner right beside your countdown backdrop. For New Year decoration in Chennai, let’s build around a lively retro music night in purple and hot pink. New Year’s Eve falls on 31 December 2026 as we welcome 2027. Before locking in your colour mix, draw the curtains and switch on your evening lamps—strong shades shift noticeably once sunlight disappears.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chennai",
+        "heading": "12 New Year decoration ideas in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "1. A row of memories in purple: Let purple set the tone along a neat balloon border with a slim cord stretched underneath to clip favourite photos from 2026. Guests enjoy strolling along and spotting themselves—just ask first before putting up anyone's personal notes or snapshots.",
+          "2. A ribbon of balloons with purple accents: Twist a slender garland gently around a fuller main strand accented in purple so the paired curves read like a festive ribbon sweeping across the hall. Small direction tweaks make it easy to steer around wall shelves cleanly.",
+          "3. A bright centre with a touch of purple: Nod to the retro music theme by leaving the brightest middle section of a lit wall open while gathering balloons touched in purple around the perimeter, topped with a shiny silver circle detail. Check skin tones on your phone screen before turning lights down.",
+          "4. A round frame in hot pink and purple: Bring the lower ends of a balloon arch gently inward using hot pink to trace the ring alongside purple highlights so the gap feels like a circular photo frame. Setting it against bare paint makes the silhouette crisp.",
+          "5. A tall and short pair: Place a slender vertical column on one side and a compact knee-high bunch across from it so the height drop creates clean diagonal energy. Pick a clear wall where everyone sees the full pairing, hugging it closer to the paint if space runs tight.",
+          "6. A tiny greeting in purple and hot pink: Blend purple and hot pink equally on two compact bunches framing a simple Hello 2027 card sized neatly for tight selfies. Check how the words look on a small phone screen to verify comfortable letter height.",
+          "7. A games scoreboard: Pick a lively break-time corner and anchor a paper trivia or music scoreboard with small balloon bunches at all four corners. Keep enough open space around the board so players gather comfortably without crowding the main photo backdrop.",
+          "8. A scatter of confetti in purple: Start with one full purple anchor bunch and float tiny clusters with hot pink pops further apart across the paint like confetti caught mid-toss. Inspect both colours under the exact lights you plan to run at midnight.",
+          "9. A pair of pairs with purple accents: Set the 2027 year front and centre for the evening's opening photo by placing a finger's gap between 20 and 27 with purple framing touches. Snap a quick picture on your regular phone camera to confirm the digits read right way around.",
+          "10. The last five seconds with hot pink accents: Give the final five countdown numbers their own compact hot pink balloon bases so five friends can stand beside each numeral. Make sure whoever leads the shout has a clear view of the clock, with spare space for late arrivals.",
+          "11. A welcome on the turn with a touch of hot pink: Start in one calm shade trimmed with hot pink and nestle a curved bunch right past the first entryway bend so guests see festive colour as they step inside. Keep door handles and wall switches easy to reach.",
+          "12. A picture with open sides in hot pink and purple: Border only the top and bottom of your photo backdrop leading with hot pink and trimming the sides with purple so friends step into portraits easily from either end. Preview how nicely the frame survives a square crop."
+        ]
+      },
+      {
+        "id": "budgeting-for-new-year-decoration-in-chennai",
+        "heading": "Budgeting for New Year decoration in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Decide early how much bare wall you want covered in your main photo and request a quote built around that exact spread. All twelve looks above act as ideas, so confirm the exact pieces included inside your package before booking."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Show the decorators every switchboard, cupboard, and doorway that must stay accessible. Inspect the layout from across the room and click one lit test photo before your first visitor knocks. Setup mostly takes 30-90 minutes, with a 50% advance to confirm and the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Chennai, call Event Wala Dost on 9602060414. Our decorators cover Chennai, and calling ahead helps since late December slots get booked up quickly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should we review once the display is ready?",
+        "answer": "Match the finished wall against your confirmed plan, read the 2027 digits aloud, take a test shot from guest eye level, and verify every doorway swings freely."
+      },
+      {
+        "question": "How do we keep photo backgrounds clutter-free?",
+        "answer": "Snap one wide photo while the room is still quiet, spot stray bags or cords around the edges, and tuck them away before portraits begin."
+      },
+      {
+        "question": "Can we finish group photos before dinner is served?",
+        "answer": "Yes—mention the photo time in your invite, arrange chairs before food comes out, and count backward from that hour when booking your setup slot."
+      },
+      {
+        "question": "How can quieter guests feel included in the evening?",
+        "answer": "Place a few simple prompt cards about 2026 on a side table so people can jot a line or snap a picture at their own comfort level, named or anonymous."
+      },
+      {
+        "question": "Can the 2027 digits fit neatly into selfies?",
+        "answer": "Yes—place them close to shoulder level beside faces, and inspect the saved gallery image since some front cameras mirror the live preview."
+      },
+      {
+        "question": "How can we photograph several friend groups smoothly without delays?",
+        "answer": "Set a rough group order early, ask the next batch to stand nearby, keep one steady photographer, and click both one neat portrait and one playful shot per group."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chennai",
+        "href": "/chennai"
+      },
+      {
+        "title": "Custom Theme Decoration in Chennai",
+        "href": "/chennai/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-chennai",
+      "new-year-decoration-price-in-chennai",
+      "new-year-party-decoration-at-home-in-chennai",
+      "office-new-year-decoration-in-chennai"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-delhi-ncr",
+    "title": "New Year Decoration in Delhi NCR",
+    "excerpt": "Planning early evening portraits? Explore new year decoration in Delhi NCR with 12 looks, prices and booking tips for 2027.",
+    "category": "Delhi NCR New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year decoration in Delhi NCR",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Delhi NCR | 2027 Ideas",
+    "metaDescription": "Planning early evening portraits? Explore new year decoration in Delhi NCR with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in delhi ncr",
+      "new year decoration Delhi NCR",
+      "new year balloon decoration Delhi NCR",
+      "Event Wala Dost Delhi NCR"
+    ],
+    "introduction": "On New Year’s Eve, plenty of friends drop by early for a quick greeting before heading to another gathering. Having a tidy photo wall ready the moment the bell rings means early visitors leave with great shots even while hosts are still getting dressed. For New Year decoration in Delhi NCR, let’s build around early evening portraits in rich burgundy and warm cream. New Year’s Eve lands on 31 December 2026 as we welcome 2027. Before locking in a layout, stand in your doorway and capture a wide frame showing the floor and closest sofa—it helps size everything honestly.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-delhi-ncr",
+        "heading": "12 New Year decoration ideas in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "1. A speech bubble with burgundy accents: Cut an oversized paper speech bubble and trace its curved rim with burgundy balloons so anyone stepping beneath looks like they are calling out Happy New Year. Even quick phone portraits immediately feel like personalised greeting cards—just verify spelling and the year 2027 before taping up.",
+          "2. A fan in the corner in burgundy: Wake up a quiet room corner by fanning three burgundy balloon strands outward from one low anchor point, lifting the edges with cream pops. Confirm with the team how the base stands securely before committing to that corner.",
+          "3. A rising arch: Begin a balloon arch low on your left and raise the peak smoothly above eye height on your right so the highest curve frames taller guests neatly. An arch acts as an instant meeting point for friends arriving separately—walk through with a handbag once to confirm width.",
+          "4. A hello at eye level with a touch of cream: Tie into early evening portraits right at the threshold by placing a neat balloon wreath touched with cream and a small gold star beside the front door at face height. Step outside and walk back inside once to check what greets guests first.",
+          "5. A colour fade in cream: Lead gently with cream on one side of the wall and weave in more burgundy balloons as the line continues so the tone deepens gradually from across the room. Keep the curve simple enough to sketch quickly on scrap paper.",
+          "6. A circle around the zero: Put 2027 where it lands inside the very first family shot by encircling the zero with a loose ring of tiny balloons that softens the sharper lines of the two and seven. Back up until all four digits fit cleanly inside an upright frame.",
+          "7. A music corner in burgundy and cream: Cut out a bold musical note on heavy paper, outline the look in burgundy with cream highlights, and rest a round balloon cluster at its foot so everyone knows where the first song starts. Keep enough open room away from the main portrait wall.",
+          "8. A glowing outline with a touch of cream: Keep the base calm in one shade accented with cream, then trace a slightly wider loop of warm fairy lights around a small balloon bunch so the wall space in between lights up softly. Shoot both a quick video and a still snap to judge evening brightness.",
+          "9. A diagonal backdrop in cream and burgundy: Split your wall sharply corner to corner using an even blend of cream and burgundy balloons so both sides pick up balanced warmth. Hold a plain shirt near the paint beforehand to test how bold the slant feels on camera.",
+          "10. A midnight burst in burgundy: Spread short balloon streaks outward from one centre point using burgundy upfront and cream around the rim so the wall looks like a winter firework caught mid-burst. Run one quick countdown rehearsal before music fills the room.",
+          "11. A long gentle dip with cream accents: Carry party colour across a wide wall with a cream-trimmed garland that swoops slightly down through the middle before lifting again at both ends like a warm grin. Check from a side view how far the balloons extend into the room.",
+          "12. A map of happy moments with cream accents: Pin favourite snapshots from 2026 along a winding trail punctuated by tiny balloon pairs trimmed in cream, giving guests a few relaxed minutes to trade stories before posing. Always ask before hanging anyone's personal notes or photos."
+        ]
+      },
+      {
+        "id": "budgeting-for-new-year-decoration-in-delhi-ncr",
+        "heading": "Budgeting for New Year decoration in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Point out the one highlight you definitely want kept and ask the team how it scales to your actual wall width. All twelve looks above are open suggestions, so confirm exact package items before confirming your booking."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Clear your chosen wall ahead of the decorators' arrival and point out the closest entry door. Walk through placement together and click one test photo under normal room lights before guests step in. Installation usually runs 30-90 minutes; you pay a 50% advance to lock the booking and clear the rest once work finishes."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Delhi NCR, call Event Wala Dost on 9602060414. Decorators serve homes and offices across Delhi NCR—reach out soon because December slots fill up rapidly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should I prop my phone for a hands-free group video?",
+        "answer": "Rest the phone on a firm shelf or tripod, record a three-second test clip to check edges, and use a timer so you can step into frame comfortably."
+      },
+      {
+        "question": "How do we handle guests arriving in small batches?",
+        "answer": "Keep one portrait spot ready right from the start, invite each arriving group to pose in the exact same spot for a unified photo set, and save the big wide shot for last."
+      },
+      {
+        "question": "What makes an easy, fun party recap clip?",
+        "answer": "Film five calm seconds of the empty decor, capture quick clips of arrivals, and finish on the midnight cheer using the same vertical phone grip throughout."
+      },
+      {
+        "question": "What should we double-check for a terrace gathering?",
+        "answer": "Look closely for overhead shelter, test how chilly or breezy the roof feels after dark, and confirm final placement before setup begins."
+      },
+      {
+        "question": "How can I pick a look if I have no reference photo?",
+        "answer": "Share the occasion, your favourite two colours, expected guest count, room size, and what you want behind people in the main camera angle."
+      },
+      {
+        "question": "How can a simple backdrop feel warmer and more personal?",
+        "answer": "Write a funny phrase or family inside joke on thick card for guests to hold during a few frames—familiar wording brings out natural smiles fast."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Delhi NCR",
+        "href": "/delhi-ncr"
+      },
+      {
+        "title": "Custom Theme Decoration in Delhi NCR",
+        "href": "/delhi-ncr/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-delhi-ncr",
+      "new-year-decoration-price-in-delhi-ncr",
+      "new-year-party-decoration-at-home-in-delhi-ncr",
+      "office-new-year-decoration-in-delhi-ncr"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-gurgaon",
+    "title": "New Year Decoration in Gurgaon",
+    "excerpt": "Planning a midnight dinner? Explore new year decoration in Gurgaon with 12 looks, prices and booking tips for 2027.",
+    "category": "Gurgaon New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Gurgaon",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Gurgaon | 2027 Ideas",
+    "metaDescription": "Planning a midnight dinner? Explore new year decoration in Gurgaon with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in gurgaon",
+      "new year decoration Gurgaon",
+      "new year balloon decoration Gurgaon",
+      "Event Wala Dost Gurgaon"
+    ],
+    "introduction": "A late-night dinner party really kicks off twice—first when guests step inside for starters, and again when someone shouts ten seconds to midnight and phones shoot into the air. Planning where eyes land at both moments makes the whole room click. For New Year decoration in Gurgaon, let’s focus on a warm midnight dinner styled in midnight blue and champagne. On 31 December 2026, everyone counts down together to welcome 2027. Picture the exact first image you want to message friends on 1 January and work backward from that frame when choosing tones.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-gurgaon",
+        "heading": "12 New Year decoration ideas in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "1. A backdrop for dessert in champagne: Sweep a wide champagne balloon rainbow dotted with midnight blue across the wall directly behind your sweets table so the serving counter remains clear for bowls and plates. Leave an unobstructed walkway for anyone carrying hot dishes across the hall.",
+          "2. A surprise on the way out in champagne: Let champagne lead on the interior wall facing your front exit with one final festive balloon cluster that catches guests' eyes as they turn to wave goodbye. Keep switches and the door latch completely reachable.",
+          "3. A handwritten date in midnight blue: Write 31 December in neat, bold ink on a crisp sheet bordered by midnight blue balloons edged with champagne so every dinner snapshot doubles as a warm diary entry. Walk back to the far dining chairs to confirm the lettering reads cleanly.",
+          "4. A frozen minute with a touch of midnight blue: Fit right into the midnight dinner spirit by fixing two slim paper clock hands at 11:59 inside a balloon circle touched with midnight blue, adding a subtle clock face detail. Ask one lively friend to call out the countdown so everyone joins on cue.",
+          "5. A pool of warm light with midnight blue accents: Build your midnight blue display along a wall washed by an existing table or floor lamp so gentle evening shadows give balloons pleasant roundness. Switch lamps on early before guests arrive, checking skin tones on your screen before dimming room lights.",
+          "6. A patchwork wall in champagne and midnight blue: Blend equal parts champagne and midnight blue into neat rectangular blocks of varying sizes so the wall reads like a cosy modern quilt. Hold your dinner outfit beside a sample test snap beforehand to see how nicely the shades complement each other.",
+          "7. A string of beads: Alternate one full balloon with three smaller ones along a sweeping garland so the rhythm mimics beads strung across the dining wall. Whenever your wall feels slightly short, tighten the spacing gently near both ends.",
+          "8. A year in two rows in midnight blue and champagne: Stack 20 cleanly over 27 in a neat square outlined in midnight blue and warmed with champagne so the year fits a tall, slim wall panel nicely. Watch out for overhead ceiling spots bouncing glare straight off the middle of a digit.",
+          "9. A row of memories: Stretch a tidy cord underneath a simple balloon border and clip printed photos from across 2026 so friends can stroll past between courses and trade stories. Give everyone unhurried time to browse before calling the group photo.",
+          "10. An arch within an arch with champagne accents: Create an unmistakable meeting spot by building one generous outer arch and tracing a slender inner curve inside it trimmed with champagne for quiet depth. If a balcony or bedroom door opens nearby, leave the hinge side clear.",
+          "11. A spiral column with a touch of champagne: Start with a calm single tone accented in champagne and twist each ring of a freestanding column slightly as it rises so a crisp spiral emerges from across the room. Leave comfortable breathing space behind nearby dining chair backs.",
+          "12. A picture with open sides in midnight blue and champagne: Set up your primary midnight photo spot by decorating strictly the top and bottom edges in midnight blue and champagne while leaving both sides wide open for guests to step in. Preview both close selfies and full-height dinner portraits."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-in-gurgaon",
+        "heading": "What to budget for New Year decoration in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep your favourite sample image open while discussing pricing so you review silhouette, shades, and lettering clearly. All twelve looks above act as ideas, so confirm exact package items before locking in your booking."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Share society gate or tower access notes ahead of time. Once decorators step inside, point out where guests will stand and where cameras will shoot, then click a lit test photo before the first visitor rings the bell. Setup usually takes 30-90 minutes, with a 50% advance to confirm and the rest after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Gurgaon, call Event Wala Dost on 9602060414. Service is available across Gurgaon. Slots around 31 December go fast, so confirm early to get your preferred setup hour."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "When should the selected wall be cleared?",
+        "answer": "Lock in the team's arrival window early, clear the wall beforehand, and let everyone in the home or office know when that corner needs to stay free."
+      },
+      {
+        "question": "How do we keep the countdown visible from side dining seats?",
+        "answer": "Walk over to the far chairs on both left and right; if the final digit disappears from view, nudge the centre point slightly inward."
+      },
+      {
+        "question": "What if extra guests show up and seating shifts late?",
+        "answer": "Keep one slim open edge along the room where spare chairs can slide in easily, then re-check camera sightlines once seats settle."
+      },
+      {
+        "question": "How can two separate zones feel visually connected?",
+        "answer": "Carry one matching shade or small cluster motif from the dining wall over to the living area so both spaces feel linked."
+      },
+      {
+        "question": "What if our apartment tower enforces strict vendor entry rules?",
+        "answer": "Confirm pass or security steps with building management early, send those details before fixing arrival timing, and keep someone free to take the gate call."
+      },
+      {
+        "question": "Who needs to be present during installation?",
+        "answer": "Any family member or colleague who knows the confirmed layout and can stay until the final check works fine."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Gurgaon",
+        "href": "/gurgaon"
+      },
+      {
+        "title": "Custom Theme Decoration in Gurgaon",
+        "href": "/gurgaon/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-gurgaon",
+      "new-year-decoration-price-in-gurgaon",
+      "new-year-party-decoration-at-home-in-gurgaon",
+      "office-new-year-decoration-in-gurgaon"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-hyderabad",
+    "title": "New Year Decoration in Hyderabad",
+    "excerpt": "Planning a terrace gathering? Explore new year decoration in Hyderabad with 12 looks, prices and booking tips for 2027.",
+    "category": "Hyderabad New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year decoration in Hyderabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Hyderabad | 2027 Ideas",
+    "metaDescription": "Planning a terrace gathering? Explore new year decoration in Hyderabad with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in hyderabad",
+      "new year decoration Hyderabad",
+      "new year balloon decoration Hyderabad",
+      "Event Wala Dost Hyderabad"
+    ],
+    "introduction": "Open terraces feel wonderful for unhurried late-night conversations, yet phone snapshots often turn people into dark shadows against distant streetlights. Standing close to the inner doorway where indoor lamps wash across faces solves that instantly. For New Year decoration in Hyderabad, let’s plan around a breezy terrace gathering dressed in crisp white and deep indigo. On 31 December 2026, everyone gets together to welcome 2027. Before choosing your setup, hold your phone vertically toward the wall to preview what actually fits inside upright party frames.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-hyderabad",
+        "heading": "12 New Year decoration ideas in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "1. A dotted evening sky in white and indigo: Run vertical curtains of warm fairy lights down a sheltered wall and tuck tiny clusters of balloons outlined in white against indigo into the gaps so the wall reads like scattered evening stars. Check whether any nearby glass or mirror sends harsh glare into the lens.",
+          "2. A chessboard pattern with a touch of white: Echo the terrace night vibe by alternating crisp indigo and white balloon squares in short rows that reverse order on each row down, adding a small silver moon accent. Hold your party clothes near a quick test shot to see how balanced the contrast looks.",
+          "3. A handwritten date in indigo: Write 31 December cleanly on a plain card and wrap a neat indigo border trimmed with white around the edges so every photo feels like a dated memory page. Leave calm blank air at both ends of the writing.",
+          "4. A music corner in indigo: Let indigo lead by cutting a bold paper musical note anchored at its base with a round balloon bunch so guests know immediately where the first dance song starts. Test the framing from a chair seated across the area.",
+          "5. A window on the wall with a touch of white: Start with one calm base tone accented in white and outline a tall rectangle with four crisp balloon runs so the open centre serves as a natural upright photo frame. Pick a steady floor mark for the camera person before guests crowd in.",
+          "6. A surprise on the way out in indigo and white: Combine indigo and white evenly along the inside wall facing your exit doorway so guests spot a cheerful balloon send-off right as they turn to leave. Save lengthier group poses for a calmer stretch inside so entryways stay clear.",
+          "7. A ribbon of balloons in white: Wind a slender balloon strand smoothly around a fuller white garland accented with indigo pops so the two curves resemble a festive ribbon. Leave generous clearance so any nearby storage cabinet opens all the way.",
+          "8. A tall and short pair with white accents: Pair one high upright column on the left with a knee-high cluster across from it trimmed in white so the clean height contrast leads eyes across the frame. Inspect the silhouette right from where guests first walk into the space.",
+          "9. A row of memories with indigo accents: Stretch a slim string beneath an indigo-trimmed balloon border and clip favourite 2026 snapshots along it at comfortable eye level so guests pause, read, and trade favourite stories from the year.",
+          "10. A year in two rows: Stack 20 straight over 27 in a crisp compact square so the year fits a narrow pillar or doorway wall cleanly right from the first opening photo. Check through your regular rear camera that every digit reads properly.",
+          "11. The last five seconds: Set up five small balloon stands beneath the final five countdown numbers so five friends can stand alongside their digit. Ensure whoever leads the countdown sees the time clearly, and agree which direction everyone faces at midnight.",
+          "12. An arch within an arch with white accents: Give arriving friends an easy rendezvous point by nesting a slim inner balloon curve inside a wider outer arch highlighted in white. Stand back at the far end of the space to check that both sweeps stay balanced."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-in-hyderabad",
+        "heading": "What to budget for New Year decoration in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Begin with the exact wall space you have, check how much of your sample design fits comfortably, and get a confirmed figure for that scaled version. All twelve looks above are suggestions, so verify the exact pieces inside your chosen package before booking."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Pick one point person to let decorators in and answer quick placement questions. Approve the exact main wall before balloons go up, then snap one lit test photo prior to guests arriving. Setup takes 30-90 minutes in most cases, requiring a 50% advance with the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Hyderabad, call Event Wala Dost on 9602060414. Service is available across Hyderabad. December dates fill fast, so book early for your preferred slot."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What works best against brightly painted room walls?",
+        "answer": "Count your wall paint as part of the colour palette from day one, testing a calmer balloon shade beside it on your phone screen before adding a second bold hue."
+      },
+      {
+        "question": "How should we measure usable wall space accurately?",
+        "answer": "Start at one clear edge and measure straight until the very first doorway, switchboard, or shelf, noting any heavy furniture that stays put."
+      },
+      {
+        "question": "Can we decorate nicely underneath a low ceiling?",
+        "answer": "Yes—stretch the layout horizontally across the wall rather than pushing upward, tucking greetings onto a side panel when headroom runs tight."
+      },
+      {
+        "question": "Is placing the photo wall right beside the front door a good idea?",
+        "answer": "Ask two friends to pose while someone walks past to test traffic flow, and check where waiting guests will stand without jamming the entry."
+      },
+      {
+        "question": "What helps when most guests wear black or dark party outfits?",
+        "answer": "Keep crisp white accents around shoulder height behind the group so dark jackets and dresses stand out cleanly instead of melting into the wall."
+      },
+      {
+        "question": "How should friends coordinate when splitting the decor cost?",
+        "answer": "Have one person gather everyone's input first and circulate the final written plan and quote so the whole group agrees on the same details."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Hyderabad",
+        "href": "/hyderabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Hyderabad",
+        "href": "/hyderabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-hyderabad",
+      "new-year-decoration-price-in-hyderabad",
+      "new-year-party-decoration-at-home-in-hyderabad",
+      "office-new-year-decoration-in-hyderabad"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-jaipur",
+    "title": "New Year Decoration in Jaipur",
+    "excerpt": "New Year Decoration in Jaipur. Explore 12 ideas including a family tree for January, plus package prices and setup tips for 2027.",
+    "category": "Jaipur New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Jaipur | 2027 Ideas",
+    "metaDescription": "New Year Decoration in Jaipur. Explore 12 ideas including a family tree for January, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Every big family get-together splits right down the middle: half the relatives get dressed early hoping for a neat group portrait, while the other half stays happily busy in the kitchen until the final tray of hot pakoras leaves the kadhai. For New Year Decoration in Jaipur, building a proper family portrait wall gives everyone a reason to pause together before dinner gets chaotic. New Year Eve lands on 31 December 2026, marking the night we bid farewell to the old year and welcome 2027. Pick whichever of these twelve gold, silver, and black concepts fits how your family celebrates.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. A folded envelope in gold and black: Sketch the angled flap of an open envelope and float small balloons out from inside, using bright gold along the outer edges while black draws eyes toward the centre. Invite relatives to pitch the opening line of a note to themselves next December, and echo one tiny detail on handwritten dinner place cards.",
+          "2. A family tree for January: Draw spreading branches onto a sturdy board and top every limb with a compact balloon cluster in a chosen family hue. Keep floor space clear right beneath the branches so grandparents, parents, and kids all fit inside one shot, letting each person sign their own name on the tree.",
+          "3. A slice of citrus in gold and black: Arrange balloons in a bright semicircle finished with thin paper lines radiating from middle to edge. Add a small note asking everyone to name the first food they want to eat in January, choosing a plain wall patch if your sofas or curtains already carry busy prints.",
+          "4. A photo strip in black and gold: Mount three favourite family clicks from 2026 side by side and frame the edges with neat small black balloons paired with gold notes. Jot a quick handwritten caption under the final snapshot guessing what comes next, creating an upbeat backdrop for pre-dinner portraits.",
+          "5. A fold of satin against silver: Trace the smooth curve of a fabric drape with graduated balloon sizes stepping from bold to small against clean silver tones. Hang this graceful display on the very first wall relatives notice the moment they step inside.",
+          "6. A garden of daisies in gold and silver: Ring five round gold balloons around a snug smaller middle balloon and add a matching bloom slightly higher up with silver touches. Invite each guest to share one thing they hope grows in 2027, tucking this friendly motif beside one end of your main sofa.",
+          "7. A pair of bookends with black touches: Anchor two upright balloon bunches at opposite ends of a short banner, keeping silver dominant while reserving crisp black strictly for trim lines. Display Goodbye December before midnight and swap in Hello January afterwards—great for matching arrival and post-midnight portraits.",
+          "8. A ribbon of bubbles against gold: Guide small groups of round balloons in an airy wave broken by gentle pauses like musical rests, checking gold beside silver under your actual evening bulbs first since warm lighting shifts tones. Write brief January wishes across the trailing bubbles and align it with an open doorway so adjoining rooms share the view.",
+          "9. A drifting kite with silver highlights: Position four compact balloon clusters around a crisp paper diamond trailing a looping ribbon dotted with tiny bows. Echo just one miniature kite sketch onto the invite card you forward to cousins and family friends.",
+          "10. A stack of scoops with black accents: Pile three shades into rounded ice-cream balloon clusters resting above a crisscrossed paper cone accented with crisp black. Name each scoop after a flavour someone plans to try in January, letting this cheerful shape serve as the sole focal point visible from the entrance.",
+          "11. A clock at twelve in black and silver: Set twelve compact balloon dots around an invisible circle with paper hands pointing straight up to midnight. Even a narrow doorway wall accommodates a scaled-down clock beside your welcome note—snap everyone lifting both arms straight overhead like matching hands when twelve strikes.",
+          "12. A mosaic of initials with silver touches: Sketch chunky block letters on card and outline key strokes with neat balloon dots accented in silver. Use the opening letters of a shared family wish so relatives can guess the words, and let the kids invent a fun nickname for this corner."
+        ]
+      },
+      {
+        "id": "package-prices-for-new-year-decoration-in-jaipur",
+        "heading": "Package prices for New Year Decoration in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "Before locking in a package for your family portrait wall, tell Event Wala Dost which elements from your reference picture matter most. Treat the twelve looks above as flexible starting points and confirm exact inclusions and total pricing for your room.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirming a booking requires a 50% advance, with the rest paid after work wraps up. Across Jaipur, service covers areas including Malviya Nagar and Vaishali Nagar—just share how many relatives you hope to fit inside your main portrait while planning the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-venue",
+        "heading": "How setup works at your venue",
+        "level": 2,
+        "paragraphs": [
+          "Text over a wide photograph of the chosen wall along with the time relatives start arriving so colours and entry timing are agreed upfront. Clear the backdrop zone before the team arrives. Gather everyone for the main family click before starters circulate, while festive outfits stay crisp and free of chutney spills. Most setups take 30-90 minutes, leaving breathing room for one final glance before guests arrive."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Speak with Event Wala Dost on 9602060414 to arrange New Year Decoration in Jaipur before the December rush takes the best hours. Have a room photo handy, and ask about a family tree for January or your own preferred theme."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Who should sit in front?",
+        "answer": "Reserve the front row of chairs for elders who prefer sitting, with younger children perched right alongside them."
+      },
+      {
+        "question": "When should we take the big picture?",
+        "answer": "Shoot it right before snacks come out, while the whole family is assembled and nobody is balancing plates."
+      },
+      {
+        "question": "How do we handle late cousins?",
+        "answer": "Keep the seating arrangement intact so latecomers can jump into a second batch of photos after dinner."
+      },
+      {
+        "question": "Will dark outfits disappear against black balloons?",
+        "answer": "Keeping a lighter patch right behind shoulder level separates dark kurtas or jackets cleanly from the wall."
+      },
+      {
+        "question": "Where can the cook join in?",
+        "answer": "Leave an open spot on the side closest to the kitchen door so they can step in quickly between batches."
+      },
+      {
+        "question": "Can we include an old family photo?",
+        "answer": "Display a printed copy in one corner and challenge everyone to recreate that exact throwback pose tonight."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-price-in-jaipur",
+      "new-year-eve-decoration-in-jaipur",
+      "new-year-party-decoration-at-home-in-jaipur",
+      "office-new-year-decoration-in-jaipur",
+      "terrace-new-year-party-decoration-in-jaipur",
+      "new-year-backdrop-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-kolkata",
+    "title": "New Year Decoration in Kolkata",
+    "excerpt": "Planning a then and now display? Explore new year decoration in Kolkata with 12 looks, prices and booking tips for 2027.",
+    "category": "Kolkata New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Kolkata",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Kolkata | 2027 Ideas",
+    "metaDescription": "Planning a then and now display? Explore new year decoration in Kolkata with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in kolkata",
+      "new year decoration Kolkata",
+      "new year balloon decoration Kolkata",
+      "Event Wala Dost Kolkata"
+    ],
+    "introduction": "There is something genuinely warm about pulling out the same family snapshot every December and noticing how much everyone has grown over twelve months. Reserving a clean spot for last year’s print right beside tonight's photo wall turns a regular party into a yearly tradition. For New Year decoration in Kolkata, let’s build around a nostalgic then-and-now display styled in sepia brown and soft cream. When 31 December 2026 arrives, families and friends gather to greet 2027. Sketch a rough room layout on scrap paper showing where guests will gather—five quick circles prevent awkward crowding later.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-kolkata",
+        "heading": "12 New Year decoration ideas in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "1. A split screen: Divide your primary midnight photo zone into two twin portrait pockets separated by one neat central balloon column so two branches of family or friend groups can pose together inside a single shot. Click a quick test snap with two people standing slightly apart.",
+          "2. A corner that wraps around in cream and sepia brown: Blend cream and sepia brown evenly across a slim balloon band wrapping from your entry wall straight onto the adjoining wall so arrivals see festive warmth from both angles. Keep wall switches and door handles completely clear.",
+          "3. A spiral column with a touch of cream: Tie into the then-and-now concept by twisting each layer of a freestanding column gently as it rises with cream touches, finished with a classic black photo frame nearby. A clean, uncluttered wall helps the twisting silhouette stand out immediately.",
+          "4. A little tea corner with sepia brown accents: Pick the relaxed nook people naturally drift toward during breaks and frame your tea counter with a compact sepia brown balloon ring. Casual cup-in-hand clicks feel woven into the celebration while leaving clear paths for anyone carrying trays.",
+          "5. A handwritten date in sepia brown: Put sepia brown upfront by penning 31 December cleanly onto plain paper framed inside a trim balloon border so every portrait reads like a keepsake diary page. Check letter sizing on a small phone screen beforehand.",
+          "6. A waterfall edge in cream and sepia brown: Run a full garland down one wall margin and taper sizes gradually downward, outlining the flow in cream against sepia brown so the lowest balloons drop gently like beads of water. Confirm any nearby cupboard door still opens cleanly.",
+          "7. A pair of pairs in sepia brown: Give 20 and 27 a tidy finger's separation framed in rich sepia brown dotted with cream pops so the year reads sharply even in lively rooms. Back up until all four numerals sit comfortably inside a vertical phone shot.",
+          "8. Two separate halves with cream accents: Create an easy landmark for friends arriving separately by shaping a classic arch trimmed with cream, leaving a deliberate open crown at the top so a peek of ceiling divides both wings. Keep heavier bunches well away from main footpaths.",
+          "9. A map of happy moments with a touch of cream: Keep the base calm in one tone touched with cream and link favourite 2026 photos along a winding line punctuated by tiny balloon pairs. Print extra copies if relatives or friends might want to carry a snapshot home.",
+          "10. A scatter of confetti: Wake up a quiet stretch of wall by starting with one bold anchor bunch and drifting smaller balloon clusters progressively wider like paused confetti. Hold your evening outfit beside a quick test picture to preview how both shades sit together.",
+          "11. A line of fairy lights with sepia brown accents: Thread warm fairy lights neatly behind sepia brown balloon clusters so tiny points of glow shine softly through the gaps. Switch those lights on before early visitors knock and inspect the wall after dark under normal room bulbs.",
+          "12. A midnight burst in sepia brown: Radiate crisp balloon lines outward from a central hub led by sepia brown and trimmed in cream like a quiet vintage firework frozen on the wall. Grab one calm group frame right before everyone cheers and lifts hands at midnight."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-in-kolkata",
+        "heading": "What to budget for New Year decoration in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep a simple written checklist handy during your call and tick off only the exact pieces confirmed inside your chosen tier. Every idea above acts as a starting suggestion, so verify your full package inclusions before booking."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Finalize your wall spot and colour shades ahead of party day. Once decorators arrive, point out the cleared work area alongside your reference image and snap a lit test photo before the first guest steps in. Setup mostly takes 30-90 minutes, confirmed with a 50% advance and the rest after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Kolkata, call Event Wala Dost on 9602060414. The team serves neighbourhoods across Kolkata—reserve your slot early since New Year’s Eve dates fill quickly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I send when making an enquiry?",
+        "answer": "Share a wide photo of your room with the chosen wall clearly marked, plus note any society gate passes or rules about wall tape."
+      },
+      {
+        "question": "Does sharing a saved reference photo fix my package tier?",
+        "answer": "No—it simply shows your taste. Ask specifically about sizes, shades, and the confirmed list of pieces covered inside your quote."
+      },
+      {
+        "question": "How can we weave last year’s photos cleanly into tonight's decor?",
+        "answer": "Select a tight group of prints sharing one warm mood, jot short dates beneath each shot, and unite them under one clean heading."
+      },
+      {
+        "question": "Can our food counter stay close to the photo backdrop?",
+        "answer": "Yes, provided guests can serve plates without walking across camera frames. Walk the buffet path holding a plate first and keep hot vessels well clear of balloons."
+      },
+      {
+        "question": "How do we make our midnight shot stand out from our arrival shot?",
+        "answer": "Keep the backdrop identical and tweak one fun detail—swap spots with a friend or hold up written 2027 wishes so the shift in mood pops immediately."
+      },
+      {
+        "question": "How do we handle both seated and standing portraits smoothly?",
+        "answer": "Click one test photo seated and one standing from the exact same camera spot; keeping key balloon accents along the sides ensures both heights look balanced."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Kolkata",
+        "href": "/kolkata"
+      },
+      {
+        "title": "Custom Theme Decoration in Kolkata",
+        "href": "/kolkata/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-kolkata",
+      "new-year-decoration-price-in-kolkata",
+      "new-year-party-decoration-at-home-in-kolkata",
+      "office-new-year-decoration-in-kolkata"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-mumbai",
+    "title": "New Year Decoration in Mumbai",
+    "excerpt": "Planning a small flat celebration? Explore new year decoration in Mumbai with 12 looks, prices and booking tips for 2027.",
+    "category": "Mumbai New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year decoration in Mumbai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Decoration in Mumbai | 2027 Ideas",
+    "metaDescription": "Planning a small flat celebration? Explore new year decoration in Mumbai with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in mumbai",
+      "new year decoration Mumbai",
+      "new year balloon decoration Mumbai",
+      "Event Wala Dost Mumbai"
+    ],
+    "introduction": "House parties in a compact flat always follow the same pattern: someone drops off a bag of ice, another guest brings sweets, and the side table vanishes in minutes. Leave every tabletop for snacks and drinks, and put your party colours up on the walls instead. When planning New Year decoration in Mumbai for a small flat celebration on 31 December 2026 to welcome 2027, treat these twelve ideas as options rather than a must-do list. Pick one main photo wall first, live with how it looks in the room, and only add a second touch if the space still feels plain.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-mumbai",
+        "heading": "12 New Year decoration ideas in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "1. A white balloon shelf under 2027: Put white balloons in charge here with a flat strip of tiny balloons tucked directly under the 2027 numbers so the digits appear to sit on a neat ledge. Check the layout through your normal phone camera so you know the date reads straight and clear.",
+          "2. A rising arch in coral: Begin this arch low on the left and lift it slightly above eye level on the right. Coral carries the main curve while a little white softens the edges, putting the tallest arc right over your group. Keep the hinge side clear if a door sits nearby.",
+          "3. One bold word for January: Pick a single word for 2027 and spell it out on paper above the balloons. It gives guests an easy talking point and turns even a quick phone snap into something resembling a New Year card. Check from the last row of chairs that every letter reads cleanly.",
+          "4. A clock-face countdown dial with coral touches: For a small flat celebration, place twelve compact balloon bunches like hours on a clock, setting midnight directly over the group. Adding a silver disc finishes the coral setup nicely. Snap one calm photo before midnight, because raised hands hide half the clock once cheering starts.",
+          "5. A memory line with white highlights: Clip favourite printed photos from 2026 onto a cord beneath a white-accented balloon border so guests can walk along and spot themselves. Keep a few quiet minutes for sharing stories behind those pictures, and hang spare copies you don't mind giving away as keepsakes.",
+          "6. A split-screen wall in coral: Split one blank wall into two matching photo zones with a vertical coral balloon column down the centre, brightened by a few white balloons. Two small groups can pose side by side in a single frame. Wear a plain shirt during a quick camera check to gauge the colour strength.",
+          "7. Evening light paired with a tall coral bunch: Turn your room lights on well before the first doorbell rings. Place a tall coral-accented balloon bunch on the brighter side of the room and leave the dimmer side calm for relaxed portraits. Shoot a quick video alongside a photo to spot any harsh glare.",
+          "8. A coral and white beaded garland: Use coral and white in roughly equal parts, alternating one big balloon with three tiny ones down the garland. That repeating pattern reads like chunky beads strung across the wall. Leave enough clearance so nearby cupboard shutters still swing open all the way.",
+          "9. A party games scoreboard in white and coral: Hosting card games or charades before twelve? Frame the corners of a paper score sheet with tiny white-outlined balloon bunches mixed with coral so players can follow scores straight from their seats. Slide spare chairs slightly away from this busy corner.",
+          "10. A chessboard wall pattern: Alternate short rows of coral and white balloons, reversing the order on every next row until the grid reads like a chessboard. It pulls a forgotten corner straight into the party. Larger squares read much better in wide group photos than cramped rows.",
+          "11. A slim exclamation mark with white outline: Map this out in one colour first: place a straight vertical row of balloons, leave a clean gap, and set one round balloon below it, then edge the shape with white. It looks like cheerful punctuation for 2027. Leave space between the base and the nearest chair back.",
+          "12. A goodbye surprise by the exit: Let the entry hint at the shades inside, then add a coral balloon flourish on the inside wall facing the exit so guests catch one last festive detail as they leave. Leave room near the door for people to pause and say goodbye comfortably."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-in-mumbai",
+        "heading": "What to budget for New Year decoration in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Go through your wish list before calling and separate items you already own from items you want quoted. That makes pricing much simpler. All twelve ideas above are suggestions, so verify the exact inclusions in your chosen package before booking."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Share a wide photo of your wall and explain any rules about wall attachments. Keep the spot clear at the agreed start time, allowing 30-90 minutes for setup in most cases. Snap a test picture with evening lights on before guests arrive. Booking takes a 50% advance, with the rest paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Mumbai, call Event Wala Dost on 9602060414. Service is available across Mumbai. Lock in your 31 December time early before calendar slots fill up."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I decorate around a screen?",
+        "answer": "Leave an open rectangle around the screen and check sight lines from both ends of the seating. Tuck a small bunch beside the screen only if space permits, keeping balloons well outside the viewing edges."
+      },
+      {
+        "question": "Can a room stay in use during setup?",
+        "answer": "Explain upfront what else must happen in that room during the slot. Usually you can reserve one clear section for the team or arrange a quieter time window."
+      },
+      {
+        "question": "How do I keep a large group in the frame?",
+        "answer": "Line people up in two rows and ask the outer ends to angle slightly inward, keeping space above the tallest guest. Measure the actual width of two rows before picking your backdrop size."
+      },
+      {
+        "question": "What should go behind the person giving a toast?",
+        "answer": "Give the speaker a plain centre background with colour along the outer edges. Stand in the audience area to confirm everything reads cleanly behind them."
+      },
+      {
+        "question": "Can I fit a greeting and the year together?",
+        "answer": "Let one take the lead and keep the other smaller. If the words feel squeezed, move the greeting onto a separate card nearby."
+      },
+      {
+        "question": "Where can people leave handwritten wishes?",
+        "answer": "Place folded slips, a small bowl, and two pens in a quiet corner away from the photo queue so guests can write comfortably."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Mumbai",
+        "href": "/mumbai"
+      },
+      {
+        "title": "Custom Theme Decoration in Mumbai",
+        "href": "/mumbai/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-mumbai",
+      "new-year-decoration-price-in-mumbai",
+      "new-year-party-decoration-at-home-in-mumbai",
+      "office-new-year-decoration-in-mumbai"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-noida",
+    "title": "New Year Decoration in Noida",
+    "excerpt": "Planning a wall of wishes? Explore new year decoration in Noida with 12 looks, prices and booking tips for 2027.",
+    "category": "Noida New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Noida",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Noida | 2027 Ideas",
+    "metaDescription": "Planning a wall of wishes? Explore new year decoration in Noida with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in noida",
+      "new year decoration Noida",
+      "new year balloon decoration Noida",
+      "Event Wala Dost Noida"
+    ],
+    "introduction": "Start the evening with an easy icebreaker: invite every guest to bring along one word they hope to carry into 2027. By dinner time, you end up with a wall full of small personal stories and plenty to chat about before midnight. That wall of wishes gives you a relaxed anchor for New Year decoration in Noida as you prepare for 31 December 2026 to welcome 2027. Focus on your main sitting area first—a wall that feels warm from the sofa almost always doubles well for quick portraits.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-noida",
+        "heading": "12 New Year decoration ideas in Noida",
+        "level": 2,
+        "paragraphs": [
+          "1. A curled round frame with a hint of lilac: To tie right into a wall of wishes, curl both lower tips of an arch inward toward each other so the opening feels like a round picture frame. Tuck a handwritten card in as a personal touch. Stand at the opposite end of the room to judge the curve properly.",
+          "2. A January word in crisp ivory: Pick one meaningful word for 2027 and spell it on paper above an ivory balloon display dotted with lilac so the lighter tones stand out cleanly. It gives people something cheerful to talk about over dinner. Check both the spelling and date before fixing the final layout.",
+          "3. A starry evening sky with ivory accents: Hang vertical runs of fairy lights and scatter tiny ivory-accented balloon bunches in the spaces between them so the gaps twinkle like patches of stars. Switch the lights on before your first guests arrive, and test the glow after dark alongside your usual room lamps.",
+          "4. A dessert wall rainbow with lilac accents: Pick the spot people naturally visit during breaks and shape a wide balloon rainbow with lilac touches behind your dessert table. Keeping the decor on the wall leaves the tabletop free for plates and sweets. Sit down once chairs are set to check the angle.",
+          "5. A photo memory line in ivory and lilac: Clip favourite printed pictures from 2026 onto a cord below an ivory-outlined balloon border flecked with lilac so guests can stroll past and spot themselves. Keep a pen and spare cards right beside the wall for anyone wanting to clip up a quick note.",
+          "6. A twelve-point countdown dial in ivory and lilac: Use roughly equal amounts of ivory and lilac to form twelve small balloon bunches suggesting hours on a clock, placing midnight directly above where everyone gathers. Leave extra floor clearance along the sides so late arrivals can slip smoothly into the midnight picture.",
+          "7. A lilac ledge for the 2027 numbers: Let lilac take the front seat by running a flat strip of tiny balloons right below your 2027 figures so the digits look perched on a slim shelf. Check the numbers under your room lights so overhead glare does not wash out the middle of a digit.",
+          "8. A split-screen backdrop for group shots: Run one vertical column of balloons down the middle of a wall to create two matching photo frames. Two groups can pose together in a single shot, making it a neat spot for the photo you send at midnight. Mark the camera spot before the room fills up.",
+          "9. A twisted spiral column with an ivory touch: Build a vertical column in one base shade first, rotating each stacked layer slightly as it climbs until a clear spiral appears from a few steps back. Add ivory where the twist needs extra definition, and check the silhouette from the room entrance.",
+          "10. A bold centre stripe with lilac accents: Bring a quiet wall into the celebration by cutting one thick stripe accented with lilac straight across the middle of a wider balloon panel. That strong band draws the eye across the room. Take a quick sample photo beside the clothes you plan to wear.",
+          "11. A beaded balloon garland: Alternate one big balloon with three small ones along the length of a garland so the repeating sizes read like beads on a necklace. A clean garland carries your colours from one end of a room to the other. Hold up a length of string beforehand to gauge the span.",
+          "12. An exit wall flourish in lilac: Finish the inside wall facing your front door with a lilac balloon flourish edged lightly in ivory so guests catch a cheerful final detail when turning to say goodnight. Check that the door opens fully even when people pause nearby."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-in-noida",
+        "heading": "What to budget for New Year decoration in Noida",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Ask for the proposed width and height in writing before confirming. A close phone picture rarely shows how far a design truly spreads across a room. All twelve ideas above are suggestions—confirm exact package items before booking."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Agree on a window when the room stays clear. Shift loose clutter aside and keep your approved reference image handy for the team. Most setups take 30-90 minutes. Snap a photo with evening lights on before guests arrive. Booking requires a 50% advance, with the rest paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Noida, call Event Wala Dost on 9602060414. Service is available across Noida. Reach out early since New Year's Eve slots disappear quickly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I make a narrow room look wider?",
+        "answer": "Use the short end wall as your backdrop and shoot straight down the length of the room from the far end to capture the full depth."
+      },
+      {
+        "question": "Do I need to decorate every corner?",
+        "answer": "No—one clear focal feature easily carries a whole room. Stand at the entrance to see if your eye lands right on it, adding a second piece only if it serves a real purpose."
+      },
+      {
+        "question": "Do the balloons need to reach the floor?",
+        "answer": "Not at all. Ending a curve neatly above a chair or table with a small rounded cluster looks tidy and complete, using furniture height as a simple guide."
+      },
+      {
+        "question": "Where should the main display go?",
+        "answer": "Click one photo from the doorway and another from your main seats, then choose whichever wall works in both. Even an odd corner often looks wide from the right angle."
+      },
+      {
+        "question": "What if wall attachments are restricted?",
+        "answer": "Share the rule when you enquire and ask which fixing options work safely. Confirm the agreed mounting method with both the venue and the decoration team ahead of time."
+      },
+      {
+        "question": "How do I compare two possible layouts?",
+        "answer": "Sketch both options on the same room photo with a person inside for scale, compare remaining floor space, and ask for the price of each version before deciding."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Noida",
+        "href": "/noida"
+      },
+      {
+        "title": "Custom Theme Decoration in Noida",
+        "href": "/noida/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-noida",
+      "new-year-decoration-price-in-noida",
+      "new-year-party-decoration-at-home-in-noida",
+      "office-new-year-decoration-in-noida"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-pune",
+    "title": "New Year Decoration in Pune",
+    "excerpt": "New Year Decoration in Pune. Explore 12 ideas including a cake stand on the wall, plus package prices and setup tips for 2027.",
+    "category": "Pune New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Decoration in Pune | 2027 Ideas",
+    "metaDescription": "New Year Decoration in Pune. Explore 12 ideas including a cake stand on the wall, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "Your dining table works double shifts on New Year Eve. Early in the evening it carries starters and bowls of snacks, and right after midnight everybody crowds around that exact same wooden surface to slice the cake. If you are mapping out New Year Decoration in Pune, centering your decor on a dining-room celebration lets you make the most of the space already set up for eating. On 31 December 2026, everyone will be counting down to welcome 2027, giving your supper an easy built-in theme. Here are twelve copper, cream, and sage green ideas you can tailor around your table.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. A crescent moon in sage green and copper: Build a generous curved belly in the middle of a balloon arc and taper both tips into slim points, leaving the hollow inner bend clean for a smiling portrait. Blending sage green with warm copper makes this an inviting single focal piece facing anyone who walks through the front door.",
+          "2. A cake stand on the wall: Sketch a broad cake pedestal with a sturdy short base onto card right behind your table and crown it with a plump tier of soft green balloons. When midnight arrives, set the real frosted cake directly in front so every camera angle makes your dessert look extra tall.",
+          "3. A paper crown with copper accents: Join three crisp triangles side by side and dot each peak with a tiny round balloon touched with copper. Crown whichever friend remembers the funniest stories from 2026—it doubles nicely as a lively backdrop for early dinner portraits while everyone looks sharp.",
+          "4. A ladder to January in cream and copper: Arrange short horizontal balloon rows stacked evenly with breathing space between rungs, slipping tiny paper numerals along the side to count upward toward January. Echo that copper-and-cream shade on handwritten dining place cards to tie the room together.",
+          "5. A patch of fireworks with copper highlights: Group slim star accents around one central balloon and repeat the burst at two contrasting sizes. If your curtains or table runner already feature busy prints, mount this copper-touched burst against a calm, plain wall panel.",
+          "6. Two halves of 2027 against cream: Pair 20 together on one side and give 27 its own clean block along the same line, keeping surrounding balloons soft cream while copper highlights the playful details. Set this on the primary wall facing the room entry so two friends can pose pointing at either half of the year.",
+          "7. A bow tie in copper and sage green: Fan two tidy clusters of balloons outward on either side of a single round centre, letting a slender strip of sage green pop against broad warm copper. Turn the centre knot into a mini midnight invitation drawn on card and position it by one arm of your longest couch.",
+          "8. A pleated rosette in copper and cream: Accordion-fold a sturdy paper strip and spread it open like a fan behind a neat balloon cluster. Label the middle like a cheeky trophy for the funniest story told all year, clicking both an arrival shot and a midnight repeat in this exact spot.",
+          "9. A split circle with sage green touches: Form two matching halves of a balloon ring and nudge one half slightly higher so a neat line of lettering sits cleanly across the break, letting cream frame the outside while sage green draws eyes inward. Ask younger guests at the table to invent a fun nickname for the wall.",
+          "10. A record sleeve against copper: Draw thin vinyl rings across a dark paper circle and hug one quarter edge with varied balloon bubbles backed by warm copper tones. Sit down in the first dining chair guests usually pick to double-check how clearly the shape reads across the room.",
+          "11. The first sunrise in sage green and cream: Shape a friendly half-circle of balloons with short paper sunbeams fanning outward from the middle and letter First Morning of 2027 right across it for a message ready to share next morning. Mirror one tiny sunrise sketch on the party invite you send around.",
+          "12. A band of piano keys with cream accents: Alternate long light strips with shorter dark keys across a compact wall space and dot round balloon notes above them to match the beat of a familiar chorus. A smaller edition fits smoothly beside a doorway welcome note when wall room is tight."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-in-pune",
+        "heading": "What to budget for New Year Decoration in Pune",
+        "level": 2,
+        "paragraphs": [
+          "When organizing a dining-room celebration, shortlist one first-choice look plus a simpler backup before asking for numbers. A saved photo alone never spells out package contents, so verify both options directly with Event Wala Dost.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "A 50% advance confirms your slot, and you pay the remaining amount after the setup finishes. Event Wala Dost serves homes across Pune—be sure to point out where your cake table sits while going over the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-venue",
+        "heading": "How setup works at your venue",
+        "level": 2,
+        "paragraphs": [
+          "Share your party date, home address, and a clear photo snapped from the far edge of the dining area. Once the plan is locked in, tell the team who will open the door and put chairs and tables in their party positions beforehand. Lay out your serving bowls for a test shot to see how much wall stays clear above them from seated height. Most setups take 30-90 minutes, leaving spare minutes for a quick camera check."
+        ]
+      },
+      {
+        "id": "ready-for-2027",
+        "heading": "Ready for 2027?",
+        "level": 2,
+        "paragraphs": [
+          "Thinking ahead for New Year Decoration in Pune? Connect with Event Wala Dost at 9602060414 early since late-December openings get claimed rapidly. Ask about a cake stand on the wall or explain the look you have saved."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where does the cake wait during dinner?",
+        "answer": "Keep it tucked safely in a cool spot away from the crowded dining table until dinner plates are cleared."
+      },
+      {
+        "question": "How can guests see the year over the dishes?",
+        "answer": "Place your tallest serving bowl on the table first and frame the 2027 digits comfortably above its rim."
+      },
+      {
+        "question": "Which end should we use for cake photos?",
+        "answer": "Pick the table end backed by a clean wall with clear space opposite for whoever holds the camera."
+      },
+      {
+        "question": "Can the table look festive without a centrepiece?",
+        "answer": "Fold cloth or paper napkins in a tone echoing the balloons so the table looks dressed while keeping the middle clear."
+      },
+      {
+        "question": "When should we clear the snack bowls?",
+        "answer": "Put one helpful friend in charge of sweeping away snack dishes right before the final countdown starts."
+      },
+      {
+        "question": "What if our dining chairs have high backs?",
+        "answer": "Frame seated shots cleanly through the gaps between chairs or angle one end chair toward the lens."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-decoration-price-in-pune",
+      "new-year-eve-decoration-in-pune",
+      "new-year-party-decoration-at-home-in-pune",
+      "office-new-year-decoration-in-pune",
+      "terrace-new-year-party-decoration-in-pune",
+      "new-year-backdrop-decoration-in-pune"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-sikar",
+    "title": "New Year Decoration in Sikar",
+    "excerpt": "Planning a cousins’ reunion? Explore new year decoration in Sikar with 12 looks, prices and booking tips for 2027.",
+    "category": "Sikar New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-10.webp",
+    "imageAlt": "New Year decoration in Sikar",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Sikar | 2027 Ideas",
+    "metaDescription": "Planning a cousins’ reunion? Explore new year decoration in Sikar with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in sikar",
+      "new year decoration Sikar",
+      "new year balloon decoration Sikar",
+      "Event Wala Dost Sikar"
+    ],
+    "introduction": "In every family gathering, at least one cousin wants an individual picture with every single person there. Set aside a neat corner where people can step in and out effortlessly while everyone else keeps catching up nearby. For New Year decoration in Sikar during a cousins' reunion on 31 December 2026 to welcome 2027, start by choosing a wall with walking room beside it. Leaving enough space for two cousins to pose while another passes by with snacks makes the night run much smoother.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-sikar",
+        "heading": "12 New Year decoration ideas in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "1. A wish-envelope wall with a touch of cream: To suit a cousins' reunion, place paper envelopes along a wall under small cream-accented balloon markers so everyone can tuck in a private wish for 2027. A tiny silver crown adds a cheerful finishing touch. Keep the envelopes at comfortable eye level so both kids and elders can read them easily.",
+          "2. A compact greeting in raspberry pink and cream: Mix raspberry pink and cream in roughly equal parts and place a card reading Hello 2027 between two tidy balloon clusters. The compact span fits comfortably inside a close selfie. Read the words from the back row of chairs to be sure they stay crisp.",
+          "3. A cream balloon halo around the zero: Surround the zero in 2027 with a loose ring of small cream-outlined balloons paired with raspberry pink. That curved halo softens the straight lines of the other digits cleanly. View the setup through your standard phone camera to verify the date reads clearly.",
+          "4. A cosy frame for two seats in cream: Build an upside-down U in cream—livened up with a few raspberry pink balloons—above two chairs placed close together. Pairs of guests can sit right down for a proper portrait. Check the angle once everyone has settled into their seats.",
+          "5. Turning the page from 2026 to 2027: Place a modest paper page reading 2026 right beside a much larger balloon display for 2027 so the old year looks ready to flip over. Give whoever leads your countdown a clear view of the clock, and rehearse the last few seconds before the music gets loud.",
+          "6. A starry fairy-light backdrop: Scatter small balloon clusters between vertical rows of fairy lights so the lit spaces resemble tiny patches of stars. Switch the lights on before your earliest visitors arrive, and keep every cord neatly along the wall and clear of feet.",
+          "7. A curled round arch with cream accents: An arch works well as a meeting point for cousins arriving at different times. Let the lower tips curve inward with cream highlights so the opening frames people almost like a circular portrait border. Keep the hinge side unobstructed if a door sits nearby.",
+          "8. An open-sided photo wall in cream and raspberry pink: Put cream in front here and mark only the top and bottom edges of your photo area with cream and raspberry pink balloons. Leaving both sides open lets extra cousins step in from left or right easily. Pick the camera spot before chairs fill up.",
+          "9. A twisted balloon ribbon with cream accents: Wind a slim garland spiralling around a fuller strand with cream highlights so the pair resembles a twisted ribbon carrying your colours across the room. If the wall is short, keep the pattern slightly tighter near both ends.",
+          "10. A stacked tower of circles in raspberry pink: Shape a slim tower from round balloon bunches that shrink toward the top, using raspberry pink as the lead colour with cream along the edges. The playful outline looks like a stack of festive sweets. Leave breathing room between the base and the nearest chair back.",
+          "11. A bold centre stripe with a touch of cream: Start with a wide panel in one base shade, then run one thick stripe edged in cream straight through the middle so the band draws eyes across the wall. Snap a quick black-and-white test photo to check whether your contrast looks strong enough.",
+          "12. A welcome trail from the doorway with cream accents: Hint at the colours inside by repeating small cream-accented wall clusters from the front door toward the main gathering area so guests follow the trail straight into the party. Leave clear space near the entry where people pause to greet each other."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-in-sikar",
+        "heading": "What to budget for New Year decoration in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "If you like parts of two separate designs, mark those exact details on the reference pictures and ask for the total for your combination before committing. All twelve looks above are suggestions—confirm exact package items before booking."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Allow buffer time for team entry and for shifting furniture out of the way. Double-check the 2027 date and display direction right as setup starts. Most setups take 30-90 minutes. Take a photo with room lights on before guests arrive. Confirming your date takes a 50% advance, and you settle the balance once the setup is complete."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Sikar, call Event Wala Dost on 9602060414. Service is available across Sikar. Reserve your slot soon because 31 December bookings wrap up quickly."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I assume a light board comes with the balloons?",
+        "answer": "No—ask for a lit sign to be listed clearly if you want one. Seeing a glowing board in a sample photo never guarantees it comes included."
+      },
+      {
+        "question": "Do shiny balloons photograph well?",
+        "answer": "Yes, if you switch off the phone flash and rely on softer room light. Turning slightly away from a direct bulb also prevents harsh glare."
+      },
+      {
+        "question": "How do I choose between two empty walls?",
+        "answer": "Have a friend stand in front of each wall and take a test shot from the same distance. Compare how light hits their face—extra standing room for the camera often settles it."
+      },
+      {
+        "question": "How do we get a good photo in daylight?",
+        "answer": "Face a window from the front or at a gentle angle so natural light hits faces evenly. Step back a little from the glass if sunlight feels too strong."
+      },
+      {
+        "question": "What if the party starts well before dark?",
+        "answer": "Check how your shades look beside a window and again under evening lamps. Taking pictures at both times gives a fun daytime-to-midnight comparison."
+      },
+      {
+        "question": "Can we keep a record of everyone who came?",
+        "answer": "Keep a pen and a dated card near the photo spot so guests can sign. Write 31 December 2026 on the sheet before storing it with your party photos."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Sikar",
+        "href": "/sikar"
+      },
+      {
+        "title": "Custom Theme Decoration in Sikar",
+        "href": "/sikar/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-sikar",
+      "new-year-decoration-price-in-sikar",
+      "new-year-party-decoration-at-home-in-sikar",
+      "office-new-year-decoration-in-sikar"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-in-udaipur",
+    "title": "New Year Decoration in Udaipur",
+    "excerpt": "Planning a sunset photo session? Explore new year decoration in Udaipur with 12 looks, prices and booking tips for 2027.",
+    "category": "Udaipur New Year Decoration",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year decoration in Udaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration in Udaipur | 2027 Ideas",
+    "metaDescription": "Planning a sunset photo session? Explore new year decoration in Udaipur with 12 looks, prices and booking tips for 2027.",
+    "keywords": [
+      "new year decoration in udaipur",
+      "new year decoration Udaipur",
+      "new year balloon decoration Udaipur",
+      "Event Wala Dost Udaipur"
+    ],
+    "introduction": "An open window at dusk already gives you a natural backdrop. Add a light frame of colour around the sides and leave the middle open so you can catch the last golden daylight picture of the year before night falls. For New Year decoration in Udaipur built around a sunset photo session on 31 December 2026 to welcome 2027, testing a layout takes one chair and a willing friend. Glance through your phone camera and notice which stretches of wall actually remain visible in frame.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-udaipur",
+        "heading": "12 New Year decoration ideas in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. A warm lamp-lit corner with soft pink touches: Switch on your lamps before the first evening guests arrive and place your soft-pink-accented balloon display where warm light washes across the wall. Softer side shadows make balloons look fuller and rounder. Check faces on your phone screen before turning room brightness down.",
+          "2. A handwritten 31 December keepsake with apricot hints: To tie right into a sunset photo session, write 31 December on a plain sheet and ring it with a small balloon border touched with apricot. Adding a gold sun finishes the piece nicely so every photo doubles as a diary entry. Check legibility from the back row of chairs.",
+          "3. A scalloped theatre-curtain border with apricot accents: Run three low, soft balloon loops with apricot highlights across the top of a plain backdrop so the upper edge resembles a theatre curtain. It makes a great spot for your midnight greeting picture. Keep extra blank background along the edges for anyone leaning into the shot.",
+          "4. An apricot and soft pink halo around the zero: Mix apricot and soft pink in roughly equal parts to circle the zero in 2027 with a loose ring of small balloons. That gentle curve breaks up the sharper lines of the surrounding digits neatly. Step back until all four numbers fit cleanly in a vertical shot.",
+          "5. Big polka dots in soft pink: Space individual round soft pink balloons evenly across a clear wall, dotting in a few apricot balloons so they pop cleanly. The spread reads like giant wrapping paper. Stick to an uncluttered wall here, especially if nearby curtains already have patterned fabric.",
+          "6. A photo-within-a-photo ring with soft pink accents: Place one small framed photo from 2026 right inside a soft-pink-accented ring of balloons so an old memory joins your new pictures. Set aside a few minutes for guests to share stories behind the photo, keeping spare cards and a pen close by for anyone joining in.",
+          "7. A neat frame for two chairs: Pick a quiet corner guests naturally drift toward during breaks and build an upside-down U above two chairs tucked close together so pairs can sit for a relaxed portrait. Move spare chairs clear of the busiest edge so stepping in stays effortless.",
+          "8. Ten countdown bunches in apricot and soft pink: Line up ten balloon clusters shrinking from large to small along a wall, outlined in apricot with soft pink touches. As the final ten seconds to 2027 begin, everyone can point along the row cluster by cluster. Leave room at the sides for latecomers to join in.",
+          "9. A folding-fan corner display: Open up a blank corner by spreading three balloon strands outward from one low anchor point so the wall fans open cleanly. Pick a corner where the full silhouette stays visible, and confirm beforehand how the arrangement will be supported.",
+          "10. An apricot beaded garland: Put apricot in front here by alternating one big balloon with three tiny ones down the garland so the repeating sizes read like beads on a necklace. On a shorter wall, tighten the spacing gently near both ends.",
+          "11. A slim doorway curve in soft pink: Follow your door frame with a slender band of soft pink balloons accented lightly with apricot so the doorway keeps its clean outline while looking dressed up. Keep the fullest cluster away from the busiest walking side.",
+          "12. An entrance trail with a touch of soft pink: Map out small wall bunches in one base shade from the front door toward the main gathering room, then add soft pink touches where the trail needs sharper contrast. Test the path with one person stepping in and another heading out."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-decoration-in-udaipur",
+        "heading": "What to budget for New Year decoration in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Whenever you compare multiple variations during your enquiry, write down the exact agreed version and check the final figure against it before paying. Treat these twelve looks as starting points, and always double-check what your chosen tier covers before confirming."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home-or-in-the-office",
+        "heading": "How setup works at home or in the office",
+        "level": 2,
+        "paragraphs": [
+          "Show the team which corners will get busy later and leave the work zone clear until setup finishes. Most setups take 30-90 minutes. Snap a quick photo with evening lights on before guests arrive. Booking takes a 50% advance, with the rest settled after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year decoration in Udaipur, call Event Wala Dost on 9602060414. Service is available across Udaipur. December dates fill fast. Reserve your preferred slot well ahead of 31 December."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we keep space for dancing?",
+        "answer": "Measure how far chairs slide back once people get up to dance, and keep your wall display outside that line so the floor stays open."
+      },
+      {
+        "question": "How can people joining online see the date?",
+        "answer": "Start a test video call ahead of time and ask someone on the other end what fits in view, since calling apps often crop the far sides."
+      },
+      {
+        "question": "How many colours work well together?",
+        "answer": "Two main shades give an easy, balanced look. Add a tiny hint of a third shade only where you want eyes drawn first, especially in already colourful rooms."
+      },
+      {
+        "question": "What if I change my mind about the colours?",
+        "answer": "Contact the team as soon as you decide to confirm whether the new shades are available and whether the quote changes, then reconfirm the total before agreeing."
+      },
+      {
+        "question": "Can we do an early countdown?",
+        "answer": "Yes—plan a cheerful first round while the whole group is still together, and still capture a second round of pictures at midnight."
+      },
+      {
+        "question": "What if there is a mirror behind the balloons?",
+        "answer": "Look through your phone camera while a friend walks across the room. If reflections double people up, shift the angle or choose a solid wall."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Udaipur",
+        "href": "/udaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Udaipur",
+        "href": "/udaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-udaipur",
+      "new-year-decoration-price-in-udaipur",
+      "new-year-party-decoration-at-home-in-udaipur",
+      "office-new-year-decoration-in-udaipur"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-ahmedabad",
+    "title": "New Year Decoration Price in Ahmedabad",
+    "excerpt": "New Year Decoration Price in Ahmedabad. Explore 12 ideas including a second outing for paper stars, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Decoration Price in Ahmedabad | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Ahmedabad. Explore 12 ideas including a second outing for paper stars, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration price in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Before spending money on a whole new backdrop, open your cupboard first. If you already own a clean curtain, a handy side table, and a box of paper stars saved from last winter, pairing them smartly with fresh balloons stretches your budget much further. Curious about the New Year decoration price in Ahmedabad? Mapping out a design built around items you already have at home makes comparing quotes far clearer. Mark 31 December 2026 for New Year Eve, because those first post-midnight snapshots will open 2027. Here are twelve silver, crimson, and white options to review before deciding what to book.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. A garden of daisies against silver: Group five round silver balloons around a snug middle balloon and place a matching bloom slightly higher up. Ask friends to name one positive habit they want to grow in 2027, and decide early which element stays mandatory if you need to trim the design to suit your spending plan.",
+          "2. A second outing for paper stars: Drape your saved paper stars loosely over a home curtain and reserve one crisp corner for a bold splash of crimson balloons. Click a quick picture before decorators arrive, circle the exact balloon patch you want priced, and agree clearly on who installs each piece.",
+          "3. A wishbone curve with white accents: Start one tidy run of balloons and split it neatly into two balanced arms accented in white—one fork for an old routine to keep and one for something fresh to try next year. Before locking in a package, verify which pictured parts are included and which come from your own stash.",
+          "4. A folded envelope with white touches: Cut or sketch an open envelope flap on card and let tiny white balloons float upward from the fold. Invite guests to suggest the first sentence of a note to themselves next December, checking beforehand how the quoted size compares against your reference picture.",
+          "5. A patch of fireworks in white and silver: Cluster star shapes around a full balloon and echo the burst at a second scale, giving silver more surface area than white for a crisp twist and slotting 2027 right between bursts. Share your desired wall width alongside any reference image so your estimate stays accurate.",
+          "6. A fan of colour in silver and crimson: Spread three narrow bands outward from a single base cluster like a hand fan in bright crimson and silver. When asking for numbers, state clearly whether you want this fan featured once on the main wall or repeated elsewhere across the hall.",
+          "7. A ring of memories with crimson details: Arrange printed snapshots around a wide ring and fill gaps between photos with neat balloon pairs touched with crimson, placing a joint family wish right in the middle. If you plan to mirror this motif in a second room, check the combined cost before committing.",
+          "8. The first sunrise in silver and crimson: Keep crisp silver as the broad main half-circle and save crimson strictly for fine details alongside short paper sunbeams, lettering First Morning of 2027 across it. Mention any particular balloon finish you prefer while confirming the final figure with the team.",
+          "9. A stream of confetti with silver highlights: Scatter tiny balloon dots and miniature paper sevens around three fuller bunches so it looks like celebratory confetti tossed mid-air. Whenever you already own suitable props or backdrops, list them clearly up front so nobody quotes items you already have waiting at home.",
+          "10. A fold of satin against crimson: Follow the sweeping bend of draped cloth using graduated balloons in rich crimson with small bursts of silver spaced evenly so the eye travels naturally, letting pockets of fabric peek between clusters. Request the finalized design details in writing so you can match them against your original notes.",
+          "11. The lucky seven in white and crimson: Trace the sloping edge of the final digit of 2027 with tiny balloon bubbles in bright crimson and crisp white. Highlight any lettering or card cutouts you plan to draw yourself and ask for the balloon portion quoted separately.",
+          "12. A film reel with silver accents: Mount a neat row of square photos bordered with dark paper frames and rounded balloon ends touched with silver. Let guests pitch a funny film title for 2026, and ask what the quote covers if you keep the whole reel focused on just one wall strip."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-ahmedabad-for-31-december-2026",
+        "heading": "New Year Decoration Price in Ahmedabad for 31 December 2026",
+        "level": 2,
+        "paragraphs": [
+          "Use these package figures as a practical baseline when building around pieces you already own. Talk through the layout with Event Wala Dost first—listing whatever you intend to set up yourself—and confirm exact inclusions and total pricing together.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Booking takes a 50% advance, with the rest settled after work completes. Event Wala Dost serves venues across Ahmedabad, so remember to share photos of your existing home pieces while discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-venue",
+        "heading": "How setup works at the venue",
+        "level": 2,
+        "paragraphs": [
+          "Send your event date, full address, and a clear photo snapped from the opposite side of the room. Once everything is agreed, tell the team who will open up and shift furniture into place early. Keep two short lists—one for items already at home and one for quoted balloon work—and photograph your own props roughly where they will sit. Most setups take 30-90 minutes, leaving time to review the finished wall together."
+        ]
+      },
+      {
+        "id": "save-your-party-date",
+        "heading": "Save your party date",
+        "level": 2,
+        "paragraphs": [
+          "Dial Event Wala Dost on 9602060414 to confirm the New Year decoration price in Ahmedabad for your chosen wall. Grab your slot early while December timings remain available, and ask about a second outing for paper stars or your own mix."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I use last year's paper stars?",
+        "answer": "Check that they are clean and intact, then show the team exactly how you want them blended into the new setup."
+      },
+      {
+        "question": "Will using my own curtain change the total?",
+        "answer": "Ask for a clear quote tailored to that exact arrangement instead of guessing how it affects cost."
+      },
+      {
+        "question": "Who puts up the items I already have?",
+        "answer": "Decide who handles each piece before confirming your slot and keep enough time free for any DIY steps."
+      },
+      {
+        "question": "Should I send a picture of the table empty?",
+        "answer": "Send both an empty view and a second snapshot with your own saved decor placed roughly on top."
+      },
+      {
+        "question": "What if the old colours look faded?",
+        "answer": "Group only the freshest pieces together in one tighter corner and snap a quick check under evening lights."
+      },
+      {
+        "question": "Can I leave out an item after the quote?",
+        "answer": "Check how dropping a piece changes the agreed work and total price before finalizing your call."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-eve-decoration-in-ahmedabad",
+      "new-year-party-decoration-at-home-in-ahmedabad",
+      "office-new-year-decoration-in-ahmedabad",
+      "terrace-new-year-party-decoration-in-ahmedabad",
+      "new-year-backdrop-decoration-in-ahmedabad",
+      "new-year-balloon-arch-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-bangalore",
+    "title": "New Year Decoration Price in Bangalore",
+    "excerpt": "New Year Decoration Price in Bangalore. Explore 12 ideas including a garland around one bend, plus package prices and setup tips for 2027.",
+    "category": "Bangalore New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Bangalore | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Bangalore. Explore 12 ideas including a garland around one bend, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration price in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Scrolling through saved party inspiration often leaves you with two mismatched screenshots: one tight close-up of a pretty balloon garland with no hint of its real length, and one distant corner photo where none of the fine detail shows clearly. When you ask about the New Year decoration price in Bangalore, spelling out how a garland travels across two walls prevents guesswork right away. New Year Eve falls on 31 December 2026, when everyone bids goodbye to the old year and welcomes 2027. These twelve blush pink, gold, and burgundy ideas highlight the exact details worth mentioning when asking for an estimate.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. A theatre curtain in gold and blush pink: Sweep two full balloon swags pulled gently apart from the centre like stage curtains opening before a show. Before committing to any tier, double-check which exact elements from your saved photo are included in that package.",
+          "2. A garland around one bend: Plan a tidy stretch of pink balloons running along your primary wall with a compact cluster of gold curving smoothly around the corner onto the side wall. Mark both start and end points clearly on a room photo so the full length is transparent during quote discussions.",
+          "3. A paper crown with burgundy accents: Join three crisp card triangles and top each peak with a small round balloon touched with rich burgundy. Crown the guest who recalls the funniest moments of 2026, and flag any paper pieces you plan to sketch yourself so the balloon work can be priced cleanly on its own.",
+          "4. A pair of wings in burgundy and gold: Sweep two symmetrical wings of balloons outward from a clear centre gap with longer tiers across the top, keeping deep burgundy dominant while reserving gold strictly for subtle accents. Ask guests where they would fly first in 2027, and verify how the proposed span compares to your saved photo before paying.",
+          "5. A toast in bubbles with blush pink details: Outline two tilted celebratory glasses on card with compact blush pink balloons bubbling upward where the rims clink. Gather everybody here for the first toast of 2027, and ask what the quote covers if you confine the artwork to one neat stretch of wall.",
+          "6. Two halves of 2027 in blush pink and gold: Keep blush pink flowing evenly across the main run and introduce gold solely at the outer tips, placing 20 and 27 in separate clean blocks on one line for two friends to pose beside. Specify upfront whether this motif appears once or repeats elsewhere in the hall.",
+          "7. A slice of citrus in burgundy with gold touches: Arrange balloons in a bold semicircle crossed with fine paper spokes from centre to rim, adding a prompt card asking everyone to name the first meal they crave in January. Request the finalized layout in writing so you can check it calmly against your original brief.",
+          "8. The midnight bell against burgundy: Shape a rounded top widening into a fuller lower tier of balloons like a classic bell backed by deep burgundy, complete with a paper clapper showing midnight. If you want a second bell installed in another room, confirm the combined cost before deciding.",
+          "9. A border of scallops with burgundy touches: String little downward curves of balloons into a continuous edge resembling scalloped linen, tucking brief wishes beneath every dip. Before finalizing, note which single detail matters most in case you decide to simplify for your budget.",
+          "10. A pleated rosette in burgundy and blush pink: Fold a sturdy card strip like an accordion and fan it behind a snug cluster of burgundy and blush pink balloons. Mention any specific matte or metallic balloon finish you prefer while verifying your final total with the team.",
+          "11. The year in a speech bubble against burgundy: Draw a roomy oval framing 2027 with a tidy balloon triangle forming the pointer, spotlighting the playful tip in gold while keeping surrounding balloons rich burgundy. Send your desired width alongside the reference photo so your estimate stays crisp, then click friends standing right beneath the bubble.",
+          "12. A countdown in steps with burgundy accents: Set three balloon bunches stepping downward beside bold card cutouts reading 3, 2, and 1, giving the final cluster extra room for a cheerful Happy New Year sign. If you already own suitable props or lettering at home, tell the team early so nothing gets double-counted."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-bangalore-for-31-december-2026",
+        "heading": "New Year Decoration Price in Bangalore for 31 December 2026",
+        "level": 2,
+        "paragraphs": [
+          "When mapping out a garland turning across two walls, mention any curtains, stands, or props already waiting at your venue. Confirm exact inclusions and total cost with Event Wala Dost before confirming payment.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Reserving your date requires a 50% advance upfront, with the balance settled once decorators finish. Bookings cover venues across Bangalore—just mark both endpoints of your planned garland clearly while talking through the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-venue",
+        "heading": "How setup works at the venue",
+        "level": 2,
+        "paragraphs": [
+          "Ring ahead with the hour you need everything ready, describe the room, and text a clear photo showing nearby doors and furniture. Lock in the layout, arrange building entry, and clear the space beforehand. Share both your close-up inspiration and wide corner shot, marking clearly where the garland starts and stops on your real walls. Most setups take 30-90 minutes, leaving time for a thorough glance before guests arrive."
+        ]
+      },
+      {
+        "id": "plan-ahead-for-december",
+        "heading": "Plan ahead for December",
+        "level": 2,
+        "paragraphs": [
+          "Phone Event Wala Dost at 9602060414 to get the New Year decoration price in Bangalore tailored to your room. Year-end dates fill swiftly, so reach out soon and ask about a garland around one bend or your own layout."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Why send a close-up of a garland?",
+        "answer": "Close-ups clearly show balloon size variation and surface finish that wide room shots often blur out."
+      },
+      {
+        "question": "How do I explain where the garland turns?",
+        "answer": "Trace a simple line directly over your wide room photo and drop a bold dot at every bend."
+      },
+      {
+        "question": "Does a fuller garland have a fixed price?",
+        "answer": "Check the exact amount for your preferred span and density before budgeting the rest of your party."
+      },
+      {
+        "question": "Should I include the return along the side wall?",
+        "answer": "Yes, photograph both walls clearly so the total running length is obvious from the start."
+      },
+      {
+        "question": "Can I ask about a shorter version?",
+        "answer": "Mark an earlier stopping point on the photo and check what that trimmed layout involves."
+      },
+      {
+        "question": "What if the reference picture has hidden sections?",
+        "answer": "Stick to describing only visible elements and clarify what you expect behind sofas or tables."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-eve-decoration-in-bangalore",
+      "new-year-party-decoration-at-home-in-bangalore",
+      "office-new-year-decoration-in-bangalore",
+      "terrace-new-year-party-decoration-in-bangalore",
+      "new-year-backdrop-decoration-in-bangalore",
+      "new-year-balloon-arch-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-chandigarh",
+    "title": "New Year Decoration Price in Chandigarh",
+    "excerpt": "New Year Decoration Price in Chandigarh. Explore 12 ideas including a design one chair wide, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Chandigarh | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Chandigarh. Explore 12 ideas including a design one chair wide, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration price in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "Phone wide-angle lenses play a sneaky trick on tight apartments: a skinny strip of wall between two doors suddenly looks huge in a snapshot. That distorted view can throw off decoration pricing from the very first WhatsApp message. Getting a straight answer on the New Year decoration price in Chandigarh begins by treating a narrow feature wall honestly. New Year Eve lands on 31 December 2026, right as everyone prepares to welcome 2027. Here are twelve clean denim blue, white, and silver designs you can explain in just a couple of lines.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. A turning pinwheel in white and denim blue: Curve four compact balloon groups spinning neatly around one round hub in crisp white and denim blue. If you want a matching pinwheel placed in a second room too, ask about the full combined total before making up your mind.",
+          "2. A design one chair wide: Park a regular dining chair right against your target strip so its width guides a vertical balloon spray. Ask for your quote using that real measured width, then drop one bold 2027 card directly underneath so the narrow patch feels intentionally finished.",
+          "3. A drifting kite with denim blue touches: Cluster four tidy balloon groups around a paper diamond trailing a looping string dotted with little bows, writing a separate 2027 hope onto each bow. Decide early which detail stays essential if you want to simplify the wall to match your budget.",
+          "4. A giant exclamation mark with denim blue accents: Build a tall vertical column tapering smoothly toward its base above one detached round balloon dot, pairing it with We Made It right beside the vertical line for midnight snaps. Ask clearly what the estimate covers when keeping the design on a single narrow wall section.",
+          "5. A pair of cherries in silver with white hints: Nestle twin round white balloons beneath curved paper stems meeting cleanly at the top against subtle silver tones, tagging the pair December and January for two-friend snaps. Mark any paper elements you plan to sketch yourself and ask for balloon work priced on its own.",
+          "6. An hourglass in silver and white: Contrast a trim stripe of crisp white against generous silver coverage while joining two balloon triangles point to point with a vertical stream of tiny dots, giving the lower base slightly extra weight as midnight nears. Verify exactly which pictured pieces are included before locking in any package.",
+          "7. A sparkler in paper against white: Build a compact balloon hub bursting outward with slim strips of card, naming each burst after a standout highlight from 2026. Ask for your finalized layout in writing so you can check it smoothly against your initial message.",
+          "8. A photo strip in denim blue and silver: Line up three favourite snapshots from 2026 edged with neat small balloons, letting denim blue handle broad outlines while silver marks fine details. Add a handwritten note guessing what comes next under the final print, and clarify whether this strip appears once or repeats elsewhere.",
+          "9. A city after dark in silver with denim blue hints: Cut uneven paper rooftops along the lower border with pale balloons rising like a moon overhead and tiny drawn windows so the skyline pops in photos. Send a tight close-up of whichever detail matters most while discussing your spending limit.",
+          "10. A ladder to January in silver and white: Stack short horizontal balloon rungs evenly one above the next in crisp white and silver. Before paying anything, verify how the quoted height and span compare against the saved image that inspired you.",
+          "11. A mosaic of initials against silver: Sketch chunky block initials on sturdy card and follow select lines with tidy balloon dots, using one tiny splash of white amid silver to mark a focal point while spelling out the first letters of a shared wish. Mention any paper or card props you already have waiting at home.",
+          "12. The clock at twelve with white accents: Space twelve compact balloon dots around an invisible circle with crisp paper hands pointing straight up to midnight so guests can mimic the hands at twelve. Mention any particular matte or glossy finish you want while checking your final quote with the team."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-chandigarh-for-31-december-2026",
+        "heading": "New Year Decoration Price in Chandigarh for 31 December 2026",
+        "level": 2,
+        "paragraphs": [
+          "For a skinny feature wall, pick one main choice plus a simpler backup before asking for numbers. Saved photos never show full package inclusions on their own, so review both ideas with Event Wala Dost first.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Booking takes a 50% advance, with the rest paid after work completes. Service covers homes across Chandigarh—make sure to text your exact measured wall width when discussing layout choices."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-venue",
+        "heading": "How setup works at the venue",
+        "level": 2,
+        "paragraphs": [
+          "Send a wide shot of your room along with the time guests start arriving so colours and entry timing are settled early. Clear the target strip ahead of arrival so decorators can work smoothly. Shoot the wall straight on with a single chair standing in front for honest scale, and text the real usable width separately so nobody guesses from lens distortion. Setup usually takes 30-90 minutes, leaving time for one final walk-through before the party opens."
+        ]
+      },
+      {
+        "id": "ready-for-2027",
+        "heading": "Ready for 2027?",
+        "level": 2,
+        "paragraphs": [
+          "Reach Event Wala Dost on 9602060414 to verify the New Year decoration price in Chandigarh for your measured strip. Reserve ahead because December evenings book out fast, and ask about a design one chair wide or another concept."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I include beside the measuring tape?",
+        "answer": "Snap a wider frame capturing floor line, ceiling height, and nearby side furniture together."
+      },
+      {
+        "question": "Is the full wall width useful for a quote?",
+        "answer": "Send total wall length alongside the smaller open section that will actually hold decorations."
+      },
+      {
+        "question": "How do I show a projecting shelf?",
+        "answer": "Add a quick side-angle photo noting roughly how many inches the ledge juts outward."
+      },
+      {
+        "question": "Can a panoramic picture give the wrong impression?",
+        "answer": "Yes, wide panoramas stretch corners badly, so include one plain straight-on photo for clarity."
+      },
+      {
+        "question": "What if we plan to move a cupboard?",
+        "answer": "Measure only after shifting it, or mark the exact new outline clearly on a quick hand sketch."
+      },
+      {
+        "question": "Should I measure the skirting too?",
+        "answer": "Mention floor skirting if it stops props or stands from sitting flush against the wall."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-eve-decoration-in-chandigarh",
+      "new-year-party-decoration-at-home-in-chandigarh",
+      "office-new-year-decoration-in-chandigarh",
+      "terrace-new-year-party-decoration-in-chandigarh",
+      "new-year-backdrop-decoration-in-chandigarh",
+      "new-year-balloon-arch-decoration-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-chennai",
+    "title": "New Year Decoration Price in Chennai",
+    "excerpt": "New Year Decoration Price in Chennai for a rental-friendly layout. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Chennai New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Chennai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Decoration Price in Chennai | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Chennai for a rental-friendly layout. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in chennai",
+      "new year decoration Chennai",
+      "new year balloon decoration Chennai",
+      "Event Wala Dost Chennai"
+    ],
+    "introduction": "Throwing a New Year's Eve party inside a rented apartment always begins with one practical check: what can safely go onto the walls without upsetting your landlord? Settle that rule first before requesting rates for any look that needs specific hooks or tape. To break down the New Year decoration price in Chennai, think in terms of a rental-friendly layout for 31 December 2026 as everyone welcomes 2027. These twelve powder blue and white ideas show what fits neatly in a rented home without risking wall damage.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chennai",
+        "heading": "12 New Year decoration ideas in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "1. A zigzag wall trail touched with white: For a rental-friendly layout, bend a compact balloon garland through two sharp turns across a bare stretch of wall so the angles add lively movement to a flat space. A navy ribbon tucked in makes a crisp finishing accent. Check nearby cupboards before fixing it so every shutter still swings open smoothly.",
+          "2. Vertical balloon curtains in powder blue and white: Hang slender vertical balloon strings spaced about a handspan apart, outlined in powder blue against white, so patches of wall show through like morning light filtering past a curtain. Snap a quick test photo with two people standing slightly apart to judge the spacing.",
+          "3. A crisp white halo around the zero: Ring the zero in 2027 with a light circle of white balloons edged softly in powder blue. That smooth circular shape softens the straight lines of the surrounding digits nicely. Leave a bit of empty wall around the seven so its slanted edge stays sharp on camera.",
+          "4. A firework-style midnight burst: Radiate short balloon lines outward from one central point so the wall catches the feel of a firework frozen mid-air. Let your decorators know which pieces of the countdown display you intend to DIY, and nominate one friend early to lead the final ten seconds so everyone cheers on cue.",
+          "5. A memory route in powder blue and white: Mix powder blue and white in roughly equal shares to trace a winding line linking favourite photos from 2026, dotting each memory stop with tiny balloon pairs. Mount the snapshots at easy eye level so guests can read captions comfortably as they stroll past.",
+          "6. A smooth colour fade with white hints: Share both a close-up of the gradient and a full-wall photo when asking for a quote. Start with a dense patch of one shade and blend gradually into the second across the span. Hold your party clothes beside the wall for a quick test shot to confirm the shades complement each other.",
+          "7. A small tea-break spot in powder blue: Frame a modest balloon circle in powder blue—dotted with a few white balloons for contrast—on the wall beside your tea station. Even casual pictures holding a warm cup immediately feel tied into the celebration. Check the framing while seated on a chair across the room.",
+          "8. A double arch for extra depth: Tracing a thinner inner curve inside a wider main arch adds real depth without crowding the floor. When requesting an arch price, mention both total width and how low each side should hang, keeping the chunkiest cluster away from your main walkway.",
+          "9. A corner folding fan touched with white: Picture the corner in a single colour first: fan three balloon strands upward from one low anchor point so an empty junction opens cleanly, then edge it with white. Leave comfortable clearance between the lowest balloons and the nearest chair back.",
+          "10. A handwritten 31 December date with powder blue highlights: Letter 31 December onto a plain card and wrap it in a neat powder-blue-accented balloon border so every group snap reads like a diary page. Clarify upfront whether you or the team will prepare the lettering, and verify the spelling and year before installation.",
+          "11. Side-lit balloon bunch with powder blue accents: Clarify during enquiry whether you are relying on home lamps or requesting extra lighting in the quote. Place a tall powder-blue-accented cluster on the brighter half of the room while leaving the opposite side gentle for relaxed portraits. Keep all cords tucked flat along the wall away from feet.",
+          "12. An entrance trail led by powder blue: Put powder blue upfront and dot small clusters along the hallway from your front door toward the living room so guests follow the trail straight inside. Save longer group photo breaks for a calmer corner further inside the flat."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-chennai-for-31-december",
+        "heading": "New Year Decoration Price in Chennai for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Request the planned dimensions in writing whenever comparing quotes, since a tight phone crop rarely shows how wide a setup spreads across a real flat. Those figures reflect the standard package tiers—always verify exact item inclusions for your chosen concept."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Lock in a window when the living room stays clear of foot traffic. Tuck loose clutter away and keep your approved reference shot handy on your phone. Compare the completed wall against your written quote once finished. Most setups run 30-90 minutes, with a 50% advance to book and the balance paid after completion."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "To confirm your New Year decoration price in Chennai with Event Wala Dost, dial 9602060414. Service is available across Chennai, and December slots book up rapidly—reserve early for 31 December."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What could we prepare ourselves as a souvenir?",
+        "answer": "Set a dated card and a smooth pen right beside your photo wall so guests can jot their names down. Store that signed card alongside a printed group photo from the night."
+      },
+      {
+        "question": "Can we get more than one look from the same photo area?",
+        "answer": "Yes—shoot one classic pose first, then repeat from the exact same camera spot while everyone holds up written wishes or swaps spots with a friend so both frames line up cleanly."
+      },
+      {
+        "question": "What should I settle before pricing an outdoor option?",
+        "answer": "Check overhead shelter and test how windy or cool the terrace feels after dark, and keep an indoor fallback wall ready in case evening weather shifts."
+      },
+      {
+        "question": "Can one photo wall serve several groups?",
+        "answer": "Easily—agree on a loose photo order beforehand, keep the next group waiting nearby, and ask one steady hand to hold the phone, starting with guests leaving early."
+      },
+      {
+        "question": "Is a glossy finish worth considering for pictures?",
+        "answer": "Shiny balloons work well when you switch off phone flash and use softer ambient lighting. Slightly changing your camera angle shifts bright glare cleanly away from the 2027 digits."
+      },
+      {
+        "question": "What if our chosen space is busy at the agreed time?",
+        "answer": "Tell the decorators early what else is scheduled in that room; moving preparations to an adjacent room avoids holding up the setup slot."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chennai",
+        "href": "/chennai"
+      },
+      {
+        "title": "Custom Theme Decoration in Chennai",
+        "href": "/chennai/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-chennai",
+      "new-year-decoration-in-chennai",
+      "new-year-party-decoration-at-home-in-chennai",
+      "office-new-year-decoration-in-chennai"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-delhi-ncr",
+    "title": "New Year Decoration Price in Delhi NCR",
+    "excerpt": "New Year Decoration Price in Delhi NCR for a single statement wall. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Delhi NCR New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Delhi NCR",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Decoration Price in Delhi NCR | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Delhi NCR for a single statement wall. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in delhi ncr",
+      "new year decoration Delhi NCR",
+      "new year balloon decoration Delhi NCR",
+      "Event Wala Dost Delhi NCR"
+    ],
+    "introduction": "It happens every December: a friend forwards a snapshot of a massive banquet hall and wonders what that same setup would cost in a regular drawing room. Before asking for rates, crop that reference image tightly down to the one section you genuinely want on your own wall. Focusing on a single statement wall makes checking the New Year decoration price in Delhi NCR straightforward for 31 December 2026 as everyone welcomes 2027. The twelve black and ivory concepts below help you pick one focal wall that carries the whole room cleanly.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-delhi-ncr",
+        "heading": "12 New Year decoration ideas in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "1. A vertical balloon curtain edged in black: Tailored for a single statement wall, run vertical strings of balloons spaced roughly a handspan apart with touches of black so the paint peeks through like sunlight behind a sheer curtain. A gold number seven tucked in gives a crisp finish. Mark the ideal camera spot on the floor before furniture fills up.",
+          "2. A sleek shelf under 2027 touched with ivory: Start by picturing the wall in one main colour, laying a flat row of tiny balloons directly under your 2027 figures so the four digits appear resting on a ledge, then sharpen the border with ivory. Have a friend stand in front during planning so you see exactly where heads reach.",
+          "3. A split-crown arch in two halves: Leaving an intentional gap right at the top centre of an arch lets a clean strip of ceiling peek through between both sides. When asking for an arch quote, share exact width and drop height—keeping the wall behind the gap plain makes both curves stand out sharply.",
+          "4. A twelve-bunch countdown dial with ivory accents: Tell the decorator beforehand which parts of the countdown wall you plan to prepare yourself. Arrange twelve compact balloon clusters like clock numerals with ivory touches, placing midnight right above the gathering spot, and check that whoever films the countdown gets the full frame.",
+          "5. A starry evening sky with fairy lights: Tuck small balloon clusters between vertical strands of fairy lights so the lit gaps twinkle like patches of stars. Clarify upfront whether you are using your own lights or adding lighting to the quote, and keep bright bulbs away from right behind the photographer to stop harsh shadows.",
+          "6. Private wish envelopes in black and ivory: Line paper envelopes along your wall beneath small black-outlined balloon markers paired with ivory so guests can slip private hopes for 2027 inside. Use extra copies or cards you are happy parting with if anyone asks to take a keepsake home.",
+          "7. One January word accented with ivory: Choose a single inspiring word for 2027, letter it cleanly onto paper, and mount it above an ivory-accented balloon spread so guests instantly start chatting about it. Decide who supplies the paper lettering before locking the quote, and switch to plain block capitals if script looks crowded.",
+          "8. A tiered circle stack led by black: Put black upfront and shape a vertical tower from round balloon bunches shrinking steadily toward the top, resembling a festive stack of sweets. Step back to your doorway to inspect the outline from the first angle arriving guests will see.",
+          "9. Three floating garland islands with black hints: Mark the exact start and finish points on your wall photo before requesting pricing. Split one continuous garland into three loose clusters with clean gaps between them so the eye connects the sweep naturally, leaving nearby cupboard doors free to swing open.",
+          "10. A party games scoreboard in ivory and black: Blend ivory and black in roughly equal shares to frame the four corners of a paper score sheet with miniature balloon bunches. Players can read standings right from their sofas—snap a test view from a chair on the opposite side to confirm visibility.",
+          "11. Confetti-style clusters in ivory: Lead with ivory and trim the outer edges in black, spacing tiny clusters farther apart as they drift away from one larger anchor bunch so the spread feels like tossed confetti mid-air. Wider spacing generally reads better across large group photos.",
+          "12. An entryway balloon trail in ivory: Dot small ivory balloon bunches—accented with a few crisp black balloons for pop—from the front door into your living room so guests follow the party palette right inside. Walk the hallway with someone entering and another exiting to ensure easy flow."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-delhi-ncr-for-31-december",
+        "heading": "New Year Decoration Price in Delhi NCR for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep a brief checklist beside you while discussing your chosen design, ticking off only what the team explicitly confirms under your budget. These figures represent the standard package tiers, so verify exact item inclusions for your specific setup separately."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Finalise wall placement and shades ahead of 31 December. When the crew reaches your home, point out the cleared workspace and keep your approved sample image open. Match the completed work against your confirmed quote before wrapping up. Most setups take 30-90 minutes, booked via a 50% advance with the remaining balance settled after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Call Event Wala Dost on 9602060414 to check your exact New Year decoration price in Delhi NCR. Service covers Delhi NCR, and 31 December slots fill quickly—book ahead of time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What personal detail can I prepare myself?",
+        "answer": "Print a small sequence of photos from 2026 that tell a shared story, adding short one-line captions so newer guests follow along easily—just check everyone pictured is comfortable being displayed."
+      },
+      {
+        "question": "How can we record the full width of the display?",
+        "answer": "Prop your phone on a steady surface straight across from the wall, mark both outer frame limits on the floor, and check sound plus framing before stepping back into the group."
+      },
+      {
+        "question": "Can I plan around an uncertain headcount?",
+        "answer": "Keep one clear strip beside your main display where extra chairs can slide in smoothly—a little breathing room at row ends handles surprise guests effortlessly."
+      },
+      {
+        "question": "Which part of a wish corner can we arrange ourselves?",
+        "answer": "Set out a sturdy box, blank cards, and pens on any spare corner surface near the balloons, giving guests quiet space to jot down personal notes at their own pace."
+      },
+      {
+        "question": "What personal touch could I bring along myself?",
+        "answer": "Write an inside joke or favourite family phrase onto card stock in black and ivory—one familiar line instantly brings out genuine smiles in photos."
+      },
+      {
+        "question": "Could a colour change affect the amount I pay?",
+        "answer": "Let the team know as soon as you decide so they can confirm shade stock and whether the quote changes, keeping your latest agreed picture open on setup day."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Delhi NCR",
+        "href": "/delhi-ncr"
+      },
+      {
+        "title": "Custom Theme Decoration in Delhi NCR",
+        "href": "/delhi-ncr/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-delhi-ncr",
+      "new-year-decoration-in-delhi-ncr",
+      "new-year-party-decoration-at-home-in-delhi-ncr",
+      "office-new-year-decoration-in-delhi-ncr"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-gurgaon",
+    "title": "New Year Decoration Price in Gurgaon",
+    "excerpt": "New Year Decoration Price in Gurgaon for a neat half arch. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Gurgaon New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Gurgaon",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Gurgaon | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Gurgaon for a neat half arch. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in gurgaon",
+      "new year decoration Gurgaon",
+      "new year balloon decoration Gurgaon",
+      "Event Wala Dost Gurgaon"
+    ],
+    "introduction": "Scroll through saved party photos on your phone and two arches can look practically twins at first glance. Zoom in closer, though, and one stops neatly halfway down while the other sweeps right to the floor on both ends—that exact difference belongs inside your price enquiry. Using a neat half arch as your benchmark makes estimating the New Year decoration price in Gurgaon simple for 31 December 2026 as we count down to 2027. Picture the very first group shot you want to share with friends in January, then work backward from that frame when choosing your teal and cream shades.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-gurgaon",
+        "heading": "12 New Year decoration ideas in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "1. An illuminated name board edged in teal: To pair naturally with a neat half arch, curve balloons softly around one end of a short LED name board so the glowing letters have room to stand out cleanly. A gold crescent tucked beside it gives a lovely finish. Stick to bold block capitals if fancy lettering starts looking tight.",
+          "2. A layered double arch with cream accents: When asking for arch pricing, specify both total width and how low each side should dip. Tracing a slender inner curve inside the main arch adds visual depth with cream highlights, while keeping enough headroom above your tallest guest.",
+          "3. A gentle dipping garland in teal: Let a teal balloon garland swoop slightly downward across the centre before rising again at both ends, creating a soft smiling curve livened up with a few cream balloons. Double-check any nearby wall cabinets so shutters still open all the way.",
+          "4. A neat straight line for 2027 with teal accents: Align the bottom edges of all four number balloons along one crisp level line so the varied shapes read instantly as a tidy date. Ask about digit height and finish while comparing rates, and step back far enough to confirm all four fit an upright phone screen.",
+          "5. Five-second countdown bases touched with cream: Picture this layout in a single shade first: set up five small balloon bases—one for each final second—so five friends can claim a number apiece, then trim the outlines with cream. Rehearse those last five seconds once before party music climbs too loud.",
+          "6. A lamp-washed corner in teal: Place your teal-dominant display trimmed lightly in cream right where an existing lamp throws warm light across the wall, giving balloons soft, rounded dimension. Record a brief phone video alongside a photo to make sure lighting looks even.",
+          "7. An uneven tall-and-short column pair: Balance a tall balloon column on one side against a knee-high bunch on the opposite side so the diagonal height drop leads the eye straight across your frame. Mention planned height and span when enquiring, leaving breathing room from the nearest chair back.",
+          "8. Vertical balloon curtains in cream and teal: Mix cream and teal in roughly equal shares to hang slim vertical balloon strands spaced a handspan apart so wall paint shows neatly through the gaps. Check the setup with both a tight selfie and a full-length standing shot.",
+          "9. Twelve monthly memory squares: Arrange twelve neat paper squares in tidy rows—one square for every month of 2026—with a balloon perched above each row. Note down which paper sheets or prints you will supply yourself, using spare copies you won't mind handing out as mementos.",
+          "10. A cosy U-frame for two seats with teal highlights: Check how adding a small secondary corner affects your total quote before locking it in. Shape an upside-down U above two chairs pulled close together so pairs can sit down for portraits without clogging the main photo spot.",
+          "11. Oversized polka dots in cream: Let cream lead on a plain wall by spacing single round cream balloons evenly across the surface like giant cheerful wrapping paper. Snap a quick black-and-white phone test to see if contrast against your wall paint stays crisp.",
+          "12. A compact doorway crown in teal and cream: Position a tidy balloon spray outlined in teal with cream tones high above an interior doorway so your entrance feels festive without stealing any floor space. Walk through with someone heading out to confirm smooth passage."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-gurgaon-for-31-december",
+        "heading": "New Year Decoration Price in Gurgaon for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Spot elements you love across two separate photos? Circle those exact pieces on the screenshots and ask for one clear quote covering your combined pick before committing. These figures reflect package tiers—confirm specific inclusions separately for your design."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Keep extra time handy for society entry checks and moving bulky furniture aside. Verify the 2027 digits and layout direction right as installation starts, then review the completed wall against your written quote. Setup typically takes 30-90 minutes, with a 50% advance to confirm and the rest paid once work finishes."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Reach Event Wala Dost on 9602060414 to confirm your New Year decoration price in Gurgaon. Service is available across Gurgaon, and 31 December dates book quickly—reserve your slot early."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How should the first photo affect our booking time?",
+        "answer": "Share your planned group-photo time right in the party invite, arrange seating before food comes out, and appoint one friend to gather everyone so your setup finishes well ahead of that first snap."
+      },
+      {
+        "question": "What timing details should I settle before paying?",
+        "answer": "Count backward from when your first guest arrives and agree on an exact access slot with the team, clearing the wall early and building in buffer minutes for shifting heavy furniture."
+      },
+      {
+        "question": "How do I make sure the details I chose actually show?",
+        "answer": "Take one wide room shot while the space is still empty—scanning right down to the floor—so you spot hidden obstacles before guests fill the room."
+      },
+      {
+        "question": "Can I start a price enquiry without a reference image?",
+        "answer": "Certainly—share your occasion, preferred shades, and rough group size, or sketch a quick rough outline right over a photo of your own wall."
+      },
+      {
+        "question": "How do I narrow down my colour list before asking for rates?",
+        "answer": "Start with two core colours and reserve a third only as a small highlight, checking everything next to curtains or upholstery that remain visible in frame."
+      },
+      {
+        "question": "Should I rule out the mirrored wall before asking for a quote?",
+        "answer": "Test it first with evening lights switched on: look through your phone lens while a friend walks past the mirror to see if reflections clutter the frame."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Gurgaon",
+        "href": "/gurgaon"
+      },
+      {
+        "title": "Custom Theme Decoration in Gurgaon",
+        "href": "/gurgaon/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-gurgaon",
+      "new-year-decoration-in-gurgaon",
+      "new-year-party-decoration-at-home-in-gurgaon",
+      "office-new-year-decoration-in-gurgaon"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-hyderabad",
+    "title": "New Year Decoration Price in Hyderabad",
+    "excerpt": "New Year Decoration Price in Hyderabad for a simple number display. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Hyderabad New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Hyderabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Hyderabad | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Hyderabad for a simple number display. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in hyderabad",
+      "new year decoration Hyderabad",
+      "new year balloon decoration Hyderabad",
+      "Event Wala Dost Hyderabad"
+    ],
+    "introduction": "Ever fall for a packed inspiration photo that clearly has too many elements for your living room? Try placing your thumb over one feature at a time on your phone screen—whichever detail you immediately miss most is the exact place to anchor your budget. Using a simple number display makes gauging the New Year decoration price in Hyderabad clear and stress-free as we get ready to ring in 2027 on 31 December 2026. Hold your phone upright before picking a final look, because most candid party clicks end up vertical anyway.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-hyderabad",
+        "heading": "12 New Year decoration ideas in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "1. Spaced 20 and 27 pairs with silver highlights: Ask clearly about digit size and surface finish whenever comparing quotes. Leave a neat finger-width gap between 20 and 27 accented with silver so the year reads crisply even against a busier wall, keeping extra space beside the seven so its diagonal edge stays sharp.",
+          "2. A round curling arch touched with silver: To connect neatly with a simple number display, curve both bottom tips of an arch inward toward one another so the centre frames guests like a circular portrait, topped off with a white foil zero for crispness. Keep the chunkiest cluster well clear of your main walking path.",
+          "3. A frozen clock-minute display in silver: Cut two slender paper clock hands and frame them inside a silver balloon circle dotted with a few wine red balloons for depth, locking the hands permanently at 11:59 for every guest photo. Decide beforehand where everyone should look once midnight hits.",
+          "4. A gradual colour fade edged in wine red: Visualise the sweep in one shade first: begin with a solid patch of colour and blend steadily into the second hue across the wall, sharpening the outer edge with wine red. Always inspect shades under the exact room lights you plan to keep on at midnight.",
+          "5. An open-sided backdrop in silver and wine red: Mark only the top and bottom borders of your photo wall with silver and wine red balloons so extra friends can jump straight into pictures from either side. Share the true width needed for group shots when requesting quotes, and click a quick test with two people standing apart.",
+          "6. A bright open centre framed in wine red: Keep the centre of a well-lit wall completely bare while gathering wine red balloons trimmed lightly in silver along the outer sides so the brightest light lands cleanly behind your guests. Check nearby mirrors so glare never shoots straight back into your camera lens.",
+          "7. A compact Hello 2027 card with wine red hints: Mount a crisp Hello 2027 card nestled between two wine-red-accented balloon bunches so the greeting fits effortlessly inside tight selfies. Settle upfront who provides the printed card, and double-check both spelling and date before fixing the layout.",
+          "8. Twelve monthly memory squares with wine red touches: List any printed sheets or photos you plan to supply yourself before requesting rates. Line up twelve compact paper squares in clean rows—one per month—topped with wine-red-accented balloons, leaving standing room for two guests to pause and chat comfortably.",
+          "9. A corner folding fan: Spread three balloon strands upward from one low corner point so an empty wall angle opens like a crisp hand fan. Mention your preferred height and spread when requesting pricing; a plain stretch of wall helps the silhouette stand out cleanly.",
+          "10. A cosy U-frame for two seats in wine red and silver: Curve an upside-down U outlined in wine red with silver touches right above two chairs set close together so pairs can sit comfortably for portraits. Check the overall view from a chair on the opposite side of the room.",
+          "11. A zigzag garland led by wine red: Put wine red upfront and route a short garland through two crisp bends along a bare stretch of wall to add lively movement. Step to the side and glance along the wall edge to judge how far the clusters stick out into the room.",
+          "12. A corner-turn welcome in wine red and silver: Blend wine red and silver in roughly equal amounts to place a curved cluster just past the first hallway turn into your party room, greeting guests right as they round the corner. Walk outside and step back in to check what catches your eye first."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-hyderabad-for-31-december",
+        "heading": "New Year Decoration Price in Hyderabad for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Identify the single feature you would truly hate giving up, and ask the decorators to describe how that exact element scales in your room. These figures cover the standard package tiers—always confirm exact inclusions separately for your chosen setup."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Clear the target wall before the crew arrives and point out the closest entry door, walking through agreed placements together before inflation begins. Match the finished setup against your quote once done. Allow 30-90 minutes in most cases, secured with a 50% advance and the balance settled after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Dial Event Wala Dost on 9602060414 to confirm your New Year decoration price in Hyderabad. Service runs across Hyderabad, and December slots fill quickly—book early for 31 December."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I plan a compact design for a dance party?",
+        "answer": "Estimate how far chairs get pushed back once music starts, keep your balloons neat against the wall outside that zone, and leave comfortable spots for guests who prefer watching."
+      },
+      {
+        "question": "Which part of the room deserves most of my budget?",
+        "answer": "Compare the sight line from both your doorway and main sofa—sometimes an overlooked corner looks surprisingly broad and balanced from the right camera angle."
+      },
+      {
+        "question": "What should I check before choosing a wide countdown design?",
+        "answer": "View the proposed wall from both outer ends of your seating arrangement, leaving open breathing room on either side of the 2027 digits so nothing gets blocked."
+      },
+      {
+        "question": "Can you tell the price just by looking at a picture?",
+        "answer": "Not reliably—a photo only shows the style you like. Ask for a written breakdown of what the quoted package covers inside your exact room dimensions."
+      },
+      {
+        "question": "What part of a speech backdrop matters most?",
+        "answer": "Keep the centre right behind the speaker clean with colour concentrated along the border, leaving enough room if someone steps up beside them with a microphone."
+      },
+      {
+        "question": "What access details matter when confirming a booking?",
+        "answer": "Check ahead who approves gate or apartment entry and what details security needs, keeping one person free to answer calls when the team reaches the gate."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Hyderabad",
+        "href": "/hyderabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Hyderabad",
+        "href": "/hyderabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-hyderabad",
+      "new-year-decoration-in-hyderabad",
+      "new-year-party-decoration-at-home-in-hyderabad",
+      "office-new-year-decoration-in-hyderabad"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-jaipur",
+    "title": "New Year Decoration Price in Jaipur",
+    "excerpt": "New Year Decoration Price in Jaipur. Explore 12 ideas including a single square of gold, plus package prices and setup tips for 2027.",
+    "category": "Jaipur New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Jaipur | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Jaipur. Explore 12 ideas including a single square of gold, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration price in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Most people save gorgeous full-room party pictures that pack three walls, a long buffet table, and a decorated doorway into one single shot. Before asking for a price, pause and ask yourself which exact slice of that photo actually caught your eye. Getting a clear sense of the New Year decoration price in Jaipur starts by isolating a single decorated bay. On 31 December 2026, everyone will be counting down to welcome 2027, giving your New Year Eve gathering a built-in focal point. Treat these twelve champagne, plum, and white layouts as standalone choices when requesting quotes.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. A checkerboard with plum touches: Alternate square card patches with round white balloons in a tidy grid shaped like a board game, accented with deep plum. Tuck the four digits of 2027 across separate squares for guests to spot, and check the combined total upfront if you ever consider duplicating it in a second room.",
+          "2. A single square of gold: Outline one clean square fitting squarely inside your wall bay and bunch gold balloons into two opposite diagonal corners, centering the year neatly inside the open middle. Get the exact figure for that single framed square first before adding anything along adjoining walls.",
+          "3. A paper boat in plum and champagne: Fold a sturdy wide paper boat and arrange two low waves of small plum balloons rippling underneath the hull alongside soft champagne notes. Share the exact horizontal width you picture along with your saved photo so your estimate stays realistic.",
+          "4. A record sleeve with white accents: Draw thin grooves inside a dark round card disc and edge one quarter with mixed balloon bubbles touched with white, writing a favourite dance track across the centre. Decide beforehand which visual detail you would protect if you need to simplify the bay for your budget.",
+          "5. A snow globe with white touches: Trace a clear ring using small white balloons perched above a broad cutout card base, sprinkling light white paper flecks inside like winter snow. Before choosing a tier, verify precisely which parts of your inspiration photo are included.",
+          "6. Dots and dashes against plum: Alternate one round balloon with a short paper bar along a tidy border backed by rich plum, repeating the rhythm three times before shifting scale. Ask for your agreed brief in writing so you can compare it easily with your starting plan.",
+          "7. A string of lanterns in champagne and plum: Space oval champagne balloons across a shallow swoop and tape small paper caps on top so they resemble glowing lanterns, balanced with plum touches. State clearly whether you want this lantern curve featured once inside the main bay or repeated elsewhere.",
+          "8. A cloud and raindrops in plum and white: Sketch quick plum and white pencil lines first to test proportions before grouping pale balloons into a soft cloud above hanging paper raindrops carrying handwritten guest wishes. Mark any paper cutouts you plan to craft at home so balloon work gets priced cleanly on its own.",
+          "9. A pair of bookends in champagne and white: Place two upright balloon bunches with rounded tops at opposite sides of a crisp banner, using a slim white border so champagne never fades into a pale wall. Show Goodbye December before twelve and Hello January afterwards, mentioning any matching props you already own at home.",
+          "10. A paper plane trail with plum highlights: Fold a sharp paper plane trailing a looping dotted flight track dotted with balloon pairs and touched with plum, adding a hand-lettered midnight boarding time beneath the curve. Mention any particular matte or pearl finish while confirming your total with the team.",
+          "11. A winding road against white: Curve two fine lines of small balloons around a paper sign saying Next Stop 2027, placing a late-December milestone right before the last turn and keeping the main outline white with just a touch of champagne near the top. Verify how your quoted size matches the reference photo before paying.",
+          "12. A midnight postcard with white accents: Write a festive note across a plain rectangular card and cluster little white balloons into one upper corner like a stamp so every guest can sign before the first 2027 snapshot. Ask clearly what the estimate covers when keeping the design limited to one wall bay."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-jaipur-for-31-december-2026",
+        "heading": "New Year Decoration Price in Jaipur for 31 December 2026",
+        "level": 2,
+        "paragraphs": [
+          "Jot down a tight shortlist for your single decorated bay and underline the single feature you care about most. Walk Event Wala Dost through that list so you lock in exact inclusions and final pricing upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirming a date takes a 50% advance, with the rest paid after work wraps up. Across Jaipur, service covers areas including Tonk Road and Ajmer Road—share the exact width of your target bay when talking through the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-venue",
+        "heading": "How setup works at the venue",
+        "level": 2,
+        "paragraphs": [
+          "Walk through the room recording a quick phone video, share what you like, and pick a convenient arrival hour. Have someone on site to guide decorators straight to the chosen wall. Crop your saved photo strictly to the slice you want priced while keeping the uncropped view ready to clarify what you are skipping. Most setups take 30-90 minutes, leaving spare time for a test picture."
+        ]
+      },
+      {
+        "id": "before-the-guest-list-grows",
+        "heading": "Before the guest list grows",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost at 9602060414 to check the New Year decoration price in Jaipur for your target wall bay. Late-December slots move fast, so book early and ask about a single square of gold or describe your own pick."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What belongs in my first reference photo?",
+        "answer": "Draw a neat circle around the exact slice you want and send a full room shot right beside it."
+      },
+      {
+        "question": "Can I assume the table in the picture comes along?",
+        "answer": "Double-check every furniture piece directly with the team instead of assuming it is part of the setup."
+      },
+      {
+        "question": "How do I describe a shallow recess?",
+        "answer": "Measure and send both its inward depth and the clear width between the two side walls."
+      },
+      {
+        "question": "Should I compare two different wall sizes?",
+        "answer": "Yes, checking what each span involves helps you choose the option that matches your spending plan."
+      },
+      {
+        "question": "Does the package name tell me the balloon count?",
+        "answer": "Ask about approximate balloon volume directly whenever fullness matters to the style you picked."
+      },
+      {
+        "question": "What should I keep after booking?",
+        "answer": "Save the finalized layout, confirmed price, and arrival time in one message so the whole household stays aligned."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-eve-decoration-in-jaipur",
+      "new-year-party-decoration-at-home-in-jaipur",
+      "office-new-year-decoration-in-jaipur",
+      "terrace-new-year-party-decoration-in-jaipur",
+      "new-year-backdrop-decoration-in-jaipur",
+      "new-year-balloon-arch-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-kolkata",
+    "title": "New Year Decoration Price in Kolkata",
+    "excerpt": "New Year Decoration Price in Kolkata for a wide family backdrop. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Kolkata New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Kolkata",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Kolkata | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Kolkata for a wide family backdrop. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in kolkata",
+      "new year decoration Kolkata",
+      "new year balloon decoration Kolkata",
+      "Event Wala Dost Kolkata"
+    ],
+    "introduction": "Whenever a big family portrait sits at the top of your New Year's Eve wish list, count how many relatives will stand across the back row before calling a decorator. That exact shoulder-to-shoulder width tells them far more about the space you need than your full guest count ever will. Planning around a wide family backdrop keeps checking the New Year decoration price in Kolkata simple as everyone counts down to 2027 on 31 December 2026. These twelve royal blue and ivory ideas show practical ways to frame large gatherings neatly.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-kolkata",
+        "heading": "12 New Year decoration ideas in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "1. A cheerful speech bubble touched with royal blue: Built with a wide family backdrop in mind, cut a large paper speech bubble and edge its curved rim with royal-blue-accented balloons so anyone standing underneath appears to shout Happy New Year. A neat silver bow adds a crisp finishing note. Choose plain block capitals if script lettering looks crowded.",
+          "2. A portrait window on the wall with royal blue accents: Share the actual width required for your full group when requesting a backdrop quote. Frame a tall rectangle using four separate royal-blue-trimmed balloon runs so the centre naturally guides upright phone portraits, keeping extra spare wall beyond the sides for relatives leaning in.",
+          "3. Matching wall bookends with ivory highlights: Mention both preferred height and overall span when asking about this silhouette. Position two equal ivory-accented balloon bunches at opposite ends of a plain wall, keeping the whole middle stretch clear for big group shots—and pull the clusters closer against the plaster if your floor space runs narrow.",
+          "4. A royal blue ledge supporting 2027: Run a neat flat line of small royal blue balloons accented with a few crisp ivory ones right beneath your 2027 numbers so the year looks perched cleanly on a shelf. Sketch the spacing roughly on paper first to settle how big the digits should sit.",
+          "5. A glowing fairy-light outline edged in royal blue: Picture the centrepiece in one colour first: draw a larger luminous outline using fairy lights around a compact balloon shape so the space between lines glows warmly, adding royal blue along the edge. Check faces on your phone display before lowering brightness.",
+          "6. A twelve-point countdown dial in ivory: Build twelve compact clock-hour clusters led by ivory with soft touches of royal blue around the edges, placing midnight squarely above your gathering spot. Agree beforehand where everyone should face the moment the countdown hits zero.",
+          "7. A smooth colour fade in ivory and royal blue: Begin with a solid block of one shade and weave gradually into the second across your wall, outlining the spread in ivory with royal blue blending through. Wider sweeps look notably cleaner inside broad family photos than cramped mini-gradients.",
+          "8. Twelve monthly memory squares in royal blue and ivory: Mix royal blue and ivory in roughly equal proportions, arranging twelve small paper squares in tidy rows—one square for every month of 2026—with a balloon above each row. Keep spare cards and a pen right beside them for anyone wanting to join in.",
+          "9. Three floating garland islands: Mark both outer endpoints clearly on your wall photo when asking for pricing. Break one continuous garland into three separate clusters with airy gaps between them so eyes join the sweep naturally, glancing sideways along the wall to verify projection depth.",
+          "10. A family games scoreboard with ivory touches: Check how adding a small secondary corner affects your quote before confirming. Trim the four corners of a paper score sheet with little ivory-accented balloon clusters so players track scores straight from their chairs, shifting onto the nearest plain wall if things look busy.",
+          "11. A slender doorway curve: Follow your door frame closely with a narrow balloon band so the entrance preserves its classic shape while looking festive. Specify total width and drop length when enquiring, and stroll through carrying a shoulder bag to confirm easy clearance.",
+          "12. A high doorway crown led by ivory: Put ivory upfront and centre a tidy cluster high above an inside door frame so your entrance feels celebratory without eating up an inch of floor. Keep longer group photo sessions tucked deeper inside a quieter room."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-kolkata-for-31-december",
+        "heading": "New Year Decoration Price in Kolkata for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Begin with your actual wall measurements rather than guessing from online shots. Check how much of your favourite design truly fits inside your home and confirm the exact total for that tailored version. Package figures reflect base tiers—verify exact inclusions separately."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Appoint one household member to greet the crew and answer quick questions. Verify the main backdrop placement before inflation begins, and compare the completed wall against your written quote once done. Most setups run 30-90 minutes, secured via a 50% advance with the balance paid after completion."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Call Event Wala Dost on 9602060414 to confirm your New Year decoration price in Kolkata. Service covers Kolkata, and 31 December dates book quickly—reserve your slot early."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What activity can we organise beside the display ourselves?",
+        "answer": "Set out blank cards printed with quick, light prompts about 2026 so relatives can jot a line or snap a picture at their own pace without feeling pressured to give a speech."
+      },
+      {
+        "question": "How do I judge the width I really need?",
+        "answer": "Line family members up in two standing rows with outer guests angled lightly inward, leaving breathing space above the tallest head—and click multiple shots so nobody blinks."
+      },
+      {
+        "question": "Can one background suit two different poses?",
+        "answer": "Yes—test both standing and seated spots from the same camera position, tucking the 2027 digits slightly off to one side so standing relatives never block the year."
+      },
+      {
+        "question": "What if I want the display to work in two kinds of light?",
+        "answer": "Inspect your chosen balloon shades near daylight first and again beneath evening room lamps, choosing an outline bold enough to read cleanly even without extra decorative bulbs."
+      },
+      {
+        "question": "Can a small second feature go with the main design?",
+        "answer": "Definitely—echo one tiny cue in both spots, such as a matching three-balloon cluster tying your front entrance visually to your main photo wall."
+      },
+      {
+        "question": "Which view should I check for a party with online guests?",
+        "answer": "Inspect the live video preview on the exact phone or laptop you plan to use, shifting the 2027 digits closer together if the calling app crops out the outer numbers."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Kolkata",
+        "href": "/kolkata"
+      },
+      {
+        "title": "Custom Theme Decoration in Kolkata",
+        "href": "/kolkata/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-kolkata",
+      "new-year-decoration-in-kolkata",
+      "new-year-party-decoration-at-home-in-kolkata",
+      "office-new-year-decoration-in-kolkata"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-mumbai",
+    "title": "New Year Decoration Price in Mumbai",
+    "excerpt": "New Year Decoration Price in Mumbai for a compact photo corner. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Mumbai New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Mumbai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Mumbai | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Mumbai for a compact photo corner. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in mumbai",
+      "new year decoration Mumbai",
+      "new year balloon decoration Mumbai",
+      "Event Wala Dost Mumbai"
+    ],
+    "introduction": "A tightly zoomed photograph of someone's party corner can make a modest setup look enormous on a tiny screen. Always grab a full-height photo showing both floor and ceiling together before discussing what you want to spend on your own living room. Working with a compact photo corner makes checking the New Year decoration price in Mumbai clear as you prepare for 31 December 2026 to welcome 2027. These twelve pearl grey and mauve layouts fit apartment walls neatly without crowding seating.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-mumbai",
+        "heading": "12 New Year decoration ideas in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "1. An eye-level welcome wreath touched with pearl grey: Designed to complement a compact photo corner, mount a small balloon wreath edged in pearl grey right beside your entrance at face height so arrival snaps feel instantly festive. A simple silver heart adds a tidy finishing detail. Keep lengthier group portraits further inside where traffic slows down.",
+          "2. A tall wall window edged in mauve: Picture the rectangle in a single colour first: outline a clean vertical frame using four slender runs of balloons so the centre creates an effortless phone portrait zone, sharpening the border with mauve. Test both a tight selfie and a head-to-toe shot beforehand.",
+          "3. A broad shallow arch in pearl grey and mauve: Mix pearl grey and mauve in roughly equal shares to stretch a gentle arch across your widest uncluttered wall so friends can stand shoulder to shoulder underneath. Leaving the wall behind the opening bare keeps the curve crisp in every frame.",
+          "4. A subtle strand of fairy lights in mauve: Let mauve take the main share with pearl grey softly trimming the sides while a fine strand of fairy lights runs slightly behind the balloons, sending tiny points of glow through the gaps. Tuck every cord flush against the wall away from walking paths.",
+          "5. Rising 2027 numbers on a gentle slope: Step each digit of 2027 slightly higher than the one before so the final seven looks poised to lift off. Ask clearly about digit dimensions and finish when comparing rates, sketching the slope on paper first to judge overall height.",
+          "6. Ten shrinking countdown bunches: Line up ten balloon clusters decreasing steadily from large to small along your wall so guests can point down the row during the final ten seconds. Mention early which countdown props you plan to make yourself, and rehearse once before speakers hit full volume.",
+          "7. A framed memory ring in pearl grey and mauve: Place one favourite framed photo from 2026 right inside a balloon ring outlined in pearl grey paired with mauve so a past memory joins your new shots. Always check with friends before putting up personal photos or notes.",
+          "8. A handwritten 31 December card with pearl grey accents: Write 31 December neatly onto plain paper and rim it with a slim pearl-grey-accented balloon border so snapshots read like diary entries. Confirm upfront who handles lettering, switching to plain block capitals if cursive starts looking tight.",
+          "9. A tapered waterfall garland with mauve touches: Mark start and end positions on your room photo when asking for pricing. Cascade a fuller garland down one wall edge that narrows softly toward the floor like falling droplets, holding up a piece of string first to picture the drop length.",
+          "10. Mid-air confetti clusters with mauve highlights: Send both a close pattern shot and a wide wall view when checking rates. Scatter miniature clusters progressively farther apart as they fan away from one main mauve-accented bunch, snapping a quick black-and-white phone test to confirm visual contrast.",
+          "11. A twisting spiral column in pearl grey: Rotate each stacked balloon tier slightly as a pearl grey column climbs upward, accented with a few mauve balloons for crisp pop so a gentle spiral shows from across the room. Tuck the base close against the plaster if floor clearance is tight.",
+          "12. A music corner led by mauve: Put mauve upfront and mount a large paper musical note anchored by a round cluster at its base so guests instantly spot where the first song kicks off. Keep an unobstructed walkway nearby for anyone carrying snack trays."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-mumbai-for-31-december",
+        "heading": "New Year Decoration Price in Mumbai for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep your chosen inspiration picture open while reviewing rates, walking cleanly through core silhouette, shades, and any lettering involved. Package figures indicate base tiers—always confirm exact inclusions separately for your planned design."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Pass along building entry rules well before 31 December. Once the crew arrives, point out where guests will pose and where phones will shoot, matching the finished wall against your quote at wrap-up. Most setups take 30-90 minutes, booked via a 50% advance with the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Ring Event Wala Dost on 9602060414 to confirm your New Year decoration price in Mumbai. Service runs across Mumbai, and December dates fill rapidly—book early."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can the same display work for two countdowns?",
+        "answer": "Yes—run an early countdown while every guest is still present, and save a short clip from that cheer to replay when the clock truly strikes twelve."
+      },
+      {
+        "question": "Which colour should I request for a dark dress code?",
+        "answer": "Keep paler shades framing the outer borders around your guests—soft pale cream is a reliable first pick so dark outfits stand out cleanly."
+      },
+      {
+        "question": "How do I get a quote for my own room?",
+        "answer": "Send one wide photo of your actual wall with the planned spot marked, along with your shades, party date, and expected guest arrival hour."
+      },
+      {
+        "question": "How do I assess the natural light before picking a spot?",
+        "answer": "Angle guests gently toward a window and check for harsh sunlight patches across faces—avoid placing people with their backs straight against bright glass."
+      },
+      {
+        "question": "How do I decide whether to price a second area?",
+        "answer": "Lock down your main photo spot first and see how the room balances around it, adding a second touch only if it plays a clear role."
+      },
+      {
+        "question": "Should I mention fixing rules when I ask for a price?",
+        "answer": "Always share wall rules right during enquiry alongside a close surface shot so the team confirms safe fixing methods and accurate pricing upfront."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Mumbai",
+        "href": "/mumbai"
+      },
+      {
+        "title": "Custom Theme Decoration in Mumbai",
+        "href": "/mumbai/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-mumbai",
+      "new-year-decoration-in-mumbai",
+      "new-year-party-decoration-at-home-in-mumbai",
+      "office-new-year-decoration-in-mumbai"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-noida",
+    "title": "New Year Decoration Price in Noida",
+    "excerpt": "New Year Decoration Price in Noida for a shared party budget. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Noida New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Noida",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Noida | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Noida for a shared party budget. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in noida",
+      "new year decoration Noida",
+      "new year balloon decoration Noida",
+      "Event Wala Dost Noida"
+    ],
+    "introduction": "Splitting party expenses across a group of friends goes far more smoothly once everyone agrees on a single reference image. Let each person point to one favourite touch, then trim that wish list down to the essentials that actually belong in your final quote. Working from a shared party budget makes checking the New Year decoration price in Noida straightforward as you prepare for New Year's Eve on 31 December 2026 to welcome 2027. Anchor everything around your main sitting area—a wall that feels great from the sofa works just as effortlessly for portraits.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-noida",
+        "heading": "12 New Year decoration ideas in Noida",
+        "level": 2,
+        "paragraphs": [
+          "1. A compact Hello 2027 card touched with forest green: Ideal for a shared party budget, tuck a tidy Hello 2027 card between two forest-green-accented balloon bunches so tight selfies catch the whole greeting. A small gold bow gives a sharp finishing detail, and plain block capitals keep wording easy to read.",
+          "2. A gentle smiling garland in forest green and white: Mix forest green and white in roughly equal shares so a soft garland dips gently across the middle before climbing back at both edges like a subtle smile. Trace the curve with one finger on a phone snapshot of your wall before ordering.",
+          "3. Vertical balloon curtains for clean coverage: Run vertical strings of balloons spaced a handspan apart so painted wall peeks neatly through like light behind a sheer curtain. Share the actual width needed for group shots when enquiring, testing colour strength against a plain shirt on camera.",
+          "4. A twelve-bunch countdown dial with white accents: Tell the decorators early which countdown elements your group wants to DIY. Arrange twelve compact balloon clusters accented with white like clock hours—placing midnight right above your crowd—and pick one friend ahead of time to lead the cheer.",
+          "5. A crisp straight line for 2027 edged in forest green: Picture the digits in a single colour first: line up the bottom edges of all four number balloons so they read as one level date, then frame the edge with forest green. Sketch spacing on paper beforehand to settle exact digit height.",
+          "6. Fairy-light shimmer led by forest green: Put forest green in front and run a slender string of fairy lights slightly behind the balloon spread so tiny glowing dots peek through the gaps. Shoot a quick video alongside a still frame to verify how the lighting behaves.",
+          "7. A winding photo trail in forest green: Trace a playful line linking favourite snapshots from 2026, marking each stop with tiny forest green balloon pairs softly bordered in white. Give arriving friends unhurried minutes to browse the trail before calling everyone over for photos.",
+          "8. A dedicated star backdrop for the toast: Cluster balloons in a neat star behind whoever leads your midnight toast so the speaker enjoys an obvious stage. Ask how adding that corner affects your total before confirming, keeping walkways open for friends carrying trays.",
+          "9. A smooth colour fade in white and forest green: Start with one solid shade block and blend steadily into the second across the wall, outlined cleanly in white with forest green sweeping across. Click a black-and-white phone check to confirm your contrast holds strong.",
+          "10. A stacked circle tower with forest green touches: Mention planned height and width when enquiring about this vertical silhouette: stack round balloon clusters shrinking gradually upward like festive sweets, tucked close against the wall if living room floor clearance feels tight.",
+          "11. A wrap-around entrance band in white: Carry a narrow white balloon band flecked with forest green from your entryway wall straight around onto the adjoining wall so arrivals see the welcome from two angles. Keep enough clearance where guests stop to hug and greet each other.",
+          "12. A slim doorway curve with forest green hints: Specify total width and side drop whenever requesting an arch quote. Follow your door frame with a slender forest-green-accented balloon strip so the doorway keeps its clean lines, keeping the hinge side completely unobstructed."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-noida-for-31-december",
+        "heading": "New Year Decoration Price in Noida for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Write down the exact final concept your group picked—especially after debating several options—and verify the total quote against that list before sending payment. Package prices represent standard tiers, so confirm exact inclusions separately."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Point out high-traffic zones when the crew arrives and keep the target wall clear until installation finishes. Compare the completed look against your quote before wrapping up. Most setups take 30-90 minutes, with a 50% advance to book and the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Call Event Wala Dost on 9602060414 to confirm your New Year decoration price in Noida. Service covers Noida, and December slots book quickly—lock in your preferred time early."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I ask for a full length garland every time?",
+        "answer": "No—finishing a neat curve above a sofa or side table with a compact rounded cluster looks completely intentional and keeps more open floor visible in full-length photos."
+      },
+      {
+        "question": "What if we already have a screen as the main feature?",
+        "answer": "Leave a clean border right around the screen, check viewing angles from both ends of seating, and run a test video before fixing any side cluster in place."
+      },
+      {
+        "question": "Can a short wall carry the main design?",
+        "answer": "Yes—use the narrow end wall as your backdrop and shoot down the length of the room, letting a clean band of colour across that end draw eyes to its width."
+      },
+      {
+        "question": "How do I compare quotes for different shapes?",
+        "answer": "Measure every option at the exact same scale against your own wall and ask for an individual price on each layout before your group votes."
+      },
+      {
+        "question": "Does my existing wall colour affect my design choice?",
+        "answer": "Definitely—factor your paint shade into the colour mix from day one, using a quick phone test photo to judge how the balloons sit against it."
+      },
+      {
+        "question": "What do I review before settling the balance?",
+        "answer": "Read every letter and digit aloud, match core elements against your reference shot, and check door clearance plus walkways before guests arrive."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Noida",
+        "href": "/noida"
+      },
+      {
+        "title": "Custom Theme Decoration in Noida",
+        "href": "/noida/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-noida",
+      "new-year-decoration-in-noida",
+      "new-year-party-decoration-at-home-in-noida",
+      "office-new-year-decoration-in-noida"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-pune",
+    "title": "New Year Decoration Price in Pune",
+    "excerpt": "New Year Decoration Price in Pune. Explore 12 ideas including one idea from each host, plus package prices and setup tips for 2027.",
+    "category": "Pune New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Pune | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Pune. Explore 12 ideas including one idea from each host, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year decoration price in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "Splitting party costs between two friends sounds easy until the reference pictures come out. One co-host dreams of a sweeping arch across the living room, while the other just wants crisp 2027 digits showing clearly behind every group photo. Before checking the New Year decoration price in Pune, landing on a joint look both hosts genuinely like saves endless back-and-forth. New Year Eve falls on 31 December 2026, right as everyone gets ready to welcome 2027. Look through these twelve cobalt blue, silver, and white concepts to find easy middle ground.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. A pile of presents in cobalt blue and white: Draw neat gift parcels on plain card and crown every box with twin small balloon loops shaped like bows in bold cobalt blue and white. Ask what the quote covers if both co-hosts agree to concentrate the entire display on just one wall section.",
+          "2. One idea from each host: Build half a curved arch hovering gracefully over bold 2027 digits so one host gets a sweeping balloon line while the other gets clear numbers for every portrait. Share that combined sketch with both priorities marked and confirm the total before splitting expenses.",
+          "3. A party hat with silver touches: Shape balloons into a sharp triangle topped with a round pompom accented in crisp silver, placing a bold seven across the front like a new-year badge. If you and your co-host consider adding a matching piece in a second room, review the full combined cost before committing.",
+          "4. A falling star with white accents: Mount one foil star as your starting highlight and trail smaller white balloons behind it in a relaxed diagonal sweep that stops cleanly before the next colour block. Double-check how the quoted span compares with your inspiration photo before transferring money.",
+          "5. A cluster of planets with silver highlights: Space round balloons of mixed sizes along a gently curving paper orbit circling a bright central sun, gifting one planet its own slim paper ring. Send a close-up shot of whichever piece matters most to both hosts when discussing your shared budget.",
+          "6. A bright comet in cobalt blue and silver: For a calmer joint look, let cobalt blue carry most of the wall and hold silver back for one crisp surprise. Give a large round balloon a tapering three-band tail with bare wall strips peeking between bands, clarifying whether you want the motif once or repeated elsewhere.",
+          "7. A stack of scoops against cobalt blue: Pile three shades into rounded balloon scoops sitting neatly above a crisscrossed paper cone backed by cobalt blue, naming every scoop after a flavour you want to taste in January. Flag any glossy or matte finish preferences while verifying your final quote.",
+          "8. A split circle with white accents: Build two halves of a balloon ring with one side nudged slightly higher and slip a crisp line of lettering through the gap, accented in clean white. Whenever either co-host already owns suitable banners or props at home, mention those upfront.",
+          "9. A calendar page in silver and white: Letter 1 January onto a sturdy square card with two small balloon pairs at the top edge like binding rings, letting white take roughly half the space silver fills and folding up one corner to peek at a little goodbye to 2026. Decide early which detail stays mandatory if you trim the layout for budget.",
+          "10. A trail of footprints in cobalt blue and silver: Match a big oval balloon with tiny circles above it to form playful footprints stepping boldly into January in cobalt blue and silver. Note any card pieces you both plan to draw yourselves and ask for the balloon setup quoted cleanly on its own.",
+          "11. A bow tie against white: Spread two tidy balloon fans on either side of a central knot, using broad white shapes for the wings while silver picks out close-up details and framing a tiny midnight card right in the middle. Check precisely which pictured parts are included before settling on a package.",
+          "12. A band of piano keys with cobalt blue details: Alternate tall pale strips with shorter dark keys across the wall and scatter round balloon notes above them in rhythm with a familiar chorus, touched with cobalt blue. Ask for your finalized layout in writing so both co-hosts can check it against your agreed sketch."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-pune-for-31-december-2026",
+        "heading": "New Year Decoration Price in Pune for 31 December 2026",
+        "level": 2,
+        "paragraphs": [
+          "Before choosing a package for a co-hosted gathering, show Event Wala Dost the exact elements both friends want to keep. Treat the twelve layouts above as starting inspiration and verify your exact inclusions and final figure for your space.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "To hold your booking, pay a 50% advance first and settle the remainder once installation wraps up. Event Wala Dost handles balloon decoration across Pune—just share the two priority features you both agreed on while discussing your layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-venue",
+        "heading": "How setup works at the venue",
+        "level": 2,
+        "paragraphs": [
+          "Pick your shared wall, send its approximate width with a clear photo, and settle colours and timing early. When decorators step inside, flag any doors or shelves that must stay reachable. Jot down who covers which part before calling, and agree on one single reference picture so nobody compares mismatched requests. Most setups take 30-90 minutes, leaving time to check the finished view from the front door."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Get in touch with Event Wala Dost on 9602060414 to verify the New Year decoration price in Pune for your shared setup. December slots go rapidly, so confirm early and ask about one idea from each host or another layout."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do two hosts agree on a design?",
+        "answer": "Have each friend pick one non-negotiable element first, then look for a simple layout combining both."
+      },
+      {
+        "question": "Can we divide the advance between ourselves?",
+        "answer": "Work out your private split between yourselves and confirm how the booking payment will be sent to the team."
+      },
+      {
+        "question": "Who should approve changes to our quote?",
+        "answer": "Assign one friend as the main contact to confirm updates once both hosts have reviewed the plan."
+      },
+      {
+        "question": "Does a large arch come with every package?",
+        "answer": "Verify the exact arch span and style you picture before selecting a tier."
+      },
+      {
+        "question": "What if our spending limits differ?",
+        "answer": "Agree on one comfortable combined budget first and spend toward the priorities you share."
+      },
+      {
+        "question": "Should we send two separate enquiries?",
+        "answer": "Sending one joint message keeps the date, room measurements, and both preferences crystal clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-eve-decoration-in-pune",
+      "new-year-party-decoration-at-home-in-pune",
+      "office-new-year-decoration-in-pune",
+      "terrace-new-year-party-decoration-in-pune",
+      "new-year-backdrop-decoration-in-pune",
+      "new-year-balloon-arch-decoration-in-pune"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-sikar",
+    "title": "New Year Decoration Price in Sikar",
+    "excerpt": "New Year Decoration Price in Sikar for a flexible family setup. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Sikar New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-06.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Sikar",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Sikar | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Sikar for a flexible family setup. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in sikar",
+      "new year decoration Sikar",
+      "new year balloon decoration Sikar",
+      "Event Wala Dost Sikar"
+    ],
+    "introduction": "If a quiet family dinner suddenly grows into a full-house New Year's Eve get-together, pause before raising your decoration spend. Hosting extra relatives often just means shifting the exact same clean idea onto a wider, better-placed wall. Planning around a flexible family setup makes checking the New Year decoration price in Sikar straightforward for 31 December 2026 as everyone welcomes 2027. Look for a spot where two guests can pause for a quick shot while someone else slips comfortably past.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-sikar",
+        "heading": "12 New Year decoration ideas in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "1. Vertical balloon curtains touched with olive green: Tailored for a flexible family setup, run slim vertical balloon strings spaced a handspan apart with olive green highlights so wall paint peeks cleanly between strands. Adding a bronze circle gives a tidy finishing note, and marking the camera spot early avoids crowding later.",
+          "2. A wide shallow arch with olive green highlights: Share both total width and side drop length whenever requesting an arch quote. Stretch a broad olive-green-accented arch across your longest clear wall so family members stand easily side by side, checking the gentle curve from the opposite side of the room.",
+          "3. Stacked 20-over-27 digits in olive green: Arrange 20 directly above 27 in a compact square led by olive green with soft ivory along the borders—an ideal trick for tall, narrow stretches of wall. Watch for bright ceiling bulbs bouncing glare straight off the middle of a foil digit.",
+          "4. A paper speech bubble edged in ivory: Picture the outline in one shade first: cut a large paper speech bubble and trace its rounded edge with balloons finished in ivory so anyone standing underneath appears to cheer Happy New Year. Double-check both spelling and date before fixing it up.",
+          "5. A frozen clock-minute display: Cut two slim paper clock hands locked forever at 11:59 and frame them inside a balloon circle for every guest portrait. Tell the team early which DIY pieces you will prepare yourself, and nominate one relative to kick off the countdown.",
+          "6. Twelve monthly squares led by ivory: Let ivory take charge by lining up twelve neat paper squares in rows—one square per month of 2026—with a balloon above each row. Mount the sheets at comfortable reading height so both kids and elders can browse effortlessly.",
+          "7. A sweet-table rainbow in ivory: Build a broad ivory balloon rainbow—dotted with a few olive green balloons for pop—right across the wall behind your dessert station so the tabletop stays free for trays and bowls. Keep an open walking path for anyone carrying refreshments.",
+          "8. Side-lit balloon bunch with ivory accents: Confirm upfront whether you are relying on room lamps or requesting added lighting in the quote. Place a tall ivory-accented cluster on the brighter half of the wall while leaving the calmer side open for portraits, testing the glow after sunset.",
+          "9. A bold chessboard grid: Share both a tight close-up of the grid and a full wall view when checking rates. Alternate short rows of colours—reversing order on every next row—until squares line up neatly, using a black-and-white phone photo to verify contrast.",
+          "10. A slim exclamation mark in ivory and olive green: Mix ivory and olive green in roughly equal amounts, placing one round balloon below a clean gap beneath a vertical balloon line so the wall sports cheerful punctuation for 2027. Keep the line flat against the plaster if floor space is snug.",
+          "11. A zigzag trail with ivory accents: Mark start and finish points clearly on your wall photo when asking for rates. Route a compact garland through two sharp bends across a bare wall—those crisp angles add lively energy and steer cleanly around awkward wall shelves.",
+          "12. A wrap-around doorway band in ivory and olive green: Carry a trim balloon strip outlined in ivory with olive green tones from the entrance wall right around onto the neighbouring wall so the welcome shows from two directions. Check that the door swings fully open even with guests chatting nearby."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-sikar-for-31-december",
+        "heading": "New Year Decoration Price in Sikar for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Sort through your wish list beforehand and separate items already sitting at home from elements you want priced—that keeps discussions quick and clear. Package rates reflect base tiers, so verify exact inclusions separately for your chosen setup."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Send a wide wall photo ahead of time and mention any rules about fixing decor to painted walls. Keep the target area clear at your agreed hour, comparing the finished look against your quote once done. Setup typically runs 30-90 minutes, with a 50% advance and the balance settled after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Call Event Wala Dost on 9602060414 to confirm your New Year decoration price in Sikar. Service covers Sikar, and December slots book up quickly—reserve early for your preferred time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How should I prioritise numbers and lettering?",
+        "answer": "Give one clear priority and keep the secondary element smaller, stepping back across the room to confirm the greeting stays legible before locking letter sizes."
+      },
+      {
+        "question": "Is one picture area enough for staggered arrivals?",
+        "answer": "Yes—keep that main spot ready the moment early relatives walk in so nobody leaves without a photo, saving your widest family group shot for when everyone arrives."
+      },
+      {
+        "question": "What is the easiest way to share the expense?",
+        "answer": "Pick one family member to gather preferences first; once the total quote is fixed, write down each share and note who settles the remaining balance."
+      },
+      {
+        "question": "What should I ask about the position of the digits?",
+        "answer": "Place the 2027 numbers slightly beside whoever holds the selfie camera, remembering that a mirrored screen preview can look subtly different from the saved image."
+      },
+      {
+        "question": "How do I capture the whole design we chose?",
+        "answer": "Record one slow, steady pan across the entire wall while the room is still quiet, finishing on a clean held shot of the 2027 date."
+      },
+      {
+        "question": "Do I need a tall display for a big effect?",
+        "answer": "No—a broad, fairly flat layout stretched across the wall makes plenty of impact, tucking the year beside your group when ceiling clearance feels low."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Sikar",
+        "href": "/sikar"
+      },
+      {
+        "title": "Custom Theme Decoration in Sikar",
+        "href": "/sikar/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-sikar",
+      "new-year-decoration-in-sikar",
+      "new-year-party-decoration-at-home-in-sikar",
+      "office-new-year-decoration-in-sikar"
+    ]
+  },
+  {
+    "slug": "new-year-decoration-price-in-udaipur",
+    "title": "New Year Decoration Price in Udaipur",
+    "excerpt": "New Year Decoration Price in Udaipur for a framed entrance. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "category": "Udaipur New Year Pricing",
+    "featuredImage": "/images/blog/new-year-decoration-07.webp",
+    "imageAlt": "New Year black, gold and silver balloon decoration setup in Udaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Decoration Price in Udaipur | 2027 Ideas",
+    "metaDescription": "New Year Decoration Price in Udaipur for a framed entrance. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "keywords": [
+      "new year decoration price in udaipur",
+      "new year decoration Udaipur",
+      "new year balloon decoration Udaipur",
+      "Event Wala Dost Udaipur"
+    ],
+    "introduction": "An attractive entrance doorway already does half your decorating work before a single balloon gets inflated. Click a plain photo of the doorway on its own first—you might realise only one edge needs colour once you sit down to plan your spend. Using a framed entrance as your starting example makes judging the New Year decoration price in Udaipur straightforward as we ring in 2027 on 31 December 2026. Test any idea quickly using one chair and a patient friend, watching through your camera lens to spot which wall sections stay clearly visible.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-udaipur",
+        "heading": "12 New Year decoration ideas in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. A starburst midnight burst touched with terracotta: Built around a framed entrance, radiate short lines of balloons outward from one focal point so the wall catches the snap of a firework in mid-air, finished cleanly with a gold tassel and terracotta accents. Agree beforehand where everyone should look when the countdown hits zero.",
+          "2. A wrap-around entrance band in cream: Carry a slim cream balloon strip softly bordered in terracotta from your doorway wall straight onto the neighbouring wall so arriving guests spot the greeting from two angles. Keep lengthier photo breaks tucked further inside where traffic eases up.",
+          "3. A wide shallow arch in terracotta and cream: Stretch a broad arch outlined in terracotta paired with cream straight across your longest uncluttered wall so friends stand comfortably shoulder to shoulder underneath. Walk through carrying a bag on one shoulder to verify generous walkway clearance.",
+          "4. A portrait wall window in terracotta: Outline a tall rectangle using four clean runs of terracotta balloons dotted with a few cream ones for crisp contrast, creating a built-in frame for vertical phone snaps. Check beforehand how much of the rectangle still shows inside a square crop.",
+          "5. Rising 2027 numbers led by cream: Put cream upfront here and lift each digit of 2027 slightly higher than the one before so the final seven looks poised to launch upward. Inspect the finished date through your standard phone lens so you know every digit reads cleanly.",
+          "6. One bold word for January: Choose a single meaningful word for 2027, letter it onto plain paper, and position it right above your balloon arrangement to spark cheerful dinner conversation. Confirm upfront who supplies the lettering, double-checking both spelling and year before fixing the wall.",
+          "7. A memory strip with a blank 2027 space: Share a list of any printed snapshots you plan to bring along yourself. Edge a neat photo row with terracotta-accented balloons while leaving one deliberate empty slot at the end reserved for your first picture of 2027, letting guests browse comfortably before group portraits.",
+          "8. A beaded garland with terracotta touches: Mark exact start and finish points on your room photo before requesting rates. Alternate one big balloon with three tiny ones down the span so repeating sizes resemble beads on a necklace, stretching a piece of string beforehand to judge length.",
+          "9. A twisted spiral column in cream and terracotta: Mix cream and terracotta in roughly equal parts and nudge each stacked balloon layer slightly as the column climbs until a spiral emerges from afar. Inspect the silhouette standing right where guests first step inside.",
+          "10. Floating confetti clusters with cream highlights: Send both a close pattern shot and a full wall view when comparing rates. Scatter miniature cream-accented bunches progressively farther apart away from one larger anchor cluster—keep the layout tidy enough to sketch quickly on paper.",
+          "11. Side-lit balloon bunch touched with terracotta: Visualise the display in one base colour first: set a tall balloon cluster on the brighter half of the room while leaving the opposite half calm for relaxed portraits, adding terracotta along the edge. Watch nearby mirrors so glare never shoots back into photos.",
+          "12. A party games scoreboard: Check how adding a playful corner affects your quote before locking it in. Frame the four corners of a paper score sheet with little balloon bunches so players track scores from their seats, keeping walkways unobstructed for snack trays."
+        ]
+      },
+      {
+        "id": "new-year-decoration-price-in-udaipur-for-31-december",
+        "heading": "New Year Decoration Price in Udaipur for 31 December",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Decide early how much blank wall you want visible in finished photos and request a quote matching that exact outline. Package numbers represent base tiers—confirm specific inclusions separately for your chosen layout."
+        ]
+      },
+      {
+        "id": "what-happens-on-the-day-of-the-setup",
+        "heading": "What happens on the day of the setup",
+        "level": 2,
+        "paragraphs": [
+          "Point out light switches, wall shelves, and doors needing full clearance when the crew arrives, checking overall balance from the far side of the room and matching finished work against your quote. Most setups run 30-90 minutes, secured via a 50% advance with the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Dial Event Wala Dost on 9602060414 to confirm your New Year decoration price in Udaipur. Service covers Udaipur, and December dates fill rapidly—book ahead of time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which measurements help me get a useful quote?",
+        "answer": "Measure outward from the start of your usable wall right up to the first door, window, or shelf in every direction—holding a visible measuring tape inside your enquiry photo gives handy scale."
+      },
+      {
+        "question": "Is a lighted message covered by the listed rate?",
+        "answer": "No—ask for any glowing sign to be written explicitly into your quote, sharing your preferred short wording right during enquiry."
+      },
+      {
+        "question": "Which of two possible backgrounds should I price first?",
+        "answer": "Test the exact same pose in front of both walls with evening lamps switched on; whichever spot leaves a couple of extra steps for the camera person usually wins."
+      },
+      {
+        "question": "How do I make sure the agreed plan is followed?",
+        "answer": "Nominate one family member who knows the finalised layout to greet the crew with the latest sample image, asking them to phone you before okaying any tweaks."
+      },
+      {
+        "question": "Is the entrance a good place for our main feature?",
+        "answer": "Have two friends pose there while a third walks through; if the doorway immediately feels tight, keep a small welcome touch outside and shift main portraits deeper indoors."
+      },
+      {
+        "question": "Can the buffet wall double as a photo background?",
+        "answer": "Yes—tuck the serving table neatly to one side of the photo stretch rather than dead centre, keeping steaming hot dishes well clear of every balloon."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Udaipur",
+        "href": "/udaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Udaipur",
+        "href": "/udaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-udaipur",
+      "new-year-decoration-in-udaipur",
+      "new-year-party-decoration-at-home-in-udaipur",
+      "office-new-year-decoration-in-udaipur"
+    ]
+  },
+  {
+    "slug": "new-year-eve-decoration-in-ahmedabad",
+    "title": "New Year Eve Decoration in Ahmedabad",
+    "excerpt": "New Year Eve Decoration in Ahmedabad. Explore 12 ideas including a forecast for next December, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad New Year Eve Decor",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year Eve balloon ring decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Eve Decoration in Ahmedabad | 2027 Ideas",
+    "metaDescription": "New Year Eve Decoration in Ahmedabad. Explore 12 ideas including a forecast for next December, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year eve decoration in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Everyone walks into a December house party holding at least one bold guess about the year ahead—who will switch jobs, who will finally learn guitar, or which trip will actually leave the WhatsApp group. Giving those guesses their own display wall makes reading them aloud before midnight the highlight of the night. If New Year Eve Decoration in Ahmedabad is on your radar, designing around a pre-midnight prediction game adds instant fun. The countdown lands on New Year Eve, 31 December 2026, just before everyone welcomes 2027. Pick from these twelve violet, gold, and cream layouts to bring your hall together.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. A countdown in steps with violet touches: Arrange three balloon clusters stepping downward beside crisp card numerals reading 3, 2, and 1 accented with violet. Queue up a final-minute track so you can capture three fast snapshots of friends pointing at each digit before the cheering erupts.",
+          "2. A forecast for next December: Divide a big board into two neat columns—one for sensible forecasts and one for outrageous bets—topped with a violet balloon header on one side and bright gold on the other. Hand someone the cards to read one serious guess and one wild one right before the final song of 2026 plays.",
+          "3. A fold of satin in violet and gold: Trace the flowing drape of folded cloth with graduated balloons in violet and gold, positioning crisp 2027 numerals along the flattest panel so every digit stays legible. Ask a friend to film the midnight cheers from the side so the year stays sharp behind the crowd.",
+          "4. A pile of presents with gold details: Sketch simple gift boxes on card topped with twin small balloon loops like bows, checking cream beside gold under your actual evening lights first since warm bulbs shift tones. Write one hope for 2027 on every parcel and use this cheerful setup for the opening shot of a short party reel.",
+          "5. A border of scallops against cream: String small downward balloon curves in a clean row like a scalloped tablecloth backed by soft cream. Invite early arrivals to pose right in front holding up a card scribbled with their favourite memory from the past twelve months.",
+          "6. The hourglass with cream highlights: Join two crisp balloon triangles point to point with a narrow trail of dots dropping through the waist, touched with warm cream. Call everyone over at five minutes to twelve while voices can still be heard cleanly over the music.",
+          "7. A cluster of planets with violet accents: Place round balloons of varied widths along a curving paper orbit around a central sun accented in rich violet, assigning each ring a month so friends point to the one they anticipate most. Capture a few seconds of video while the room is still tidy before everyone crowds in.",
+          "8. A pleated rosette against cream: Accordion-fold a strip of sturdy card and open it into a crisp fan behind a cluster of balloons, letting cream carry the main shape while gold finishes fine edges. Name the centre like a cheeky award for the funniest story of the year and save clear space beside it for whoever calls the ten-second countdown.",
+          "9. A trail of footprints in cream and violet: Pair one big oval balloon with tiny round dots like footprints stepping boldly into January, angling the second print slightly outward for lively motion. Keep this crisp cream-and-violet wall for a calm photo once the first wave of midnight hugs settles down.",
+          "10. A band of piano keys in violet and gold: Alternate tall light strips with shorter dark keys across the wall and dot round balloon notes above them spelling the opening notes of your post-midnight anthem. Save a little breathing room here so latecomers still get a sharp last-of-December portrait.",
+          "11. A pair of bookends in violet and cream: Set two upright balloon clusters with rounded tops on either side of a clean greeting, leaving thin strips of bare wall between violet and cream segments so the lettering stays airy. If your crowd watches a TV or phone clock for twelve, confirm an unobstructed view straight from this wall.",
+          "12. A photo strip in violet and gold: Mount three dated memories from 2026 in a tidy strip bordered by small violet balloons and warm gold touches, closing the sequence with a card asking where everyone hopes to gather next December. Test how clearly the strip reads once bright ceiling lights dim for midnight."
+        ]
+      },
+      {
+        "id": "choosing-a-package-for-new-year-eve-decoration-in-ahmedabad",
+        "heading": "Choosing a package for New Year Eve Decoration in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "While planning a pre-midnight prediction setup, let the team know what boards, frames, or props you already have at home. Confirm exact package inclusions and total pricing with Event Wala Dost before paying.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Holding your slot takes a 50% advance when booking, while the remaining sum is paid after work wraps up. The team works across Ahmedabad—remember to point out the wall reserved for prediction cards when planning your layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-party-venue",
+        "heading": "How setup works at your party venue",
+        "level": 2,
+        "paragraphs": [
+          "Record a quick phone clip walking through your room, share your chosen look, and agree on an entry slot. Have someone home to guide the decorators on site. Stack blank cards nearby with an easy question about next year and tell guests to sign only the guesses they want read aloud. Setup usually takes 30-90 minutes, leaving time for one final walk-through before the first guest arrives."
+        ]
+      },
+      {
+        "id": "plan-ahead-for-december",
+        "heading": "Plan ahead for December",
+        "level": 2,
+        "paragraphs": [
+          "To arrange New Year Eve Decoration in Ahmedabad, ring Event Wala Dost at 9602060414 and describe the style you have in mind. Late-December schedules fill fast, so call ahead and ask about a forecast for next December or your own plan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What makes an easy prediction prompt?",
+        "answer": "Ask which tune everyone will still belt out next December or who will pick up an unexpected new skill."
+      },
+      {
+        "question": "Can guesses stay anonymous?",
+        "answer": "Tell guests to mark private notes separately so they never get mixed into the read-aloud stack."
+      },
+      {
+        "question": "Where should we collect the predictions?",
+        "answer": "Place a neat bowl on a side table with plenty of spare pens right beside it."
+      },
+      {
+        "question": "How many guesses should we read before twelve?",
+        "answer": "Choose just a handful ahead of time so everyone gets a proper laugh without rushing the countdown."
+      },
+      {
+        "question": "What happens to the cards afterwards?",
+        "answer": "Ask the host to tuck away the favourites people want to unseal at next year's party."
+      },
+      {
+        "question": "Can friends who arrive late still play?",
+        "answer": "Run a quick second round focused on January wishes right after the midnight cheers settle."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-party-decoration-at-home-in-ahmedabad",
+      "office-new-year-decoration-in-ahmedabad",
+      "terrace-new-year-party-decoration-in-ahmedabad",
+      "new-year-backdrop-decoration-in-ahmedabad",
+      "new-year-balloon-arch-decoration-in-ahmedabad",
+      "new-year-balloon-decoration-ideas-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "new-year-eve-decoration-in-bangalore",
+    "title": "New Year Eve Decoration in Bangalore",
+    "excerpt": "New Year Eve Decoration in Bangalore. Explore 12 ideas including a hello across time zones, plus package prices and setup tips for 2027.",
+    "category": "Bangalore New Year Eve Decor",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year Eve balloon ring decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Eve Decoration in Bangalore | 2027 Ideas",
+    "metaDescription": "New Year Eve Decoration in Bangalore. Explore 12 ideas including a hello across time zones, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year eve decoration in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Every friend circle seems to have at least one close buddy living overseas who dials in on video five minutes before midnight. Setting up your backdrop with a phone lens in mind makes sure they see smiling faces and a clear slice of 2027 instead of a blank ceiling fan. When friends ask about New Year Eve Decoration in Bangalore, designing around a long-distance midnight call gives the whole evening a warm purpose. Mark 31 December 2026 on your calendar for New Year Eve, because those first post-midnight snapshots will open 2027. Browse these twelve black, electric blue, and silver layouts and keep the pieces that suit your hall.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. A crescent moon in black and silver: Shape a generous curved middle on a balloon arc tapering cleanly to fine tips in crisp black and silver, slipping a tidy 2027 inside the inner hollow like a night-sky chart. Save clear standing space right beside the curve for whoever leads the final ten-second countdown.",
+          "2. A hello across time zones: Mount two crisp paper clock dials side by side with a bright bunch of blue balloons separating them—one frozen at midnight in Bangalore and the other showing your overseas friend's local hour. Hold the phone wide so your caller sees both clocks clearly before everybody waves together.",
+          "3. A giant exclamation mark with electric blue accents: Build a tall vertical balloon column narrowing cleanly toward its base above one separate round dot touched with electric blue. This bold shape works nicely as the opening frame of a quick party reel capturing the last night of December.",
+          "4. A calendar page with black details: Letter 1 January onto a square card topped with two small balloon pairs like spiral rings, folding up one lower corner slightly so it feels like a fresh page turning. Have someone capture the cheering from a side angle so the year stays unobstructed behind everyone.",
+          "5. A bright comet against silver: Attach a sweeping three-band narrowing tail behind one large round balloon, pairing sleek silver with a crisp pop of electric blue for contrast. Letter a cheerful January wish across the brightest band and film a few calm seconds of the empty room before guests gather.",
+          "6. A wishbone curve against silver: Start one clean vertical line of balloons and branch it neatly into two balanced arms backed by crisp silver tones. Snap a portrait right here on the final evening of 2026 and recreate the exact pose minutes into January.",
+          "7. A snow globe in black and electric blue: Outline a clean circle with compact black balloons perched over a broad card base accented in electric blue, writing the date right across the stand like a keepsake souvenir. Queue up a crowd-pleasing song for the final minute and frame everyone singing along inside the circle.",
+          "8. A mosaic of initials with silver touches: Draw bold block initials on card and trace select lines with compact balloon dots, letting deep black carry most of the space while crisp silver catches the eye. Spell out the first letters of a shared group wish for guests to solve and save time here for latecomers to snap their final December shot.",
+          "9. A city after dark in electric blue and silver: Cut uneven dark paper rooftops along the lower border with pale balloons rising overhead like a bright moon and add 1 January neatly below the skyline. Pull the whole room together here at five minutes to midnight while everyone can still hear directions clearly.",
+          "10. A checkerboard with electric blue accents: Alternate square card patches with round electric blue balloons inside a crisp grid, stopping after just a few rows so the geometric pattern stays sharp. Check how clearly the squares stand out once brighter overhead lights switch off for midnight cheers.",
+          "11. A folded envelope in black and silver: Sketch the crisp open flap of a giant envelope with small balloons floating upward from inside, using a broad silver band to split two bold sections of black and lettering To Our Future Selves across the front. Save this corner for a relaxed photo once the opening round of hugs wraps up.",
+          "12. A paper crown in black and electric blue: Connect three crisp card triangles topped with neat round balloons in black and electric blue. Crown whichever guest remembers the funniest moments of 2026, keeping an open sightline to whichever TV or laptop clock your room is following for twelve."
+        ]
+      },
+      {
+        "id": "how-much-does-new-year-eve-decoration-in-bangalore-cost",
+        "heading": "How much does New Year Eve Decoration in Bangalore cost?",
+        "level": 2,
+        "paragraphs": [
+          "Make a short checklist for your long-distance midnight call setup and circle the single element you care about most. Walk Event Wala Dost through that list so exact inclusions and total pricing are clear upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirming your booking takes a 50% advance, and the rest is cleared once the setup is complete. Event Wala Dost handles balloon decoration across Bangalore—just tell the team which laptop, tablet, or phone you are using for the call while discussing your layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-party-venue",
+        "heading": "How setup works at your party venue",
+        "level": 2,
+        "paragraphs": [
+          "Choose your wall, send a clear room snapshot with rough width, and settle colours and arrival timing early. Once decorators step inside, flag any charging sockets or doors that need to stay easy to reach. Position your phone or laptop where the whole group sees the caller easily, and run a test call under actual midnight lighting. Most setups take 30-90 minutes, leaving time to check the finished view together."
+        ]
+      },
+      {
+        "id": "before-the-guest-list-grows",
+        "heading": "Before the guest list grows",
+        "level": 2,
+        "paragraphs": [
+          "Ready to finalize New Year Eve Decoration in Bangalore? Dial Event Wala Dost on 9602060414 before December dates get snapped up. Ask about a hello across time zones or share whichever look fits your midnight call."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we include the friend on screen?",
+        "answer": "Place your screen where everyone can face it naturally and leave a clear gap in the front row."
+      },
+      {
+        "question": "What if the call connects a little late?",
+        "answer": "Keep a short backup greeting ready to record right after midnight just in case the live link drops."
+      },
+      {
+        "question": "Can everyone speak at once during the call?",
+        "answer": "Pick one friend to deliver the opening shout-out, then let smaller clusters step up in turns."
+      },
+      {
+        "question": "How do we know the digits fit on their screen?",
+        "answer": "Run a quick trial call beforehand and ask your friend to confirm all four frame corners look clear."
+      },
+      {
+        "question": "Will the phone pick up music over voices?",
+        "answer": "Check speaker levels early and pause the playlist once people start sharing personal wishes."
+      },
+      {
+        "question": "Which clock should we follow across time zones?",
+        "answer": "Confirm upfront that everyone counts down to midnight in Bangalore and share the exact call time beforehand."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-party-decoration-at-home-in-bangalore",
+      "office-new-year-decoration-in-bangalore",
+      "terrace-new-year-party-decoration-in-bangalore",
+      "new-year-backdrop-decoration-in-bangalore",
+      "new-year-balloon-arch-decoration-in-bangalore",
+      "new-year-balloon-decoration-ideas-in-bangalore"
+    ]
+  },
+  {
+    "slug": "new-year-eve-decoration-in-chandigarh",
+    "title": "New Year Eve Decoration in Chandigarh",
+    "excerpt": "New Year Eve Decoration in Chandigarh. Explore 12 ideas including a pause button for photos, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh New Year Eve Decor",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year Eve balloon ring decoration in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Eve Decoration in Chandigarh | 2027 Ideas",
+    "metaDescription": "New Year Eve Decoration in Chandigarh. Explore 12 ideas including a pause button for photos, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year eve decoration in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "Most households follow the same script on 31 December 2026: turn up the television, pack onto the sofa, and watch the clock tick toward 2027. Put a glossy balloon right next to the TV and it starts flashing every colour on screen, spoiling half your pictures. A smart plan for New Year Eve Decoration in Chandigarh begins inside that TV room. Give the space a side photo wall and keep sightlines clear. Here are twelve simple ideas in royal blue, cream, and silver built around a TV countdown.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. Royal blue and cream for a falling star: Begin high on a side wall with one foil star, trailing smaller royal blue balloons downwards at a slant with touches of cream. Shoot a quick clip of the empty wall before guests arrive for your video opener. Write a short wish for 2027 along the trail in block letters.",
+          "2. A pause button for photos: Pick a plain wall away from the TV and place two straight balloon columns. During an ad break, get the family to freeze between them in a fun pose. Keeping this aside leaves the screen unobstructed for the final ten seconds.",
+          "3. A toast in bubbles in silver and cream: Draw two tilted glass outlines on card and let tiny silver and cream balloons rise where the rims meet. Keep the lines plain so the bubbles stand out. Make sure anyone posing here can still glance at the TV clock easily.",
+          "4. A pocket of wishes against cream: Fold heavy paper into a wide pocket against cream so balloons spill upward like bubbles. Start with cream on the left and mix in more silver heading right. Give latecomers time for a December photo here and invite everyone to slip in a note for the end of 2027.",
+          "5. A ladder to January with royal blue accents: Stack short horizontal balloon rows with even wall gaps between every rung, accented in royal blue. Mark ten seconds left at the bottom and midnight at the top. Choose a song for the final minute and snap everyone singing alongside it.",
+          "6. A slice of citrus against royal blue: Build a bright semicircle of balloons over royal blue, adding slim paper spokes from centre to rim. Five minutes before twelve, while everyone still hears clearly, gather the group here for one clean portrait before the midnight rush.",
+          "7. A winding road with touches of cream: Curve two slim lines of small royal blue balloons with cream accents until they meet a card reading Next Stop 2027. Ask someone on the side to record the midnight cheer so the year stays visible behind the crowd.",
+          "8. A party hat with royal blue accents: Taper balloons into a tall triangle with royal blue highlights and top the tip with one round pom-pom balloon. Add a bold seven on front like a badge for 2027. Give the person calling the last ten seconds a clear spot beside it.",
+          "9. Royal blue and silver for a ribbon of bubbles: Run a loose wave of small royal blue and silver balloon bunches across a wall, leaving slight gaps like beats in a song. Place the largest bunch at the highest curve. Early guests can pose here holding a card with a favourite memory.",
+          "10. A big open heart with touches of royal blue: Curve two full silver balloon bunches toward each other, leaving a small gap at the base for portraits through the centre. Keep royal blue for fine details so silver leads. Use this angle to open your evening video.",
+          "11. A fan of colour in royal blue and cream: Fan three slim strips outward from one cluster like a folding fan, with one pop of cream inside royal blue marking the turn of the year. Write a highlight on each fold, snap a picture before twelve, and repeat it right after.",
+          "12. Silver and cream for a garden of daisies: Cluster five round silver balloons around a smaller cream centre, repeating the flower at another height with two simple paper leaves per bloom. Keep this calmer wall for relaxed pictures once the loud midnight hugs ease up."
+        ]
+      },
+      {
+        "id": "planning-the-cost-of-new-year-eve-decoration-in-chandigarh",
+        "heading": "Planning the cost of New Year Eve Decoration in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "Use these figures as a guide for a TV countdown room. Review the layout with Event Wala Dost first, including any cards you plan to make yourself, and confirm exact items and total cost together.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pay a 50% advance and the rest after work. You can book across Chandigarh. Share where the television sits when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-party-venue",
+        "heading": "How setup works at your party venue",
+        "level": 2,
+        "paragraphs": [
+          "Call with your target ready time and room details, then send a photo showing doors, sofa, and TV. Agree on the layout, arrange entry, and keep the area clear while decorators set up.",
+          "Play a bright clip and check for glare from both ends of the sofa. Shift the photo spot to a quieter wall if needed. Most setups take 30-90 minutes, leaving time to check the finished view from the entrance."
+        ]
+      },
+      {
+        "id": "save-your-party-date",
+        "heading": "Save your party date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year Eve Decoration in Chandigarh, call Event Wala Dost on 9602060414 with your date and venue. Year-end slots get snapped up quickly in December, so calling ahead helps. Ask about a pause button for photos or share your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we frame the television with balloons?",
+        "answer": "Keep the screen, vents, and controls clear, and place the balloon display on a nearby wall instead."
+      },
+      {
+        "question": "Why do the balloons keep changing colour?",
+        "answer": "Shiny balloons bounce moving TV light back at the camera. Shifting them away from direct reflection fixes it."
+      },
+      {
+        "question": "Where should the remote stay?",
+        "answer": "Give it one fixed spot beside whoever tracks the clock so nobody hunts for it at 11:59 PM."
+      },
+      {
+        "question": "What if half the guests cannot see the clock?",
+        "answer": "Test the view from every seat early and move taller chairs to the back row."
+      },
+      {
+        "question": "How can we photograph the cheer from the sofa?",
+        "answer": "Have one person face the couch from beside the TV as the final count ends."
+      },
+      {
+        "question": "When should we switch to the photo corner?",
+        "answer": "Let everyone finish the TV countdown first, then gather for portraits during the first song after twelve."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-party-decoration-at-home-in-chandigarh",
+      "office-new-year-decoration-in-chandigarh",
+      "terrace-new-year-party-decoration-in-chandigarh",
+      "new-year-backdrop-decoration-in-chandigarh",
+      "new-year-balloon-arch-decoration-in-chandigarh",
+      "new-year-balloon-decoration-ideas-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "new-year-eve-decoration-in-jaipur",
+    "title": "New Year Eve Decoration in Jaipur",
+    "excerpt": "New Year Eve Decoration in Jaipur. Explore 12 ideas including ten fingers to midnight, plus package prices and setup tips for 2027.",
+    "category": "Jaipur New Year Eve Decor",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year Eve balloon ring decoration in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Eve Decoration in Jaipur | 2027 Ideas",
+    "metaDescription": "New Year Eve Decoration in Jaipur. Explore 12 ideas including ten fingers to midnight, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year eve decoration in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Every 31 December 2026 around 11:50 PM, someone suddenly asks where to stand for the countdown video while you are holding a phone in one hand and a snack plate in the other. Without a fixed corner, half the group ends up standing in front of an open doorway. For New Year Eve Decoration in Jaipur, picking your countdown film spot first saves that last-minute rush. We are saying goodbye to the old year and welcoming 2027. Try any of these twelve practical ideas in gold, charcoal, and ruby red built to look sharp on camera.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. Charcoal and gold for the clock at twelve: Arrange twelve small charcoal and gold balloon dots around an open dial with paper hands pointing straight up. Gather everyone here five minutes before midnight while directions are still easy to hear. Right at twelve, take a shot of the group raising both arms straight up like clock hands.",
+          "2. Gold and charcoal for a film reel: Frame a row of square photo snapshots with dark paper tabs and round gold and charcoal balloons at both ends. Keep this spot for a quiet breather after the first round of New Year wishes. Ask each guest to invent a movie title for the year that just ended.",
+          "3. Ten fingers to midnight: Draw two open hands on card and place one small balloon above every fingertip. Let whoever leads the final countdown point along the fingertips as each number drops. Film straight from the front so friends watching the clip later can count along easily.",
+          "4. A bow tie against charcoal: Place two neat balloon fans on either side of a single round centre, tied with a clean paper band across the middle. Work mainly in charcoal and slip in a bright gold balloon every few pieces. Give late arrivals a relaxed moment here for their last photo of December.",
+          "5. A turning pinwheel with gold accents: Curve four short balloon arms in the same direction around one small centre circle, trimmed with gold accents. Use the four arms to display the digits 2, 0, 2, and 7 in order. Invite early guests to pose here holding a card with their favourite memory from the year.",
+          "6. A midnight postcard with ruby red accents: Write your party greeting across a plain card rectangle and bunch small ruby red balloons in one corner like a postage stamp, finished with a hand-drawn December postmark. Record a few empty seconds of this clean wall before guests arrive to open your evening video.",
+          "7. A drifting kite with touches of gold: Arrange four balloon groups around a central paper diamond and add a gentle looping tail of tiny bows with gold highlights. Pick one favourite group song for the final minute of the year and frame everyone singing together right beside the kite.",
+          "8. A row of pearls in charcoal and gold: Curve equal-sized charcoal and gold balloons gently like a necklace, using one slightly bigger balloon at the dip as a pendant. Check what still reads clearly once the bright room lights go off for the midnight cheer.",
+          "9. A split circle against gold: Build two halves of a balloon ring against warm gold, sliding one half slightly higher than the other. Snap a group portrait here on the last evening of December, then stand in the same spot right after twelve for your first photo of 2027.",
+          "10. A record sleeve in ruby red and charcoal: Draw grooved circles inside a dark paper disc and frame one quarter with mixed-size bubbles, letting ruby red cover most of the space with small charcoal touches. Put your midnight song title on the centre label and keep space clear beside it for the countdown caller.",
+          "11. A pair of cherries with touches of gold: Join two round ruby red balloons under long curved paper stems that meet at the top, repeating tiny fruit motifs along a border with gold details. If you follow a countdown clock on a screen, leave a clear line of sight from this corner.",
+          "12. Ruby red and gold for the first sunrise: Make a warm half-circle of ruby red and gold balloons with thin paper rays fanning out from the centre. Feature this in the opening clip of your evening video, and add First Morning of 2027 for a clean photo to share the next day."
+        ]
+      },
+      {
+        "id": "package-prices-for-new-year-eve-decoration-in-jaipur",
+        "heading": "Package prices for New Year Eve Decoration in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "Before picking a package for your countdown video spot, tell Event Wala Dost which part of the design matters most to you. Treat these twelve ideas as suggestions and confirm exact items and total pricing for your wall before booking.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "To block your date, pay a 50% advance upfront and settle the rest once work finishes. In Jaipur, service covers areas including Sodala and Sanganer. Mention your planned camera position when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-party-venue",
+        "heading": "How setup works at your party venue",
+        "level": 2,
+        "paragraphs": [
+          "Start with a wide photo of your wall and let the team know when guests will arrive. Confirm your design and entry slot, then clear the floor area on party day so decorators can work comfortably.",
+          "Once the balloons are up, record a short test clip with your countdown leader in place and check if the whole room can hear the count clearly. Setup usually takes 30-90 minutes, leaving time for one last look before guests walk in."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Call Event Wala Dost on 9602060414 to plan your New Year Eve Decoration in Jaipur. December dates fill fast, so book early with your favourite reference photo handy. Ask about ten fingers to midnight or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Who should start the countdown video?",
+        "answer": "Pick a friend with a clear view of the clock and ask them to start filming slightly before the last ten seconds."
+      },
+      {
+        "question": "Is a close shot enough for midnight?",
+        "answer": "Start wide to catch everyone's cheer at twelve, then step closer for hugs and individual wishes afterwards."
+      },
+      {
+        "question": "How do we keep the caller visible?",
+        "answer": "Leave a slim space right at the front and have guests form a shallow curve instead of crowding straight across."
+      },
+      {
+        "question": "When do we turn down the music?",
+        "answer": "Lower the volume a few seconds before ten so the opening numbers come through cleanly on the video."
+      },
+      {
+        "question": "What if someone walks across the lens?",
+        "answer": "Keep the phone on the quieter side of the room, away from the doorway or path to the kitchen."
+      },
+      {
+        "question": "Can we record a second ending?",
+        "answer": "Yes, film quick solo wishes from each guest after the cheer and attach them to close out your evening clip."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-party-decoration-at-home-in-jaipur",
+      "office-new-year-decoration-in-jaipur",
+      "terrace-new-year-party-decoration-in-jaipur",
+      "new-year-backdrop-decoration-in-jaipur",
+      "new-year-balloon-arch-decoration-in-jaipur",
+      "new-year-balloon-decoration-ideas-in-jaipur"
+    ]
+  },
+  {
+    "slug": "new-year-eve-decoration-in-pune",
+    "title": "New Year Eve Decoration in Pune",
+    "excerpt": "New Year Eve Decoration in Pune. Explore 12 ideas including two moons for two bedtimes, plus package prices and setup tips for 2027.",
+    "category": "Pune New Year Eve Decor",
+    "featuredImage": "/images/blog/new-year-decoration-02.webp",
+    "imageAlt": "New Year Eve balloon ring decoration in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Eve Decoration in Pune | 2027 Ideas",
+    "metaDescription": "New Year Eve Decoration in Pune. Explore 12 ideas including two moons for two bedtimes, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year eve decoration in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "When families celebrate 31 December 2026 together, one familiar split happens every year: young children want a countdown before bedtime, while the adults plan to keep music and conversations going till midnight. Running both rounds well does not require two separate setups. For New Year Eve Decoration in Pune, planning one flexible wall for an early kids' countdown and a late welcome to 2027 keeps everyone smiling. Here are twelve light, cheerful ideas in lilac, white, and yellow designed around your existing room space.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. A cloud and raindrops in white and yellow: Cluster soft white balloons into a puffy cloud and place simple yellow paper drops underneath. Invite everyone to write something they hope to learn in 2027 on a drop. Take a photo here before the children head to bed and repeat the shot with the grown-ups right after twelve.",
+          "2. Two moons for two bedtimes: Pair a sleepy paper moon with closed eyes beside a wide-awake smiling moon, giving each one a neat lilac balloon border. During the early children's countdown, let each child copy whichever moon expression they like best for a fun keepsake portrait.",
+          "3. Lilac and white for two halves of 2027: Group the first two digits together and place the last two in their own matching block on the same line, leaving a slim gap so 2027 reads at one glance. Shoot a quiet clip of this lilac and white wall before guests arrive for a clean video intro.",
+          "4. White and lilac for a stack of scoops: Balance three soft colour layers of white, lilac, and yellow balloons over a crisscrossed paper cone. Give each scoop the name of a flavour you want to try in January. Have someone record the midnight cheers from the side so the year stays clear behind the crowd.",
+          "5. A paper plane trail against yellow: Run a dotted paper flight path curling away from a folded paper aeroplane, traced with balloon pairs. Keep the main backdrop sunny yellow, highlight the liveliest curve in crisp white, and write a midnight boarding time right below the dots. Save this spot for relaxed portraits after the first midnight wishes.",
+          "6. A patch of fireworks with touches of yellow: Surround a larger balloon with small star shapes and repeat the burst at a second scale with bright yellow accents. Choose one group favourite for the last minute of December and frame everyone singing along right in front of the display.",
+          "7. A string of lanterns with touches of yellow: Space oval lilac balloons along a gentle curve with tiny paper caps on top like lanterns, adding touches of yellow near the lower edge. Let each lantern hold a word someone picked for 2027, and keep a clear view of the clock if you are watching a screen countdown.",
+          "8. A pair of wings with yellow accents: Spread two balanced groups of balloons outward from an open centre, with longer rows on top and yellow touches throughout. Use this wall for the opening clip of your evening video, and ask guests where they would fly first if they could travel anywhere in 2027.",
+          "9. A stream of confetti with white accents: Scatter small round shapes across three larger balloon bunches as if someone tossed confetti, using crisp white accents. Hide a few tiny paper sevens inside the scatter for guests to spot in photos. Early arrivals can pose here holding a card with their favourite memory from the past year.",
+          "10. Dots and dashes against yellow: Alternate a round balloon with a short paper stripe in a neat border against cheerful yellow. Its clean layout makes a welcoming corner where friends who walk in late can still snap their last photo of December without holding up the party.",
+          "11. A ring of memories in yellow and lilac: Place small printed photos in a circle and fill the spaces between them with paired balloons, keeping lilac heavier on the left and yellow stronger on the right. Add the month under each snapshot and check what remains clearly visible once the brighter lights switch off at twelve.",
+          "12. Lilac and white for a sparkler in paper: Start with a tight balloon cluster and fan thin strips of lilac and white card outward like a bright sparkler. Name each burst after a highlight from the year just gone, and gather everyone here five minutes to twelve while directions are still easy to hear."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-eve-decoration-in-pune",
+        "heading": "What to budget for New Year Eve Decoration in Pune",
+        "level": 2,
+        "paragraphs": [
+          "When planning both an early and a late countdown, share one favourite idea and a simpler backup choice with Event Wala Dost. Checking exact items upfront helps because a single picture alone never shows everything a package covers.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Lock in your slot with a 50% advance and clear the remaining balance once setup wraps up. Event Wala Dost serves customers across Pune. Mention the time of your first countdown when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-your-party-venue",
+        "heading": "How setup works at your party venue",
+        "level": 2,
+        "paragraphs": [
+          "Send your date, address, and a clear photo shot from the far side of the room. Once the layout is agreed, tell the team who will open the door and have your furniture positioned before balloon work starts.",
+          "Reuse the same wall for both rounds by swapping the handwritten greeting card in between, saving the true midnight message for the second video. Most setups take 30-90 minutes, so leave a few minutes for a quick test photo beforehand."
+        ]
+      },
+      {
+        "id": "ready-for-2027",
+        "heading": "Ready for 2027?",
+        "level": 2,
+        "paragraphs": [
+          "Ready to plan New Year Eve Decoration in Pune? Ring Event Wala Dost on 9602060414 well ahead of 31 December 2026 since party slots go quickly. Ask about two moons for two bedtimes or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What time works for the children's countdown?",
+        "answer": "Pick an hour comfortably before their usual bedtime and present it as a fun early celebration so they enjoy it without getting cranky."
+      },
+      {
+        "question": "How can the two rounds look different?",
+        "answer": "Swap the greeting card between sessions and let the children pick their own fun pose while the grown-ups cheer later."
+      },
+      {
+        "question": "Will the same year work in both pictures?",
+        "answer": "Yes, everyone is welcoming 2027, so keeping the same digits fits naturally in both the early and midnight rounds."
+      },
+      {
+        "question": "What can children do before the count?",
+        "answer": "Give them paper and pens to draw a January wish that an adult can display beside the balloons before their count begins."
+      },
+      {
+        "question": "Where should we keep the second greeting?",
+        "answer": "Tuck it flat behind a closed door so it stays neat and out of sight until the adult round starts."
+      },
+      {
+        "question": "How do we keep the later round quiet?",
+        "answer": "Gather in the room farthest from the bedrooms and count down using hand signals so sleeping children are not disturbed."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-party-decoration-at-home-in-pune",
+      "office-new-year-decoration-in-pune",
+      "terrace-new-year-party-decoration-in-pune",
+      "new-year-backdrop-decoration-in-pune",
+      "new-year-balloon-arch-decoration-in-pune",
+      "new-year-balloon-decoration-ideas-in-pune"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-ahmedabad",
+    "title": "New Year Party Decoration at Home in Ahmedabad",
+    "excerpt": "New Year Party Decoration at Home in Ahmedabad. Explore 12 ideas including a border behind the bolsters, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Party Decoration at Home in Ahmedabad | 2027",
+    "metaDescription": "New Year Party Decoration at Home in Ahmedabad. Explore 12 ideas including a border behind the bolsters, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year party decoration at home in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A relaxed home dinner on floor mattresses and bolsters in the hall feels warm and unhurried on 31 December 2026. The only catch is height: standard standing decorations sit too far overhead once everyone settles down to eat, leaving bare wall behind your shoulders in photos. For New Year Party Decoration at Home in Ahmedabad, designing around floor-level seating makes every frame feel cosy as you welcome 2027. Here are twelve earthy, easygoing ideas in olive green, rust, and ivory made for a seated hall dinner.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. A border behind the bolsters: Follow the top edge of your floor bolsters with a neat row of olive green balloon loops along the lower wall. Tuck a clean paper January greeting into the tallest gap. Take a wide picture straight across the mattresses and dinner spread from the opposite end of the room.",
+          "2. The clock at twelve with olive green accents: Place twelve small balloon dots in an open dial with paper hands pointing straight up, using a wide ivory band to separate two olive green sections. If the hall feels tight, this sits neatly above a low seat back. At midnight, photograph everyone holding both arms straight up like clock hands.",
+          "3. A midnight postcard with touches of rust: Write a warm greeting across a plain card rectangle and cluster small ivory and rust balloons in one top corner like a postage stamp, complete with a hand-drawn December postmark. Repeat a matching paper tag on your snack labels to link the theme into the next room.",
+          "4. The hourglass with touches of olive green: Bring two triangular balloon bunches tip to tip with a narrow vertical trail of tiny dots through the middle, setting bold blocks of rust right against olive green. Write December above the pinch and January below it. Check the height from a child's eye level as well as from the seating.",
+          "5. A folded envelope in ivory and olive green: Shape the pointed flap of an open envelope low on the wall so small ivory balloons appear to drift upwards from inside, accented with olive green. Ask someone to sit at the dinner spot and check that the whole display stays clearly visible above the serving plates.",
+          "6. A slice of citrus in olive green and ivory: Create a bright semicircle using olive green balloons for the main curve and slim ivory lines running from centre to rim, finished with two tiny paper leaves on one outer end. Check that guests can still walk easily to the kitchen while a group pauses for photos.",
+          "7. A giant exclamation mark against rust: Form a tall column that narrows gently toward the base with one separate round dot underneath against a warm rust tone, paired with a short handwritten cheer beside it. Placing this on the wall behind a favourite chair creates a quick corner for solo portraits.",
+          "8. A mosaic of initials with olive green accents: Draw bold block letters on sturdy card and follow selected strokes with tiny olive green balloon dots. If your main wall is full, a smaller version fits neatly into that unused narrow strip right beside the window curtains.",
+          "9. A bright comet against olive green: Give one round balloon a sweeping tail of three narrowing bands across an olive green setting, writing a short January note across the brightest stretch. Keep a familiar home piece in the frame, such as a painting or favourite cushion,so photos feel genuinely personal.",
+          "10. Olive green and rust for a pair of wings: Spread two symmetrical balloon wings outward from a clear middle gap, keeping the upper rows longer. Clear everyday clutter off the nearest wall shelf so the olive and rust tones stand out cleanly. Ask every guest where they would fly first if they could go anywhere in 2027.",
+          "11. Rust and olive green for a snow globe: Outline a crisp circle with small rust balloons over a flat card base accented with olive green, writing the date along the base like a tiny souvenir label. Test the corner with your reading lamp switched on and harsh overhead lights off for a softer look.",
+          "12. A cluster of planets against ivory: Space mixed-size balloons along a curving paper orbit around a central sun against clean ivory. Assign a month of 2027 to each orbit and ask friends which month excites them most. Decide beforehand where bags and jackets go so they stay clear of family pictures."
+        ]
+      },
+      {
+        "id": "package-prices-for-new-year-party-decoration-at-home-in-ahmedabad",
+        "heading": "Package prices for New Year Party Decoration at Home in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Jot down a brief list for your floor-level dinner party and underline the single visual piece you care about most. Share it with Event Wala Dost to confirm exact inclusions and total pricing before booking.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Set aside a 50% advance to book and pay the remaining balance after work is done. Service is available across Ahmedabad. Share a floor-level room photo when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Start with a wide photo of your space and let the team know when guests arrive. Confirm the design and entry time, then clear the chosen wall area on party day so decorators can place the balloons cleanly.",
+          "Once set up, lower your camera to seated guest height to make sure the greeting reads clearly above the back cushions. Most home setups take 30-90 minutes, leaving time to check the finished view from the entrance."
+        ]
+      },
+      {
+        "id": "before-the-guest-list-grows",
+        "heading": "Before the guest list grows",
+        "level": 2,
+        "paragraphs": [
+          "Call Event Wala Dost on 9602060414 to discuss New Year Party Decoration at Home in Ahmedabad. Late December slots go fast, so reach out ahead of time with a quick picture of your hall. Ask about a border behind the bolsters or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I check the height from a mattress?",
+        "answer": "Sit against a bolster and ask someone sitting opposite to photograph the wall right behind your shoulders."
+      },
+      {
+        "question": "Where should people put dinner plates?",
+        "answer": "Use sturdy low tables you already own and space them so everyone reaches food without leaning over another guest."
+      },
+      {
+        "question": "Can older guests use chairs in the same room?",
+        "answer": "Yes, keep a few supportive chairs along one side with a clear, unobstructed path leading straight to them."
+      },
+      {
+        "question": "Will the top of the wall feel empty?",
+        "answer": "Adding one light upper accent that matches your lower colour band ties the whole wall together naturally."
+      },
+      {
+        "question": "How do we get up for group photographs?",
+        "answer": "Leave a clean walking gap between mattresses leading directly to the wall used for group pictures."
+      },
+      {
+        "question": "What should go behind a row of bolsters?",
+        "answer": "Broad, simple shapes with crisp outlines stay easy to spot above rounded cushions."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "office-new-year-decoration-in-ahmedabad",
+      "terrace-new-year-party-decoration-in-ahmedabad",
+      "new-year-backdrop-decoration-in-ahmedabad",
+      "new-year-balloon-arch-decoration-in-ahmedabad",
+      "new-year-balloon-decoration-ideas-in-ahmedabad",
+      "new-year-decoration-for-house-party-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-bangalore",
+    "title": "New Year Party Decoration at Home in Bangalore",
+    "excerpt": "New Year Party Decoration at Home in Bangalore. Explore 12 ideas including a sign for closing time, plus package prices and setup tips for 2027.",
+    "category": "Bangalore New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Party Decoration at Home in Bangalore | 2027",
+    "metaDescription": "New Year Party Decoration at Home in Bangalore. Explore 12 ideas including a sign for closing time, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year party decoration at home in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "In plenty of flats on 31 December 2026, the dining table stays an office desk right up until the last work call wraps up. Waiting until the laptop closes to start planning means rushing around in a panic right as friends arrive to welcome 2027. If you are planning New Year Party Decoration at Home in Bangalore, building a smooth workday-to-dinner switch around the walls you already have takes all the pressure off. Here are twelve clean, modern balloon ideas in slate blue, silver, and ivory that settle nicely into a home-office dining room.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. A sign for closing time: Prepare a flip-over card reading Last Call on one side and Dinner Time on the back, bordered by crisp slate blue balloons on a wall beside your work desk. The moment you shut the laptop for the year, flip the sign around and let the party begin.",
+          "2. A countdown in steps with touches of ivory: Group three balloon bunches at stepping-down heights with neat paper numbers 3, 2, and 1 accented with ivory. Clear everyday clutter from the closest shelf so the colours stand out cleanly. Snap three playful shots as friends point to each number right before the midnight cheer.",
+          "3. A theatre curtain in ivory and slate blue: Pull two generous balloon swags open from the centre like stage curtains just before showtime, giving slate blue extra presence on the dimmer side of the wall. Hang a card reading Opening Night of 2027 in the gap, and sit at the dining table to test how it reads over dinner plates.",
+          "4. A fold of satin against slate blue: Trace the gentle dip of a fabric fold with balloons shifting smoothly from large to small against slate blue. Keep the year digits sitting along the cleanest stretch so every number stays sharp. Placed behind one favourite chair, this doubles as an easy solo-portrait spot.",
+          "5. A checkerboard in slate blue and silver: Alternate crisp square paper tiles with round slate blue and silver balloons in a short game-board grid. Check how the height reads from a child's standing view as well as from the sofa so everyone sits comfortably inside the frame.",
+          "6. A pair of bookends with slate blue accents: Build two upright rounded balloon clusters flanking a short New Year line, accented in slate blue with a slim ribbon of silver cutting cleanly beside it. Leave generous white space so the words breathe. In a tighter room, mount the whole layout above a low seat back.",
+          "7. Ivory and slate blue for a split circle: Create two clean halves of an ivory and slate blue balloon ring, nudging one half slightly higher than the other. Put the final date of December on one side and the first of January on the other, keeping bedroom walkways open for guests calling it an early night.",
+          "8. Ivory and silver for a ladder to January: Line up short horizontal rows of ivory and silver balloons with even spacing between each rung, starting at ten seconds on the bottom and reaching midnight up top. Pick a corner for coats and laptop bags beforehand so clutter never sneaks into family portraits.",
+          "9. A party hat with silver accents: Taper balloons into a crisp cone with bright silver highlights and place one round balloon pom-pom right on the point. If your dining wall is busy, a compact version tucks neatly into that narrow unused gap beside your window curtains.",
+          "10. A stack of scoops against ivory: Stack three rounded balloon shades over a crisscrossed paper cone against clean ivory, naming each scoop after a flavour you want to try in January. Leave one familiar household piece in the frame, like a favourite cushion or wall print,so portraits still feel warm and homely.",
+          "11. A patch of fireworks with touches of silver: Surround a larger smooth slate blue balloon with tiny star bursts at two scales, adding touches of silver and small paper sparks drifting outward. Switch off harsh overhead tube lights and test the wall under a warm reading lamp to see how the mix of finishes glows.",
+          "12. A pile of presents against slate blue: Sketch stacked gift boxes on plain card and top each box with two small balloon loops like ribbons against slate blue. Ask friends to write one wish for 2027 on each parcel, and echo that same paper trim on your snack tags to link the adjoining room."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-party-decoration-at-home-in-bangalore",
+        "heading": "What to budget for New Year Party Decoration at Home in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "Before picking a package for a workday-to-dinner switch, show Event Wala Dost which part of the wall matters most to you. Treat these twelve concepts as starting ideas and verify exact items and pricing for your flat before confirming.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "A 50% advance locks your booking, and you pay the balance after the setup is done. Our decoration team handles home setups across Bangalore. Let the team know when your final work call ends when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Send your party date, address, and a wide photo shot from the opposite wall. Once the plan is locked, confirm who will let the decorators in and have your table and chairs set before balloon work starts.",
+          "Decide in advance where laptops, chargers, and notebooks will get stored, and pick a separate wall decorators can finish while the dining desk is still in use. Most setups take 30-90 minutes, leaving time for a quick walkthrough before guests ring the bell."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Ready to plan New Year Party Decoration at Home in Bangalore? Reach Event Wala Dost on 9602060414 soon because year-end home slots disappear quickly. Ask about a sign for closing time or share your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I keep working while the room is prepared?",
+        "answer": "Yes, just tell the team which spot needs quiet and plan access around calls where you cannot step away."
+      },
+      {
+        "question": "When should I clear the dining desk?",
+        "answer": "Leave a comfortable buffer after your last meeting so you can pack cables away and lay out dinner plates without rushing."
+      },
+      {
+        "question": "Where should I put work papers?",
+        "answer": "Stow folders in a closed cupboard well clear of food, and check backgrounds for private notes before snapping photos."
+      },
+      {
+        "question": "Can a desk lamp help with portraits?",
+        "answer": "Yes, angling your desk lamp toward a light-coloured wall bounces softer, flatteringly warm light onto faces."
+      },
+      {
+        "question": "What if a meeting goes over time?",
+        "answer": "Set up a small side table with early snacks so arriving guests can relax in the hall until you log off."
+      },
+      {
+        "question": "How do I hide the office chair?",
+        "answer": "Roll it into a spare room or bedroom as soon as work wraps up and pull out your regular dining chairs instead."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "office-new-year-decoration-in-bangalore",
+      "terrace-new-year-party-decoration-in-bangalore",
+      "new-year-backdrop-decoration-in-bangalore",
+      "new-year-balloon-arch-decoration-in-bangalore",
+      "new-year-balloon-decoration-ideas-in-bangalore",
+      "new-year-decoration-for-house-party-in-bangalore"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-chandigarh",
+    "title": "New Year Party Decoration at Home in Chandigarh",
+    "excerpt": "New Year Party Decoration at Home in Chandigarh. Explore 12 ideas including then and now armchair portraits, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Party Decoration at Home in Chandigarh | 2027",
+    "metaDescription": "New Year Party Decoration at Home in Chandigarh. Explore 12 ideas including then and now armchair portraits, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year party decoration at home in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "Every family gathering has its favourite corner: parents or grandparents settled comfortably in their usual armchairs while kids curl up on cushions right beside them. Instead of asking elders to stand up for half an hour of stiff photos on 31 December 2026, build the celebration right around where they already love sitting. When planning New Year Party Decoration at Home in Chandigarh, a seated family setup feels warm, unhurried, and ready to welcome 2027. Here are twelve rich ideas in burgundy, gold, and ivory tailored around a cosy family living room.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. A ring of memories in ivory and gold: Arrange printed family photographs in a circle on the wall, tucking neat ivory and gold balloon pairs between each print so the eye moves easily around the ring. Jot the month below every picture, and choose a separate spot for winter coats and bags so they stay out of portraits.",
+          "2. Then and now armchair portraits: Pull out a much-loved older family photo and match everyone's seating spots across the two armchairs. Place balloon clusters behind the outer armrests holding the old year on one card and 2027 on the other, then snap an updated version to frame right beside the original.",
+          "3. A big open heart against gold: Sweep two full balloon bunches toward one another over a warm gold accent, leaving a slight break at the base so portraits peek through the open middle. Keep pathways to the bedrooms wide open so elders or children who want to rest early can slip away easily.",
+          "4. Burgundy and gold for a calendar page: Write 1 January cleanly on a square card and fix two tiny burgundy and gold balloon pairs at the top like calendar rings, curling one bottom corner slightly like a freshly turned page. A neat smaller version works nicely along that narrow strip right beside the curtains.",
+          "5. A film reel with touches of ivory: Line up square snapshots trimmed with small dark paper sprocket tabs and round balloon ends touched with ivory. Ask each family member to name a movie title for their past year, and switch off bright ceiling lights in favour of a warm floor lamp to see how softly it photographs.",
+          "6. A paper crown against gold: Join three crisp paper triangles topped with tiny round balloons against warm gold. Check how the height reads from a child's viewpoint as well as from the sofa, and let the crown sit above whoever remembers the funniest family story from 2026.",
+          "7. A band of piano keys with burgundy accents: Alternate tall ivory paper strips with shorter dark keys, floating round burgundy balloon notes just above the row. Clearing everyday clutter from the nearest wall shelf lets the crisp contrast stand out cleanly behind the armchairs.",
+          "8. A falling star with gold accents: Start high with one foil star and run a slanted tail of smaller balloons behind it, shifting gradually from gold on the left into rich burgundy toward the right. Write a simple wish for 2027 along the tail and sit at the dining table to check the view over dinner plates.",
+          "9. A stream of confetti in gold and burgundy: Scatter tiny round shapes across three full gold and burgundy balloon clusters as if confetti just rained down. Carry a matching gold or burgundy card tag onto your snack platters so the festive thread flows neatly into the dining space.",
+          "10. Ivory and gold for the first sunrise: Form a bright half-circle of ivory and gold balloons with fine paper rays spreading outward from the base. Positioned behind one favourite armchair, this makes a flattering spot for solo portraits, and add First Morning of 2027 for a picture ready to share with relatives the next day.",
+          "11. A winding road with touches of ivory: Curve two fine lines of gold balloons touched gently with ivory near the top until they reach a Next Stop 2027 sign, placing a small milestone marker for late December right before the bend. Keep kitchen pathways unobstructed while families pause for pictures.",
+          "12. A fan of colour against ivory: Spread three narrow strips outward from one anchor cluster like an open hand fan against light ivory, writing a favourite memory from the past year along each fold. If the hall feels snug, tuck the display cleanly above the back of a low seat."
+        ]
+      },
+      {
+        "id": "how-much-does-new-year-party-decoration-at-home-in-chandigarh-cost",
+        "heading": "How much does New Year Party Decoration at Home in Chandigarh cost?",
+        "level": 2,
+        "paragraphs": [
+          "Before booking a seated family setup, let Event Wala Dost know what chairs, tables, or pieces are already in the room. Always confirm the exact items included and total cost before paying.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "You pay a 50% advance to lock your date and the balance after work is done. You can book home balloon setups with Event Wala Dost anywhere in Chandigarh. Mention the height of your armchairs when planning the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Pick your main wall, estimate its width, and send a quick phone photo. Talk through colours and preferred arrival timings before confirming. When the team reaches your home, show them any doorways or side tables that must stay clear.",
+          "Angling both armchairs slightly inward leaves space right behind them for standing family members to gather cleanly. Most setups finish within 30-90 minutes, giving you time for a quick test portrait before guests sit down."
+        ]
+      },
+      {
+        "id": "plan-ahead-for-december",
+        "heading": "Plan ahead for December",
+        "level": 2,
+        "paragraphs": [
+          "Have a look in mind for New Year Party Decoration at Home in Chandigarh? Give Event Wala Dost a ring on 9602060414 ahead of time since December bookings move fast. Ask about then and now armchair portraits or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should the grandparents move for every picture?",
+        "answer": "No, let them stay relaxed in their usual armchairs while younger relatives and smaller groups take turns gathering around them."
+      },
+      {
+        "question": "How do children fit into the front row?",
+        "answer": "Seat them on comfortable cushions or low stools right beside the armchairs where their faces stay clearly visible to the camera."
+      },
+      {
+        "question": "Where should I put the family greeting?",
+        "answer": "Have the tallest standing family member test the back row first, then place the greeting neatly in the clear wall space above."
+      },
+      {
+        "question": "Can we keep a side table for tea?",
+        "answer": "Yes, tuck a compact tea table beside the outer arm of one chair so cups stay within easy reach and out of the main frame."
+      },
+      {
+        "question": "How can we avoid a long photo session?",
+        "answer": "Plan the group order in advance and capture the full family portrait right at the start while everyone is fresh."
+      },
+      {
+        "question": "What angle suits two large chairs?",
+        "answer": "Turn both armchairs gently toward each other so anyone sitting in them can chat easily without craning their necks."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "office-new-year-decoration-in-chandigarh",
+      "terrace-new-year-party-decoration-in-chandigarh",
+      "new-year-backdrop-decoration-in-chandigarh",
+      "new-year-balloon-arch-decoration-in-chandigarh",
+      "new-year-balloon-decoration-ideas-in-chandigarh",
+      "new-year-decoration-for-house-party-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-chennai",
+    "title": "New Year Party Decoration at Home in Chennai",
+    "excerpt": "New Year Party Decoration at Home in Chennai for 31 December 2026. Plan a seated family gathering with 12 ideas, prices and setup tips.",
+    "category": "Chennai New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Chennai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Party Decoration at Home in Chennai | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Chennai for 31 December 2026. Plan a seated family gathering with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in chennai",
+      "new year decoration Chennai",
+      "new year balloon decoration Chennai",
+      "Event Wala Dost Chennai"
+    ],
+    "introduction": "Whenever grandparents claim the comfiest armchairs in the living room, they deserve the nicest backdrop right behind them too. A low, graceful sweep of balloons behind two armchairs lets children, parents, and cousins gather smoothly around them for effortless family photos. If you are organising New Year party decoration at home in Chennai for a seated family gathering on 31 December 2026 to welcome 2027, inspect your drawing room once evening curtains close and lamps turn on—rich shades often shift noticeably once daylight disappears.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chennai",
+        "heading": "12 New Year decoration ideas in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "1. A quilt-style patchwork wall touched with mint green: Built warmly around a seated family gathering, cluster balloons into geometric blocks of mixed sizes edged in mint green so the wall resembles a cheerful patchwork quilt, finished off with a soft peach flower. Click a quick black-and-white phone test to judge contrast.",
+          "2. A curved celebration banner in mint green and ivory: Hang a paper greeting in a gentle downward curve anchored by balloons at both tips, led by mint green with soft ivory trimming the sides so the message appears to float over your seating. Opt for bold block capitals if cursive lettering feels dense.",
+          "3. A neat straight date line in ivory and mint green: Line up the bases of all four 2027 digits along one steady horizontal line outlined in ivory paired with mint green so the year reads crisply from across the hall. Watch overhead lights carefully so reflections never wash out the middle of a foil digit.",
+          "4. A twelve-bunch countdown dial in mint green and ivory: Blend mint green and ivory in roughly equal shares to set twelve miniature balloon clusters like clock hours, anchoring midnight squarely above your armchairs. Do one quick trial run of the final seconds before party music turns loud.",
+          "5. A soft pool of warm lamp light: Position your balloons right where an existing floor or table lamp washes light diagonally across the wall—softer shadows immediately give every balloon rounded depth. Check how your usual living room lamps flatter the wall once sunset settles in.",
+          "6. Private wish envelopes along the wall: Mount tidy paper envelopes below small balloon markers in a calm corner where relatives can linger together and slip private hopes for 2027 inside. Keep spare cards and a smooth pen nearby so everyone feels invited to join in.",
+          "7. A lively music corner in ivory: Cut a bold paper musical note grounded by a round ivory balloon bunch flecked with a few mint green balloons so family members immediately spot where singing starts. Take a seat once chairs are arranged to check sight lines.",
+          "8. A tall wall window led by mint green: Put mint green in front and frame a crisp vertical rectangle using four distinct balloon runs so the centre opens cleanly for upright phone portraits. Wear a plain shirt during a quick camera check to judge colour strength.",
+          "9. A split-crown arch with ivory highlights: Leave a deliberate open strip at the top centre of an ivory-accented arch so a touch of ceiling peeks through—especially handy bridging open living and dining spaces. Stroll through with a shoulder bag to confirm easy width.",
+          "10. A stacked circle tower with mint green accents: Use a spare strip of wall beside a bookcase to stack round balloon clusters tapering neatly toward the top like festive sweets, finished with mint green highlights. A plain stretch of paint keeps that tiered outline easy to spot.",
+          "11. A cascading waterfall edge touched with mint green: Map out the sweep in one shade first: flow a wider garland downward along one side that thins softly like falling water droplets, sharpening the finish with mint green. Step to one side and check how far the balloons extend out into the room.",
+          "12. A compact doorway crown with mint green accents: Leave open entry space for relatives setting down bags and footwear, and perch a tidy mint-green-trimmed balloon spray high over an interior doorway so your hall feels festive without stealing floor room. Verify the door swings completely wide even with guests pausing nearby."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-party-decoration-at-home-in-chennai",
+        "heading": "What to budget for New Year party decoration at home in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pick out the one feature you would truly miss if dropped, and ask the decorators how that piece scales inside your drawing room. Always check exact package inclusions before confirming—every look above serves as inspiration."
+        ]
+      },
+      {
+        "id": "getting-the-house-ready-for-setup",
+        "heading": "Getting the house ready for setup",
+        "level": 2,
+        "paragraphs": [
+          "Finalise wall choice and balloon colours ahead of time. When the crew reaches your home, show them the cleared working zone alongside your approved reference image, then return seats and verify clear kitchen pathways afterward. Plan around 30-90 minutes for installation; booking takes a 50% advance and you pay the rest after completion."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Chennai? Call Event Wala Dost on 9602060414. Service covers Chennai, and December slots fill quickly—book early."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we divide the cost among households?",
+        "answer": "Confirm the exact total and written item list before splitting shares, appoint one person to coordinate communication and payments, and send everyone the same summary."
+      },
+      {
+        "question": "When do I need to move the sofa?",
+        "answer": "Confirm the crew's exact start hour and have the target wall cleared by then, leaving extra minutes beforehand if moving a heavy sofa requires help."
+      },
+      {
+        "question": "Which way should we face for pictures by a window?",
+        "answer": "Position everyone facing daylight straight on or at a gentle side angle—never park guests with their backs directly against a bright window."
+      },
+      {
+        "question": "Do I measure the whole drawing room?",
+        "answer": "No—measure purely from one edge of your usable wall to the first door, cabinet, or switchboard, adding a quick pencil sketch for anything cameras miss."
+      },
+      {
+        "question": "What if our outfit colours change?",
+        "answer": "Message your revised shades to the team promptly to check stock, then send one clean final confirmation note listing the agreed palette."
+      },
+      {
+        "question": "What can shy relatives do during the party?",
+        "answer": "Invite quieter guests to jot down a short favourite memory from 2026 or an unsigned wish for 2027 and drop it privately into a keepsake box."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chennai",
+        "href": "/chennai"
+      },
+      {
+        "title": "Custom Theme Decoration in Chennai",
+        "href": "/chennai/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-chennai",
+      "new-year-decoration-in-chennai",
+      "new-year-decoration-price-in-chennai",
+      "office-new-year-decoration-in-chennai"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-delhi-ncr",
+    "title": "New Year Party Decoration at Home in Delhi NCR",
+    "excerpt": "New Year Party Decoration at Home in Delhi NCR for 31 December 2026. Plan a family sofa portrait with 12 ideas, prices and setup tips.",
+    "category": "Delhi NCR New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year party balloon decoration at home in Delhi NCR",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Party Decoration at Home in Delhi NCR | 2027",
+    "metaDescription": "New Year Party Decoration at Home in Delhi NCR for 31 December 2026. Plan a family sofa portrait with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in delhi ncr",
+      "new year decoration Delhi NCR",
+      "new year balloon decoration Delhi NCR",
+      "Event Wala Dost Delhi NCR"
+    ],
+    "introduction": "The moment cousins arrive dragging spare folding chairs into the living room, an ordinary photo corner usually vanishes behind everybody's shoulders. Planning your setup around your seating first solves that problem—even whoever lands dead centre on the sofa deserves a crisp background. If you are planning New Year party decoration at home in Delhi NCR around a family sofa portrait for 31 December 2026 to welcome 2027, click a full test picture standing right at the doorway rather than zooming tightly on bare plaster, making sure floor and nearby furniture stay in frame.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-delhi-ncr",
+        "heading": "12 New Year decoration ideas in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "1. Matching wall bookends touched with blush: Ideal for framing a family sofa portrait, position two equal balloon clusters at opposite outer edges of a bare wall accented with blush so the wide middle stays completely open for big group photos, topped off with a rose gold heart. Take a quick sideways glance to ensure neither side looks bulky.",
+          "2. A wide shallow arch with plum highlights: Stretch a broad plum-accented arch cleanly across your longest clear wall—or right across an open living-and-dining threshold—so family members stand comfortably side by side underneath. Walk to the far side of the room to judge the gentle curve properly.",
+          "3. A split-screen backdrop behind the sofa: Run one clean vertical balloon column straight down the wall behind your sofa to carve out two matching frames, letting two rows or two smaller family pairs pose side by side in one click. Check how well the split survives a square crop.",
+          "4. Flipping the page from 2026 to 2027: Set a modest paper sheet displaying 2026 beside a much bolder balloon setup celebrating 2027 so the old year feels ready to turn over. Assign one family member early to round everybody up before midnight, deciding where everyone faces at zero.",
+          "5. Rising 2027 digits touched with blush: Picture the numbers in one shade first: lift each digit of 2027 gently higher than the last so the final seven looks ready to soar, trimming the outline in blush. Leave comfortable breathing space beside the seven so its slanted stroke shows cleanly.",
+          "6. A compact Hello 2027 greeting led by plum: Put plum upfront and place a crisp Hello 2027 card between two tidy balloon clusters so tight selfies catch every letter effortlessly. Move any longer family message onto a separate card guests can read up close.",
+          "7. A subtle strand of fairy lights in blush: Let blush take the lead bordered lightly in plum while a fine string of fairy lights runs slightly behind the balloons, letting tiny warm sparkles peek through. Inspect nearby wall mirrors so glare never shoots back at your camera.",
+          "8. A cosy tea-break corner with blush accents: Give evening chai breaks their own neat balloon circle with blush touches on a wall where you still have clear eyes on the living room, making casual cup-in-hand photos feel right inside the party. Check sight lines once guests take seats.",
+          "9. Twelve monthly memory squares with blush highlights: Pick a calm spot where relatives can linger together and hang twelve small paper squares in clean rows—one square per month of 2026—with blush-accented balloons above each row, positioned right at easy reading height.",
+          "10. A twisted balloon ribbon in plum and blush: Wind a slim garland spiralling around a fuller strand outlined in plum paired with blush so the duo resembles a soft twisted ribbon spanning the wall. Stretch ordinary string along the plaster beforehand to picture exact sweep length.",
+          "11. A crisp chessboard pattern in plum: Alternate short rows of plum and blush balloons—reversing order on every next row—until neat squares line up cleanly across the wall. Snap a quick black-and-white test shot on your phone to make sure contrast stays sharp.",
+          "12. A corner-turn welcome in plum and blush: Mix plum and blush in roughly equal parts to set a curved cluster just past the first hallway turn into your drawing room, greeting relatives the instant they step around the corner while keeping longer photo stops deeper inside."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-party-decoration-at-home-in-delhi-ncr",
+        "heading": "What to budget for New Year party decoration at home in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Review your wish list early and separate home items you already own from pieces you want quoted—that single habit makes calls much quicker. All twelve concepts above are inspiration ideas, so verify exact package inclusions before booking."
+        ]
+      },
+      {
+        "id": "getting-the-house-ready-for-setup",
+        "heading": "Getting the house ready for setup",
+        "level": 2,
+        "paragraphs": [
+          "Share gate or lift entry instructions ahead of 31 December. When the crew arrives, point out posing areas and camera angles, then return chairs and double-check open kitchen routes afterward. Setup usually takes 30-90 minutes, secured via a 50% advance with the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Delhi NCR? Ring Event Wala Dost on 9602060414. Service runs across Delhi NCR, and December dates book quickly—reserve early."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should the host stand for a few words?",
+        "answer": "Give the speaker a plain centre background with colour framing the outer sides, standing at the back of the room beforehand to confirm clear visibility."
+      },
+      {
+        "question": "How can we end the evening with a fun family picture?",
+        "answer": "Click one tidy seated portrait early while outfits stay fresh, then gather for a cheering hands-up shot right after the midnight countdown finishes."
+      },
+      {
+        "question": "Can I use a brightly painted living room?",
+        "answer": "Yes—count your bold paint shade as one active colour and pair it with a quieter or neutral balloon tone first, checking the mix on your phone screen."
+      },
+      {
+        "question": "What about relatives dropping in before dinner?",
+        "answer": "Have your main backdrop ready before the earliest doorbell rings so guests leaving early get the exact same festive photo opportunity as the midnight crowd."
+      },
+      {
+        "question": "What about freshly painted walls at home?",
+        "answer": "Flag any limits on tape or wall hooks during your very first enquiry, and brief whoever supervises setup at home on that exact same rule."
+      },
+      {
+        "question": "Can the house party move up to the roof?",
+        "answer": "Check society permission, December breeze, and terrace lights beforehand, keeping an indoor fallback wall agreed before work begins."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Delhi NCR",
+        "href": "/delhi-ncr"
+      },
+      {
+        "title": "Custom Theme Decoration in Delhi NCR",
+        "href": "/delhi-ncr/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-delhi-ncr",
+      "new-year-decoration-in-delhi-ncr",
+      "new-year-decoration-price-in-delhi-ncr",
+      "office-new-year-decoration-in-delhi-ncr"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-gurgaon",
+    "title": "New Year Party Decoration at Home in Gurgaon",
+    "excerpt": "New Year Party Decoration at Home in Gurgaon for 31 December 2026. Plan a balcony supper with 12 ideas, prices and setup tips.",
+    "category": "Gurgaon New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Gurgaon",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Party Decoration at Home in Gurgaon | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Gurgaon for 31 December 2026. Plan a balcony supper with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in gurgaon",
+      "new year decoration Gurgaon",
+      "new year balloon decoration Gurgaon",
+      "Event Wala Dost Gurgaon"
+    ],
+    "introduction": "On party night, your balcony door easily turns into the busiest passage in the entire apartment. Someone is perpetually stepping outside for fresh air or heading back indoors to refill a plate, so giving that door full swing room saves endless trouble. If you are planning New Year party decoration at home in Gurgaon around a relaxed balcony supper on 31 December 2026 counting down to 2027, these twelve sand and sage green ideas keep walkways breezy while dressing up your home cleanly.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-gurgaon",
+        "heading": "12 New Year decoration ideas in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "1. A twisted balloon ribbon touched with sage green: Tailored for an easygoing balcony supper, wind a slender garland spiralling around a fuller strand finished with sage green touches so the pair resembles a soft twisted ribbon, topped off with a delicate paper moon. Glance sideways along the wall to verify projection depth.",
+          "2. A bright lit centre framed in sand: Leave the middle of a well-lit wall open while gathering sand balloons edged softly in sage green along the outer borders so the brightest zone stays right behind smiling guests. Keep strong bulbs away from behind the photographer to stop shadows.",
+          "3. An open-sided backdrop in sand and sage green: Outline only the top and bottom borders of your photo wall using sand balloons brightened with a few sage green clusters so friends can step in smoothly from either side. Stand in front wearing a plain shirt to check contrast on camera.",
+          "4. Flipping the page from 2026 to 2027 with sand touches: Ask one household member to gather everyone before midnight. Pair a small paper page marked 2026 alongside a bold sand-accented 2027 balloon setup so the old year looks ready to flip cleanly, checking that whoever records video sees the full width.",
+          "5. Stacked 20-over-27 digits for snug walls: Set 20 cleanly over 27 in a neat square so the full year fits a narrow stretch of wall where family members can stand right beside the digits. Leave a bit of clear plaster beside the seven so its slanted edge stays crisp.",
+          "6. A paper speech bubble for shared laughs: Cut a large paper speech bubble and trace its rounded border with balloons so anyone standing below looks like they are calling out Happy New Year—or a favourite family line—previewing letter readability on a small phone screen beforehand.",
+          "7. A quilt-style patchwork wall led by sage green: Put sage green upfront and arrange balloons into distinct geometric blocks of varied sizes resembling a colourful quilt. Larger, bolder blocks generally read far cleaner inside wide group shots than tiny clusters.",
+          "8. Private wish envelopes with sage green accents: Pick a calm spot where relatives can browse comfortably and hang paper envelopes underneath tiny sage-green-trimmed balloon markers so everyone can slip in private hopes for 2027—always asking permission before displaying personal notes or photos.",
+          "9. A corner folding fan in sand and sage green: Mix sand and sage green in roughly equal amounts and fan three balloon strands outward from one low corner point so a plain junction opens gracefully. Tuck the base flush against the wall if floor space runs snug.",
+          "10. A party games scoreboard with sand highlights: Edge a simple paper scoreboard with tiny sand-accented balloon bunches at all four corners on a wall visible from seating so players track points easily while trays move past unobstructed.",
+          "11. A slender doorway curve in sand and sage green: Trace your doorway edge with a neat narrow band outlined in sand paired with sage green so the passage keeps its familiar clean lines. Leaving the wall behind the opening plain makes the curve read cleanly.",
+          "12. An entryway trail touched with sage green: Map out small wall bunches in one base shade from your front door toward the main gathering area, then sharpen outlines with sage green. Step outside and walk back in to see what catches your eye first."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-party-decoration-at-home-in-gurgaon",
+        "heading": "What to budget for New Year party decoration at home in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Decide how much bare wall should show around your balloons and ask for rates matching that outline. Always confirm exact inclusions inside your chosen package before booking—every design above serves purely as inspiration."
+        ]
+      },
+      {
+        "id": "getting-the-house-ready-for-setup",
+        "heading": "Getting the house ready for setup",
+        "level": 2,
+        "paragraphs": [
+          "Lock in a slot when the living room stays clear, tucking clutter aside and keeping your finalised reference image ready for the crew. Move seats back afterward and verify open kitchen paths. Setup takes 30-90 minutes in most cases, with a 50% advance to book and the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Gurgaon? Dial Event Wala Dost on 9602060414. Service covers Gurgaon, and December dates fill rapidly—book early."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Will guests taking photos block my front door?",
+        "answer": "Only if posing crowds the entry—keep a small welcome detail right by the door and place your main photo corner deeper inside, checking where waiting guests will stand."
+      },
+      {
+        "question": "Can a relative oversee things while I get ready?",
+        "answer": "Yes—share your finalised photo and written details with a family member or colleague beforehand, asking them to phone you before approving any adjustments."
+      },
+      {
+        "question": "Can I leave part of my living room plain?",
+        "answer": "Definitely—one strong focal wall easily anchors the entire room. Stand at the entry to verify it draws attention, adding a second corner only for a distinct activity."
+      },
+      {
+        "question": "What if the children sleep before twelve?",
+        "answer": "Run a lively early countdown while everyone—kids included—is wide awake for your first group portrait, then click a second celebration shot right at midnight."
+      },
+      {
+        "question": "Why do my party balloons have white spots in photos?",
+        "answer": "Shiny surfaces catch flash glare; switch off phone flash, stick to soft ambient light, and angle slightly away from direct ceiling bulbs."
+      },
+      {
+        "question": "What should I look at before letting guests in?",
+        "answer": "Match the layout against your reference photo, read 2027 aloud, snap a test frame from the usual guest spot, and check every door and walkway opens freely."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Gurgaon",
+        "href": "/gurgaon"
+      },
+      {
+        "title": "Custom Theme Decoration in Gurgaon",
+        "href": "/gurgaon/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-gurgaon",
+      "new-year-decoration-in-gurgaon",
+      "new-year-decoration-price-in-gurgaon",
+      "office-new-year-decoration-in-gurgaon"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-hyderabad",
+    "title": "New Year Party Decoration at Home in Hyderabad",
+    "excerpt": "New Year Party Decoration at Home in Hyderabad for 31 December 2026. Plan a relaxed buffet with 12 ideas, prices and setup tips.",
+    "category": "Hyderabad New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year party balloon decoration at home in Hyderabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Party Decoration at Home in Hyderabad | 2027",
+    "metaDescription": "New Year Party Decoration at Home in Hyderabad for 31 December 2026. Plan a relaxed buffet with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in hyderabad",
+      "new year decoration Hyderabad",
+      "new year balloon decoration Hyderabad",
+      "Event Wala Dost Hyderabad"
+    ],
+    "introduction": "At most house parties, dinner steals the show. When guests keep heading back for a second serving, your best move is keeping the walk from the kitchen wide open while tucking the photo corner well clear of the food line. If you are sorting out New Year party decoration at home in Hyderabad for a relaxed buffet on 31 December 2026 to welcome 2027, these twelve butter yellow and rust ideas will help you plan a warm, practical setup.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-hyderabad",
+        "heading": "12 New Year decoration ideas in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "1. Dessert table backdrop with rust touches: Pick a spot where you can stay part of the chat while guests grab sweets. Run a wide balloon rainbow on the wall behind the dessert table so the surface stays clear for bowls and spoons. Pull spare chairs out of that lane so nobody bumps the wall while reaching for plates.",
+          "2. Curved welcome just past the turn: Instead of crowding the front door, place a curved butter yellow cluster right after the first turn into the party room. Guests catch sight of it the moment they step inside. Test the passage with one person entering and another walking out to be sure there is enough room.",
+          "3. Halo around the zero in 2027: Wrap a loose ring of small butter yellow balloons around the zero in 2027, with a few rust balloons tucked in for contrast. That round outline softens the straight edges of the other digits. Have someone stand in front first so you know where heads will land in group shots.",
+          "4. Circular frame in butter yellow and rust: Mix butter yellow and rust evenly to shape an arch whose lower ends curl gently inward near the floor. From across the hall, it looks almost like a round portrait frame. Walk through carrying a handbag to be sure the gap feels roomy.",
+          "5. Lit wall with a clear middle: Try this in one main shade first, then add rust along the border where the shape needs weight. Leave the centre of a well-lit wall bare and cluster balloons along the edges so the brightest light sits behind your guests. Check the wall after dark with your usual room lights switched on.",
+          "6. Twelve-month memory grid: Arrange twelve small paper squares in neat rows with a butter yellow balloon above each row. Every square holds a note or moment from one month of 2026. Put this where relatives can linger comfortably, and always check with people before putting up their personal photos or messages.",
+          "7. Turning the page to 2027: Set a small paper page showing 2026 right beside a noticeably bigger balloon display for 2027 so the old year feels ready to close. Pick someone at home to gather everyone ten minutes before midnight, leaving extra space at the sides for late arrivals.",
+          "8. Zigzag balloon trail: Break up a flat wall near your buffet by giving a short butter yellow garland two sharp turns, adding a folded paper fan as a simple finish. Hold a piece of ordinary string along the wall first to judge the length and angles before fixing anything.",
+          "9. Oversized polka dots: Space single round balloons evenly over a blank wall so it looks like festive wrapping paper. Hold your chosen colours beside your curtains before confirming, and view them under the exact evening lights you plan to keep on at midnight.",
+          "10. Curved paper banner with rust edges: Hang a simple paper greeting in a soft bend with balloon bunches at both ends outlined in rust. Step back a few paces and the words seem to hover above the group. Keep any longer note on a separate card guests can read up close.",
+          "11. Twisting butter yellow column: Rotate each balloon layer slightly as a tall corner column rises, keeping butter yellow as the base and rust along the outer edge so a gentle spiral shows from a distance. Check with the team on how the base will stand before picking its exact spot.",
+          "12. Diagonal split behind the sofa: The sofa wall works nicely for two-row family shots. Divide it diagonally with a slim trail of small butter yellow balloons so each half holds its own block of colour. Take a quick test shot with two people standing slightly apart to check the balance."
+        ]
+      },
+      {
+        "id": "budget-guide-for-new-year-party-decoration-at-home-in-hyderabad",
+        "heading": "Budget guide for New Year party decoration at home in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three clear tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "If you like elements from two different pictures, mark the parts you want and ask for the total for your exact mix before committing. Always ask what is included before choosing, since the ideas above are shared as inspiration."
+        ]
+      },
+      {
+        "id": "getting-your-home-ready-for-setup",
+        "heading": "Getting your home ready for setup",
+        "level": 2,
+        "paragraphs": [
+          "Send a wide photo of the room early and share any house or apartment rules about fixing items to walls. Have the wall clear at the agreed time. Once the team finishes, slide chairs back in place and verify the kitchen route stays open. Setup usually takes 30-90 minutes. Booking works on a 50% advance, with the rest paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Hyderabad? Call Event Wala Dost on 9602060414. Service is available across Hyderabad. Slots around 31 December go quickly, so reaching out early helps lock your timing."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if guests arrive during the afternoon?",
+        "answer": "Pick a clear shape that looks good in daylight and treat lights as a nice extra once evening falls. Click one photo in daylight and another at night to compare."
+      },
+      {
+        "question": "How do I tell which of two designs leaves more room?",
+        "answer": "Sketch both roughly on the same room photo with a person in view for scale, then compare the usable floor space alongside the confirmed amount for each design."
+      },
+      {
+        "question": "Can relatives abroad see the year on a video call?",
+        "answer": "Start a trial call and ask someone on the other end what fits their screen. Adjust the phone distance until both the family and 2027 sit comfortably in frame."
+      },
+      {
+        "question": "What should I check if I want a glowing name board?",
+        "answer": "Make sure the board is mentioned clearly in your booking list, and confirm ahead of time who will arrange any item not included in the quote."
+      },
+      {
+        "question": "Can a couple fit 2027 into a close portrait?",
+        "answer": "Yes. Place the digits close to shoulder height beside your faces, click a test photo at arm's length, and check that all four numbers show the right way round."
+      },
+      {
+        "question": "Can we keep snacks near the photo wall?",
+        "answer": "Yes, as long as people can serve themselves without stepping into shots. Walk the route with a plate first, keep warm dishes away from balloons, and leave a clear path."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Hyderabad",
+        "href": "/hyderabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Hyderabad",
+        "href": "/hyderabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-hyderabad",
+      "new-year-decoration-in-hyderabad",
+      "new-year-decoration-price-in-hyderabad",
+      "office-new-year-decoration-in-hyderabad"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-jaipur",
+    "title": "New Year Party Decoration at Home in Jaipur",
+    "excerpt": "New Year Party Decoration at Home in Jaipur. Explore 12 ideas including silent film title cards, plus package prices and setup tips for 2027.",
+    "category": "Jaipur New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Party Decoration at Home in Jaipur | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Jaipur. Explore 12 ideas including silent film title cards, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year party decoration at home in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "The moment you shift the centre table into the bedroom on 31 December 2026, the whole drawing room opens up. By eight in the evening, cousins and friends will have claimed that bare carpet for loud rounds of dumb charades while waiting to welcome 2027. For New Year Party Decoration at Home in Jaipur, designing around a floor-seating games room keeps the decor playful without getting in the way of enthusiastic actors. Here are twelve bright, relaxed ideas in teal, peach, and ivory made for an active living-room hangout.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. Silent film title cards: Prepare a bold black card trimmed with a double white border like a vintage movie caption, framed along the outside by small balloon dots. Between rounds of dumb charades, write the funniest wrong guess onto the card and snap a quick team photo beside it.",
+          "2. A toast in bubbles with touches of ivory: Sketch the clean outlines of two tilted glasses and let clusters of small teal balloons touched with ivory rise up where their rims touch. Keep the glass lines thin so the bubbles shine, and leave one familiar home item, such as a cushion or wall frame,in the shot.",
+          "3. A crescent moon against teal: Build a full, curved balloon arc that tapers delicately down to sharp tips over deep teal, placing a tidy 2027 inside the hollow like a date on a night chart. Set on the wall behind a favourite armchair, this gives solo guests an easy photo nook.",
+          "4. A pocket of wishes with ivory accents: Fold sturdy paper into a wide pocket so paired ivory and teal balloons spaced with small gaps seem to float right out the top. Invite everyone to drop in a folded wish to open next December, checking that pathways to the kitchen stay open during photos.",
+          "5. Ivory and teal for a border of scallops: Link tiny downward curves of ivory and teal balloons across the wall like a festive scalloped edge, dotting each join with a bright contrast piece. Echo that same paper detail onto your snack bowl labels so the theme carries smoothly into the next room.",
+          "6. A paper plane trail in ivory and peach: Trace a dotted flight path curving away from a folded paper aeroplane using neat pairs of ivory and peach balloons. Doing a quick pencil sketch first helps balance the spacing. Add a handwritten midnight boarding time below the dots and clear clutter from the closest shelf.",
+          "7. Dots and dashes with peach accents: Run a lively horizontal border alternating round balloons with crisp paper stripes accented in warm peach. If your main games wall needs to stay clear for clues, tuck a compact version into that narrow unused strip right beside the window curtains.",
+          "8. A string of lanterns against ivory: Hang oval ivory balloons along a gentle dip topped with tiny paper lantern caps, letting each lantern hold one word a friend picked for 2027. Keep routes toward the bedrooms unobstructed for anyone wanting a quick break from the noise.",
+          "9. A paper boat in teal and peach: Fold a sturdy wide paper boat and rest it above two low waves of small teal and peach balloons. Before games kick off, decide where winter jackets and bags will stay stacked so random piles never wander into group pictures.",
+          "10. Ivory and peach for a pair of cherries: Hang two round ivory balloons beneath long curved paper stems meeting at the top, repeating miniature fruit shapes in warm peach along a light border. In a tighter drawing room, position the pair neatly above the back of a low floor seat.",
+          "11. A garden of daisies with touches of ivory: Arrange five round teal balloons around a smaller ivory centre, adding two plain paper leaves and repeating the flower at a second height. Sit over by the dining table beforehand to verify the blooms stay visible above dinner plates.",
+          "12. A city after dark against peach: Cut a line of uneven dark paper rooftops against warm peach with pale balloons rising overhead like a bright moon, marking 1 January lightly below the skyline. Turn off bright ceiling tubes and test the view with a soft reading lamp on."
+        ]
+      },
+      {
+        "id": "planning-the-cost-of-new-year-party-decoration-at-home-in-jaipur",
+        "heading": "Planning the cost of New Year Party Decoration at Home in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "For a floor-seating games room, pick one favourite look above along with a simpler backup choice and share both with Event Wala Dost. Always confirm exact inclusions and total pricing rather than guessing from a photo alone.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pay a 50% advance to confirm and the rest after work. In Jaipur, service covers areas including Raja Park and C-Scheme. Let the team know how much clear floor space your games need when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Call with the time you want everything finished and describe your room layout, sending a phone photo showing nearby doorways and seating. Once agreed, arrange entry and clear the chosen wall so decorators can work comfortably.",
+          "Sit right down on the rug to double-check where 2027 sits in camera view, and leave the wall behind the acting spot free of distracting text. Most setups take 30-90 minutes, leaving time to review everything together once done."
+        ]
+      },
+      {
+        "id": "ready-for-2027",
+        "heading": "Ready for 2027?",
+        "level": 2,
+        "paragraphs": [
+          "For New Year Party Decoration at Home in Jaipur, call Event Wala Dost on 9602060414 with your date and room details. Slots fill up fast through December, so reserve yours ahead of time. Ask about silent film title cards or share your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where will the acting team stand?",
+        "answer": "Give actors the widest clear wall stretch facing straight toward everyone seated on the floor rug."
+      },
+      {
+        "question": "Can the score sheet be decorative?",
+        "answer": "Yes, write bold team scores on a neat card bordered in the same teal, peach, or ivory shades used on your wall."
+      },
+      {
+        "question": "How do we hide the film names?",
+        "answer": "Drop folded paper chits into a deep bowl kept well clear of both the camera and the opposing team."
+      },
+      {
+        "question": "What goes behind the floor cushions?",
+        "answer": "A low, wide horizontal strip shows up neatly right above seated guests' shoulders in every group shot."
+      },
+      {
+        "question": "Can we use the same corner for prizes?",
+        "answer": "Yes, snap winning-team photos right in front of the score wall at the end of the final round."
+      },
+      {
+        "question": "Should we bring the table back for supper?",
+        "answer": "Only pull the centre table back out if people can still walk around it easily while floor cushions are full."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "office-new-year-decoration-in-jaipur",
+      "terrace-new-year-party-decoration-in-jaipur",
+      "new-year-backdrop-decoration-in-jaipur",
+      "new-year-balloon-arch-decoration-in-jaipur",
+      "new-year-balloon-decoration-ideas-in-jaipur",
+      "new-year-decoration-for-house-party-in-jaipur"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-kolkata",
+    "title": "New Year Party Decoration at Home in Kolkata",
+    "excerpt": "New Year Party Decoration at Home in Kolkata for 31 December 2026. Plan a floor cushion party with 12 ideas, prices and setup tips.",
+    "category": "Kolkata New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Kolkata",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Party Decoration at Home in Kolkata | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Kolkata for 31 December 2026. Plan a floor cushion party with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in kolkata",
+      "new year decoration Kolkata",
+      "new year balloon decoration Kolkata",
+      "Event Wala Dost Kolkata"
+    ],
+    "introduction": "At a winter house party, the cosiest seat is often right on the floor with a thick cushion and a plate of hot snacks. Sit down there for a minute before planning anything—you will see straight away how much of the lower wall vanishes behind the coffee table. If you are planning New Year party decoration at home in Kolkata for a floor cushion gathering on 31 December 2026 to welcome 2027, deep teal and mustard yellow bring rich warmth indoors. Here are twelve practical ways to shape your room.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-kolkata",
+        "heading": "12 New Year decoration ideas in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "1. Stacked 2027 for slim walls: Using roughly equal amounts of deep teal and mustard yellow, place 20 right above 27 in a neat square layout so the date fits neatly on a narrow wall. Ask someone to sit or stand in front before fixing the height so heads do not block the bottom digits.",
+          "2. Toast corner in mustard yellow: Give whoever leads the midnight cheers a natural backdrop by placing a star of mustard yellow balloon clusters right behind them. Leave enough open rug space around them so friends can gather without stepping into the main photo spot.",
+          "3. Beaded balloon garland: Alternate one larger balloon with three tiny ones along a garland accented with deep teal so the pattern reads like beads on a necklace. Check the line from your favourite floor cushion, and use a gentle bend if you need to steer around a wall shelf.",
+          "4. Bright-side accent bunch: Put a tall balloon bunch on the brighter side of your room so the opposite half stays quiet for softer portraits. See what your normal living room lamps already highlight, and avoid placing a bright light straight behind the person clicking photos so shadows do not fall across faces.",
+          "5. One word for January: Fit the relaxed mood of a cushion party by picking a single hopeful word for 2027 and spelling it on paper above a trim of balloons with mustard yellow highlights. A copper star makes a neat finishing touch—just leave plain wall space at both ends of the word.",
+          "6. Ten-bunch countdown wall: Pick one family member to gather everyone before midnight. Line up ten balloon bunches with mustard yellow accents from big down to small along a wall so guests can point to each cluster as the final ten seconds roll. Check that whoever is filming can see the whole strip.",
+          "7. Slanted rising arch in deep teal: Start the arch low on the left and finish just past eye level on the right, using deep teal as the main shade and mustard yellow along the edge so the peak sits neatly above the group. Judge the curve from the far end of the room.",
+          "8. Vertical curtain behind the sofa: Even at a cushion party, the wall behind the sofa is handy for two-row portraits. Hang vertical balloon strings with deep teal accents spaced about a handspan apart so the wall shows between them like light through a curtain. Preview the frame to see how much fits in a square crop.",
+          "9. Tall and short pair: Picture this in one shade first, then define the outline in deep teal. Stand a high balloon column on one side and a knee-high bunch on the other so the height shift draws a crisp line across photos. Check from the side to be sure it does not feel too bulky.",
+          "10. Chessboard wall grid: Alternate your colours in short rows and flip the pattern on each next row so neat squares appear. Compare the shades against your curtains first, and pick a plain wall if your room already has patterned drapes.",
+          "11. Memory strip with a blank slot for 2027: Edge a short strip of favourite 2026 photos with mustard yellow balloons and a few contrasting deep teal accents, leaving one open spot at the end for your first picture of 2027. Always check before putting anyone's personal notes or photos on view.",
+          "12. Farewell cluster facing the exit: Dress up the inside wall facing the main door with a final balloon flourish outlined in deep teal so guests catch one cheerful glimpse when they turn to say goodbye. Step outside and walk back in to see what greets your eye first."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-party-decoration-at-home-in-kolkata",
+        "heading": "What to budget for New Year party decoration at home in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "Pricing from Event Wala Dost comes in three clear tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep your reference picture open while discussing the quote and talk through the main shape, colour shades, and any lettering. Confirm which items are included before booking, as the twelve ideas above are for inspiration only."
+        ]
+      },
+      {
+        "id": "getting-your-home-ready-for-setup",
+        "heading": "Getting your home ready for setup",
+        "level": 2,
+        "paragraphs": [
+          "Keep a little buffer for building entry and moving low tables out of the way. Verify the date and layout direction with the team as work starts. Once done, put cushions and seats back and check that the walk to the kitchen stays clear. Setup takes 30-90 minutes in most cases. Pay a 50% advance at booking and settle the rest after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Kolkata? Call Event Wala Dost on 9602060414. Service is available across Kolkata. End-of-December slots get taken quickly, so it is smart to confirm early."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we keep the TV visible for the countdown?",
+        "answer": "Switch the screen on and note the full viewing zone. Include the TV in your room photo so the setup stays clear of it."
+      },
+      {
+        "question": "Can guests on the side sofa see the clock or date?",
+        "answer": "Look from both ends of your seating layout and place the largest numbers where every side has a clear view."
+      },
+      {
+        "question": "How should I decorate a narrow, passage-like living room?",
+        "answer": "Run a shallow curve of colour across the shorter end wall and leave both long sides open for walking. Take group photos from the far end to make use of the full depth."
+      },
+      {
+        "question": "How do I pick one spot everyone at home can see?",
+        "answer": "Click one photo from the entry and another from the main seating spot, then choose the wall that looks tidy in both without interrupting people walking past."
+      },
+      {
+        "question": "How can we weave in a family inside joke?",
+        "answer": "Write a favourite family phrase on a card and pass it around during portraits so each person can add a bit of fun."
+      },
+      {
+        "question": "Where should bags and winter coats go?",
+        "answer": "Click a wide shot of the empty room first to pick a neat corner away from the camera, then check again after the first few guests arrive."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Kolkata",
+        "href": "/kolkata"
+      },
+      {
+        "title": "Custom Theme Decoration in Kolkata",
+        "href": "/kolkata/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-kolkata",
+      "new-year-decoration-in-kolkata",
+      "new-year-decoration-price-in-kolkata",
+      "office-new-year-decoration-in-kolkata"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-mumbai",
+    "title": "New Year Party Decoration at Home in Mumbai",
+    "excerpt": "New Year Party Decoration at Home in Mumbai for 31 December 2026. Plan a games night with 12 ideas, prices and setup tips.",
+    "category": "Mumbai New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year party balloon decoration at home in Mumbai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Party Decoration at Home in Mumbai | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Mumbai for 31 December 2026. Plan a games night with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in mumbai",
+      "new year decoration Mumbai",
+      "new year balloon decoration Mumbai",
+      "Event Wala Dost Mumbai"
+    ],
+    "introduction": "In a city flat, the dining table rarely does just one job. One hour it holds dinner bowls, and the next it turns into the card and board-game arena—meaning any centrepiece has to be cleared away fast. Put the festive colour on the wall behind the players instead so you move straight from plates to playing cards without shifting a thing. When planning New Year party decoration at home in Mumbai for a games night on 31 December 2026 to welcome 2027, treat these twelve cherry red and cream ideas as choices. Pick one hero spot for your main pictures first, then see if the room needs anything more.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-mumbai",
+        "heading": "12 New Year decoration ideas in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "1. Twin bookends on a plain wall: Stand two matching balloon clusters with cream touches at opposite ends of an empty wall so the centre stays clean for group shots or the game table. Adding a subtle playing card detail ties nicely into the evening theme. Judge the balance from the doorway where guests walk in.",
+          "2. Compact doorway crown: Picture this in one shade first, then outline with cream. Centre a neat spray of balloons high above an interior doorway so the entry looks festive without using a bit of floor space. Keep light switches and door handles completely easy to reach.",
+          "3. LED name board with a soft curve: Frame a compact LED board with a gentle balloon curve at one end, keeping cream as the base shade and cherry red at the edges so the glowing words stand out clearly. Preview the wording on a small phone screen to check letter readability.",
+          "4. Starry fairy-light backdrop: Tuck small cream balloon bunches between vertical rows of fairy lights so the open gaps sparkle like a night sky. Check how your everyday lamps affect the glow first, and preview faces on your phone before turning room lights low.",
+          "5. Two-row 2027 for slim walls: Using roughly equal parts cherry red and cream, stack 20 above 27 in a crisp square block so the year sits easily on a narrow wall. Step back until all four numbers fit neatly in a vertical phone shot.",
+          "6. Photo map of 2026 moments: Pick a wall where relatives can chat between game rounds. Draw a winding trail linking favourite prints from 2026, marking stops with tiny cherry red balloon pairs. Leave a pen and blank cards nearby so guests can add a line if they want.",
+          "7. Three floating garland islands: Look at your main wall from your favourite chair, then split a balloon garland into three loose clusters with cream highlights and small air gaps between them. The eye bridges the space nicely, and on a shorter wall you can simply keep both ends tighter.",
+          "8. Small 2026 page beside a bold 2027 display: Place 2026 on a modest paper sheet next to a bigger balloon display for 2027 so the year feels ready to turn over. Ask one friend to pause the games before midnight and lead the countdown so everyone starts together.",
+          "9. Split-top arch in cream: Let cream carry the look and leave a clean gap right at the top centre of an arch so a patch of wall or ceiling peeks through between the two halves. Walk to the far side of the room to check the curve.",
+          "10. Toast backdrop in cherry red and cream: Place a star of balloon clusters behind whoever kicks off the midnight toast, using cherry red along the outline. Step back a little and the speaker gets an obvious focal spot. Check the sightline once everyone is seated.",
+          "11. Vertical balloon curtain in cream: Hang vertical strips of cream balloons roughly a handspan apart, with a few cherry red accents so they pop cleanly against the wall. Leave spare plain background along both edges for friends who lean into group pictures.",
+          "12. Evenly spaced polka dots: Dot single round balloons evenly over a plain wall for a crisp, oversized wrapping-paper feel. Check the shades beside your curtains first, and click a quick sample picture next to your party outfit so nothing clashes."
+        ]
+      },
+      {
+        "id": "pricing-for-new-year-party-decoration-at-home-in-mumbai",
+        "heading": "Pricing for New Year party decoration at home in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost keeps packages straightforward: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "If you discuss several options before booking, write down the exact version you agree on and verify the final figure against it before paying. Ask which items are included before deciding, since these twelve ideas are for inspiration."
+        ]
+      },
+      {
+        "id": "preparing-your-flat-for-setup",
+        "heading": "Preparing your flat for setup",
+        "level": 2,
+        "paragraphs": [
+          "Point out switches, shelves, and doors that need to stay free before work starts, and view the planned layout from across the room. Afterwards, set seats back and double-check the kitchen walkway. Allow 30-90 minutes for setup in most cases. Booking takes a 50% advance, with the rest paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Mumbai? Call Event Wala Dost on 9602060414. Service is available across Mumbai. Late December fills up quickly in the city, so booking ahead keeps your preferred hour open."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can I appear in the video while my phone records?",
+        "answer": "Rest the phone on a steady stand and shoot a short test clip first to verify framing and sound before joining the group."
+      },
+      {
+        "question": "What if extra relatives need chairs?",
+        "answer": "Keep a clear strip along one side where spare seats can slide in easily while leaving a clear exit for people at the ends."
+      },
+      {
+        "question": "How do I carry the same feel into the dining space?",
+        "answer": "Repeat one main shade or a smaller version of the same shape in the dining room—that simple link is usually plenty."
+      },
+      {
+        "question": "Can our whole family fit in one shot?",
+        "answer": "Seat one row in front and stand the next row right behind, angling people at both ends slightly forward if space is snug."
+      },
+      {
+        "question": "What simple keepsake can we create during the night?",
+        "answer": "Set out one sheet near the display for guests who want to sign it, keeping it optional. Snap a photo of it at the end and write the date before saving it with your pictures."
+      },
+      {
+        "question": "What details should I send about my flat?",
+        "answer": "Share the date, city, room photo, and ready time, plus one reference image with your favourite part circled and any building rules on entry or wall fixing."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Mumbai",
+        "href": "/mumbai"
+      },
+      {
+        "title": "Custom Theme Decoration in Mumbai",
+        "href": "/mumbai/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-mumbai",
+      "new-year-decoration-in-mumbai",
+      "new-year-decoration-price-in-mumbai",
+      "office-new-year-decoration-in-mumbai"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-noida",
+    "title": "New Year Party Decoration at Home in Noida",
+    "excerpt": "New Year Party Decoration at Home in Noida for 31 December 2026. Plan a children’s countdown with 12 ideas, prices and setup tips.",
+    "category": "Noida New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Noida",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Party Decoration at Home in Noida | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Noida for 31 December 2026. Plan a children’s countdown with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in noida",
+      "new year decoration Noida",
+      "new year balloon decoration Noida",
+      "Event Wala Dost Noida"
+    ],
+    "introduction": "Staying awake till midnight is a big ask for young kids, so plenty of households hold a fun practice countdown before bedtime. Place 2027 low enough for children to spot clearly and click your main family photos while everyone is still fresh and full of energy. When planning New Year party decoration at home in Noida for a children's countdown on 31 December 2026 welcoming 2027, begin with the room where everyone naturally hangs out. A wall that looks cheerful from the sofa usually works just as well for portraits. Here are twelve bright sky blue and yellow ideas.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-noida",
+        "heading": "12 New Year decoration ideas in Noida",
+        "level": 2,
+        "paragraphs": [
+          "1. Ten-bunch countdown strip in yellow: Line up ten yellow balloon clusters from large down to small along a wall, adding a few sky blue balloons so the contrast pops. Kids love pointing down the row as the count drops from ten to one. Grab one calm group photo before everyone throws their hands up.",
+          "2. Bright-side bunch with a paper sun: Pair a tall balloon bunch accented in sky blue with the brighter half of the room while leaving the other side calm for relaxed shots. A smiling paper sun fits a kids' evening right away. Check faces on your phone screen before dimming the lights.",
+          "3. Spaced 20 and 27 numbers: Leave about a finger's width between 20 and 27 using an even blend of sky blue and yellow so the year reads crisply even against a busy wall. Glance from a couple of angles to make sure room lights do not cast glare across a digit.",
+          "4. Quilt-style patchwork wall: Group balloons into varied square and rectangular blocks with sky blue highlights so the wall looks like a cheerful quilt. Compare the colours beside your curtains first, and keep the layout simple enough to sketch quickly on paper.",
+          "5. Two-seat portrait frame: Pick a spot where you can keep an eye on the kids and set two chairs close together under an upside-down U of balloons with yellow touches. It creates an easy seated photo corner—just use the nearest plain wall if the background looks crowded.",
+          "6. LED name board with a soft curve: Frame a short LED board with a balloon curve at one end so the glowing letters have room to stand out. Pick a phrase your whole family knows by heart, and double-check the spelling and year before confirming.",
+          "7. Corner folding fan: An empty stretch next to a bookcase works great here. Spread three balloon strands with sky blue highlights upward from one low point so a bare corner opens like a paper fan. Check from the side so the shape does not feel bulky.",
+          "8. Sky blue waterfall edge: Run a fuller sky blue garland down one side of the wall with light yellow accents along the edge, tapering it gradually so the final balloons look like falling water drops. On a shorter wall, simply tighten the tail end.",
+          "9. Framed photo inside a balloon ring: Hang one small framed family print right in the middle of a balloon circle so an older snapshot becomes part of your new 2027 photos. Choose a spot where relatives can look together, using extra prints you can happily gift if asked.",
+          "10. Open-sided photo wall: Mark only the top and bottom edges of your photo spot with balloons in sky blue and yellow, outlining in sky blue. Guests—especially active kids—can walk in from either side, with spare plain wall left for anyone leaning into the frame.",
+          "11. Slanted rising arch in sky blue: Let sky blue carry the main shape by starting low on the left and lifting just past eye level on the right so the tallest point sits over the group. A clean wall behind the arch keeps the outline crisp.",
+          "12. High doorway crown: Picture this in one shade first, then outline with yellow. Centre a compact balloon spray high over an inside doorway so the entrance feels festive without stealing play space on the floor. Step out and walk back in to see what grabs your eye first."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-party-decoration-at-home-in-noida",
+        "heading": "What to budget for New Year party decoration at home in Noida",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost keeps package rates simple: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep a brief checklist handy during booking and tick off only the items confirmed for your chosen tier. Check what is included before finalising, as the designs above are for inspiration."
+        ]
+      },
+      {
+        "id": "preparing-your-home-for-setup",
+        "heading": "Preparing your home for setup",
+        "level": 2,
+        "paragraphs": [
+          "Pick one person at home to let the team in and answer quick questions. Verify where the main display goes before work begins, then move chairs back and check the kitchen path once done. Most home installations finish inside 30-90 minutes. Booking asks for a 50% advance, and you clear the rest once work wraps up."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Noida? Call Event Wala Dost on 9602060414. Service is available across Noida. New Year Eve slots fill fast across December, so reserving ahead is the safest bet."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we get a clean family photo before food comes out?",
+        "answer": "Choose a clear slot when everyone has free hands and invite guests to arrive a little before photo time."
+      },
+      {
+        "question": "How can I describe my room if I have no sample photo?",
+        "answer": "Share the occasion, preferred colours, and approximate group size—even a quick hand sketch is enough to start."
+      },
+      {
+        "question": "Where do the 2027 numbers sit in a low-ceiling room?",
+        "answer": "Spread the decoration sideways along the wall instead of building high, keeping comfortable clearance above people's heads."
+      },
+      {
+        "question": "Should we decorate behind the sofa or by the dining table?",
+        "answer": "Have a friend stand in front of both walls and shoot two photos from the same distance, picking the one with brighter faces and fewer distractions."
+      },
+      {
+        "question": "Can I choose a package from one saved party photo?",
+        "answer": "Treat a saved image as a starting point and get a written summary of what your chosen tier covers in your room."
+      },
+      {
+        "question": "How should we handle apartment society entry rules?",
+        "answer": "Confirm gate procedures with your building management beforehand, pass instructions to the team before fixing the slot, and keep the gate contact handy."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Noida",
+        "href": "/noida"
+      },
+      {
+        "title": "Custom Theme Decoration in Noida",
+        "href": "/noida/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-noida",
+      "new-year-decoration-in-noida",
+      "new-year-decoration-price-in-noida",
+      "office-new-year-decoration-in-noida"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-pune",
+    "title": "New Year Party Decoration at Home in Pune",
+    "excerpt": "New Year Party Decoration at Home in Pune. Explore 12 ideas including two seats on a night train, plus package prices and setup tips for 2027.",
+    "category": "Pune New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Party Decoration at Home in Pune | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Pune. Explore 12 ideas including two seats on a night train, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "new year party decoration at home in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "A long flat window looks wonderful all afternoon, then turns into a giant mirror the moment night falls on 31 December 2026, reflecting every stray plate you thought you hid behind the camera. Working with that glass instead of fighting it makes hosting far easier as you welcome 2027. If New Year Party Decoration at Home in Pune is on your list, starting with a cosy window seat for two gives the room an instant focal point. Here are twelve gentle, stylish ideas in dusty rose, gold, and white suited for an intimate flat celebration.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. A ribbon of bubbles against white: Curve little groups of round white balloons in a loose, airy wave, leaving small pauses between clusters like notes in a song and placing the fullest cluster at the highest dip. In a snug living room, run this wave cleanly above a low sofa back.",
+          "2. Two halves of 2027 in dusty rose and gold: Place the first two year digits together and give the last two their own matching block in dusty rose and gold along the same line. Keep a familiar piece from your flat, like a framed print or cosy cushion,inside the shot so portraits feel personal.",
+          "3. Two seats on a night train: Border one tidy section beside the window seat with a gentle curved run of balloons. Make two playful paper train tickets dated 31 December with 2027 listed as the destination, and snap a portrait of the pair gazing outside as though the night train just pulled out.",
+          "4. A pleated rosette in dusty rose and white: Accordion-fold a strip of paper and fan it open behind a soft balloon cluster, letting dusty rose carry the main shapes while crisp white picks out small accents. Turn the centre into a mini award for the funniest story of the year, echoing that paper fold on your snack labels.",
+          "5. Dusty rose and white for a wishbone curve: Start with one solid strand of dusty rose and white balloons and split it neatly into two equal branches, dedicating each tip to a separate wish for 2027. Keep pathways toward the bedrooms clear for anyone heading to bed early.",
+          "6. The midnight bell against gold: Shape a curved top widening gently into a fuller base row of balloons over warm gold, hanging one small round drop underneath like a clapper. If the main window wall is tight, a smaller version fits easily into the unused patch beside your curtains.",
+          "7. A turning pinwheel in dusty rose with a hint of gold: Sweep four short dusty rose balloon arms curving in the same direction around a tidy centre touched with gold. Clear everyday knick-knacks off the nearest wall shelf beforehand so the soft shades stay clean in photos.",
+          "8. A drifting kite with touches of white: Cluster four balloon groups around a paper diamond with a curling string of tiny bows touched with white, writing one wish for 2027 on each bow. Switch off harsh ceiling tubes and test the wall under a warm reading lamp to see how calmly it photographs.",
+          "9. A cloud and raindrops with dusty rose accents: Gather pale balloons into a soft cloud with paper raindrops hanging below in dusty rose and gold. Sketching a quick colour balance first helps pick the right proportions. Write something you hope to learn in 2027 on one drop, and keep handbags stored away from the photo spot.",
+          "10. Dusty rose and gold for a sparkler in paper: Anchor a compact central cluster of dusty rose and gold balloons and fan slim card strips outward like a bright sparkler. Name each burst after a happy moment from the old year, and sit at the dining table to test how it reads over dinner plates.",
+          "11. A trail of footprints with touches of gold: Pair a larger oval dusty rose balloon with tiny circles to suggest a first footprint stepping into January, tilting the second print slightly outward and echoing gold accents near the base. Placed behind a favourite armchair, this gives solo guests a ready photo spot.",
+          "12. A record sleeve against dusty rose: Draw thin grooves on a dark paper disc and edge one corner with mixed-size bubbles against dusty rose, writing your favourite midnight track onto the centre label. Double-check that guests can still walk easily to the kitchen while someone poses nearby."
+        ]
+      },
+      {
+        "id": "choosing-a-package-for-new-year-party-decoration-at-home-in-pune",
+        "heading": "Choosing a package for New Year Party Decoration at Home in Pune",
+        "level": 2,
+        "paragraphs": [
+          "Use these numbers as a rough guide for a window-seat setup. Walk through the layout with Event Wala Dost first, mentioning any paper tickets or small items you plan to prep at home, and confirm exact items and total cost together.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirm your booking with a 50% advance and pay the rest after setup finishes. The team serves flats and homes across Pune. Share the width of your window seat when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-home",
+        "heading": "How setup works at home",
+        "level": 2,
+        "paragraphs": [
+          "Take a quick phone video walking through your living room and share it with the team. Confirm your colours, layout, and arrival window, and ensure someone is home to guide decorators to the exact wall.",
+          "Pull one curtain partly across the glass to block busy indoor reflections, keep space open on the window seat for two, and test a side-angle shot. Most setups wrap up in 30-90 minutes, leaving time for one final check before guests arrive."
+        ]
+      },
+      {
+        "id": "save-your-party-date",
+        "heading": "Save your party date",
+        "level": 2,
+        "paragraphs": [
+          "For New Year Party Decoration at Home in Pune, call Event Wala Dost on 9602060414 and share the look you want. Reserve early because late-December dates fill up rapidly. Ask about two seats on a night train or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I hide the kitchen reflection?",
+        "answer": "Draw the curtain over the busiest stretch of glass and step slightly sideways with your phone camera until glare disappears."
+      },
+      {
+        "question": "Can two people fit in a window portrait?",
+        "answer": "Yes, try sitting angled slightly toward one another with one person sitting a little closer to the lens."
+      },
+      {
+        "question": "Where do the numbers go near a window?",
+        "answer": "Place 2027 on the solid side wall beside the glass so the digits stay sharp instead of vanishing into the dark sky outside."
+      },
+      {
+        "question": "Should I leave a reading lamp on?",
+        "answer": "Check the glass through your camera screen first and switch the lamp off if it creates a bright hotspot."
+      },
+      {
+        "question": "What about the window latch?",
+        "answer": "Leave handles and locks completely unobstructed by anchoring all balloon pieces strictly to the adjacent solid wall."
+      },
+      {
+        "question": "Can we take pictures before sunset too?",
+        "answer": "Yes, face toward the window for flattering natural daylight while keeping the decorated side wall neatly behind you."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "office-new-year-decoration-in-pune",
+      "terrace-new-year-party-decoration-in-pune",
+      "new-year-backdrop-decoration-in-pune",
+      "new-year-balloon-arch-decoration-in-pune",
+      "new-year-balloon-decoration-ideas-in-pune",
+      "new-year-decoration-for-house-party-in-pune"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-sikar",
+    "title": "New Year Party Decoration at Home in Sikar",
+    "excerpt": "New Year Party Decoration at Home in Sikar for 31 December 2026. Plan a courtyard dinner with 12 ideas, prices and setup tips.",
+    "category": "Sikar New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-08.webp",
+    "imageAlt": "New Year party balloon decoration at home in Sikar",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "New Year Party Decoration at Home in Sikar | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Sikar for 31 December 2026. Plan a courtyard dinner with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in sikar",
+      "new year decoration Sikar",
+      "new year balloon decoration Sikar",
+      "Event Wala Dost Sikar"
+    ],
+    "introduction": "At a courtyard home in winter, everyone loves eating outside early in the evening, then drifting into the warmest indoor room once the night cools down. Putting your main decoration where both spots can see it saves shifting anything later. If you are planning New Year party decoration at home in Sikar for a courtyard dinner on 31 December 2026 welcoming 2027, leave a small clear gap where two guests can pause for a photo while someone walks past. Here are twelve pale gold and maroon ideas built for cosy hosting.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-sikar",
+        "heading": "12 New Year decoration ideas in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "1. Turning the page to 2027 with maroon touches: Place 2026 on a small paper page right next to a larger balloon setup for 2027, using maroon accents and a cream rosette to fit a warm courtyard dinner. Decide beforehand which way everyone will look when the countdown hits zero.",
+          "2. Doorway crown in pale gold: Centre a neat spray of pale gold balloons high above an inside doorway, tucking in a few maroon balloons so the colours stand out. Leave enough breathing room underneath so guests pausing to greet one another never feel crowded.",
+          "3. Rising 2027 digits on a slope: Try picturing this in one shade first, then highlight edges in pale gold. Raise each digit of 2027 slightly higher than the last so the final seven feels lively, leaving plain wall around that seven so its slope stands out clearly.",
+          "4. Cord of family memories: Clip favourite family prints onto a cord beneath a pale gold balloon border with light maroon touches at the edges. Relatives can stroll along and spot themselves—give everyone a few minutes to enjoy the wall before calling the group together.",
+          "5. Toast backdrop with maroon accents: Pick a wall where you can keep an eye on the dinner gathering and build a star of balloon clusters with maroon details behind whoever leads the toast. Shift it to the nearest plain wall if your main backdrop looks busy.",
+          "6. Floating confetti scatter: Let tiny balloon clusters in pale gold and maroon drift further apart from one fuller bunch, using pale gold along the outline. Step back and it reads like confetti suspended in mid-air; slightly bigger clusters show up best in wide family photos.",
+          "7. Twisted ribbon garland: Blend pale gold and maroon evenly by winding a slender garland around a fuller main strand so both look like a twisted festive ribbon. Hold up a piece of string beforehand to judge the exact length before settling on the layout.",
+          "8. Lit wall with a clear centre: Check what your regular living room lamps already highlight, then keep the middle clear and frame the outer edges with balloons accented in pale gold so the brightest glow sits behind your guests. Keep lamp wires tucked along the wall away from feet.",
+          "9. Short LED name board: Choose a phrase your whole family knows by heart and frame a compact LED board with a balloon curve at one end accented in pale gold. Leave clean blank wall on both ends of the wording so letters stay readable.",
+          "10. Diagonal photo wall behind the sofa: The wall behind the sofa suits two-row family shots once everyone moves indoors. Divide it diagonally with a trail of small balloons so each half gets its own colour patch. Hold up a plain shirt to test how strong the pattern looks on camera.",
+          "11. Tall column paired with a low bunch: A spare stretch beside a bookcase works well for placing a tall balloon column on one side and a knee-high bunch on the opposite side. The jump in height draws an easy line across portraits, and a clean wall keeps the outline sharp.",
+          "12. Split-crown arch in pale gold: Let pale gold lead and leave a neat gap right at the top centre of an arch so a glimpse of ceiling shows between the two halves. A plain wall beyond the arch makes both curves stand out cleanly."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-new-year-party-decoration-at-home-in-sikar",
+        "heading": "What to budget for New Year party decoration at home in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three straightforward tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Close-up phone photos rarely show how wide a display actually runs, so ask for the proposed size in writing. Check which details are included before choosing, and treat the twelve examples above as inspiration."
+        ]
+      },
+      {
+        "id": "preparing-your-home-for-setup",
+        "heading": "Preparing your home for setup",
+        "level": 2,
+        "paragraphs": [
+          "Show the team which paths will stay busy during dinner and keep the chosen wall clear until setup finishes. Afterwards, put chairs back and check that the kitchen route stays wide open. Expect the decoration work to take around 30-90 minutes. You confirm with a 50% advance and settle the remaining balance after completion."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Sikar? Call Event Wala Dost on 9602060414. Service is available across Sikar. December bookings move fast, so calling early gives you the best shot at your preferred time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Will a short curve above the sofa look odd?",
+        "answer": "No—a shorter design looks balanced when it ends along a natural line in the room. Judge the proportion from the main entrance."
+      },
+      {
+        "question": "Can Happy New Year and 2027 fit on one wall?",
+        "answer": "Keep the wording brief so the numbers take more space, and read both from across the room. If the wall looks tight, put the greeting on a separate card."
+      },
+      {
+        "question": "How can relatives share New Year wishes privately?",
+        "answer": "Put folded paper slips and a small bowl well away from the photo queue so people can write comfortably in private."
+      },
+      {
+        "question": "How can we click each family unit quickly?",
+        "answer": "Keep the camera in one steady spot, call groups in a simple order, and keep one chair ready for elders or anyone who wants to sit."
+      },
+      {
+        "question": "What can we do with old family snapshots?",
+        "answer": "Pick a small set around one shared theme, jot dates underneath, and check that everyone in the photos is happy to have them displayed."
+      },
+      {
+        "question": "What should we film during the evening?",
+        "answer": "Record a few calm seconds of the empty setup, add arrival clips, and finish with the countdown and close-up reactions as 2027 begins—keeping your phone oriented the same way throughout."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Sikar",
+        "href": "/sikar"
+      },
+      {
+        "title": "Custom Theme Decoration in Sikar",
+        "href": "/sikar/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-sikar",
+      "new-year-decoration-in-sikar",
+      "new-year-decoration-price-in-sikar",
+      "office-new-year-decoration-in-sikar"
+    ]
+  },
+  {
+    "slug": "new-year-party-decoration-at-home-in-udaipur",
+    "title": "New Year Party Decoration at Home in Udaipur",
+    "excerpt": "New Year Party Decoration at Home in Udaipur for 31 December 2026. Plan an overnight house party with 12 ideas, prices and setup tips.",
+    "category": "Udaipur New Year Party Ideas",
+    "featuredImage": "/images/blog/new-year-decoration-05.webp",
+    "imageAlt": "New Year party balloon decoration at home in Udaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "6 min read",
+    "seoTitle": "New Year Party Decoration at Home in Udaipur | 2027 Ideas",
+    "metaDescription": "New Year Party Decoration at Home in Udaipur for 31 December 2026. Plan an overnight house party with 12 ideas, prices and setup tips.",
+    "keywords": [
+      "new year party decoration at home in udaipur",
+      "new year decoration Udaipur",
+      "new year balloon decoration Udaipur",
+      "Event Wala Dost Udaipur"
+    ],
+    "introduction": "Friends staying over rarely arrive light—bags, jackets, and snack boxes pile up fast. Pick a neat drop zone for luggage first before choosing your photo corner so the living room stays tidy all evening. When planning New Year party decoration at home in Udaipur for an overnight party on 31 December 2026 welcoming 2027, test your wall with a chair and a friend first so you see what stays visible on camera. Here are twelve lavender and deep blue ideas.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-udaipur",
+        "heading": "12 New Year decoration ideas in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. Music corner with a deep blue finish: Draw a bold musical note on paper and anchor its base with a round cluster of balloons accented in deep blue, topping it off with a crisp white moon for an overnight house-party vibe. Everyone knows straight away where to gather when the first playlist kicks off—just use the nearest plain wall if your backdrop feels cluttered.",
+          "2. Bright-centre wall with lavender borders: Check how your everyday household lamps wash light across the room first. Leave the middle of a lit wall open and gather balloons accented in lavender along the outer frame so soft glow lands right behind your friends. Keep bright bulbs out from behind the camera so nobody casts a heavy shadow.",
+          "3. Slim doorway outline between rooms: If you have a clean archway linking your living and dining rooms, trace the outer edge of the frame with a slim ribbon of balloons featuring lavender highlights. The opening keeps its familiar shape while looking celebratory, and a plain wall visible beyond the frame makes the outline read sharply.",
+          "4. Spaced 20 and 27 numbers: Find a stretch of wall where your whole group can stand next to the year, leaving about a finger's gap between 20 and 27 so the digits stay sharp even against a lively background. Ask a friend to pose first so you can judge where people's heads sit.",
+          "5. Framed snapshot inside a balloon ring: Tuck one small framed photograph inside a neat ring of lavender and deep blue balloons, outlining the shape in lavender. Step back a few feet and the older memory naturally joins your fresh New Year pictures. Hang any accompanying paper pieces at a comfortable reading height.",
+          "6. Ten-cluster midnight strip in lavender: Put lavender at the forefront by lining up ten balloon bunches from biggest down to smallest along one wall. Friends can point down the row during the last ten seconds—assign one person to call the countdown so everyone begins in sync.",
+          "7. Gently curved paper greeting: Suspend a paper banner in a light curve with balloon bunches at both ends, using deep blue as the main colour and lavender along the borders so the wording appears to float over the group. Read the text from the farthest row of chairs to be sure it stays crisp.",
+          "8. Three floating garland islands: Blend deep blue and lavender evenly and break a standard garland into three loose clusters with small gaps of wall between them. Your eye completes the line automatically—sketch the curve lightly with your finger on a phone photo of the wall before confirming.",
+          "9. High doorway spray with lavender trim: Picture a single shade first, then sharpen the border with lavender. Centre a neat spray of balloons high over an interior doorway so the entry looks festive while leaving every inch of floor free. Test the doorway with one friend walking in and another heading out.",
+          "10. Open-sided sofa backdrop: The wall behind the sofa works well for two-row group photos. Frame only the top and bottom edges in lavender and deep blue so friends can step in easily from either side. Hold up a plain shirt to check how crisp the contrast looks on your phone.",
+          "11. Vertical exclamation mark in lavender: Run a straight vertical strip of lavender balloons with a crisp gap above one single round balloon underneath—almost like festive punctuation—tucking in a few deep blue accents for contrast. Peek from the side to confirm the piece does not stick out too far.",
+          "12. Evenly spaced wall polka dots: Dot single round balloons evenly over a blank wall for a bold wrapping-paper effect. Compare the colours beside your curtains first, and switch a test photo to black and white to see whether the tones carry strong contrast."
+        ]
+      },
+      {
+        "id": "budget-guide-for-new-year-party-decoration-at-home-in-udaipur",
+        "heading": "Budget guide for New Year party decoration at home in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost keeps pricing transparent across three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Begin with the actual wall space you have, check how much of your saved reference fits comfortably, and get a confirmed figure for that exact version. Ask which pieces are included before deciding, since the examples above are for inspiration."
+        ]
+      },
+      {
+        "id": "preparing-your-house-for-setup",
+        "heading": "Preparing your house for setup",
+        "level": 2,
+        "paragraphs": [
+          "Clear the target wall before the team arrives and point out the closest entry door, then walk through the exact placements together. Once work ends, pull seats back in place and verify that the kitchen walkway stays open. Setup usually runs 30-90 minutes, with a 50% advance at booking and the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Planning New Year party decoration at home in Udaipur? Call Event Wala Dost on 9602060414. Service is available across Udaipur. Calendar spots for 31 December run out early, so locking your booking in advance pays off."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do the balloons need to match every curtain and cushion?",
+        "answer": "Not at all. Pick one shade you love and pair it with a second colour that contrasts cleanly, laying both side by side before locking your choice."
+      },
+      {
+        "question": "Can I keep cooking dinner while setup happens?",
+        "answer": "Let the team know what else will be going on during that slot—closing an adjoining door helps keep kitchen prep and decoration work comfortably separate."
+      },
+      {
+        "question": "Can elders remain seated in their chairs for portraits?",
+        "answer": "Take one seated test photo and one standing shot in the same spot, then keep the main detail where it stays clear in both. Side elements usually work well at either height."
+      },
+      {
+        "question": "What if we push furniture aside for music later?",
+        "answer": "Check how far chairs will slide once people stand up and leave extra breathing room along the edges so chairs pushed back after dinner do not knock into the balloons."
+      },
+      {
+        "question": "Which backdrop shades pair well with dark winter outfits?",
+        "answer": "Keep lighter tones near the edges around shoulder height and test the look beforehand by draping a dark jacket over a chair."
+      },
+      {
+        "question": "How do I stop my phone from showing in a wall mirror?",
+        "answer": "Look through your camera while a friend walks across the room; shifting to a neighbouring side wall often gives you a much cleaner angle."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Udaipur",
+        "href": "/udaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Udaipur",
+        "href": "/udaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-udaipur",
+      "new-year-decoration-in-udaipur",
+      "new-year-decoration-price-in-udaipur",
+      "office-new-year-decoration-in-udaipur"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-ahmedabad",
+    "title": "Office New Year Decoration in Ahmedabad",
+    "excerpt": "Office New Year Decoration in Ahmedabad. Explore 12 ideas including a year in meeting notes, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Ahmedabad | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Ahmedabad. Explore 12 ideas including a year in meeting notes, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "office new year decoration in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "A long boardroom table works great for laying out lunch boxes, yet it turns team photos awkward on 31 December 2026 because whoever sits at the far end looks half a room away. Planning your backdrop around that table shape solves the problem before snacks even arrive. For Office New Year Decoration in Ahmedabad, designing around a boardroom team lunch gives everyone an easy spot to celebrate the welcome to 2027. Here are twelve clean, workplace-friendly ideas in steel blue, gold, and white.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. A pair of bookends in white and steel blue: Build two upright white and steel blue balloon clusters with matching rounded tops framing a short greeting. Put Goodbye December before twelve, then switch to Hello January after. Keep it positioned where colleagues can step into a group shot without forcing neighbours away from their desks.",
+          "2. A year in meeting notes: Write a lighthearted three-point agenda covering lunch, laughter, and the final team picture, framed beneath a neat arc of steel blue balloons along the short end of the boardroom. Check off that final item right as everyone lines up together.",
+          "3. Gold and steel blue for two halves of 2027: Keep rich gold heavier along the lower stretch and introduce steel blue slightly higher up, splitting 20 and 27 into two neat side-by-side blocks. Test your office camera angle early so the year reads well in videos, and pose two teammates pointing to each half.",
+          "4. A folded envelope in steel blue and gold: Sketch an open paper envelope flap so clusters of small steel blue and gold balloons seem to float upwards out of it. Ask colleagues for a witty opening line for a letter to themselves next December, placing the display away from the pantry tea queue.",
+          "5. A row of pearls with touches of white: Hang nearly equal-sized balloons accented in clean white along a soft curve like a classic necklace. Mount it well away from the boardroom screen so the final year-end presentation runs without a hitch.",
+          "6. A film reel in steel blue and white: Frame a horizontal line of square team snapshots trimmed with tiny dark paper tabs and round steel blue and white balloon ends, leaving the last square blank for tonight's photo. Let departments pitch a short caption line and vote on the winner.",
+          "7. White and steel blue for a cluster of planets: Space mixed-size white and steel blue balloons along a gently curved paper orbit circling a central sun. Snap one wide test frame with two rows of teammates standing before locking in the final height.",
+          "8. A sparkler in paper against steel blue: Form a compact balloon centre against steel blue and extend thin card strips of varying lengths outward like a sparkler flash. Placing this in a shared office lounge lets staff grab quick photos between work calls.",
+          "9. A falling star with touches of steel blue: Start with a bold foil star and trail smaller balloons diagonally down, setting solid blocks of gold right beside steel blue. Add a team wish for 2027 along the path and test how cleanly it photographs under regular office tube lights.",
+          "10. A slice of citrus with gold accents: Shape a bright balloon semicircle with crisp paper spokes accented in gold, adding a tiny card asking teammates to name the first meal they crave in January. A scaled-down version easily marks the meeting point for the first office group shot.",
+          "11. A pile of presents against white: Draw stacked gift boxes on plain card against crisp white, topping every box with paired balloon ribbon loops and one wish for the coming year. Check how the corner looks from reception if clients or visitors will still walk in that afternoon.",
+          "12. A city after dark with steel blue accents: Cut uneven dark rooftops below pale moon-like balloons, mixing smooth steel blue finishes with small gold details and adding 1 January beneath the skyline. Double-check backgrounds for whiteboards holding client notes before posting any team snaps."
+        ]
+      },
+      {
+        "id": "planning-the-cost-of-office-new-year-decoration-in-ahmedabad",
+        "heading": "Planning the cost of Office New Year Decoration in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Before settling on a package for a boardroom team lunch, show Event Wala Dost which part of the setup matters most to your office. Treat these twelve ideas as flexible starting points and confirm exact items and total cost for your room upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Booking requires a 50% advance, with the remaining balance payable after work is done. You can book across Ahmedabad. Let the team know exactly when the boardroom is free while discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-office",
+        "heading": "How setup works at the office",
+        "level": 2,
+        "paragraphs": [
+          "Call with your target ready time and describe the space, sending a phone photo showing doors, screens, and tables. Agree on the layout, arrange office entry passes if needed, and keep the room free while decorators work.",
+          "Place the main greeting on the shorter wall and plan a secondary angle along the wider side, keeping chairs easy to slide back for group frames. Most setups take 30-90 minutes, leaving room for a test photo before lunch starts."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "For Office New Year Decoration in Ahmedabad, call Event Wala Dost on 9602060414 with your date and office venue. Office dates in December get booked quickly, so confirm your slot early. Ask about a year in meeting notes or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which boardroom wall works for a lunch photo?",
+        "answer": "The shorter end wall creates a clean focal point for pictures shot straight down the length of the table."
+      },
+      {
+        "question": "How do we include people at the far end?",
+        "answer": "Take a second group shot from the wide side of the room after asking everyone to step closer together."
+      },
+      {
+        "question": "Can the presentation screen stay in use?",
+        "answer": "Yes, leave the screen completely unobstructed and position your New Year backdrop on a separate wall nearby."
+      },
+      {
+        "question": "What should we do with conference microphones?",
+        "answer": "Keep audio controls easy to reach and never rest food trays or balloon pieces on top of table gear."
+      },
+      {
+        "question": "When is the best break for a team shot?",
+        "answer": "Use that clean window right after the final meeting wraps up and just before lunch plates hit the table."
+      },
+      {
+        "question": "How do we avoid name cards hiding faces?",
+        "answer": "Keep folded name tents low and test the camera line from a seated eye level beforehand."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Corporate Event Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "terrace-new-year-party-decoration-in-ahmedabad",
+      "new-year-backdrop-decoration-in-ahmedabad",
+      "new-year-balloon-arch-decoration-in-ahmedabad",
+      "new-year-balloon-decoration-ideas-in-ahmedabad",
+      "new-year-decoration-for-house-party-in-ahmedabad",
+      "new-year-decoration-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-bangalore",
+    "title": "Office New Year Decoration in Bangalore",
+    "excerpt": "Office New Year Decoration in Bangalore. Explore 12 ideas including a team roll call in colour, plus package prices and setup tips for 2027.",
+    "category": "Bangalore Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Bangalore | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Bangalore. Explore 12 ideas including a team roll call in colour, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "office new year decoration in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "When an office runs on small project pods, hardly anyone sits in the same bay all day, and few wrap up at the exact same minute on 31 December 2026. Creating one inviting common photo spot gives colleagues an easy reason to drop by between calls and celebrate 2027 together. For Office New Year Decoration in Bangalore, a drop-in office gathering keeps celebrations relaxed without dragging people out of meetings. Here are twelve clean, upbeat ideas in teal, navy, and white suited for modern shared workspaces.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. A team roll call in colour: Hand each project pod a blank card to sum up their year in a single word, then line up the cards beneath a flowing teal balloon wave as teams drift in. Snap a wide photo of the finished wall for remote teammates who could not join in person.",
+          "2. The lucky seven against white: Highlight the final digit of 2027 against crisp white with a trail of balloons tracing its bold slanted stroke, letting colleagues point at the seven for their opening January portrait. Keep the view from reception neat if clients or guests visit that afternoon.",
+          "3. Teal and navy for a giant exclamation mark: Anchor a strong block of teal on one side and let deep navy balance the other, forming a tapering tall column above one round dot with We Made It printed alongside. Leave a tidy standing spot right next to it for whoever delivers the year-end thank-you note.",
+          "4. A toast in bubbles with navy accents: Outline two tilted glasses with paired navy and white balloons spaced neatly apart rising from where the rims meet, creating a natural hub for the office toast. Choose a clear stretch away from the pantry line so people carrying tea can pass freely.",
+          "5. The first sunrise in teal and white: Shape a crisp half-circle of teal and white balloons with short paper sunbeams fanning outwards and a simple hello to January written in the centre. Scan the backdrop carefully for whiteboards containing client notes before sharing team photos online.",
+          "6. Navy and white for a countdown in steps: Arrange three navy and white balloon clusters stepping neatly downwards beside paper digits 3, 2, and 1. Put it in a shared walkway nook so colleagues can jump into quick photos without interrupting nearby workstations.",
+          "7. A ribbon of bubbles in teal and white: Run a gentle wave of small teal and white balloon groups across the wall with light pauses between clusters, letting the trailing bubbles carry tiny January wishes. Ask different departments to pitch a short tagline and vote on their favourite.",
+          "8. A trail of footprints with teal accents: Pair an oval balloon with small dots to suggest a first footprint stepping into January, trimmed with teal accents and a short line below naming one small first step for 2027. Check your office camera angle to see how well it fits inside a team clip.",
+          "9. A crescent moon with touches of teal: Build a full balloon arc narrowing delicately at both ends with a tiny 2027 tucked inside. A quick rough sketch in white and teal helps keep the curve balanced. Keep the wall well clear of meeting screens so afternoon presentations stay uninterrupted.",
+          "10. A fan of colour in navy and white: Spread three tidy navy and white bands outward from a single cluster like an open hand fan, keeping lines short enough to fit cleanly in one phone shot. A compact version easily marks where teams gather for the first group portrait.",
+          "11. A border of scallops with touches of white: Join neat downward balloon curves across a wall like a festive scalloped trim touched with crisp white. Test how the colours photograph under everyday ceiling lights that will remain switched on throughout the party.",
+          "12. Dots and dashes against white: Alternate round balloons with short paper stripes in a crisp linear border against white, tucking the four digits of 2027 neatly into the spaces. Set in a common lounge, it lets small pods grab candid shots whenever a call ends."
+        ]
+      },
+      {
+        "id": "choosing-a-package-for-office-new-year-decoration-in-bangalore",
+        "heading": "Choosing a package for Office New Year Decoration in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "For a drop-in office celebration, pick one favourite idea above and a simpler second option, then review both with Event Wala Dost. Confirming exact inclusions beats guessing from a single photo alone.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Secure your office slot with a 50% advance and pay the remaining half once work ends. The team works across Bangalore. Share the time windows when colleagues will drop by while discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-office",
+        "heading": "How setup works at the office",
+        "level": 2,
+        "paragraphs": [
+          "Record a brief phone walkthrough of your chosen space and share it with the team. Confirm colours, exact details, and entry timing, and appoint one colleague on site to show decorators the right wall.",
+          "Pick a common area well away from working monitors and assign short staggered windows so teams stroll over once calls wrap. Allow 30-90 minutes for setup, then walk over to the entrance for a final look."
+        ]
+      },
+      {
+        "id": "ready-for-2027",
+        "heading": "Ready for 2027?",
+        "level": 2,
+        "paragraphs": [
+          "For Office New Year Decoration in Bangalore, call Event Wala Dost on 9602060414 and share the look you want. Book ahead because year-end office dates run out fast. Ask about a team roll call in colour or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we avoid interrupting project calls?",
+        "answer": "Keep the photo wall in a shared lounge away from work desks and let each pod stop by during breaks."
+      },
+      {
+        "question": "Can colleagues take photos without a coordinator?",
+        "answer": "Yes, circulate one quick sample shot showing where to stand and which direction to face so anyone can click away."
+      },
+      {
+        "question": "Where should visiting team members report?",
+        "answer": "Name one unmistakable landmark inside the party invite so visiting staff never waste time hunting for the spot."
+      },
+      {
+        "question": "How do we keep work screens private?",
+        "answer": "Aim the camera strictly toward a solid blank wall and scan every background before sharing photos."
+      },
+      {
+        "question": "Can a small department get its own picture?",
+        "answer": "Give each team a quick dedicated slot at the same backdrop before opening it up to mixed groups."
+      },
+      {
+        "question": "What helps afternoon and evening photos match?",
+        "answer": "Keep the camera tripod or standing spot fixed and recheck indoor lighting once daylight starts fading."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Corporate Event Decoration in Bangalore",
+        "href": "/bangalore/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "terrace-new-year-party-decoration-in-bangalore",
+      "new-year-backdrop-decoration-in-bangalore",
+      "new-year-balloon-arch-decoration-in-bangalore",
+      "new-year-balloon-decoration-ideas-in-bangalore",
+      "new-year-decoration-for-house-party-in-bangalore",
+      "new-year-decoration-in-bangalore"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-chandigarh",
+    "title": "Office New Year Decoration in Chandigarh",
+    "excerpt": "Office New Year Decoration in Chandigarh. Explore 12 ideas including a passing of the year, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Chandigarh | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Chandigarh. Explore 12 ideas including a passing of the year, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "office new year decoration in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "In shift-based offices on 31 December 2026, timing is everything: the sales staff has ten spare minutes before heading home just as the evening crew walks through the door. That brief overlap might be your single window to bring both teams into one photo welcoming 2027. For Office New Year Decoration in Chandigarh, building around a smooth shift-change gathering makes every minute count. Here are twelve sharp, dignified ideas in deep green, gold, and white suited for busy workplaces.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. A calendar page with touches of gold: Write 1 January cleanly across a sturdy square card and fix two paired balloon clusters along the top edge like binding rings, finished with touches of gold. Set in a shared lounge, it lets incoming and outgoing staff snap quick pictures between calls.",
+          "2. A passing of the year: Line up the outgoing team on the left and the incoming shift on the right of a bold central balloon knot, with both shift leads holding opposite ends of a paper 2027. Capture the whole group right during that short overlap window.",
+          "3. The year in a speech bubble against gold: Outline a generous oval around 2027 over warm gold and form a crisp pointed balloon tail aiming right toward whoever steps into frame. Place it in a shared corner where teammates can join photos without pulling colleagues away from active desks.",
+          "4. A wishbone curve in deep green and gold: Run a single deep green and gold balloon line and split it neatly into two even arms, letting one side mark a work habit to keep and the other a fresh goal for 2027. Let different departments suggest a short caption and vote on one.",
+          "5. Deep green and gold for a pocket of wishes: Blend two rich deep green shades with a touch of gold tucked in between, folding a large paper pocket with rising balloon bubbles and blank wish cards peeking above the edge. Check your office camera frame so the whole pocket shows cleanly in team clips.",
+          "6. Deep green and gold for a pleated rosette: Accordion-fold paper into a full fan set behind a deep green and gold balloon cluster. Mount it well away from boardroom screens so end-of-day reviews stay clear while teams gather nearby.",
+          "7. A ring of memories in gold and white: Arrange small printed snapshots from 2026 around a circle, filling gaps with crisp gold and white balloon pairs and labelling each print with its month. Keep the wall well clear of the pantry line so people fetching tea move freely.",
+          "8. A string of lanterns with touches of gold: Space oval balloons along a gentle dip topped with paper lantern caps and slim fringe ends, placing a thin stripe of gold across rich deep green. Test how the shades look under regular office lights that stay on through the shift.",
+          "9. A band of piano keys with gold accents: Alternate tall pale paper strips with shorter dark keys, floating round gold balloon notes right above to echo the first tune teammates want played after midnight. Check the background for whiteboards holding client notes before sharing any photos.",
+          "10. A pair of wings against white: Fan two symmetrical balloon sets outward from an open centre against crisp white with longer rows on top so colleagues can step right into the gap for a fun portrait. A compact version cleanly marks the gathering point for group shots.",
+          "11. A paper plane trail with deep green accents: Curve a dotted flight line away from a folded paper aeroplane using balloon pairs, repeating slim gold touches through deep green while aiming the plane nose into open space. Leave a clear standing spot beside it for whoever gives the thank-you speech.",
+          "12. A drifting kite in deep green and white: Cluster four deep green and white balloon groups around a tilted paper diamond with a curling tail of tiny bows as if catching wind. Keep the sightline from reception tidy if visitors still drop by that afternoon."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-office-new-year-decoration-in-chandigarh",
+        "heading": "What to budget for Office New Year Decoration in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "Jot down a quick wish list for your shift-change celebration and highlight the one piece that matters most. Share it with Event Wala Dost to confirm exact inclusions and final pricing before paying.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Set aside a 50% advance to book and pay the rest after work. Event Wala Dost serves customers across Chandigarh. Tell the team the exact overlap time between shifts when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-office",
+        "heading": "How setup works at the office",
+        "level": 2,
+        "paragraphs": [
+          "Share your date, office address, and a clear photo taken from the far wall. Once the plan is agreed, let decorators know who handles entry and keep nearby furniture in place before balloon work starts.",
+          "Shoot the combined two-shift group portrait first while everyone is present, then leave the corner open for smaller department shots later. Most setups wrap up in 30-90 minutes, leaving time for a quick test frame beforehand."
+        ]
+      },
+      {
+        "id": "before-the-guest-list-grows",
+        "heading": "Before the guest list grows",
+        "level": 2,
+        "paragraphs": [
+          "Ready to plan Office New Year Decoration in Chandigarh? Contact Event Wala Dost on 9602060414 early since December office slots book up rapidly. Ask about a passing of the year or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we fit two shifts into one frame?",
+        "answer": "Seat one tidy row of chairs in front and let standing teammates fill the gaps neatly behind them."
+      },
+      {
+        "question": "Who should coordinate the handover photo?",
+        "answer": "Assign one point person from each shift so both teams head to the exact same wall at the agreed minute."
+      },
+      {
+        "question": "What if the incoming team arrives in batches?",
+        "answer": "Take crisp smaller group photos in the exact same spot so every batch shares a matching background."
+      },
+      {
+        "question": "Can we include staff who must stay on duty?",
+        "answer": "Schedule a quick second five-minute photo break once desk coverage shifts so nobody gets left out."
+      },
+      {
+        "question": "Where should shift notices go during pictures?",
+        "answer": "Leave operational boards untouched and set your festive backdrop along a separate clean wall instead."
+      },
+      {
+        "question": "How do we stop a queue near attendance desks?",
+        "answer": "Hold the photo session in a common lounge beyond the usual swipe-in area so entry stays clear."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Corporate Event Decoration in Chandigarh",
+        "href": "/chandigarh/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "terrace-new-year-party-decoration-in-chandigarh",
+      "new-year-backdrop-decoration-in-chandigarh",
+      "new-year-balloon-arch-decoration-in-chandigarh",
+      "new-year-balloon-decoration-ideas-in-chandigarh",
+      "new-year-decoration-for-house-party-in-chandigarh",
+      "new-year-decoration-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-chennai",
+    "title": "Office New Year Decoration in Chennai",
+    "excerpt": "Office New Year Decoration in Chennai for a round of team toasts. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Chennai Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Chennai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Chennai | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Chennai for a round of team toasts. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in chennai",
+      "new year decoration Chennai",
+      "new year balloon decoration Chennai",
+      "Event Wala Dost Chennai"
+    ],
+    "introduction": "Compact office celebrations often turn out to be the warmest ones, especially when every colleague gets a moment to share a quick toast. Pick one clear spot for those short speeches first, then walk back to the very last chair to see how clearly everyone will view the speaker. If you are coordinating office New Year decoration in Chennai around a round of team toasts for New Year Eve on 31 December 2026 welcoming 2027, inspect the room under evening office lights before deciding on shades—strong tones look quite different once blinds are pulled shut. Here are twelve champagne and dark green ideas for your workspace.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chennai",
+        "heading": "12 New Year decoration ideas in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "1. Toast focal point in dark green: Let dark green anchor the speaker zone by placing a star of balloon clusters directly behind whoever leads the toasts. Shifting stray rolling chairs out of the immediate area keeps the stage tidy and easy to photograph.",
+          "2. Rising 2027 digits with a gold mic cutout: Suit a toast-themed evening by stepping each digit of 2027 slightly higher than the previous one, adding champagne highlights and a neat gold microphone cutout at the end. Have a teammate stand beside the wall first so you know where heads will sit.",
+          "3. Oversized paper speech bubble: Outline a big paper speech bubble with balloons along its curve, using dark green around the rim. From a few steps away, anyone standing underneath looks like they are calling out Happy New Year—leave blank margin at both ends of the letters so the greeting reads crisply.",
+          "4. Split-screen twin photo bays: Have two colleagues test a portrait here before the full team walks over. Divide one broad wall into two matching photo zones separated by a single balloon column accented in champagne so two teams can pose side by side in one frame, leaving extra room along both borders for anyone leaning in.",
+          "5. Bold centre stripe across a balloon wall: Blend champagne and dark green evenly and run one thick horizontal stripe straight across a wider balloon panel to carry the eye across the room. If your office already has patterned blinds or curtains, keep this on a plain stretch of wall.",
+          "6. Twelve-month highlight wall: Picture this in a single shade first, then outline with champagne. Set twelve neat paper squares in tidy rows with a balloon above each row so every square captures one team memory from 2026. Give colleagues a few relaxed minutes to browse before gathering everyone for photos.",
+          "7. Slanted rising arch: Start the arch low on the left and carry it just past eye level on the right so the peak rests above the group. Check that teammates can still walk past easily with laptop bags, and frame the top height with your tallest colleague in mind.",
+          "8. Starry fairy-light wall in champagne: Tuck small champagne balloon clusters with dark green accents between vertical strands of fairy lights so the gaps sparkle softly like stars. Shoot both a quick photo and a short video clip to check how office lighting affects the glow.",
+          "9. Beaded garland near the staff dining area: The wall beside the staff dining zone works neatly here. Alternate one larger balloon with three smaller ones along the strand so the rhythm resembles beads on a necklace—trace the line with a finger on a phone picture of the wall before finalising.",
+          "10. Twin bookend clusters in dark green: Place two matching dark green balloon groups with champagne accents at opposite ends of a plain wall so the middle remains clean for full-department photos. Ask the team how each end will stand or anchor before locking the exact spot.",
+          "11. Small 2026 page beside a bold 2027 setup: Even an afternoon office countdown can mark the close of the working day. Pair a modest 2026 paper sheet beside a larger 2027 balloon setup with champagne touches so the old year feels ready to turn over, clicking a still team photo before hands shoot up.",
+          "12. Farewell cluster facing the exit: Finish the inside wall facing the office exit with a champagne-accented balloon cluster so colleagues spot one last cheerful touch as they head home. Check the route visitors walk from reception to the gathering, testing the doorway with one person stepping in and another leaving."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-chennai",
+        "heading": "Package prices for office New Year decoration in Chennai",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three clear office tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Before asking for a quote, separate items your office already has from what you need supplied—it keeps discussions quick and transparent. Verify the agreed item list before submitting it for internal approval, as the ideas above are shared as inspiration rather than fixed package contents."
+        ]
+      },
+      {
+        "id": "organising-setup-smoothly-at-work",
+        "heading": "Organising setup smoothly at work",
+        "level": 2,
+        "paragraphs": [
+          "Factor in building security entry and moving conference chairs aside. Confirm the date digits and layout direction with the team as work begins, and ask a colleague to check the view from the back row. Installation usually takes 30-90 minutes on site. Terms are a 50% advance to confirm and the balance after the setup is finished."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Chennai. Service is available across Chennai. December dates fill fast, so book early for your preferred time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can colleagues fit 2027 into a quick phone selfie?",
+        "answer": "Position the year slightly to one side of the person holding the phone and keep the four digits tight enough to sit inside a narrow frame."
+      },
+      {
+        "question": "How do we make sure the projector screen stays unobstructed?",
+        "answer": "Switch the projector on beforehand, mark the outer borders of the projected image, keep balloons outside those edges, and check views from every chair."
+      },
+      {
+        "question": "How do we squeeze an entire department into one photo?",
+        "answer": "Arrange one seated row in front and a standing row right behind, measuring the actual width both rows need before picking the backdrop size."
+      },
+      {
+        "question": "Which short clips make a great year-end team video?",
+        "answer": "Open with a slow pan across the decorated room while it is quiet and wrap up with a lively clip of everyone cheering together."
+      },
+      {
+        "question": "Can staff continue working or eating during setup?",
+        "answer": "Talk through the floor plan with the team first; picking a separate clear zone—or keeping a nearby door shut—lets office work and decoration run side by side easily."
+      },
+      {
+        "question": "What if the snacks queue crosses the photo backdrop?",
+        "answer": "Place the serving table slightly to one side of the photo wall and walk around it as though colleagues are lined up on both sides."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chennai",
+        "href": "/chennai"
+      },
+      {
+        "title": "Corporate Event Decoration in Chennai",
+        "href": "/chennai/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-chennai",
+      "new-year-decoration-in-chennai",
+      "new-year-decoration-price-in-chennai",
+      "new-year-party-decoration-at-home-in-chennai"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-delhi-ncr",
+    "title": "Office New Year Decoration in Delhi NCR",
+    "excerpt": "Office New Year Decoration in Delhi NCR for an after-work team photo. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Delhi NCR Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Delhi NCR",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Delhi NCR | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Delhi NCR for an after-work team photo. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in delhi ncr",
+      "new year decoration Delhi NCR",
+      "new year balloon decoration Delhi NCR",
+      "Event Wala Dost Delhi NCR"
+    ],
+    "introduction": "Picture a classic year-end afternoon at work: the final client call wraps up at six, and everyone wants their first group picture by six-thirty. Choosing a spot just outside the meeting room lets setup finish quietly while normal meetings run inside. When sorting out office New Year decoration in Delhi NCR for an after-work team photo on New Year Eve, 31 December 2026 welcoming 2027, click your planning photo from the doorway instead of standing right against the wall—including the floor and nearby furniture tells you far more. Below are twelve crisp white and navy ideas.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-delhi-ncr",
+        "heading": "12 New Year decoration ideas in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "1. Doorway crown with a silver star: Centre a compact balloon spray with navy highlights high above an interior doorway and tuck in a clean silver star to tie into your after-work team photo theme. It gives the doorway a crisp festive look without blocking floor traffic—just leave room for people who stop to greet colleagues.",
+          "2. Level 2027 date line: Picture a single shade first, then outline in navy. Align the bottom edges of all four number balloons along one clean horizontal line so the different digit shapes read together as one neat year. Open your regular phone camera to verify the digits face the right way.",
+          "3. Circular white and navy photo frame: Mix white and navy in roughly equal measure and curve the lower ends of an arch inward near the floor so the gap reads like a round portrait frame. Always check top clearance with your tallest colleague in mind.",
+          "4. Short LED team greeting: A punchy office greeting looks great when shared in the staff chat later. Frame a compact LED board with a balloon curve at one end accented in navy, leaving a bit of blank wall on both sides so every letter shines clearly.",
+          "5. Tall portrait window on the wall: Have two teammates try a quick shot here before the wider department arrives. Outline a tall rectangle using four neat balloon runs with navy touches so the middle frames phone portraits naturally, clicking a test shot with two people standing slightly apart.",
+          "6. Ten-cluster end-of-day countdown: Your last ten seconds do not need to wait until midnight—they can lead right into wrap-up time. Line up ten balloon bunches accented in navy from big down to small along one wall so colleagues point along the row as the count drops, leaving space on the sides for late joiners.",
+          "7. Two-chair portrait nook: Place this close to the main gathering area so teammates on a quick tea break can hop in. Set two chairs side by side under an upside-down U of balloons for crisp seated portraits, sliding stray chairs out of the main pathway.",
+          "8. Framed team photo inside a balloon ring: Set one small framed office photograph inside a round white balloon ring edged in navy so a favourite older moment joins your 2027 album. Put a pen and a stack of spare cards nearby in case staff want to jot a quick note.",
+          "9. Crisp zigzag trail: Give a short garland two sharp turns along a plain corridor or lounge wall, outlining it in navy so the crisp bends add energy to a flat surface. A subtle angle tweak also helps steer cleanly around a wall shelf or noticeboard.",
+          "10. Bright-side accent cluster in white: Let white take centre stage by standing a tall balloon bunch on the brighter side of the room while leaving the other side simpler for relaxed portraits. Check the balance after dusk with your everyday office lights turned on.",
+          "11. Navy polka dots with white pops: Space single round navy balloons evenly over a blank wall, mixing in a few white ones for crisp contrast that feels like oversized wrapping paper. Keep this on an uncluttered surface if the office already has patterned blinds.",
+          "12. Tall column beside a low bunch: Stand a high balloon column on one side and a knee-high cluster on the opposite side so the sharp height shift leads the eye straight across portraits. Keep the arrangement away from office signs people need to read, using a clean wall so the outline reads clearly."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-delhi-ncr",
+        "heading": "Package prices for office New Year decoration in Delhi NCR",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three clear tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Whenever several design options get discussed internally, write down the exact version your team selects and check the final quote against it before paying or seeking approval. The twelve ideas above are for inspiration rather than fixed package lists."
+        ]
+      },
+      {
+        "id": "organising-setup-at-the-office",
+        "heading": "Organising setup at the office",
+        "level": 2,
+        "paragraphs": [
+          "Lock in a slot when the chosen area can stay clear, shift loose boxes or chairs aside, and keep your approved reference image handy on your phone. Have a teammate inspect the sightline from the back row once done. Plan for 30-90 minutes of setup in most cases, with a 50% advance at booking and the rest paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Delhi NCR. Service is available across Delhi NCR. Office slots in late December fill up fast, so booking ahead saves a last-minute rush."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a sample picture enough to get expense approval?",
+        "answer": "Treat a saved photo as a conversation starter—confirm both the item list and the actual wall size of the planned setup before submitting for approval."
+      },
+      {
+        "question": "Can the decoration stop neatly above desk height?",
+        "answer": "Yes. A shorter setup looks intentional whenever it lines up with a natural room edge, such as the top of nearby desks or cabinets."
+      },
+      {
+        "question": "What two poses wrap up a team album nicely?",
+        "answer": "Click one calm, classic group portrait early on and a lively cheering shot later against the exact same wall so the shift in mood pops."
+      },
+      {
+        "question": "How do we make sure the team lead does not block the greeting?",
+        "answer": "Place wording slightly off to one side over a calm patch of colour so the speaker can turn freely without covering the message, checking the back-row view before speeches begin."
+      },
+      {
+        "question": "Will the display work for both daytime and evening teams?",
+        "answer": "Pick a strong silhouette that reads sharply in daylight and treat decorative lighting as a bonus later in the evening."
+      },
+      {
+        "question": "Can one wall serve both seated desk shots and standing group portraits?",
+        "answer": "Shoot a seated test photo followed by a standing one in the same spot, placing 2027 off to one side where a standing colleague will not cover it."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Delhi NCR",
+        "href": "/delhi-ncr"
+      },
+      {
+        "title": "Corporate Event Decoration in Delhi NCR",
+        "href": "/delhi-ncr/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-delhi-ncr",
+      "new-year-decoration-in-delhi-ncr",
+      "new-year-decoration-price-in-delhi-ncr",
+      "new-year-party-decoration-at-home-in-delhi-ncr"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-gurgaon",
+    "title": "Office New Year Decoration in Gurgaon",
+    "excerpt": "Office New Year Decoration in Gurgaon for a hybrid team toast. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Gurgaon Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Gurgaon",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Gurgaon | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Gurgaon for a hybrid team toast. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in gurgaon",
+      "new year decoration Gurgaon",
+      "new year balloon decoration Gurgaon",
+      "Event Wala Dost Gurgaon"
+    ],
+    "introduction": "When half your teammates are dialling in over a video call, your real test camera is a laptop webcam—not just your eye from across the floor. A tall ceiling arch looks impressive in person, yet it can vanish completely out of frame the moment someone sits down on screen. If you are planning office New Year decoration in Gurgaon for a hybrid team toast on 31 December 2026 welcoming 2027, cobalt blue and light grey keep camera frames crisp and clean. Here are twelve practical workspace ideas.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-gurgaon",
+        "heading": "12 New Year decoration ideas in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "1. Handwritten 31 December diary card: Write 31 December boldly on a clean sheet framed by a compact balloon border with cobalt blue highlights, adding a simple white speech bubble to suit a hybrid team toast. Every snapshot doubles as a dated keepsake—just keep longer notes on separate table cards people can read up close.",
+          "2. Frozen one-minute-to-twelve clock: Let light grey take the lead by crafting two slim paper clock hands set inside a round balloon ring, frozen permanently at one minute before midnight for every photo. Click one calm group shot before everyone cheers and raises their hands.",
+          "3. Wide shallow arch across your longest wall: Use roughly equal parts cobalt blue and light grey to run a broad, gentle arch along the longest clear wall so teammates can stand shoulder to shoulder underneath. Walk past carrying a laptop bag to check that the width stays easy to navigate.",
+          "4. Vertical portrait window: Have two colleagues test a quick shot here before the full team gathers. Frame a tall rectangle using four clean balloon runs accented in cobalt blue so the open centre creates an instant phone-portrait bay, checking how much remains visible in a square crop.",
+          "5. Gradual colour fade wall: Start by imagining a single shade, then finish the outline in cobalt blue. Begin with a solid cluster of one colour and weave more of the second tone in as the display moves across the wall so the shift reads softly from afar. Keep this on a plain surface if the office has patterned curtains.",
+          "6. Rising 2027 numbers with group space: Leave clear standing room right beside the digits so the full team fits comfortably in shot. Tilt each figure of 2027 slightly higher than the last with light grey accents so the final seven feels upbeat, checking through your normal phone camera that the date reads the right way round.",
+          "7. Wrap-around entrance corner: Carry a narrow balloon strip smoothly from the reception wall onto the adjoining wall so the greeting catches eyes from two angles. Trace the route visitors follow from reception to the gathering, saving longer group photo pauses for a calmer corner.",
+          "8. Framed memory inside a balloon circle: Mount one small framed team photo right inside a balloon ring in light grey and cobalt blue, using light grey for the outline. Step back a little and the earlier snapshot becomes part of your fresh 2027 photo—keep any paper notes at comfortable eye level.",
+          "9. Music corner in cobalt blue: Cut out a bold paper musical note grounded by a round cobalt blue balloon cluster with a few contrasting light grey pops so teammates know exactly where to gather when the music starts. Use the closest plain wall if your main room looks busy.",
+          "10. Tapering light grey waterfall edge: Run a light grey garland down one vertical side of the backdrop with touches of cobalt blue along the edges, narrowing it gradually so the final balloons trail off like water droplets. A gentle angle bend also helps bypass an awkward wall shelf.",
+          "11. Bright-side bunch without glare: Stand a tall balloon bunch on the brighter half of the room so the other side stays calm for portraits. Check with your office coordinator before plugging in decorative lights, and glance around to make sure a nearby mirror is not bouncing glare into the lens.",
+          "12. Slim vertical exclamation mark: Run a neat vertical row of balloons with cobalt blue highlights and leave a crisp gap above one single round balloon below—like punctuation for the new year. Keep it well clear of office noticeboards or directional signs, checking from the side so it does not look bulky."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-gurgaon",
+        "heading": "Package prices for office New Year decoration in Gurgaon",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost keeps office pricing clear across three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Highlight the one visual detail your team would really miss if cut, and ask how that piece scales to your room size. Verify the final item list before seeking internal approval, keeping in mind that the twelve ideas above are for inspiration rather than fixed package contents."
+        ]
+      },
+      {
+        "id": "organising-setup-at-the-office",
+        "heading": "Organising setup at the office",
+        "level": 2,
+        "paragraphs": [
+          "Assign one point of contact to let the team inside and clarify placement questions. Verify the main wall position before work starts, and ask a colleague to check the view from the back row once done. Setup mostly takes 30-90 minutes, with a 50% advance at booking and the balance paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Gurgaon. Service is available across Gurgaon. Late-December timings fill quickly for offices, so try to confirm your slot well ahead."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we include teammates seated near the side walls?",
+        "answer": "Angle the main backdrop gently toward the central gathering area if space allows, checking sightlines from the farthest side chairs so the biggest digits stay visible everywhere."
+      },
+      {
+        "question": "What if more colleagues turn up than planned?",
+        "answer": "Leave the photo backdrop where it is and shift chairs in neat clusters, verifying that front-row guests still see 2027 clearly and that people at the ends have an easy walkway out."
+      },
+      {
+        "question": "What if our colour brief changes after internal approval?",
+        "answer": "Share the updated colour palette with the team right away to check availability, and reconfirm the final total before locking the change."
+      },
+      {
+        "question": "Can we do our countdown before the workday wraps up?",
+        "answer": "Yes—pick a time when everyone wanted in the first group shot is present, run a fun practice countdown, and save a short clip to play back at midnight."
+      },
+      {
+        "question": "How early should we block the room for setup?",
+        "answer": "Confirm the team's arrival time, keep the wall completely clear by then, and build in a small buffer afterward for a quick final check."
+      },
+      {
+        "question": "What measurements should facilities share before enquiring?",
+        "answer": "Measure usable wall width and height after subtracting switches, shelves, and doors, sending a clear photo—plus a quick pencil sketch for anything hidden off-camera."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Gurgaon",
+        "href": "/gurgaon"
+      },
+      {
+        "title": "Corporate Event Decoration in Gurgaon",
+        "href": "/gurgaon/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-gurgaon",
+      "new-year-decoration-in-gurgaon",
+      "new-year-decoration-price-in-gurgaon",
+      "new-year-party-decoration-at-home-in-gurgaon"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-hyderabad",
+    "title": "Office New Year Decoration in Hyderabad",
+    "excerpt": "Office New Year Decoration in Hyderabad for a team memory board. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Hyderabad Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Hyderabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Hyderabad | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Hyderabad for a team memory board. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in hyderabad",
+      "new year decoration Hyderabad",
+      "new year balloon decoration Hyderabad",
+      "Event Wala Dost Hyderabad"
+    ],
+    "introduction": "Twelve months of teamwork can easily boil down to a handful of inside jokes and funny captions. Ask each department for one short line about a moment they loved in 2026 and pin those notes right beside your party photo backdrop. When planning office New Year decoration in Hyderabad around a team memory board for 31 December 2026 welcoming 2027, hold your phone upright before picking any layout. Most party snapshots happen vertically, so testing that frame early saves surprises. Here are twelve navy and turquoise ideas built for office gatherings.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-hyderabad",
+        "heading": "12 New Year decoration ideas in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "1. Quilt-style patchwork wall with thank-you notes: Cluster balloons into varied square and rectangular blocks accented in navy so the wall looks like a bold quilt, tucking in a simple thank-you note to connect with your memory-board theme. Stick to a plain wall if your office already has patterned blinds.",
+          "2. Envelope wish pocket wall: Line paper envelopes along a corridor or lounge wall beneath small balloon markers so colleagues can slip in private wishes for 2027. Ask each team to share notes everyone feels happy displaying, and allow a few quiet minutes for people to browse before gathering the whole office.",
+          "3. Oversized Happy New Year speech bubble: Cut out a bold paper speech bubble and edge its curve in balloons outlined in navy. Step back a few feet and anyone standing below appears to speak Happy New Year—keep longer messages on separate cards guests can read up close.",
+          "4. Five-second countdown bases: Using roughly equal parts navy and turquoise, give each of the final five countdown numbers its own tidy balloon base so five teammates can stand right beside each digit. Double-check that whoever is recording video fits all five cleanly in frame.",
+          "5. Halo around the zero in 2027: Picture a single shade first, then sharpen the border in navy. Wrap a loose halo of tiny balloons around the zero in 2027 to soften the straight lines of the other numbers, watching for overhead glare that could wash out the middle of a shiny digit.",
+          "6. Dessert rainbow backdrop: Set this near the main gathering area so teammates stepping out for a quick break can stop by. Run a wide balloon rainbow with navy touches across the wall behind the sweets counter so the table stays clear for plates, leaving room around it so nobody blocks your main photo wall.",
+          "7. Warm lamp glow in turquoise: Let turquoise lead by positioning the display right where an existing office lamp washes soft light across the wall, giving the balloons gentle, rounded shadows. Keep bright lights away from directly behind the photographer so heavy shadows stay off faces.",
+          "8. Wrap-around reception corner: Run a slim balloon strip with navy accents around the corner from the entrance wall onto the next wall so visitors spot the welcome from two sides. Check the route from reception to the gathering, testing the turn with one person stepping in and another heading out.",
+          "9. Diagonal wall split in navy: Run a neat diagonal trail of small balloons across a navy photo wall with a few turquoise pops so each half carries its own block of colour. Check your camera preview to see how much of the angle survives a square crop.",
+          "10. Slim doorway curve: Confirm colleagues can still pass through comfortably carrying laptop bags, then trace the doorway frame with a narrow band of balloons accented in navy so the opening keeps its clean shape—verifying top height with your tallest teammate in mind.",
+          "11. Stacked circle tower in turquoise: Build a cheerful tower outline from round clusters that grow smaller toward the top, using turquoise as the main colour and navy along the edges so it resembles a neat stack of sweets. Check from the side to be sure it does not feel too deep for a narrow corner.",
+          "12. Twisted ribbon garland in the staff dining zone: The wall beside the staff dining area suits this nicely. Spiral a thin garland around a fuller main strand so both shapes read like a twisted ribbon—trace the line with your finger on a wall photo first before confirming."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-hyderabad",
+        "heading": "Package prices for office New Year decoration in Hyderabad",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three clear tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Close-up reference pictures rarely show true width, so ask for the expected size in writing and confirm the full agreed list before getting approval. Remember that the twelve layouts here are for inspiration rather than fixed package contents."
+        ]
+      },
+      {
+        "id": "organising-setup-at-the-office",
+        "heading": "Organising setup at the office",
+        "level": 2,
+        "paragraphs": [
+          "Flag light switches, wall shelves, and doors that must remain usable, and check the planned spot from the far side of the room before balloons go up. Ask a colleague to inspect the view from the back row once finished. The on-site setup generally runs 30-90 minutes. A 50% advance secures your booking, and the remainder is due after work finishes."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Hyderabad. Service is available across Hyderabad. Since December dates get booked rapidly, locking your office slot early keeps planning stress-free."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can we display photos from last year's team outing?",
+        "answer": "Select a handful of prints sharing one theme, jot the dates underneath, keep originals safely in an album, and pin up copies instead."
+      },
+      {
+        "question": "How do we photograph teams arriving at different hours?",
+        "answer": "Keep one steady photo backdrop ready from the start of the celebration and invite each arriving group to pose in the exact same spot for a matching album."
+      },
+      {
+        "question": "Our staff are wearing navy—what keeps everyone clearly visible?",
+        "answer": "Place a lighter shade around shoulder height directly behind the group and reserve deeper tones for the outer border, testing with a dark jacket draped over a chair first."
+      },
+      {
+        "question": "How should we balance an office greeting alongside 2027?",
+        "answer": "Keep the greeting brief so the 2027 digits hold centre stage, testing readability from across the room before locking letter size."
+      },
+      {
+        "question": "Can we decorate the wall next to a glass partition?",
+        "answer": "Shoot from a slight side angle until the photographer vanishes from the glass reflection, watching for bounced ceiling lights too—a neighbouring side wall often photographs cleaner."
+      },
+      {
+        "question": "Do foil balloons work under bright office lights?",
+        "answer": "Yes, especially under softer fixtures. Take a test photo without flash first; a slight angle adjustment easily shifts bright patches off the digits."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Hyderabad",
+        "href": "/hyderabad"
+      },
+      {
+        "title": "Corporate Event Decoration in Hyderabad",
+        "href": "/hyderabad/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-hyderabad",
+      "new-year-decoration-in-hyderabad",
+      "new-year-decoration-price-in-hyderabad",
+      "new-year-party-decoration-at-home-in-hyderabad"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-jaipur",
+    "title": "Office New Year Decoration in Jaipur",
+    "excerpt": "Office New Year Decoration in Jaipur. Explore 12 ideas including a tea break tally, plus package prices and setup tips for 2027.",
+    "category": "Jaipur Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Jaipur | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Jaipur. Explore 12 ideas including a tea break tally, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "office new year decoration in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Classic 31 December 2026 office scene: one manager grabs the conference room for a last-minute client call while everyone else is ready to kick off the 5 PM get-together right by the chai counter. Turning the pantry wall into a lively photo stop lets the whole office welcome 2027 without waiting on conference-room schedules. When planning Office New Year Decoration in Jaipur, a cheerful pantry corner works cleanly in compact office spaces. Here are twelve crisp ideas in navy, sky blue, and silver made for an easygoing workplace celebration.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. A tea break tally: Sketch an oversized chai cup on a clean board and float white balloons upward like rising curls of steam. Ask colleagues to guess how many cups the team drank all year and scribble the funniest estimate right across the cup for the final group photo.",
+          "2. Sky blue and silver for the clock at twelve: Place twelve small sky blue and silver balloon dots in an open clock ring with paper hands pointing straight up. Test how cleanly the shades read under regular overhead office lighting that stays switched on throughout the get-together.",
+          "3. A mosaic of initials in silver and sky blue: Draw bold block initials meaningful to the whole team on card and trace key strokes with small silver and sky blue balloon dots. Check behind the spot for whiteboards holding client notes before anyone posts pictures.",
+          "4. A garden of daisies in navy and silver: Group five round navy balloons around a smaller silver centre and repeat the bloom at a second height. Ask everyone to name one goal they hope to see grow in 2027, leaving a neat spot beside it for whoever delivers the thank-you note.",
+          "5. A patch of fireworks with touches of sky blue: Cluster star shapes around a larger balloon at two scales, leaving a strip of bare wall between navy and sky blue sections with a crisp 2027 sitting in the widest gap. A smaller version marks the meeting point for early group photos.",
+          "6. A theatre curtain in sky blue and silver: Draw back two sky blue and silver balloon swags from the centre like stage curtains, tying each curve with a contrasting knot. Position it where teammates can jump into a snapshot without dragging neighbours away from active desks.",
+          "7. Silver and sky blue for a paper boat: Fold a broad paper boat riding over two low waves of small balloons, letting a slim touch of sky blue anchor the base against silver. Name the boat after a team trip spot for 2027, keeping it well outside the pantry queue.",
+          "8. A party hat against navy: Taper balloons into a cheerful tilted cone against deep navy and top the tip with one round pom-pom balloon. Snap a wide test shot with two rows of teammates standing beforehand so you nail the right mounting height.",
+          "9. A paper crown with silver accents: Connect three crisp paper triangles, with the middle peak slightly taller,and cap each point with a tiny round silver balloon. Let different departments pitch a short line to go below the crown and vote on the winner.",
+          "10. A cloud and raindrops with touches of navy: Group pale balloons into a soft cloud with crisp navy paper drops hanging underneath. Keep the line of sight from reception clean if clients or couriers are still stepping into the office that afternoon.",
+          "11. A pair of cherries against sky blue: Hang two round sky blue balloons beneath long curved paper stems meeting at the top, labelling them December and January for fun buddy portraits. Set in a shared lounge, staff can snap shots right between work calls.",
+          "12. A snow globe with silver accents: Outline a tidy circle with matt silver balloons over a wide paper base accented in sky blue for crisp close-up detail, adding 31 December 2026 along the bottom like a souvenir label. Check the office camera view to confirm it fits team videos."
+        ]
+      },
+      {
+        "id": "how-much-does-office-new-year-decoration-in-jaipur-cost",
+        "heading": "How much does Office New Year Decoration in Jaipur cost?",
+        "level": 2,
+        "paragraphs": [
+          "Use the figures below as a starting guide for a pantry photo corner. Walk through your layout with Event Wala Dost first, mentioning any handmade boards or cards your team brings,and confirm exact items and total cost upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pay a 50% advance to confirm and the balance after work. In Jaipur, service covers areas including Pratap Nagar and Jhotwara. Mention when the pantry clears up while discussing the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-office",
+        "heading": "How setup works at the office",
+        "level": 2,
+        "paragraphs": [
+          "Pick your target wall, estimate its width, and send a phone photo along with colour preferences and setup timing. When decorators arrive, point out counters or doors that need to stay open while work happens.",
+          "Stand right where staff collect chai to spot a clean wall past the queue, keeping the kettle and cups free for the 5 PM rush. Most setups take 30-90 minutes, leaving time to inspect the corner before colleagues gather."
+        ]
+      },
+      {
+        "id": "save-your-party-date",
+        "heading": "Save your party date",
+        "level": 2,
+        "paragraphs": [
+          "Have a look in mind for Office New Year Decoration in Jaipur? Speak with Event Wala Dost on 9602060414 soon because year-end slots fill fast. Ask about a tea break tally or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can people still use the tea counter?",
+        "answer": "Yes, keep the stretch between mugs and the kettle completely unobstructed throughout the whole get-together."
+      },
+      {
+        "question": "When should the pantry photo happen?",
+        "answer": "Hold off until the final client call finishes, then call the office over right before evening snacks come out."
+      },
+      {
+        "question": "Where can staff leave their mugs?",
+        "answer": "Clear one nearby table outside the camera view so nobody ends up holding hot cups in group pictures."
+      },
+      {
+        "question": "Will white office tiles show glare?",
+        "answer": "Snap a test shot under usual pantry lights and shift the camera slightly sideways if shiny reflections appear."
+      },
+      {
+        "question": "Could the manager speak from this corner?",
+        "answer": "Check that staff standing at the back can easily see past anyone positioned beside the counter."
+      },
+      {
+        "question": "What happens if the meeting runs late?",
+        "answer": "Keep the photo corner away from the conference room door so smaller groups can click pictures quietly without disturbing the call."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Corporate Event Decoration in Jaipur",
+        "href": "/jaipur/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "terrace-new-year-party-decoration-in-jaipur",
+      "new-year-backdrop-decoration-in-jaipur",
+      "new-year-balloon-arch-decoration-in-jaipur",
+      "new-year-balloon-decoration-ideas-in-jaipur",
+      "new-year-decoration-for-house-party-in-jaipur",
+      "new-year-decoration-in-jaipur"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-kolkata",
+    "title": "Office New Year Decoration in Kolkata",
+    "excerpt": "Office New Year Decoration in Kolkata for a year in review. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Kolkata Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Kolkata",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Kolkata | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Kolkata for a year in review. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in kolkata",
+      "new year decoration Kolkata",
+      "new year balloon decoration Kolkata",
+      "Event Wala Dost Kolkata"
+    ],
+    "introduction": "Skip the hour-long year-end slide deck this time. Put a handful of your best 2026 milestones right along a common wall where teammates can pause and read them over evening tea, using balloons to mark where that mini walk-through starts and ends. If you are planning office New Year decoration in Kolkata around a year in review for 31 December 2026 welcoming 2027, sketch a quick floor plan on the back of an envelope first—just a few rough circles showing where people gather will flag tight spots immediately. Here are twelve warm brick red and beige ideas.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-kolkata",
+        "heading": "12 New Year decoration ideas in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "1. Music corner with a gold flag: Cut out a bold paper musical note anchored by a round balloon cluster accented in beige, adding a crisp gold flag to tie into your year-in-review gathering. Teammates know right away where to gather for the first song—move stray chairs aside so the corner stays open.",
+          "2. Memory cord along the review wall: Clip favourite 2026 office prints onto a simple cord running beneath a balloon border so colleagues can stroll along and spot themselves. Invite every team to pick snapshots everyone feels comfortable sharing, leaving standing room for two people to pause and chat.",
+          "3. Level 2027 date strip: Leave standing room right beside the year so an entire team can line up comfortably. Keep the bases of all four number balloons aligned on one neat horizontal level with brick red touches, leaving plain wall around the final seven so its angled edge reads clearly.",
+          "4. Scalloped theatre-curtain top: Have two teammates try a quick photo here before the wider department gathers. Repeat three gentle balloon loops across the top of a plain backdrop so the trim looks like a classic stage curtain, holding up a plain shirt to see how strong the shade reads on camera.",
+          "5. Soft smiling garland dip: Let a long balloon garland droop lightly in the middle and rise cleanly at both ends, outlining it in brick red against beige so the upper curve forms a gentle smile. Hold a plain piece of string up to the wall first to judge the exact span.",
+          "6. Double layered doorway arch: Confirm colleagues can still walk through easily carrying laptop bags, then trace a thinner inner curve right inside your main arch using brick red accents for extra depth. Setting it against an uncluttered wall beyond the doorway makes both arcs pop cleanly.",
+          "7. Five-second countdown bases: Picture this in a single shade first, then define the outline in brick red. Give each of the final five numbers its own compact balloon base so five teammates can pose beside them—appoint one colleague to call the count so everyone cheers on cue.",
+          "8. Glowing LED board in brick red and beige: Mix brick red and beige evenly to frame a short LED greeting with a curved cluster on one side so the glowing letters have room to shine. Keep longer office notes on separate cards people can read comfortably up close.",
+          "9. Warm lamp-lit beige wall: Place a beige balloon layout with brick red trim right where an existing office lamp already casts soft light across the wall so gentle shadows make the balloons look round and warm. Check that no nearby mirror throws bright glare back into your shots.",
+          "10. Curved welcome right past reception: Trace the route visitors follow from reception to the celebration and tuck a curved cluster with brick red highlights just past the first turn inside. Guests spot it the moment they round the corner—just confirm the door still swings open fully when colleagues stop to talk.",
+          "11. Bold brick red polka dots: Let brick red take centre stage by spacing single round balloons evenly across a bare wall for a clean wrapping-paper look. Keep the pattern simple enough to doodle in seconds so it stays neat in wide group portraits.",
+          "12. Slim vertical exclamation mark: Run a crisp vertical line of brick red balloons with a short gap above one round balloon at the bottom, popping in a few beige accents for contrast. Ask how the piece will stay supported before settling on its spot."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-kolkata",
+        "heading": "Package prices for office New Year decoration in Kolkata",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three clear pricing tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Decide first how much of the background wall you want visible in finished photos and ask for a quote built around that footprint. Confirm the full item list before requesting office approval, since the twelve ideas above are for inspiration rather than fixed package contents."
+        ]
+      },
+      {
+        "id": "organising-setup-at-the-office",
+        "heading": "Organising setup at the office",
+        "level": 2,
+        "paragraphs": [
+          "Walk the team through which corridors will stay busy later and keep the target area free until work ends. Have a colleague inspect the sightline from the back row once finished. Setup usually takes 30-90 minutes, with a 50% advance at booking and the rest paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Kolkata. Service is available across Kolkata. Final-week December dates book out fast, so early enquiries give you better slot choices."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How can reception and the pantry share one look?",
+        "answer": "Carry one main colour or a smaller version of the same balloon shape from one zone into the other, keeping one setup noticeably larger so people know where to gather."
+      },
+      {
+        "question": "Where should we stand if the team celebrates during daylight?",
+        "answer": "Use natural window light to brighten faces from the front or slightly to one side, and recheck lighting if festivities run into the evening."
+      },
+      {
+        "question": "How do we include teammates who prefer staying off camera?",
+        "answer": "Invite them to add a short written highlight from 2026 or a wish for 2027, letting each person decide whether to sign their name."
+      },
+      {
+        "question": "Should group photos happen right at reception?",
+        "answer": "Only if people can pause there without blocking arrivals; otherwise keep reception light with a small welcome touch and move main group shots further inside."
+      },
+      {
+        "question": "How do we pick between two meeting rooms?",
+        "answer": "Click the exact same test pose in both rooms with normal ceiling lights on, checking both backgrounds for awkward reflections before deciding."
+      },
+      {
+        "question": "Will remote colleagues on a video call see 2027 clearly?",
+        "answer": "Open a test call ahead of time and ask someone dialling in to confirm how clearly both the team and the year show on their screen."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Kolkata",
+        "href": "/kolkata"
+      },
+      {
+        "title": "Corporate Event Decoration in Kolkata",
+        "href": "/kolkata/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-kolkata",
+      "new-year-decoration-in-kolkata",
+      "new-year-decoration-price-in-kolkata",
+      "new-year-party-decoration-at-home-in-kolkata"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-mumbai",
+    "title": "Office New Year Decoration in Mumbai",
+    "excerpt": "Office New Year Decoration in Mumbai for a pantry break party. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Mumbai Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Mumbai",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Mumbai | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Mumbai for a pantry break party. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in mumbai",
+      "new year decoration Mumbai",
+      "new year balloon decoration Mumbai",
+      "Event Wala Dost Mumbai"
+    ],
+    "introduction": "That slim patch of wall right next to the office pantry works wonders for quick two-person selfies over coffee, yet squeezing an entire department into that same angle rarely works. Test both a duo shot and a wide group frame before locking your design. If you are planning office New Year decoration in Mumbai for a pantry break party on 31 December 2026 welcoming 2027, view these twelve orange and charcoal ideas as a shortlist—choose one hero photo spot first and see whether the floor even needs anything extra.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-mumbai",
+        "heading": "12 New Year decoration ideas in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "1. Vertical exclamation mark with a white star: Leave a crisp gap between a straight column of balloons accented in charcoal and one round balloon right beneath it, finishing with a clean white star for your pantry-break vibe. Check the overall outline from the spot where colleagues walk into the room.",
+          "2. Dessert rainbow near the break zone: Put this right next to the main hangout spot so staff on a brief break can grab a sweet and a snapshot. Curve a broad balloon rainbow with orange accents on the wall behind the treats so the counter stays open for plates—pick the nearest plain wall if your backdrop feels cluttered.",
+          "3. Ledge-style 2027 shelf: Blend charcoal and orange in equal parts to lay a flat strip of tiny balloons right underneath the 2027 digits so the numbers look perched on a crisp ledge. Step back with your phone upright to confirm the whole year fits cleanly in a vertical shot.",
+          "4. One-word January greeting: A punchy single word looks great in the company group chat. Pick one upbeat word for 2027 and spell it out on paper above an orange-accented balloon trim so it sparks quick conversations, keeping any longer team note on a separate card guests can read up close.",
+          "5. Backlit orange fairy-light strand: Run a neat strand of fairy lights slightly behind an orange balloon display trimmed with charcoal so warm pinpoints peek through the gaps. Avoid placing a bright bulb right behind the camera person so harsh shadows do not fall across faces.",
+          "6. Orange and charcoal chessboard grid: Alternate short rows of orange and charcoal and reverse the order on every next row, outlining in orange so crisp checkerboard squares appear when you step back. Keep the grid simple enough to sketch in a few seconds.",
+          "7. Wrap-around corner in charcoal: Put charcoal in the lead by carrying a narrow balloon strip from the entrance wall right onto the neighbouring wall so the welcome catches eyes from both approaches. Walk outside and step back in to check what pulls focus first.",
+          "8. Frozen one-minute-to-twelve clock: Picture a single shade first, then outline with charcoal. Cut two slim paper clock hands and set them inside a balloon ring fixed at one minute before twelve for every snapshot, checking that whoever is filming can see the whole clock clearly.",
+          "9. Gentle smiling garland in orange: Let a warm orange garland dip lightly across the centre and rise back up at both ends, tucking in a few charcoal balloons for contrast. On a tighter wall, simply pull the curves closer at the edges.",
+          "10. Diagonal photo wall: Let two colleagues test a quick shot here before the department gathers. Split a plain wall diagonally with a trail of small balloons so each side gets its own bold patch of colour, marking where the photographer should stand before the pantry fills up.",
+          "11. Slim doorway trim: Trace the doorway outline with a narrow charcoal-accented balloon strip so the frame keeps its clean shape while colleagues walk through freely with laptop bags. Stand at the opposite end of the room to judge the arch.",
+          "12. Framed office photo inside a balloon ring: Place one small framed team print right at the centre of a balloon circle so a favourite 2026 memory becomes part of your 2027 portraits. Invite each department to share something everyone is happy displaying, leaving room for two people to stop and chat."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-mumbai",
+        "heading": "Package prices for office New Year decoration in Mumbai",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost keeps office pricing simple across three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Begin with the actual wall space you have, see how much of your reference picture fits cleanly, and confirm the quote for that version. Double-check the agreed list before getting internal approval, keeping in mind that the twelve ideas here are for inspiration rather than fixed package contents."
+        ]
+      },
+      {
+        "id": "organising-setup-at-the-office",
+        "heading": "Organising setup at the office",
+        "level": 2,
+        "paragraphs": [
+          "Lock in your colours and wall choice ahead of time, then show the team the cleared area and reference image when they arrive. Have a colleague check the sightline from the back row once complete. Setup takes 30-90 minutes in most cases, with a 50% advance at booking and the rest settled after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Mumbai. Service is available across Mumbai. Book early for 31 December, as December dates fill fast."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should we place a phone to record the celebration?",
+        "answer": "Prop the phone on a steady stand, shoot a quick test clip, and leave a clear path so the person recording can step back easily."
+      },
+      {
+        "question": "Should we decorate reception or the meeting room?",
+        "answer": "Check sightlines from both a chair and the doorway, noting which wall colleagues will naturally turn toward when the countdown kicks off."
+      },
+      {
+        "question": "How heavily should we use our team colour?",
+        "answer": "Pick one main shade paired with a contrasting second colour, bringing in extra tones lightly—especially if the office walls or chairs are already bright."
+      },
+      {
+        "question": "What details should our coordinator send before booking?",
+        "answer": "Share the date, city, room photo, ready time, preferred colours, and the hour guests arrive, plus one reference image with your favourite feature circled."
+      },
+      {
+        "question": "Does every work bay need its own decoration?",
+        "answer": "Start by perfecting your main photo spot and see how the office feels around it, thinking about where staff will actually spend time."
+      },
+      {
+        "question": "What works against a bold accent wall in reception?",
+        "answer": "Factor that existing wall paint into your colour plan right from step one and inspect how it reads under evening lighting too."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Mumbai",
+        "href": "/mumbai"
+      },
+      {
+        "title": "Corporate Event Decoration in Mumbai",
+        "href": "/mumbai/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-mumbai",
+      "new-year-decoration-in-mumbai",
+      "new-year-decoration-price-in-mumbai",
+      "new-year-party-decoration-at-home-in-mumbai"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-noida",
+    "title": "Office New Year Decoration in Noida",
+    "excerpt": "Office New Year Decoration in Noida for a shift change celebration. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Noida Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Noida",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Noida | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Noida for a shift change celebration. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in noida",
+      "new year decoration Noida",
+      "new year balloon decoration Noida",
+      "Event Wala Dost Noida"
+    ],
+    "introduction": "On a shift-based floor, half the morning crew is already packing up just as the evening team walks in ready to celebrate. Picking one shared photo wall that both shifts use lets you line up their snapshots side by side later so nobody feels left out. If you are planning office New Year decoration in Noida around a shift change celebration on New Year Eve, 31 December 2026 welcoming 2027, build around your main gathering area—a setup that looks sharp from a chair usually doubles nicely for quick portraits too. Here are twelve purple and silver ideas.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-noida",
+        "heading": "12 New Year decoration ideas in Noida",
+        "level": 2,
+        "paragraphs": [
+          "1. Three floating garland islands with a paper arrow: Split a balloon garland accented in purple into three loose clusters with small open gaps between them so the eye naturally bridges the line, finishing with a crisp paper arrow to nod to your shift-change theme. Slight turns along the wall also help steer around a stubborn shelf.",
+          "2. Eye-level entrance wreath: Trace the path staff and visitors take from reception to the celebration and hang a compact balloon wreath beside the doorway right at face height so even quick arrival snapshots feel festive. Make sure the door opens completely even when teams pause nearby.",
+          "3. Compact tea-break circle: Picture this in a single shade first, then define the border in silver. Place a neat balloon circle on a wall right beside the tea counter so casual coffee-cup photos feel tied into the party, leaving space around it so queues do not block your main photo backdrop.",
+          "4. Ledge-style 2027 shelf: Lay a flat strip of small balloons underneath the 2027 figures outlined in silver against purple so all four digits appear to rest on a crisp shelf. Leave plain wall space beside the final seven so its slant stays sharp.",
+          "5. Firework burst for the end-of-shift countdown: Your last ten seconds can lead right up to shift handover. Arrange short lines of balloons accented in silver radiating outward from one centre like a frozen firework burst, confirming whoever is recording can capture the entire spread.",
+          "6. Envelope wish pocket wall: Using roughly equal parts purple and silver, line neat paper envelopes along a wall beneath small balloon markers so incoming and outgoing shift members can tuck in wishes for 2027. Leave enough floor room for two colleagues to pause and chat.",
+          "7. Wide shallow arch in silver: Put silver upfront by stretching a gentle, broad arch across your longest clear wall so big shift groups can stand shoulder to shoulder underneath. Keep the fullest balloon cluster away from the main walking lane.",
+          "8. Glowing fairy-light outline: Check with your office coordinator before adding lights, then trace a wider frame of fairy lights around a compact purple-accented balloon shape so the gap between both glows softly. Keep bright lamps out from behind the camera person so heavy shadows stay off faces.",
+          "9. One-word January header in purple: Choose one sharp word for 2027 and spell it out on paper above a purple balloon trim with silver highlights so it sparks easy conversation across shifts. Check the letters through a small phone screen to be sure the sizing reads crisply.",
+          "10. Bold centre stripe in silver: Run one thick stripe straight across the middle of a silver balloon panel edged in purple to draw the eye cleanly across the room. Slightly bolder shapes read better whenever you shoot wide department photos.",
+          "11. Scalloped theatre-curtain trim: Have two teammates test a quick portrait here before the larger floor gathers. Loop three low scallops across the top of a plain backdrop so the edge resembles a neat stage curtain, checking how much survives a square crop.",
+          "12. Twin bookend clusters: Place two equal balloon groups with silver highlights at opposite ends of a blank wall so the centre remains completely open for group pictures. Keep them clear of directional signs staff need to read, leaving breathing room behind the nearest chairs."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-noida",
+        "heading": "Package prices for office New Year decoration in Noida",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost keeps office packages straightforward: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Keep your sample picture open while reviewing the quote and walk through the main shape, shades, and lettering together. Verify the agreed list before getting internal sign-off, since these twelve ideas are for inspiration rather than fixed package contents."
+        ]
+      },
+      {
+        "id": "organising-setup-at-the-office",
+        "heading": "Organising setup at the office",
+        "level": 2,
+        "paragraphs": [
+          "Share a wide photo of the wall ahead of time along with any building rules on wall fixtures, and have the space cleared by the agreed start slot. Ask a colleague to verify the view from the back row once work finishes. Plan on 30-90 minutes for the team to finish on site. Bookings run on a 50% advance with the balance cleared once installation wraps up."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Noida. Service is available across Noida. Year-end dates get claimed quickly every December, so reach out ahead of time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if our office building bans wall tape?",
+        "answer": "Flag any limits on adhesives or fittings right at enquiry so both facilities and the decoration team agree on a safe mounting approach."
+      },
+      {
+        "question": "Who needs to clear vendor entry with building security?",
+        "answer": "Confirm ahead of time who authorises visitor passes, what details security needs, and whether the building restricts vendor entry hours."
+      },
+      {
+        "question": "How can staff split a shared office contribution cleanly?",
+        "answer": "Lock in the final total and included items before dividing costs, pick one coordinator for communication and payment, and note each share plus who settles the balance."
+      },
+      {
+        "question": "Can we include our team slogan in party photos?",
+        "answer": "Yes—write a well-known team phrase on sturdy card in your party colours using large letters that stay crisp in group shots."
+      },
+      {
+        "question": "How do we keep everyday desk clutter out of photos?",
+        "answer": "Scan all four corners of your phone screen before calling teams over, moving bags, cartons, and loose papers aside—then recheck once the first groups arrive."
+      },
+      {
+        "question": "How should we compare two layout choices for management?",
+        "answer": "Sketch both options at the exact same scale against your real wall space so both designs get a fair visual comparison."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Noida",
+        "href": "/noida"
+      },
+      {
+        "title": "Corporate Event Decoration in Noida",
+        "href": "/noida/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-noida",
+      "new-year-decoration-in-noida",
+      "new-year-decoration-price-in-noida",
+      "new-year-party-decoration-at-home-in-noida"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-pune",
+    "title": "Office New Year Decoration in Pune",
+    "excerpt": "Office New Year Decoration in Pune. Explore 12 ideas including a frame within the screen, plus package prices and setup tips for 2027.",
+    "category": "Pune Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Pune | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Pune. Explore 12 ideas including a frame within the screen, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "office new year decoration in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "Whenever remote teammates dial into an office celebration on 31 December 2026, their laptop screen only shows a tiny slice of the room. Designing straight for that narrow camera rectangle ensures online colleagues feel part of the toast as everyone welcomes 2027. For Office New Year Decoration in Pune, planning a crisp hybrid team toast keeps both in-office and remote staff smiling. Here are twelve clean, camera-ready ideas in forest green, gold, and ivory tailored for modern workplaces.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. A photo strip in forest green and ivory: Mount three favourite 2026 snapshots in a neat vertical strip bordered with tiny forest green and ivory balloons, dating each print and ending with a playful question asking where everyone will be next December. Test your office webcam angle early to ensure the full strip stays inside frame.",
+          "2. A frame within the screen: Open a quick test video call to map the exact edges of your webcam view, then tuck one neat balloon cluster inside each upper corner with 2027 centred cleanly between them. Whoever leads the toast stands right in the gap while remote colleagues raise their cups.",
+          "3. A split circle in gold and forest green: Arrange two curved halves of a gold and forest green balloon ring with one side nudged slightly higher, marking 31 December on one curve and 1 January on the other. A scaled-down version easily marks where in-person teams gather for the opening group shot.",
+          "4. A midnight postcard in gold and ivory: Set up a clean rectangular greeting board with small gold and ivory balloons clustered in one top corner like a postage stamp, asking everyone in the office to sign it before photos begin. Keep the sightline tidy if reception visitors still walk past that afternoon.",
+          "5. The midnight bell with touches of forest green: Build a rounded bell top widening toward the base with a crisp central patch of forest green framed in ivory and a small paper clapper carrying the first chime of January. Double-check behind the bell for whiteboards holding client notes before sharing photos.",
+          "6. Ivory and forest green for the hourglass: Point two ivory and forest green balloon triangles tip to tip with a slim trail of tiny dots running straight through the middle. Leave an unobstructed standing space right beside it for whoever gives the year-end thank-you speech.",
+          "7. A fold of satin in ivory with a hint of forest green: Follow a graceful fabric-like dip using graduated ivory balloons accented with a hint of forest green, placing 2027 neatly along the smoothest stretch so every digit stays clear. Put this in a shared office lounge where staff can click quick photos between calls.",
+          "8. Ivory and forest green for a winding road: Run a slim line of forest green against generous ivory as two evenly spaced balloon tracks curve around a Next Stop 2027 sign. Let different departments pitch a funny line to sit beside the road and vote on one.",
+          "9. A stack of scoops against gold: Balance three soft rounded balloon shades over a crisscrossed paper cone against warm gold, topping the stack with one tiny cherry accent. Keep the display outside the pantry queue so teammates carrying tea walk through easily.",
+          "10. A checkerboard with touches of gold: Alternate square card tiles with round forest green balloons touched with gold in a crisp grid pattern. Mount it clear of meeting displays so afternoon presentations wrap up without getting blocked.",
+          "11. A ladder to January against gold: Stack short horizontal balloon rows with even gaps against warm gold, starting at ten seconds on the bottom rung and marking midnight at the top. Snap a wide test shot with two rows of teammates standing before setting final height.",
+          "12. A record sleeve with forest green accents: Draw fine circles across a dark paper disc bordered on one quarter with mixed bubbleswith forest green along the outer curve pulling eyes toward warm ivory inside,and write your midnight track on the label. Place it where staff join photos without disturbing neighbouring desks."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-pune",
+        "heading": "Package prices for Office New Year Decoration in Pune",
+        "level": 2,
+        "paragraphs": [
+          "Before locking in a package for a hybrid team toast, tell Event Wala Dost what screens, boards, or props are already in the room. Confirm exact items covered and total cost before making payment.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pay a 50% advance to confirm and settle the balance after work. Service covers offices across Pune. Share the exact wall width visible on your video call when planning the layout."
+        ]
+      },
+      {
+        "id": "how-setup-works-at-the-office",
+        "heading": "How setup works at the office",
+        "level": 2,
+        "paragraphs": [
+          "Send a wide room photo along with your target start time, then confirm layout details and building entry ahead of the day. Keep the chosen wall clear while decorators assemble the balloons.",
+          "Before wrapping up, join a test call from a second laptop to check what remote teammates actually see when someone stands up to speak. Most setups take 30-90 minutes, leaving time for a quick check together once finished."
+        ]
+      },
+      {
+        "id": "plan-ahead-for-december",
+        "heading": "Plan ahead for December",
+        "level": 2,
+        "paragraphs": [
+          "Call Event Wala Dost on 9602060414 to discuss Office New Year Decoration in Pune. Year-end bookings move quickly in December, so call ahead with a room photo ready. Ask about a frame within the screen or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Why is the year backwards on my screen?",
+        "answer": "Many video apps mirror your own preview window. Ask a remote teammate to confirm whether 2027 looks normal on their end."
+      },
+      {
+        "question": "How high should the webcam sit?",
+        "answer": "Position the lens near eye level and tilt slightly until both seated colleagues and standing speakers fit comfortably."
+      },
+      {
+        "question": "Will a virtual background hide the balloons?",
+        "answer": "Yes, digital backgrounds often blur or erase real room decor, so switch that feature off before starting the toast."
+      },
+      {
+        "question": "Can the remote team join the photo?",
+        "answer": "Yes, take a clean screenshot with everyone's permission while the in-office group stays smiling behind the camera."
+      },
+      {
+        "question": "How do we light the person speaking?",
+        "answer": "Face the speaker toward soft indoor light and avoid bright sunny windows directly behind their shoulders."
+      },
+      {
+        "question": "Where should the laptop go during applause?",
+        "answer": "Rest it on a steady table with open space around it so nobody bumps the screen while cheering."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Corporate Event Decoration in Pune",
+        "href": "/pune/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "terrace-new-year-party-decoration-in-pune",
+      "new-year-backdrop-decoration-in-pune",
+      "new-year-balloon-arch-decoration-in-pune",
+      "new-year-balloon-decoration-ideas-in-pune",
+      "new-year-decoration-for-house-party-in-pune",
+      "new-year-decoration-in-pune"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-sikar",
+    "title": "Office New Year Decoration in Sikar",
+    "excerpt": "Office New Year Decoration in Sikar for a staff appreciation break. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Sikar Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-09.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Sikar",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Sikar | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Sikar for a staff appreciation break. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in sikar",
+      "new year decoration Sikar",
+      "new year balloon decoration Sikar",
+      "Event Wala Dost Sikar"
+    ],
+    "introduction": "In a close-knit workplace, everyone already knows who brews the best chai and who never misses a colleague's birthday. Calling out those everyday kindnesses during your final tea break of the year turns a simple office pause into a genuine thank-you. If you are planning office New Year decoration in Sikar around a staff appreciation break on New Year Eve, 31 December 2026 welcoming 2027, leave a small clear spot where two teammates can pause for a picture while someone walks past—that extra gap helps all evening. Here are twelve cosy coffee brown and vanilla ideas.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-sikar",
+        "heading": "12 New Year decoration ideas in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "1. Memory display with a blank 2027 slot: Edge a short row of 2026 team snapshots with balloons accented in coffee brown, adding a gold heart to match your staff-appreciation theme and leaving one open space at the end for your first photo of 2027. Keep enough standing room for two colleagues to stop and chat.",
+          "2. Coffee-brown tea corner: Give the office chai spot its own compact balloon ring on a nearby wall, using coffee brown as the primary tone with vanilla along the edges so even a casual mug-in-hand picture looks festive. Check the view once everyone settles into their seats.",
+          "3. Close-up Hello 2027 card: Place a crisp card reading Hello 2027 right between two balloon clusters outlined in vanilla against coffee brown. Step back a little and you can see how effortlessly it frames tight selfies—keep longer thank-you notes on separate cards colleagues can read up close.",
+          "4. Twelve-bunch clock dial: Your final ten seconds can mark the wrap-up of the working day. Arrange twelve small balloon clusters with vanilla highlights like hours around a clock face so the midnight mark sits right above the group, verifying that whoever is filming fits the full circle cleanly.",
+          "5. Spaced 20 and 27 in vanilla: Put vanilla upfront and leave about a finger's gap between 20 and 27 so the digits stay sharp even against a lively background wall. Sketch the spacing roughly on paper first to judge how big the figures should be.",
+          "6. Split-screen twin photo bays: Let two colleagues test a portrait here before the wider office gathers. Divide one stretch of wall into two matching photo zones using a single balloon column accented in coffee brown so two small teams can pose in one shot—check how cleanly the setup survives a square crop.",
+          "7. Stacked circle tower: Picture a single shade first, then sharpen the border in vanilla. Build a cheerful tower silhouette using round bunches that taper smaller toward the top so it resembles a neat stack of sweets, inspecting the outline right from the doorway.",
+          "8. Starry fairy-light wall in coffee brown: Scatter small coffee brown balloon bunches with vanilla pops between vertical strands of fairy lights so the gaps twinkle softly like evening stars. Avoid placing a bright light straight behind the person clicking pictures so heavy shadows stay off faces.",
+          "9. Three loose islands by the dining wall: The stretch beside the staff dining space works well here. Break a standard garland accented in vanilla into three breezy clusters with small open gaps between them, leaving enough room for any nearby cupboard door to swing open fully.",
+          "10. Slanted rising arch: Begin an arch low on the left and finish slightly above eye level on the right so the tallest curve rests cleanly over the team. Check that colleagues can walk through easily with laptop bags by walking past yourself carrying a shoulder bag.",
+          "11. Quilt-style patchwork wall: A neat repeating pattern looks sharp behind colleagues wearing all sorts of office outfits. Group balloons into varied square and rectangular blocks like a cheerful quilt, taking a test photo next to typical workwear to verify the colour balance.",
+          "12. Farewell cluster facing the exit: Mix vanilla and coffee brown evenly to place a neat balloon flourish on the inside wall facing the exit door so staff catch one last warm detail as they head home. Keep light switches and door handles completely clear."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-sikar",
+        "heading": "Package prices for office New Year decoration in Sikar",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost offers three clear pricing tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Bring a brief checklist to your booking call and tick off only the items confirmed for your selected tier. Verify that final list before seeking internal approval, keeping in mind that the twelve ideas here are for inspiration rather than fixed package contents."
+        ]
+      },
+      {
+        "id": "organising-setup-at-the-office",
+        "heading": "Organising setup at the office",
+        "level": 2,
+        "paragraphs": [
+          "Clear the target wall before the team arrives, point out the nearest entry door, and walk through exact placements together. Ask a colleague to confirm the sightline from the back row once done. Typical office setups wrap up in 30-90 minutes. You pay a 50% advance to hold the slot and clear the remaining share after the work is done."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Sikar. Service is available across Sikar. December schedules tighten quickly, so confirming your office slot ahead of time helps."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can staff leave their names beside the photo wall?",
+        "answer": "Yes—place one clean sheet near the display for anyone who wants to sign, keeping participation optional, and store that card alongside a print of your group shot."
+      },
+      {
+        "question": "Could we use the office terrace for photos?",
+        "answer": "Check building permission, wind, and evening lighting first, keeping a sheltered indoor backup ready and discussing both spots before deciding where to install."
+      },
+      {
+        "question": "Can we include a glowing team name board?",
+        "answer": "Ask before confirming your booking—share your wording and placement idea, verify whether the board sits inside the quoted price, and clarify who supplies anything not listed."
+      },
+      {
+        "question": "How do we brief the decoration team from scratch?",
+        "answer": "Describe the very first photo you picture: who stands in it, where they stand, and which colours feel right—even a quick hand drawing is plenty to begin."
+      },
+      {
+        "question": "What is the smoothest way for departments to take turns at the backdrop?",
+        "answer": "Keep the camera in one steady position, call groups up in a simple order, and give each team time for one formal portrait and one fun shot."
+      },
+      {
+        "question": "Who should receive the decoration team on the day?",
+        "answer": "Any colleague or family helper who knows the exact agreed design works fine—just make sure they know whom to ring if a quick decision comes up."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Sikar",
+        "href": "/sikar"
+      },
+      {
+        "title": "Corporate Event Decoration in Sikar",
+        "href": "/sikar/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-sikar",
+      "new-year-decoration-in-sikar",
+      "new-year-decoration-price-in-sikar",
+      "new-year-party-decoration-at-home-in-sikar"
+    ]
+  },
+  {
+    "slug": "office-new-year-decoration-in-udaipur",
+    "title": "Office New Year Decoration in Udaipur",
+    "excerpt": "Office New Year Decoration in Udaipur for a welcome for visiting colleagues. Get 12 ideas, package prices and setup details for 31 December.",
+    "category": "Udaipur Office New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-04.webp",
+    "imageAlt": "Office New Year black and gold balloon decoration in Udaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Office New Year Decoration in Udaipur | 2027 Ideas",
+    "metaDescription": "Office New Year Decoration in Udaipur for a welcome for visiting colleagues. Get 12 ideas, package prices and setup details for 31 December.",
+    "keywords": [
+      "office new year decoration in udaipur",
+      "new year decoration Udaipur",
+      "new year balloon decoration Udaipur",
+      "Event Wala Dost Udaipur"
+    ],
+    "introduction": "When colleagues travel in from another branch to join your year-end celebration, a clear welcome touch gives them an easy, friendly landmark to meet the local crew. Place that greeting high or wide enough that it stays readable even when groups crowd in for pictures. If you are planning office New Year decoration in Udaipur around welcoming visiting colleagues on 31 December 2026 to ring in 2027, test your layout beforehand with a single chair and a willing teammate—looking through your phone screen shows straight away which parts of the wall actually remain visible. Here are twelve crisp sapphire blue and silver ideas.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-udaipur",
+        "heading": "12 New Year decoration ideas in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. Twelve-bunch clock dial with a handwritten welcome: Arrange twelve small balloon clusters accented in silver like hours on a clock face so the midnight mark rests directly above the group, adding a handwritten welcome sign for visiting colleagues. Leave spare space along the edges so late arrivals can slip into frame easily.",
+          "2. Farewell flourish facing the exit: Put sapphire blue at the forefront on the inside wall facing your office exit so both local staff and visiting teammates catch one last cheerful sight as they head out. Confirm that the door still swings wide open when colleagues pause to say goodbye.",
+          "3. Level 2027 date strip: Picture a single shade first, then sharpen the border in sapphire blue. Keep the bottom edges of all four number balloons lined up cleanly so the mixed shapes read as one tidy year, stepping back until all four digits sit inside a vertical phone shot.",
+          "4. Silver speech bubble greeting: Cut a bold paper speech bubble edged with silver balloons and sapphire blue trim so anyone standing underneath appears to speak Happy New Year. Check the greeting through a small phone screen to verify letter size before mounting.",
+          "5. Walk-along memory cord: Clip favourite 2026 prints onto a cord beneath a sapphire blue and silver balloon border outlined in sapphire blue so visitors and local teammates can browse shared projects together. Leave a pen and blank cards close by for anyone who wants to add a quick note.",
+          "6. Scalloped theatre-curtain border: Mix silver and sapphire blue in roughly equal amounts to hang three low loops across the top of a plain backdrop like a stage curtain. Click a quick test photo with two colleagues standing slightly apart to judge spacing.",
+          "7. Two-seat portrait nook: Place this near your main gathering spot so visiting staff on a quick tea break can hop right in. Curve an upside-down U of balloons over two chairs set side by side, leaving room around the area so conversations do not block your main photo wall.",
+          "8. Split-top arch with open ceiling: Confirm colleagues can walk through freely carrying laptop bags, then leave a deliberate break right at the crown of a sapphire blue accented arch so a patch of ceiling shows between both halves. Keep the hinge side clear whenever a door sits nearby.",
+          "9. Starry fairy-light backdrop: Check with your office coordinator before adding lighting, then scatter small sapphire blue accented balloon clusters between vertical rows of fairy lights so the gaps twinkle softly like stars. Test the brightness after dusk with regular office lights switched on.",
+          "10. Corner folding fan: Keep this clear of directional signs staff need to read, and fan three slim balloon strands accented in sapphire blue upward from one low corner point so an empty angle opens like a paper fan. Pull the shape closer to the wall if floor space is snug.",
+          "11. Sapphire blue chessboard grid: Alternate short rows of colours and flip the pattern on each next row, letting sapphire blue lead with silver pops so clean checkerboard squares emerge. Inspect the shades under the exact evening lights you plan to keep switched on.",
+          "12. Zigzag wall trail near the dining area: The wall alongside the staff dining zone suits a playful burst of motion. Run a short garland with two sharp turns along a bare stretch—if your wall is short, simply tighten the bends at both ends."
+        ]
+      },
+      {
+        "id": "package-prices-for-office-new-year-decoration-in-udaipur",
+        "heading": "Package prices for office New Year decoration in Udaipur",
+        "level": 2,
+        "paragraphs": [
+          "Event Wala Dost keeps office pricing clear across three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "If you like elements from two different reference shots, circle those exact pieces and ask for the total for your specific mix before committing. Confirm the full agreed list before getting internal approval, since the twelve ideas here are shared as inspiration rather than fixed package contents."
+        ]
+      },
+      {
+        "id": "organising-setup-at-the-office",
+        "heading": "Organising setup at the office",
+        "level": 2,
+        "paragraphs": [
+          "Send building access details early, and when the team arrives show them exactly where groups will stand and where the camera will point. Ask a colleague to inspect the view from the back row once complete. Most setups finish in 30-90 minutes, with a 50% advance at booking and the rest paid after work."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Contact Event Wala Dost on 9602060414 to plan office New Year decoration in Udaipur. Service is available across Udaipur. Bookings for 31 December tighten quickly, so getting on the schedule early is always smart."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What layout suits a long, narrow meeting room?",
+        "answer": "Run a shallow curve of colour across the shorter end wall while leaving both long sides clear for movement—that band across the end naturally highlights the room's width."
+      },
+      {
+        "question": "When is the smartest time to gather everyone before the office meal?",
+        "answer": "Pick a clear window when colleagues are together with free hands, then work backwards from that hour when locking your setup slot."
+      },
+      {
+        "question": "What should our office coordinator check once setup wraps up?",
+        "answer": "Read through any lettering carefully, confirm key elements match your reference, and keep the approved photo handy on your phone during inspection."
+      },
+      {
+        "question": "What works best beneath a low false ceiling?",
+        "answer": "Stretch the design sideways across the wall rather than building upward, including the ceiling line in any room photo you share during planning."
+      },
+      {
+        "question": "How can staff share ideas or wishes for 2027?",
+        "answer": "Place folded paper slips and a small bowl well clear of the photo queue, deciding ahead of time whether notes will be read aloud or kept private."
+      },
+      {
+        "question": "Can we keep the same floor clear for dancing later?",
+        "answer": "Map out the dance area first, keep balloon arrangements close to the surrounding walls, and leave buffer room for chairs pushed back after the meal."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Udaipur",
+        "href": "/udaipur"
+      },
+      {
+        "title": "Corporate Event Decoration in Udaipur",
+        "href": "/udaipur/services/corporate-events"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-balloon-decoration-ideas-in-udaipur",
+      "new-year-decoration-in-udaipur",
+      "new-year-decoration-price-in-udaipur",
+      "new-year-party-decoration-at-home-in-udaipur"
+    ]
+  },
+  {
+    "slug": "terrace-new-year-party-decoration-in-ahmedabad",
+    "title": "Terrace New Year Party Decoration in Ahmedabad",
+    "excerpt": "Terrace New Year Party Decoration in Ahmedabad. Explore 12 ideas including a first stop upstairs, plus package prices and setup tips for 2027.",
+    "category": "Ahmedabad Terrace New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-03.webp",
+    "imageAlt": "Terrace New Year party black and gold balloon decoration in Ahmedabad",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Terrace New Year Party Decoration in Ahmedabad | 2027",
+    "metaDescription": "Terrace New Year Party Decoration in Ahmedabad. Explore 12 ideas including a first stop upstairs, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "terrace new year party decoration in ahmedabad",
+      "new year decoration Ahmedabad",
+      "new year balloon decoration Ahmedabad",
+      "Event Wala Dost Ahmedabad"
+    ],
+    "introduction": "Lots of families love kicking off 31 December 2026 on the roof for an hour of breezy catch-ups before heading downstairs for a warm dinner. Trying to haul an entire balloon display down the staircase midway through the night only eats into your party time as everyone gears up for 2027. For Terrace New Year Party Decoration in Ahmedabad, designing a crisp terrace welcome that pairs easily with a simple downstairs touch keeps the whole evening smooth and relaxed. Here are twelve bright, practical ideas in coral, peach, and ivory built for sheltered rooftop spaces.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-ahmedabad",
+        "heading": "12 New Year decoration ideas in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "1. A first stop upstairs: Set a neat welcome board inside the sheltered section of your roof framed by a coral balloon border, then leave a matching handwritten card downstairs reading Next Stop Dinner. Capture your opening arrival portraits upstairs and your final group shot downstairs.",
+          "2. A string of lanterns with touches of peach: Curve oval ivory balloons gently across a protected wall with tiny paper lantern caps and short paper fringe accented in peach. Take a quick photo from the covered doorway after dark to verify how clearly the soft tones read at night.",
+          "3. A cluster of planets against peach: Arrange mixed-size balloons along a curving paper orbit circling a warm sun against peach, naming each orbit after a month of 2027 so guests can pick the one they await most. If the evening breeze looks uncertain, shift this concept indoors right from the start.",
+          "4. Coral and ivory for a big open heart: Bring two full coral and ivory balloon bunches toward each other with a slight opening at the base, tucking the date of your first 2027 photo right between the curves. Keep the entire piece anchored along an inner sheltered wall well back from the roof edge.",
+          "5. The clock at twelve against ivory: Space twelve small balloon dots in an open clock ring over crisp ivory with paper hands pointing straight up and a slightly larger top dot for focus. Pick a sheltered corner well clear of snack trays and confirm every knot stays firm.",
+          "6. A theatre curtain with ivory accents: Sweep two balloon swags apart from the middle like opening stage curtains, clustering coral mainly on the left and ivory toward the right with contrasting knots at each bend. On windy evenings, mirror this exact layout inside your downstairs hall.",
+          "7. Dots and dashes in coral and peach: Alternate round balloons with slim paper stripes along a tidy border, grouping soft peach accents around one bold patch of coral and fitting 2027 neatly into the spaces. Check the roof after dusk to find where faces get the cleanest light.",
+          "8. Coral and ivory for a paper plane trail: Run a dotted flight line curling away from a folded paper plane traced in coral and ivory balloon pairs, letting the plane nose point into open space. Angle seats so the backdrop never blocks your night view across the terrace.",
+          "9. A party hat with coral accents: Shape balloons into a neat tapering cone topped with one round pom-pom accented in bright coral. Whenever terrace gusts threaten loose paper elements, save this playful piece indoors for after-dinner snaps.",
+          "10. A photo strip in peach and ivory: Line up three favourite snapshots from 2026 edged in small peach and ivory balloons. Keep this strictly inside a protected, roofed section of the terrace after reviewing wind conditions with the setup team.",
+          "11. A row of pearls with touches of ivory: Hang equal-sized coral and ivory balloons in a balanced curving drape like a classic necklace, framing a clear 2027 tag at the lowest dip. Double-check that the whole span stays neatly under cover before confirming final width.",
+          "12. A midnight postcard against peach: Write your family's New Year note across a plain card rectangle with tiny peach balloons grouped in one corner like a postage stamp, inviting every guest to sign before photos start. Confirm which terrace walls you are allowed to tape or mount on beforehand."
+        ]
+      },
+      {
+        "id": "package-prices-for-terrace-new-year-party-decoration-in-ahmedabad",
+        "heading": "Package prices for Terrace New Year Party Decoration in Ahmedabad",
+        "level": 2,
+        "paragraphs": [
+          "Write down a brief wish list for your terrace welcome and underline the single visual highlight that matters most. Review that list with Event Wala Dost to confirm exact inclusions and total cost upfront.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Set aside a 50% advance for booking and pay the rest after work is complete. Service covers homes across Ahmedabad. Share your plan for moving between both floors when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-terrace-setup-works",
+        "heading": "How terrace setup works",
+        "level": 2,
+        "paragraphs": [
+          "Start by sending a wide rooftop photo along with your guest arrival time, then lock in design choices and access timing. Clear the chosen sheltered wall before the team arrives so balloons go up neatly.",
+          "Dedicate one protected upstairs wall to welcome portraits while leaving your downstairs dining table with its own simple pre-arranged card. Most setups take 30-90 minutes, giving you time to inspect the view from the terrace doorway."
+        ]
+      },
+      {
+        "id": "before-the-guest-list-grows",
+        "heading": "Before the guest list grows",
+        "level": 2,
+        "paragraphs": [
+          "Call Event Wala Dost on 9602060414 to plan Terrace New Year Party Decoration in Ahmedabad. December dates fill fast, so book early and keep a reference photo ready. Ask about a first stop upstairs or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How long should we keep guests upstairs?",
+        "answer": "Plan for the opening round of welcomes and photos upstairs, then let dinner naturally guide everyone downstairs."
+      },
+      {
+        "question": "Where can people find the stairs after photos?",
+        "answer": "Keep the staircase doorway clearly visible from your seating area with the landing completely free of clutter."
+      },
+      {
+        "question": "Can one colour link both floors?",
+        "answer": "Yes, echo your coral or peach terrace accent on downstairs dinner napkins or a handwritten menu card."
+      },
+      {
+        "question": "What if guests arrive after dinner starts?",
+        "answer": "Greet latecomers straight in the dining room and save a quick indoor portrait for them later."
+      },
+      {
+        "question": "Should we carry the backdrop down for dessert?",
+        "answer": "Avoid shifting displays mid-party. If you want decor on both floors, agree on fixed spots before booking."
+      },
+      {
+        "question": "How do we get a rooftop picture before moving?",
+        "answer": "Gather everyone for one crisp group photo right before calling the family downstairs for dinner."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Ahmedabad",
+        "href": "/ahmedabad"
+      },
+      {
+        "title": "Custom Theme Decoration in Ahmedabad",
+        "href": "/ahmedabad/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-backdrop-decoration-in-ahmedabad",
+      "new-year-balloon-arch-decoration-in-ahmedabad",
+      "new-year-balloon-decoration-ideas-in-ahmedabad",
+      "new-year-decoration-for-house-party-in-ahmedabad",
+      "new-year-decoration-in-ahmedabad",
+      "new-year-decoration-price-in-ahmedabad"
+    ]
+  },
+  {
+    "slug": "terrace-new-year-party-decoration-in-bangalore",
+    "title": "Terrace New Year Party Decoration in Bangalore",
+    "excerpt": "Terrace New Year Party Decoration in Bangalore. Explore 12 ideas including a bench with a view of January, plus package prices and setup tips for 2027.",
+    "category": "Bangalore Terrace New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-03.webp",
+    "imageAlt": "Terrace New Year party black and gold balloon decoration in Bangalore",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Terrace New Year Party Decoration in Bangalore | 2027",
+    "metaDescription": "Terrace New Year Party Decoration in Bangalore. Explore 12 ideas including a bench with a view of January, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "terrace new year party decoration in bangalore",
+      "new year decoration Bangalore",
+      "new year balloon decoration Bangalore",
+      "Event Wala Dost Bangalore"
+    ],
+    "introduction": "Anyone who has hosted outdoors knows Bangalore evenings can surprise you on 31 December 2026: one minute it is cool and clear, the next a sudden drizzle sends everyone dashing under the roof overhang. If your covered terrace stretch already has a sturdy bench, that cosy corner can anchor the whole welcome to 2027. For Terrace New Year Party Decoration in Bangalore, focusing on a covered bench and photo nook keeps plans steady no matter what the sky does. Here are twelve grounded, stylish ideas in bottle green, gold, and cream.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-bangalore",
+        "heading": "12 New Year decoration ideas in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "1. A calendar page with gold accents: Write 1 January cleanly across a crisp square card and fix two neat balloon pairs at the top like binding rings with warm gold touches. Measure your roof overhang carefully so the whole setup fits comfortably under cover.",
+          "2. A bench with a view of January: Run a low sweep of bottle green balloons across the sheltered wall behind your terrace bench, framing a wide cream card carrying the date. Let two guests sit at opposite ends with 2027 between them while keeping both walking exits off the bench completely clear.",
+          "3. A ring of memories in cream and bottle green: Place printed photos from the past year in a clean circle separated by cream and bottle green balloon pairsafter checking proportions with a quick sketch,and jot the month beneath each print while angling chairs so the night skyline stays open.",
+          "4. The first sunrise against bottle green: Build a glowing half-circle of balloons with slim paper rays spreading outwards over deep bottle green and a simple hello to January written in the open gap. If evening clouds look thick, assign this piece straight to your indoor backup wall from the start.",
+          "5. A border of scallops with gold accents: Link small downward balloon curves in a steady row like a festive scalloped trim, picking out playful dips in cream over warm gold,and add a tiny wish underneath each curve. Keep this strictly inside a sheltered spot away from serving trays and check every anchor.",
+          "6. A split circle in cream with a hint of gold: Shape two tidy halves of a cream balloon ring accented with gold, sliding one side slightly higher to hold 31 December on one curve and 1 January on the other. Walk out after dusk to see which sheltered stretch lights up faces best.",
+          "7. Gold and cream for a record sleeve: Draw thin grooves inside a dark paper disc and edge one quarter with mixed gold and cream balloon bubbles, writing your chosen midnight track across the label. Keep the display anchored along an inner wall well away from open rooftop ledges.",
+          "8. The hourglass with touches of gold: Join two triangular balloon bunches tip to tip with a narrow trail of gold-accented dots running through the centre, writing December up top and January underneath. If brisk terrace wind could tug paper edges, move this version indoors for post-dinner portraits.",
+          "9. A giant exclamation mark in bottle green and cream: Form a tall tapering column of bottle green and cream balloons floating above one crisp round dot. Keep this strictly inside a protected, covered zone only after double-checking wind exposure with your setup crew.",
+          "10. Bottle green and gold for a folded envelope: Shape the open flap of a large envelope so small bottle green and gold balloons appear to drift upwards from inside, asking guests to suggest an opening line for a letter to themselves next December. Verify which terrace walls permit mounting before booking.",
+          "11. A ladder to January with touches of gold: Line up short horizontal rows of cream balloons separated cleanly by a bold stripe of gold, starting at ten seconds on the bottom rung and marking midnight up top. Snap a quick check photo from the covered doorway to confirm how the tones read after dark.",
+          "12. A cloud and raindrops against gold: Gather pale balloons into a soft cloud over warm gold with hanging paper drops where friends can write one skill they want to pick up in 2027. Always leave the path back to the staircase completely open even when groups line up for photos."
+        ]
+      },
+      {
+        "id": "what-to-budget-for-terrace-new-year-party-decoration-in-bangalore",
+        "heading": "What to budget for Terrace New Year Party Decoration in Bangalore",
+        "level": 2,
+        "paragraphs": [
+          "Before settling on a package for a covered bench and photo nook, tell Event Wala Dost which part of the wall matters most to you. Treat these twelve ideas as starting suggestions and verify exact items and total pricing for your terrace before booking.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirm your terrace date with a 50% advance and pay the remainder after work is done. Event Wala Dost sets up terrace parties all across Bangalore. Share the exact width available under your roof cover when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-terrace-setup-works",
+        "heading": "How terrace setup works",
+        "level": 2,
+        "paragraphs": [
+          "Share your party date, address, and a clear photo shot from the far end of the terrace. Once layout details are locked, confirm who will let decorators in and place your bench and chairs beforehand.",
+          "Design strictly within the dry covered width, keep routes indoors open, and pick an indoor backup wall before setup day. Most setups take 30-90 minutes, leaving time for a walkthrough before guests arrive."
+        ]
+      },
+      {
+        "id": "book-your-date",
+        "heading": "Book your date",
+        "level": 2,
+        "paragraphs": [
+          "Ready to plan Terrace New Year Party Decoration in Bangalore? Call Event Wala Dost on 9602060414 ahead of time as December terrace dates fill quickly. Ask about a bench with a view of January or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which part of the bench should face the lens?",
+        "answer": "Frame the end of the bench that gets the smoothest light on faces alongside a fully sheltered wall behind it."
+      },
+      {
+        "question": "Can we keep the whole bench available for sitting?",
+        "answer": "Yes, mount everything cleanly on the wall behind the backrest so both the seat and walkways stay open."
+      },
+      {
+        "question": "What if rain reaches under the cover?",
+        "answer": "Shift smoothly indoors to your pre-decided backup wall and wait for surfaces to dry before stepping back outside."
+      },
+      {
+        "question": "Where should people stand for a bench portrait?",
+        "answer": "Add a short standing row behind the bench only if dry, covered floor space allows it safely."
+      },
+      {
+        "question": "How can cushions help the terrace photos?",
+        "answer": "Toss two or three cushions matching your green, gold, or cream palette onto the bench to tie seat and wall together."
+      },
+      {
+        "question": "Should we rely on the view beyond the roof?",
+        "answer": "Always build a backdrop that looks complete against the sheltered wall even after the night sky goes pitch dark."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Bangalore",
+        "href": "/bangalore"
+      },
+      {
+        "title": "Custom Theme Decoration in Bangalore",
+        "href": "/bangalore/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-backdrop-decoration-in-bangalore",
+      "new-year-balloon-arch-decoration-in-bangalore",
+      "new-year-balloon-decoration-ideas-in-bangalore",
+      "new-year-decoration-for-house-party-in-bangalore",
+      "new-year-decoration-in-bangalore",
+      "new-year-decoration-price-in-bangalore"
+    ]
+  },
+  {
+    "slug": "terrace-new-year-party-decoration-in-chandigarh",
+    "title": "Terrace New Year Party Decoration in Chandigarh",
+    "excerpt": "Terrace New Year Party Decoration in Chandigarh. Explore 12 ideas including a tea garden sign, plus package prices and setup tips for 2027.",
+    "category": "Chandigarh Terrace New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-03.webp",
+    "imageAlt": "Terrace New Year party black and gold balloon decoration in Chandigarh",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Terrace New Year Party Decoration in Chandigarh | 2027",
+    "metaDescription": "Terrace New Year Party Decoration in Chandigarh. Explore 12 ideas including a tea garden sign, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "terrace new year party decoration in chandigarh",
+      "new year decoration Chandigarh",
+      "new year balloon decoration Chandigarh",
+      "Event Wala Dost Chandigarh"
+    ],
+    "introduction": "On a crisp 31 December 2026 evening, everyone heading up to the roof for hot chai naturally gravitates toward whichever sheltered chairs feel warmest. Building your celebration right around that cosy huddle makes welcoming 2027 feel relaxed instead of chilly. When planning Terrace New Year Party Decoration in Chandigarh, anchoring the night around a sheltered tea corner gives friends a natural gathering spot. Here are twelve rich, comforting ideas in dark green, cream, and caramel suited for winter rooftops.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-chandigarh",
+        "heading": "12 New Year decoration ideas in Chandigarh",
+        "level": 2,
+        "paragraphs": [
+          "1. A tea garden sign: Letter Midnight Tea boldly onto a sturdy card inside your covered seating nook and border it with tiny dark green balloon leaves. Snap a cheerful group portrait holding empty mugs before hot tea gets poured, and carry the same sign into the living room if the wind picks up.",
+          "2. The year in a speech bubble in cream and caramel: Draw a wide oval around 2027 with a tidy triangular balloon tail aiming toward whoever poses beside it, blending cream and caramel evenly so the pattern pops from across the terrace. Measure your roof overhang carefully so every inch stays safely under cover.",
+          "3. A city after dark against dark green: Cut uneven paper rooftops over rich dark green with pale balloons rising overhead like a winter moon and 1 January lettered lightly beneath the skyline. Keep the walkway back to the stairs completely clear even when several guests gather for photos.",
+          "4. A falling star against dark green: Begin high with a single foil star and run a slanted tail of smaller dark green balloons down the wall, adding a short wish for 2027 in crisp block letters. Keep the entire arrangement firmly mounted on an inner sheltered wall far from open roof edges.",
+          "5. Caramel and cream for a stream of confetti: Scatter tiny round caramel and cream dots along the outer edges of three full balloon bunches as if confetti just drifted across the wall. Test a photo looking outward from the covered doorway after sunset to see how warmly the shades appear at night.",
+          "6. A winding road with dark green accents: Curve two slim tracks of small dark green balloons together until they meet a neat Next Stop 2027 card. Check which terrace walls you have permission to mount decorations on before locking in exact placement.",
+          "7. A band of piano keys with touches of dark green: Alternate tall cream strips with shorter dark keys, floating round dark green balloon notes above to represent the opening melody friends want to hear after twelve. Keep the display in a sheltered zone well clear of serving trays and verify every anchor.",
+          "8. A sparkler in paper with cream accents: Form a snug balloon centre and fan slim paper strips of mixed lengths outward like a sparkler burst, with cream framing the outer edge while dark green pulls focus inward. Use this only in a calm, roofed section after reviewing terrace breeze with the team.",
+          "9. A turning pinwheel in cream and dark green: Sweep four short curved arms of cream and dark green balloons in the same direction around a round centre. Whenever open air feels too brisk for light paper pieces, shift this playful design indoors for warm after-dinner snapshots.",
+          "10. Cream and caramel for a paper crown: Join three crisp paper triangles, making the centre peak slightly taller,and top each tip with a tiny round cream or caramel balloon. Position your seating so the backdrop frames portraits cleanly without blocking the evening sky.",
+          "11. A pair of wings with touches of dark green: Spread two symmetrical balloon wings outward from a clear centre gap where guests can step in for a fun portrait, echoing slim dark green details near the base against warm caramel. If evening weather looks uncertain, plan this wall indoors from the beginning.",
+          "12. A pile of presents against cream: Sketch stacked boxes on plain card against soft cream, topping each parcel with paired balloon ribbon loops and one personal hope for 2027. If chilly gusts pick up, keep a backup wall ready downstairs for the exact same look."
+        ]
+      },
+      {
+        "id": "how-much-does-terrace-new-year-party-decoration-in-chandigarh-cost",
+        "heading": "How much does Terrace New Year Party Decoration in Chandigarh cost?",
+        "level": 2,
+        "paragraphs": [
+          "Before booking a sheltered tea corner, let Event Wala Dost know what chairs, tables, or walls you already have upstairs. Confirm the exact items covered and total price upfront before paying.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "To hold your slot, pay a 50% advance upfront and clear the balance after setup. Event Wala Dost handles rooftop and terrace setups across Chandigarh. Mention your indoor backup tea spot when planning the layout."
+        ]
+      },
+      {
+        "id": "how-terrace-setup-works",
+        "heading": "How terrace setup works",
+        "level": 2,
+        "paragraphs": [
+          "Pick your sheltered wall, estimate its width, and send a phone photo along with colour preferences and timing. When decorators arrive, point out doorways or seating that must remain easy to reach.",
+          "Keep hot tea pouring indoors if evening wind picks up, reserving the protected outdoor seating corner for relaxed opening portraits. Most setups take 30-90 minutes, leaving time for a quick test photo before friends arrive."
+        ]
+      },
+      {
+        "id": "plan-ahead-for-december",
+        "heading": "Plan ahead for December",
+        "level": 2,
+        "paragraphs": [
+          "Have a design in mind for Terrace New Year Party Decoration in Chandigarh? Reach out to Event Wala Dost on 9602060414 well before 31 December 2026 since slots go fast. Ask about a tea garden sign or describe your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we make the tea corner feel cosy?",
+        "answer": "Pull chairs slightly closer together for easy conversation and pair warm cream and caramel accents against your sheltered wall."
+      },
+      {
+        "question": "Is it better to pour tea indoors?",
+        "answer": "If rooftop air turns breezy, pour cups safely on a steady kitchen counter indoors and carry trays out to seated guests."
+      },
+      {
+        "question": "Where can guests leave used cups?",
+        "answer": "Place a sturdy serving tray on a flat side table kept well clear of the staircase path."
+      },
+      {
+        "question": "Can shawls be part of the colour plan?",
+        "answer": "Yes, drape extra warm shawls neatly across chair backs so guests can wrap up comfortably without clashing with photos."
+      },
+      {
+        "question": "What should we photograph before tea arrives?",
+        "answer": "Capture one clean wide shot of the decorated corner while chairs and side tables are still completely clear of cups."
+      },
+      {
+        "question": "Should the photo corner stay open after tea?",
+        "answer": "Keep using it as long as everyone feels warm outside, then shift smoothly indoors whenever the night chill deepens."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Chandigarh",
+        "href": "/chandigarh"
+      },
+      {
+        "title": "Custom Theme Decoration in Chandigarh",
+        "href": "/chandigarh/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-backdrop-decoration-in-chandigarh",
+      "new-year-balloon-arch-decoration-in-chandigarh",
+      "new-year-balloon-decoration-ideas-in-chandigarh",
+      "new-year-decoration-for-house-party-in-chandigarh",
+      "new-year-decoration-in-chandigarh",
+      "new-year-decoration-price-in-chandigarh"
+    ]
+  },
+  {
+    "slug": "terrace-new-year-party-decoration-in-jaipur",
+    "title": "Terrace New Year Party Decoration in Jaipur",
+    "excerpt": "Terrace New Year Party Decoration in Jaipur. Explore 12 ideas including a second skyline in miniature, plus package prices and setup tips for 2027.",
+    "category": "Jaipur Terrace New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-03.webp",
+    "imageAlt": "Terrace New Year party black and gold balloon decoration in Jaipur",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Terrace New Year Party Decoration in Jaipur | 2027 Ideas",
+    "metaDescription": "Terrace New Year Party Decoration in Jaipur. Explore 12 ideas including a second skyline in miniature, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "terrace new year party decoration in jaipur",
+      "new year decoration Jaipur",
+      "new year balloon decoration Jaipur",
+      "Event Wala Dost Jaipur"
+    ],
+    "introduction": "Anyone who hosts a December rooftop party runs into the same photo problem. You step outside for city lights in the background, and your phone only catches bright glare on the glass. For Terrace New Year Party Decoration in Jaipur, start with a sheltered terrace lounge. A covered wall blocks the chilly breeze and keeps faces well lit. New Year Eve is on 31 December 2026, and your midnight clicks will be your first memories of 2027. Here are twelve practical ideas to fit your roof.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-jaipur",
+        "heading": "12 New Year decoration ideas in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "1. A crescent moon in silver and pearl white: Shape a full curve of balloons through the middle and narrow both tips down to tiny points. Check that the whole arc fits under your terrace roof before confirming the size. Tuck a small 2027 cutout inside the curve so guests see the new year right away.",
+          "2. A second skyline in miniature: Arrange small dark balloons along a sheltered inner wall and slip tiny dots of gold card between them like lit evening windows. Click one portrait facing this mini skyline, then turn the camera from your covered chairs to catch the real city lights behind you.",
+          "3. A ribbon of bubbles against silver: Run small bunches of round silver balloons in a loose wave across the wall, leaving short gaps like pauses in a song. If the evening gets breezy, keep an indoor wall downstairs ready for the same look. Attach tiny written wishes for January to the last few bubbles.",
+          "4. A countdown in steps with silver: Set up three silver balloon clusters at stepping heights with paper numbers 3, 2, and 1. Pick a sheltered corner away from snack tables and check that every base stays steady. Take three quick pictures as friends point down the line from three to one before cheering.",
+          "5. A film reel on an ink blue backdrop: Line up square photo prints bordered with dark paper tabs and round balloons at both ends against an ink blue wall. Stand in the covered doorway after sunset to see how the colours appear at night. Leave the last square blank for a fresh picture from tonight.",
+          "6. A garden of daisies in silver and pearl white: Place five pearl white balloons around a smaller centre to form a neat flower, then repeat it at a higher spot beside one solid patch of silver. Ask guests to share one thing they want to grow in 2027. Keep this indoors if wind might carry paper bits away.",
+          "7. A snow globe in pearl white and ink blue: Trace a crisp circle using small pearl white balloons and rest it over a wide base cut from plain card, accented with ink blue. Before agreeing on a spot, confirm which terrace walls you have permission to use.",
+          "8. A mosaic of initials with ink blue touches: Draw large block initials on card—your family name or group shorthand—and trace a few lines with small ink blue balloon dots. If the December weather looks breezy, place this display indoors right from the start.",
+          "9. A pocket of wishes with ink blue accents: Fold a wide paper pocket on the wall and let ink blue balloons rise out of the opening like bubbles. Only try this inside a well-covered terrace zone after checking evening breeze conditions with the team.",
+          "10. A pair of bookends with silver accents: Stand two upright balloon columns with rounded tops on either side of a short greeting. Hang Goodbye December before midnight and switch to Hello January after twelve. Blend two silver shades with a thin hint of ink blue, keeping the path toward the stairs wide open.",
+          "11. A patch of fireworks with pearl white touches: Group tiny stars around a larger balloon and repeat the burst in a smaller size nearby. Place a single 2027 in the open gap between them. Use ink blue with pearl white hints up top, keeping everything against an inner wall well back from the edge.",
+          "12. A bow tie in pearl white and ink blue: Place two neat balloon fans on each side of one round centre to shape a crisp bow tie. Check the terrace after dark to find the spot with clear light on faces, and pin a tiny drawn midnight card on the knot."
+        ]
+      },
+      {
+        "id": "pricing-for-terrace-new-year-party-decoration-in-jaipur",
+        "heading": "Pricing for Terrace New Year Party Decoration in Jaipur",
+        "level": 2,
+        "paragraphs": [
+          "For a sheltered terrace lounge, pick one top idea and one simpler backup before calling Event Wala Dost. A single photo never shows everything included, so confirm each package detail directly.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pay a 50% advance to confirm your date and the balance after work. In Jaipur, service covers areas including Bani Park and Sitapura. Mention your covered terrace space when discussing the layout."
+        ]
+      },
+      {
+        "id": "how-the-terrace-setup-works",
+        "heading": "How the terrace setup works",
+        "level": 2,
+        "paragraphs": [
+          "Call with your ready-by time and share a quick description of the roof. Send photos showing nearby doors and seating, agree on the layout, arrange entry, and leave the area clear during work. Check the view from the covered seats facing out, keep decor well inside the boundary, and pick an indoor backup spot. Setup usually takes 30-90 minutes. Review the finished setup with the team before they wrap up."
+        ]
+      },
+      {
+        "id": "ready-for-2027",
+        "heading": "Ready for 2027?",
+        "level": 2,
+        "paragraphs": [
+          "For Terrace New Year Party Decoration in Jaipur, call Event Wala Dost on 9602060414 with your date and venue. December dates fill fast, so book early. Ask about a second skyline in miniature or share your own idea."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do we keep the city skyline visible?",
+        "answer": "Sit facing the inner light with the view behind you and click a slightly low, wide shot."
+      },
+      {
+        "question": "Is glass a good background after dark?",
+        "answer": "Test for reflections first. Moving your phone a step sideways usually clears bright glare."
+      },
+      {
+        "question": "Which way should rooftop chairs face?",
+        "answer": "Face them toward the sheltered wall while keeping an open view out to one side."
+      },
+      {
+        "question": "What if the terrace gets windy?",
+        "answer": "Move guests inside and shift key decor to the indoor backup spot agreed with the team."
+      },
+      {
+        "question": "Can we hang decor over the edge?",
+        "answer": "No. Keep every piece strictly inside the covered space and away from the outer boundary."
+      },
+      {
+        "question": "When should I share a terrace photo?",
+        "answer": "Send a daytime photo for layout planning and an evening shot to show the night lighting."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Jaipur",
+        "href": "/jaipur"
+      },
+      {
+        "title": "Custom Theme Decoration in Jaipur",
+        "href": "/jaipur/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-backdrop-decoration-in-jaipur",
+      "new-year-balloon-arch-decoration-in-jaipur",
+      "new-year-balloon-decoration-ideas-in-jaipur",
+      "new-year-decoration-for-house-party-in-jaipur",
+      "new-year-decoration-in-jaipur",
+      "new-year-decoration-price-in-jaipur"
+    ]
+  },
+  {
+    "slug": "terrace-new-year-party-decoration-in-pune",
+    "title": "Terrace New Year Party Decoration in Pune",
+    "excerpt": "Terrace New Year Party Decoration in Pune. Explore 12 ideas including a menu under the stars, plus package prices and setup tips for 2027.",
+    "category": "Pune Terrace New Year Decor",
+    "featuredImage": "/images/blog/new-year-decoration-03.webp",
+    "imageAlt": "Terrace New Year party black and gold balloon decoration in Pune",
+    "author": "Event Wala Dost",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readingTime": "5 min read",
+    "seoTitle": "Terrace New Year Party Decoration in Pune | 2027 Ideas",
+    "metaDescription": "Terrace New Year Party Decoration in Pune. Explore 12 ideas including a menu under the stars, plus package prices and setup tips for 2027.",
+    "keywords": [
+      "terrace new year party decoration in pune",
+      "new year decoration Pune",
+      "new year balloon decoration Pune",
+      "Event Wala Dost Pune"
+    ],
+    "introduction": "Your rooftop dinner table is already laid out. Once guests pull back their chairs, the walkway beside the sheltered wall leaves just enough space for someone carrying a hot tray. If you are planning Terrace New Year Party Decoration in Pune, start by picturing a covered rooftop dinner. Good styling leaves room to serve food while brightening every photo. New Year Eve falls on 31 December 2026, when everyone bids goodbye to the year and welcomes 2027. Below are twelve ways to pull it together.",
+    "contentSections": [
+      {
+        "id": "12-new-year-decoration-ideas-in-pune",
+        "heading": "12 New Year decoration ideas in Pune",
+        "level": 2,
+        "paragraphs": [
+          "1. The lucky seven in olive green and cream: Draw attention to the final digit of 2027 with a trail of small balloons climbing along its slanted line. Pick matte olive green for the main tone and cream for small close-up accents. Confirm which terrace walls you can use first, then invite guests to point at the seven for their first January photo.",
+          "2. A toast in bubbles with olive green and rust: Outline two tilted glasses on the wall and let tiny olive green balloons rise where their rims meet, paired with rust touches. Make sure the path back to the stairs remains wide open even when several guests gather together for a click.",
+          "3. A menu under the stars: Set up a sturdy board under the roof cover listing dinner courses in bold writing, topped with small balloon stars visible from every chair. Keep the board off the dining table itself so passing serving bowls stays easy all evening.",
+          "4. A checkerboard with rust accents: Mix square paper tiles and round balloons into a tidy grid that feels playful like a game board. Tuck the four digits of 2027 into separate squares for guests to spot. Pair small rust bunches with one olive green highlight every few spaces, making sure the whole grid fits under cover.",
+          "5. A fold of satin against rust: Follow the gentle bend of draped cloth with a line of balloons moving from large to small. Stand at the covered doorway after dark to check how rust appears in evening light, and place the year on the smoothest stretch so every digit stays clear.",
+          "6. A bright comet with touches of rust: Give one large round balloon a sweeping tail built from three slim bands that narrow toward the tip. Write a short January wish on the brightest band. Keep olive green forward with rust peeking behind, set against a sheltered inner wall well away from the open edge.",
+          "7. A stack of scoops with cream accents: Balance three balloon shades in a rounded stack above a paper triangle drawn with a criss-cross cone pattern, finished with cream highlights. Check which way the chairs face so your backdrop stays tidy without hiding the night view.",
+          "8. A paper boat in rust and olive green: Fold a broad paper boat and rest it above two low waves made of tiny rust balloons and olive green accents. Name the boat after a destination your group hopes to visit in 2027. Use this only in a sheltered corner after checking wind conditions with the team.",
+          "9. A pleated rosette with rust details: Fold a paper strip like a fan and open it into a round backing behind a compact balloon bunch with rust touches. Fix the year on a small front disc, picking a sheltered spot well clear of hot dishes and checking that everything stays secure.",
+          "10. A fan of colour against rust: Fan out three narrow balloon strands from one base cluster like an open hand fan. Keep each strand short enough to fit inside a single phone frame. If the evening sky turns breezy, move this look indoors right from the start.",
+          "11. The midnight bell against cream: Build a simple bell outline with a rounded balloon top and a wider bottom row against cream accents. Hang a paper clapper showing twelve o'clock for the first chime of January. If wind could blow loose paper around, shift this indoors for after-dinner photos.",
+          "12. A pair of cherries in rust and olive green: Place two full rust balloons side by side below curved paper stems that join at the top in olive green. Label them December and January for quick duo portraits. On a breezy evening, reserve a downstairs spot for the same setup."
+        ]
+      },
+      {
+        "id": "choosing-a-package-for-terrace-new-year-party-decoration-in-pune",
+        "heading": "Choosing a package for Terrace New Year Party Decoration in Pune",
+        "level": 2,
+        "paragraphs": [
+          "Treat these tiers as a clear starting guide for a covered rooftop dinner. Walk through your preferred design with Event Wala Dost beforehand, mention any pieces you are arranging yourself, and confirm the final inclusions and total together.",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Confirm your booking with a 50% advance and pay the rest after work. The team works across Pune. Share your covered seating plan while discussing the layout."
+        ]
+      },
+      {
+        "id": "how-terrace-setup-works",
+        "heading": "How terrace setup works",
+        "level": 2,
+        "paragraphs": [
+          "Walk across the venue recording a quick phone video and share it with the team. Confirm your colours, lock in an entry slot, and keep someone available to guide the decorators. Leave the serving side clear and focus colour near the seated end, plus agree on an indoor backup if the weather shifts. Setup takes 30-90 minutes in most cases. Leave a few minutes for a final walk-through before guests arrive."
+        ]
+      },
+      {
+        "id": "save-your-party-date",
+        "heading": "Save your party date",
+        "level": 2,
+        "paragraphs": [
+          "For Terrace New Year Party Decoration in Pune, call Event Wala Dost on 9602060414 and describe the setup you want. December slots fill quickly, so book early. Ask about a menu under the stars or share your own look."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can hosts or servers walk easily behind chairs?",
+        "answer": "Pull the dining chairs out to seated position and test the gap while holding a full-size tray."
+      },
+      {
+        "question": "What should face the covered terrace wall?",
+        "answer": "Stand the camera opposite that wall so portraits have a steady, well-lit background."
+      },
+      {
+        "question": "Will tall centrepieces block people's view?",
+        "answer": "Sit at the table and look straight across—keep any centre decor below eye level."
+      },
+      {
+        "question": "Where should serving bowls stay upstairs?",
+        "answer": "Keep them on a protected side counter close to the host and clear of the photo queue."
+      },
+      {
+        "question": "Is the open terrace side still useful for photos?",
+        "answer": "Yes—shoot from inside the covered area while keeping everyone well back from the outer edge."
+      },
+      {
+        "question": "What if dinner has to shift inside?",
+        "answer": "Decide the indoor seating order early so guests can move downstairs without waiting around."
+      }
+    ],
+    "relatedServiceLinks": [
+      {
+        "title": "Balloon Decoration in Pune",
+        "href": "/pune"
+      },
+      {
+        "title": "Custom Theme Decoration in Pune",
+        "href": "/pune/services/custom-theme-decoration"
+      },
+      {
+        "title": "All Decoration Blogs",
+        "href": "/blog"
+      }
+    ],
+    "relatedBlogSlugs": [
+      "new-year-backdrop-decoration-in-pune",
+      "new-year-balloon-arch-decoration-in-pune",
+      "new-year-balloon-decoration-ideas-in-pune",
+      "new-year-decoration-for-house-party-in-pune",
+      "new-year-decoration-in-pune",
+      "new-year-decoration-price-in-pune"
+    ]
+  }
 ];
 
 export function getAllBlogPosts() {
