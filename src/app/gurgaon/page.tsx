@@ -2,48 +2,70 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
 import Hero from "../../components/home/Hero";
-import CitySeo from "../../components/home/CitySeo";
-import { createCityMetadata } from "../../lib/seo";
+import CityContentSection from "../../components/city/CityContentSection";
+import { businessConfig } from "../../lib/business";
+import { cityContent } from "../../lib/cityContent";
+import {
+  createPageMetadata,
+  ogImage,
+  phoneNumber,
+  siteName,
+  siteUrl,
+} from "../../lib/seo";
 
 const Services = dynamic(() => import("../../components/home/Services"));
 const Gallery = dynamic(() => import("../../components/home/Gallery"));
 const Reviews = dynamic(() => import("../../components/home/Reviews"));
-const GurgaonAreas = dynamic(
-  () => import("./_components/GurgaonAreas")
-);
+const GurgaonAreas = dynamic(() => import("./_components/GurgaonAreas"));
 const FAQ = dynamic(() => import("../../components/home/FAQ"));
 const CTA = dynamic(() => import("../../components/home/CTA"));
 
-export const metadata: Metadata = createCityMetadata("Gurgaon", "gurgaon");
+const content = cityContent["gurgaon"];
+
+export const metadata: Metadata = createPageMetadata({
+  title: content.title,
+  description: content.description,
+  path: "/gurgaon",
+  keywords: [
+    "Balloon Decoration in Gurgaon",
+    "Birthday Decoration Gurgaon",
+    "Anniversary Decoration Gurgaon",
+    "Baby Shower Decoration Gurgaon",
+    "Room Decoration Gurgaon",
+  ],
+});
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${siteUrl}/gurgaon#localbusiness`,
+  name: siteName,
+  url: `${siteUrl}/gurgaon`,
+  image: new URL(ogImage, siteUrl).toString(),
+  telephone: phoneNumber,
+  priceRange: businessConfig.priceRange,
+  description: content.description,
+  areaServed: [{ "@type": "City", name: "Gurgaon" }],
+};
 
 export default function GurgaonPage() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c"),
+        }}
+      />
 
-      {/* HERO */}
-      <Hero city="Gurgaon" />
-
-      {/* SERVICES */}
+      <Hero city="Gurgaon" heading={content.h1} />
       <Services city="Gurgaon" />
-
-      {/* GALLERY */}
       <Gallery city="Gurgaon" />
-
-      {/* REVIEWS */}
       <Reviews city="Gurgaon" />
-
-      {/* GURGAON AREAS */}
       <GurgaonAreas />
-
-      {/* FAQ */}
-      <FAQ city="Gurgaon" />
-
-      {/* LOCAL SEO SECTION */}
-      <CitySeo city="Gurgaon" />
-
-      {/* CTA */}
+      <FAQ city="Gurgaon" faqs={content.faqs} />
+      <CityContentSection slug="gurgaon" />
       <CTA city="Gurgaon" />
-
     </main>
   );
 }

@@ -2,48 +2,70 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
 import Hero from "../../components/home/Hero";
-import CitySeo from "../../components/home/CitySeo";
-import { createCityMetadata } from "../../lib/seo";
+import CityContentSection from "../../components/city/CityContentSection";
+import { businessConfig } from "../../lib/business";
+import { cityContent } from "../../lib/cityContent";
+import {
+  createPageMetadata,
+  ogImage,
+  phoneNumber,
+  siteName,
+  siteUrl,
+} from "../../lib/seo";
 
 const Services = dynamic(() => import("../../components/home/Services"));
 const Gallery = dynamic(() => import("../../components/home/Gallery"));
 const Reviews = dynamic(() => import("../../components/home/Reviews"));
-const MumbaiAreas = dynamic(
-  () => import("./_components/MumbaiAreas")
-);
+const MumbaiAreas = dynamic(() => import("./_components/MumbaiAreas"));
 const FAQ = dynamic(() => import("../../components/home/FAQ"));
 const CTA = dynamic(() => import("../../components/home/CTA"));
 
-export const metadata: Metadata = createCityMetadata("Mumbai", "mumbai");
+const content = cityContent["mumbai"];
+
+export const metadata: Metadata = createPageMetadata({
+  title: content.title,
+  description: content.description,
+  path: "/mumbai",
+  keywords: [
+    "Balloon Decoration in Mumbai",
+    "Birthday Decoration Mumbai",
+    "Anniversary Decoration Mumbai",
+    "Baby Shower Decoration Mumbai",
+    "Room Decoration Mumbai",
+  ],
+});
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${siteUrl}/mumbai#localbusiness`,
+  name: siteName,
+  url: `${siteUrl}/mumbai`,
+  image: new URL(ogImage, siteUrl).toString(),
+  telephone: phoneNumber,
+  priceRange: businessConfig.priceRange,
+  description: content.description,
+  areaServed: [{ "@type": "City", name: "Mumbai" }],
+};
 
 export default function MumbaiPage() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c"),
+        }}
+      />
 
-      {/* HERO */}
-      <Hero city="Mumbai" />
-
-      {/* SERVICES */}
+      <Hero city="Mumbai" heading={content.h1} />
       <Services city="Mumbai" />
-
-      {/* GALLERY */}
       <Gallery city="Mumbai" />
-
-      {/* REVIEWS */}
       <Reviews city="Mumbai" />
-
-      {/* MUMBAI AREAS */}
       <MumbaiAreas />
-
-      {/* FAQ */}
-      <FAQ city="Mumbai" />
-
-      {/* LOCAL SEO SECTION */}
-      <CitySeo city="Mumbai" />
-
-      {/* CTA */}
+      <FAQ city="Mumbai" faqs={content.faqs} />
+      <CityContentSection slug="mumbai" />
       <CTA city="Mumbai" />
-
     </main>
   );
 }

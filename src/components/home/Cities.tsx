@@ -3,7 +3,7 @@ import Image from "next/image";
 import { getCityCardImage } from "../../lib/cityMedia";
 import { cities } from "../../lib/seo";
 
-const cityImageAlts: Record<(typeof cities)[number]["slug"], string> = {
+const cityImageAlts: Partial<Record<(typeof cities)[number]["slug"], string>> = {
   jaipur: "Balloon decoration services in Jaipur",
   sikar: "Balloon decoration services available in Sikar",
   "delhi-ncr": "Balloon decoration services in Delhi NCR",
@@ -79,7 +79,7 @@ export default function Cities() {
 
                 <Image
                   src={getCityCardImage(city.slug)}
-                  alt={cityImageAlts[city.slug]}
+                  alt={cityImageAlts[city.slug] ?? `Balloon decoration services in ${city.name}`}
                   width={1200}
                   height={900}
                   sizes="(max-width: 640px) 78vw, (max-width: 1024px) 40vw, 25vw"

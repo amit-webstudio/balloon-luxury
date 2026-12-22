@@ -2,48 +2,70 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
 import Hero from "../../components/home/Hero";
-import CitySeo from "../../components/home/CitySeo";
-import { createCityMetadata } from "../../lib/seo";
+import CityContentSection from "../../components/city/CityContentSection";
+import { businessConfig } from "../../lib/business";
+import { cityContent } from "../../lib/cityContent";
+import {
+  createPageMetadata,
+  ogImage,
+  phoneNumber,
+  siteName,
+  siteUrl,
+} from "../../lib/seo";
 
 const Services = dynamic(() => import("../../components/home/Services"));
 const Gallery = dynamic(() => import("../../components/home/Gallery"));
 const Reviews = dynamic(() => import("../../components/home/Reviews"));
-const AhmedabadAreas = dynamic(
-  () => import("./_components/AhmedabadAreas")
-);
+const AhmedabadAreas = dynamic(() => import("./_components/AhmedabadAreas"));
 const FAQ = dynamic(() => import("../../components/home/FAQ"));
 const CTA = dynamic(() => import("../../components/home/CTA"));
 
-export const metadata: Metadata = createCityMetadata("Ahmedabad", "ahmedabad");
+const content = cityContent["ahmedabad"];
+
+export const metadata: Metadata = createPageMetadata({
+  title: content.title,
+  description: content.description,
+  path: "/ahmedabad",
+  keywords: [
+    "Balloon Decoration in Ahmedabad",
+    "Birthday Decoration Ahmedabad",
+    "Anniversary Decoration Ahmedabad",
+    "Baby Shower Decoration Ahmedabad",
+    "Room Decoration Ahmedabad",
+  ],
+});
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${siteUrl}/ahmedabad#localbusiness`,
+  name: siteName,
+  url: `${siteUrl}/ahmedabad`,
+  image: new URL(ogImage, siteUrl).toString(),
+  telephone: phoneNumber,
+  priceRange: businessConfig.priceRange,
+  description: content.description,
+  areaServed: [{ "@type": "City", name: "Ahmedabad" }],
+};
 
 export default function AhmedabadPage() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c"),
+        }}
+      />
 
-      {/* HERO */}
-      <Hero city="Ahmedabad" />
-
-      {/* SERVICES */}
+      <Hero city="Ahmedabad" heading={content.h1} />
       <Services city="Ahmedabad" />
-
-      {/* GALLERY */}
       <Gallery city="Ahmedabad" />
-
-      {/* REVIEWS */}
       <Reviews city="Ahmedabad" />
-
-      {/* AHMEDABAD AREAS */}
       <AhmedabadAreas />
-
-      {/* FAQ */}
-      <FAQ city="Ahmedabad" />
-
-      {/* LOCAL SEO SECTION */}
-      <CitySeo city="Ahmedabad" />
-
-      {/* CTA */}
+      <FAQ city="Ahmedabad" faqs={content.faqs} />
+      <CityContentSection slug="ahmedabad" />
       <CTA city="Ahmedabad" />
-
     </main>
   );
 }

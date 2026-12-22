@@ -10,7 +10,7 @@ export const socialProfileUrls = [
   businessConfig.facebookUrl,
 ].filter((url): url is string => Boolean(url));
 
-export const cities = [
+export const existingCities = [
   { slug: "jaipur", name: "Jaipur" },
   { slug: "sikar", name: "Sikar" },
   { slug: "delhi-ncr", name: "Delhi NCR" },
@@ -26,6 +26,48 @@ export const cities = [
   { slug: "chennai", name: "Chennai" },
   { slug: "kolkata", name: "Kolkata" },
 ] as const;
+
+export const newCities = [
+  { slug: "agra", name: "Agra" },
+  { slug: "amritsar", name: "Amritsar" },
+  { slug: "aurangabad", name: "Aurangabad" },
+  { slug: "bhopal", name: "Bhopal" },
+  { slug: "bhubaneswar", name: "Bhubaneswar" },
+  { slug: "coimbatore", name: "Coimbatore" },
+  { slug: "dehradun", name: "Dehradun" },
+  { slug: "dhanbad", name: "Dhanbad" },
+  { slug: "faridabad", name: "Faridabad" },
+  { slug: "ghaziabad", name: "Ghaziabad" },
+  { slug: "goa", name: "Goa" },
+  { slug: "guwahati", name: "Guwahati" },
+  { slug: "indore", name: "Indore" },
+  { slug: "jamshedpur", name: "Jamshedpur" },
+  { slug: "jodhpur", name: "Jodhpur" },
+  { slug: "kanpur", name: "Kanpur" },
+  { slug: "kochi", name: "Kochi" },
+  { slug: "lucknow", name: "Lucknow" },
+  { slug: "ludhiana", name: "Ludhiana" },
+  { slug: "mangalore", name: "Mangalore" },
+  { slug: "meerut", name: "Meerut" },
+  { slug: "mysore", name: "Mysore" },
+  { slug: "nagpur", name: "Nagpur" },
+  { slug: "nashik", name: "Nashik" },
+  { slug: "patna", name: "Patna" },
+  { slug: "prayagraj", name: "Prayagraj" },
+  { slug: "raipur", name: "Raipur" },
+  { slug: "rajkot", name: "Rajkot" },
+  { slug: "ranchi", name: "Ranchi" },
+  { slug: "siliguri", name: "Siliguri" },
+  { slug: "solapur", name: "Solapur" },
+  { slug: "surat", name: "Surat" },
+  { slug: "thiruvananthapuram", name: "Thiruvananthapuram" },
+  { slug: "vadodara", name: "Vadodara" },
+  { slug: "varanasi", name: "Varanasi" },
+  { slug: "vijayawada", name: "Vijayawada" },
+  { slug: "visakhapatnam", name: "Visakhapatnam" },
+] as const;
+
+export const cities = [...existingCities, ...newCities] as const;
 
 export const supportedCities = cities;
 
@@ -111,6 +153,7 @@ export const localBusinessSchema = {
   url: siteUrl,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
+  priceRange: businessConfig.priceRange,
   areaServed: supportedCities.map((city) => ({
     "@type": "City",
     name: city.name,

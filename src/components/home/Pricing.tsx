@@ -7,7 +7,7 @@ import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp"
 const packages = [
   {
     name: "Silver",
-    price: "Rs. 1,999",
+    price: "Rs. 2,499",
     features: [
       "Basic balloon decoration",
       "Happy birthday foil",

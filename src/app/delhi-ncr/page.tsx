@@ -2,48 +2,70 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
 import Hero from "../../components/home/Hero";
-import CitySeo from "../../components/home/CitySeo";
-import { createCityMetadata } from "../../lib/seo";
+import CityContentSection from "../../components/city/CityContentSection";
+import { businessConfig } from "../../lib/business";
+import { cityContent } from "../../lib/cityContent";
+import {
+  createPageMetadata,
+  ogImage,
+  phoneNumber,
+  siteName,
+  siteUrl,
+} from "../../lib/seo";
 
 const Services = dynamic(() => import("../../components/home/Services"));
 const Gallery = dynamic(() => import("../../components/home/Gallery"));
 const Reviews = dynamic(() => import("../../components/home/Reviews"));
-const DelhiAreas = dynamic(
-  () => import("./_components/DelhiAreas")
-);
+const DelhiAreas = dynamic(() => import("./_components/DelhiAreas"));
 const FAQ = dynamic(() => import("../../components/home/FAQ"));
 const CTA = dynamic(() => import("../../components/home/CTA"));
 
-export const metadata: Metadata = createCityMetadata("Delhi NCR", "delhi-ncr");
+const content = cityContent["delhi-ncr"];
+
+export const metadata: Metadata = createPageMetadata({
+  title: content.title,
+  description: content.description,
+  path: "/delhi-ncr",
+  keywords: [
+    "Balloon Decoration in Delhi NCR",
+    "Birthday Decoration Delhi NCR",
+    "Anniversary Decoration Delhi NCR",
+    "Baby Shower Decoration Delhi NCR",
+    "Room Decoration Delhi NCR",
+  ],
+});
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${siteUrl}/delhi-ncr#localbusiness`,
+  name: siteName,
+  url: `${siteUrl}/delhi-ncr`,
+  image: new URL(ogImage, siteUrl).toString(),
+  telephone: phoneNumber,
+  priceRange: businessConfig.priceRange,
+  description: content.description,
+  areaServed: [{ "@type": "City", name: "Delhi NCR" }],
+};
 
 export default function DelhiNCRPage() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c"),
+        }}
+      />
 
-      {/* HERO */}
-      <Hero city="Delhi NCR" />
-
-      {/* SERVICES */}
+      <Hero city="Delhi NCR" heading={content.h1} />
       <Services city="Delhi NCR" />
-
-      {/* GALLERY */}
       <Gallery city="Delhi NCR" />
-
-      {/* REVIEWS */}
       <Reviews city="Delhi NCR" />
-
-      {/* DELHI NCR AREAS */}
       <DelhiAreas />
-
-      {/* FAQ */}
-      <FAQ city="Delhi NCR" />
-
-      {/* LOCAL SEO SECTION */}
-      <CitySeo city="Delhi NCR" />
-
-      {/* CTA */}
+      <FAQ city="Delhi NCR" faqs={content.faqs} />
+      <CityContentSection slug="delhi-ncr" />
       <CTA city="Delhi NCR" />
-
     </main>
   );
 }

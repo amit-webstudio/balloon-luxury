@@ -33,7 +33,7 @@ export const businessConfig = {
   whatsappNumber,
   whatsappBaseUrl: `https://wa.me/${whatsappNumber}`,
   ogImage: withFallback(process.env.NEXT_PUBLIC_OG_IMAGE, "/images/hero.jpg"),
-  priceRange: withFallback(process.env.NEXT_PUBLIC_PRICE_RANGE, "INR 1,999+"),
+  priceRange: withFallback(process.env.NEXT_PUBLIC_PRICE_RANGE, "INR 2,499+"),
   availabilityLabel: withFallback(
     process.env.NEXT_PUBLIC_AVAILABILITY_LABEL,
     "Available 24x7 For Bookings"

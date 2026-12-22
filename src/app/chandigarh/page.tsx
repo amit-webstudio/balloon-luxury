@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
 import Hero from "../../components/home/Hero";
-import CitySeo from "../../components/home/CitySeo";
+import CityContentSection from "../../components/city/CityContentSection";
+import { businessConfig } from "../../lib/business";
+import { cityContent } from "../../lib/cityContent";
 import {
-  createCityMetadata,
+  createPageMetadata,
   ogImage,
   phoneNumber,
-  socialProfileUrls,
   siteName,
   siteUrl,
 } from "../../lib/seo";
@@ -20,45 +21,51 @@ const ChandigarhAreas = dynamic(() => import("./_components/ChandigarhAreas"));
 const FAQ = dynamic(() => import("../../components/home/FAQ"));
 const CTA = dynamic(() => import("../../components/home/CTA"));
 
-export const metadata: Metadata = createCityMetadata("Chandigarh", "chandigarh");
+const content = cityContent["chandigarh"];
+
+export const metadata: Metadata = createPageMetadata({
+  title: content.title,
+  description: content.description,
+  path: "/chandigarh",
+  keywords: [
+    "Balloon Decoration in Chandigarh",
+    "Birthday Decoration Chandigarh",
+    "Anniversary Decoration Chandigarh",
+    "Baby Shower Decoration Chandigarh",
+    "Room Decoration Chandigarh",
+  ],
+});
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${siteUrl}/chandigarh#localbusiness`,
+  name: siteName,
+  url: `${siteUrl}/chandigarh`,
+  image: new URL(ogImage, siteUrl).toString(),
+  telephone: phoneNumber,
+  priceRange: businessConfig.priceRange,
+  description: content.description,
+  areaServed: Array.from(new Set(["Chandigarh", "Mohali", "Panchkula", ...chandigarhAreas])).map((area) => ({ "@type": "Place", name: area })),
+};
 
 export default function ChandigarhPage() {
-  const chandigarhServiceAreas = Array.from(
-    new Set(["Chandigarh", "Mohali", "Panchkula", ...chandigarhAreas])
-  );
-
-  const localBusinessJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": `${siteUrl}/chandigarh#localbusiness`,
-    name: siteName,
-    url: `${siteUrl}/chandigarh`,
-    image: new URL(ogImage, siteUrl).toString(),
-    telephone: phoneNumber,
-    description:
-      "Premium balloon decoration services in Chandigarh, Mohali and Panchkula for birthdays, anniversaries, baby showers, romantic room decoration, hotel room decoration and surprise events.",
-    areaServed: chandigarhServiceAreas.map((area) => ({
-      "@type": "Place",
-      name: area,
-    })),
-    ...(socialProfileUrls.length > 0 ? { sameAs: socialProfileUrls } : {}),
-  };
-
   return (
     <main>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(localBusinessJsonLd).replace(/</g, "\\u003c"),
+          __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c"),
         }}
       />
-      <Hero city="Chandigarh" />
+
+      <Hero city="Chandigarh" heading={content.h1} />
       <Services city="Chandigarh" />
       <Gallery city="Chandigarh" />
       <Reviews city="Chandigarh" />
       <ChandigarhAreas />
-      <FAQ city="Chandigarh" />
-      <CitySeo city="Chandigarh" />
+      <FAQ city="Chandigarh" faqs={content.faqs} />
+      <CityContentSection slug="chandigarh" />
       <CTA city="Chandigarh" />
     </main>
   );

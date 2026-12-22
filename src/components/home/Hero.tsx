@@ -20,9 +20,11 @@ const homeBenefitChips = [
 export default function Hero({
   city = "India",
   backgroundImage,
+  heading,
 }: {
   city?: string;
   backgroundImage?: string;
+  heading?: string;
 }) {
   const isHomepageHero = city === "India" && !backgroundImage;
   const homeHero = getHomeHero();
@@ -105,6 +107,10 @@ export default function Hero({
                 Platform
               </span>
             </>
+          ) : heading ? (
+            <span className="block bg-gradient-to-r from-[#ffd21f] via-[#f4b63d] to-[#fff0a8] bg-clip-text text-[1.9rem] leading-[1.08] text-transparent min-[430px]:text-[2.2rem] sm:text-5xl sm:leading-[1.04] md:text-[3.5rem] lg:text-[4rem]">
+              {heading}
+            </span>
           ) : (
             <>
               <span className="block bg-gradient-to-r from-[#ffd21f] via-[#f4b63d] to-[#fff0a8] bg-clip-text text-[2.1rem] leading-[0.9] text-transparent min-[430px]:text-[2.5rem] sm:text-[4.6rem] md:text-[5.1rem] lg:text-[5.6rem]">
