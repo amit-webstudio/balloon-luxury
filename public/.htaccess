@@ -1,0 +1,9 @@
+# Static export on Hostinger. Keep the city page when its index exists.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{DOCUMENT_ROOT}/mumbai/services/corporate-events/index.html !-f
+  RewriteRule ^mumbai/services/corporate-(?:events?|decoration)/?$ https://eventwaladost.com/services/corporate-events/ [R=302,L,NC]
+
+  RewriteRule ^mumbai/services/corporate-(?:event|decoration)/?$ https://eventwaladost.com/mumbai/services/corporate-events/ [R=301,L,NC]
+  RewriteRule ^mumbai/services/corporate-events$ https://eventwaladost.com/mumbai/services/corporate-events/ [R=301,L]
+</IfModule>

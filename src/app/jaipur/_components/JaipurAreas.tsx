@@ -5,8 +5,20 @@ import { useState } from "react";
 
 import { jaipurAreas } from "../areas";
 
-const areas = [...new Set(jaipurAreas)];
-const featured = areas.slice(0, 12);
+type JaipurArea = (typeof jaipurAreas)[number];
+
+const featured: JaipurArea[] = [
+  "Vaishali Nagar", "Mansarovar", "Malviya Nagar", "Jagatpura",
+  "Ajmer Road", "Tonk Road", "Pratap Nagar", "Jhotwara",
+  "C-Scheme", "Raja Park", "Sodala", "Sanganer",
+];
+const areas = [...new Set([...featured, ...jaipurAreas])];
+
+function areaGuide(area: JaipurArea) {
+  if (area === "Sanganer") return "/blog/balloon-decoration-service-areas-jaipur/";
+  const slug = area.toLowerCase().replaceAll(" ", "-");
+  return `/blog/balloon-decoration-in-${slug}-jaipur/`;
+}
 
 export default function JaipurAreas({ tip }: { tip?: string }) {
   const [expanded, setExpanded] = useState(false);
@@ -39,12 +51,6 @@ export default function JaipurAreas({ tip }: { tip?: string }) {
                 {expanded ? "View Less" : "View More"}
               </button>
 
-              <Link
-                href="/blog/balloon-decoration-service-areas-jaipur/"
-                className="rounded-full border border-purple-200 bg-white px-6 py-3 text-sm font-bold text-purple-800 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-purple-300 hover:bg-purple-50 sm:px-7"
-              >
-                Read Jaipur Area Guide
-              </Link>
               <Link className="text-purple-700 underline" href="/blog/balloon-decoration-in-jaipur-near-me/">Finding a nearby decorator</Link>
             </div>
           </div>
@@ -56,14 +62,22 @@ export default function JaipurAreas({ tip }: { tip?: string }) {
             <div className="min-h-0 overflow-hidden">
               <div className="border-t border-yellow-100 bg-gradient-to-b from-yellow-50/70 to-white p-4 sm:p-6">
                 <div className="flex flex-wrap justify-center gap-2.5 sm:gap-3">
-                  {areas.map((area, index) => (
-                    <span
-                      key={area}
-                      className={`${!expanded && index >= 8 ? "hidden" : ""} ${featured.includes(area) ? "font-bold" : "font-medium"} rounded-full border border-yellow-200 bg-yellow-50 px-3.5 py-2 text-xs text-gray-800 transition hover:border-purple-200 hover:bg-purple-50 sm:text-sm`}
-                    >
-                      {area}
-                    </span>
-                  ))}
+                  {areas.map((area, index) => {
+                    const style = `${!expanded && index >= 8 ? "hidden" : ""} rounded-full border px-3.5 py-2 text-xs sm:text-sm`;
+                    return featured.includes(area) ? (
+                      <Link
+                        key={area}
+                        href={areaGuide(area)}
+                        className={`${style} border-purple-200 bg-purple-50 font-bold text-purple-800 hover:underline`}
+                      >
+                        {area}
+                      </Link>
+                    ) : (
+                      <span key={area} className={`${style} border-yellow-200 bg-yellow-50 text-gray-800`}>
+                        {area}
+                      </span>
+                    );
+                  })}
                 </div>
 
               </div>

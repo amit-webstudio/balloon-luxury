@@ -51,10 +51,17 @@ export default function FAQ({
   ];
 
   const items = faqs ?? defaultFaqs;
-  const key = (question: string) => question.trim().toLowerCase().replace(/\?$/, "");
-  const faqItems = items.filter((item, index) =>
-    items.findIndex((other) => key(other.question) === key(item.question)) === index
-  );
+  const grouped = new Map<string, { question: string; answers: Set<string> }>();
+  for (const { question, answer } of items) {
+    const key = question.trim().toLowerCase().replace(/\s+/g, " ").replace(/[?.!]+$/, "").trim();
+    const entry = grouped.get(key) ?? { question, answers: new Set<string>() };
+    entry.answers.add(answer.trim());
+    grouped.set(key, entry);
+  }
+  const faqItems = Array.from(grouped.values(), ({ question, answers }) => ({
+    question,
+    answer: [...answers].join(" "),
+  }));
 
   // FAQ Schema for SEO
   const faqSchema = {
