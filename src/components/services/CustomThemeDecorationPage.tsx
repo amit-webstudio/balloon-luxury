@@ -1,5 +1,6 @@
+import { serviceBrief } from "../../lib/serviceBriefs";
+import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
-import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -193,7 +194,9 @@ export default function CustomThemeDecorationPage({
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
   const galleryImages = getServiceGallery(citySlug, serviceSlug);
   const location = citySuffix(cityName);
+  const brief = serviceBrief(citySlug, serviceSlug);
   const faqs = getFaqs(cityName);
+  if (brief) faqs.unshift({ question: brief.question, answer: brief.answer });
   const customKeyword = cityName
     ? `custom theme decoration in ${cityName}`
     : "custom theme decoration";
@@ -231,17 +234,17 @@ export default function CustomThemeDecorationPage({
             YOUR IDEA, DESIGNED FOR THE SPACE
           </p>
           <h1 className={heroHeadingClassName}>
-            {cityOrGeneral(
+            {brief ? brief.title : <>{cityOrGeneral(
               cityName,
               "Custom Theme Decoration in {city}",
               "Custom Theme Decoration",
-            )}
+            )}</>}
           </h1>
           <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-            Bespoke decoration for banquet halls, hotels, farmhouses, homes and
+            {brief ? brief.intro : <>Bespoke decoration for banquet halls, hotels, farmhouses, homes and
             event venues, designed from your idea, reference photo, colour
-            palette and budget.
+            palette and budget.</>}
           </p>
 
           <ServiceHeroBenefitChips items={heroFeatures} />
@@ -585,7 +588,7 @@ export default function CustomThemeDecorationPage({
           </div>
         </div>
       </section>
-      {cityName === "Jaipur" && <JaipurAreas tip="For a themed party in Raja Park, share the stage width and ceiling height before choosing cutouts and props." />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
     </main>
   );
 }

@@ -1,0 +1,32 @@
+import Link from "next/link";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
+import PuneAreas from "../../app/pune/_components/PuneAreas";
+import BangaloreAreas from "../../app/bangalore/_components/BangaloreAreas";
+import HyderabadAreas from "../../app/hyderabad/_components/HyderabadAreas";
+import ChandigarhAreas from "../../app/chandigarh/_components/ChandigarhAreas";
+import { businessConfig, packagePrices } from "../../lib/business";
+
+const coverage = {
+  jaipur: JaipurAreas,
+  pune: PuneAreas,
+  bangalore: BangaloreAreas,
+  hyderabad: HyderabadAreas,
+  chandigarh: ChandigarhAreas,
+};
+
+export default function CityCoverage({ slug, name }: { slug: string; name: string }) {
+  const Areas = coverage[slug as keyof typeof coverage];
+  if (!Areas) return null;
+  return (
+    <aside className="bg-white text-center text-gray-800">
+      <div className="mx-auto max-w-3xl space-y-2 px-5 pt-10">
+        <Link href={`/${slug}/`} className="font-bold text-purple-800 underline">
+          Explore all decoration services in {name}
+        </Link>
+        <p>Silver ?{packagePrices.silver} ? Gold ?{packagePrices.gold} ? Luxury ?{packagePrices.luxury}</p>
+        <p>Booking hours ? {businessConfig.availabilityLabel}</p>
+      </div>
+      <Areas />
+    </aside>
+  );
+}

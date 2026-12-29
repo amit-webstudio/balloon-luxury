@@ -1,5 +1,6 @@
+import { serviceBrief } from "../../lib/serviceBriefs";
+import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
-import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -167,7 +168,9 @@ export default function BabyShowerDecorationPage({
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
   const galleryImages = getServiceGallery(citySlug, serviceSlug);
   const location = citySuffix(cityName);
+  const brief = serviceBrief(citySlug, serviceSlug);
   const faqs = getFaqs(cityName);
+  if (brief) faqs.unshift({ question: brief.question, answer: brief.answer });
   const cityKeyword = cityName
     ? `baby shower decoration in ${cityName}`
     : "baby shower decoration";
@@ -202,16 +205,16 @@ export default function BabyShowerDecorationPage({
             BEAUTIFUL BEGINNINGS
           </p>
           <h1 className={heroHeadingClassName}>
-            {cityOrGeneral(
+            {brief ? brief.title : <>{cityOrGeneral(
               cityName,
               "Baby Shower & Welcome Baby Decoration in {city}",
               "Baby Shower & Welcome Baby Decoration",
-            )}
+            )}</>}
           </h1>
           <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-            Elegant pastel balloon decoration for baby showers, welcome baby
-            celebrations, naming ceremonies and newborn homecoming surprises.
+            {brief ? brief.intro : <>Elegant pastel balloon decoration for baby showers, welcome baby
+            celebrations, naming ceremonies and newborn homecoming surprises.</>}
           </p>
 
           <ServiceHeroBenefitChips items={heroFeatures} />
@@ -507,7 +510,7 @@ export default function BabyShowerDecorationPage({
           </div>
         </div>
       </section>
-      {cityName === "Jaipur" && <JaipurAreas tip="For a baby shower in Vaishali Nagar, reserve a shaded seat near the backdrop and keep the path to it clear." />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
     </main>
   );
 }

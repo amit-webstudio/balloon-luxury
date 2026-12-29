@@ -26,21 +26,15 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/pune",
-  keywords: [
-    "Balloon Decoration in Pune",
-    "Birthday Decoration Pune",
-    "Anniversary Decoration Pune",
-    "Baby Shower Decoration Pune",
-    "Room Decoration Pune",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/pune#localbusiness`,
+  "@id": `${siteUrl}/pune/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/pune`,
+  url: `${siteUrl}/pune/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,

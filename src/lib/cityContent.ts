@@ -17,9 +17,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "jaipur": {
     "slug": "jaipur",
     "name": "Jaipur",
-    "title": "Balloon Decoration in Jaipur | Birthdays & Weddings",
-    "description": "Book balloon decoration in Jaipur with Event Wala Dost. Home, wedding and office decor from Rs 1,999. Call or WhatsApp 9602060414.",
-    "h1": "Balloon Decoration in Jaipur for Family Parties and Office Events",
+    "title": "Balloon Decoration in Jaipur",
+    "description": "Balloon decoration in Jaipur starts at Rs 1,999. Compare home, terrace and banquet setups and share your venue photo for a plan that fits your guest list.",
+    "h1": "Balloon Decoration in Jaipur",
     "introduction": [
       "A small birthday lunch at home often grows fast. You start with four people, and by cake time, half the family has pulled up extra chairs. That pretty corner you picked in the morning can end up packed with cousins and snack plates. When we plan balloon decoration in Jaipur, our first question is simple: where will everyone stand when the cake is cut? Sometimes a wide wall behind the dining table works better than the main doorway. For a terrace party in the evening, the doorway might make more sense. At Event Wala Dost, we plan around your colours, your space and your guest count. We serve homes, halls and offices across Jaipur for birthdays, weddings and more."
     ],
@@ -37,6 +37,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Clear prices shared upfront: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
+      {
+        "question": "Can I move a terrace party indoors if the weather changes?",
+        "answer": "Share photos of both spaces before booking. A freestanding arch sized for the smaller wall gives you an indoor option without changing the whole design."
+      },
       {
         "question": "What are the prices for balloon decoration in Jaipur?",
         "answer": "We have three packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+."
@@ -335,9 +339,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "chandigarh": {
     "slug": "chandigarh",
     "name": "Chandigarh",
-    "title": "Balloon Decoration in Chandigarh | Home & Events",
-    "description": "Book birthday, anniversary, wedding or car decoration in Chandigarh with Event Wala Dost. Packages from Rs 1,999. Call 9602060414.",
-    "h1": "Balloon Decoration in Chandigarh for Sunny Days and Evening Parties",
+    "title": "Balloon Decoration in Chandigarh",
+    "description": "Plan balloon decoration in Chandigarh from Rs 1,999. Compare sunny lawns, covered terraces and indoor party corners across Chandigarh, Mohali and Panchkula.",
+    "h1": "Balloon Decoration in Chandigarh",
     "introduction": [
       "A winter birthday out in the afternoon sun feels great until you try clicking family photos and everyone is squinting at the camera. Before you fix the spot for the cake, stand there at the same hour your party will happen. Check where the sunlight falls and whether elders will be comfortable sitting there. That quick check makes it easy to choose between the verandah and the drawing room. For balloon decoration in Chandigarh, Event Wala Dost plans around your exact spot and picks shades that look good in that light. We serve all of Chandigarh, whether you are hosting a small tea party for friends or welcoming the whole extended family after a long gap."
     ],
@@ -355,6 +359,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Straightforward packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
+      {
+        "question": "What should I send for an outdoor afternoon event?",
+        "answer": "A photo of the shade at the event hour is more useful than a morning picture. Include the nearest covered space in case a change of location is needed."
+      },
       {
         "question": "Can we plan a verandah setup with an indoor backup ready?",
         "answer": "Yes. Share photos of both spots early so we design a layout that fits nicely inside the smaller space too."
@@ -388,9 +396,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "bangalore": {
     "slug": "bangalore",
     "name": "Bangalore",
-    "title": "Balloon Decoration in Bangalore | Flats & Offices",
-    "description": "Plan clubhouse birthdays, home parties and office events in Bangalore with Event Wala Dost. Packages from Rs 1,999. Call 9602060414.",
-    "h1": "Balloon Decoration in Bangalore for Clubhouses, Homes and Workplaces",
+    "title": "Balloon Decoration in Bangalore",
+    "description": "Book balloon decoration in Bangalore from Rs 1,999 for flats, clubhouses and offices. Share your gate access and party time to plan a practical setup.",
+    "h1": "Balloon Decoration in Bangalore",
     "introduction": [
       "You have booked your apartment clubhouse for three hours. Does that slot include setup time? Always ask before sending out invites. A Saturday kids' party gets stressful fast if the earlier booking ends right when your guests start walking in. At Event Wala Dost, we plan balloon decoration in Bangalore around the real access window you get. Setup takes 30-90 minutes, so adjusting your slot by even half an hour can keep the whole afternoon calm. Once timings are sorted, picture how the kids will use the room. Putting the games near the entry and the cake corner further inside helps everyone settle in smoothly. We serve flats, clubhouses, offices and halls across Bangalore."
     ],
@@ -408,6 +416,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Clear packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
+      {
+        "question": "Which details help with apartment gate approval?",
+        "answer": "Check whether the security desk needs a visitor pass or vehicle details. Tell us the tower, service lift hours and the contact who can approve entry."
+      },
       {
         "question": "What clubhouse details should I share before booking?",
         "answer": "Send us your entry time, society decoration rules and the exact time you need to hand back the hall."
@@ -441,9 +453,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "hyderabad": {
     "slug": "hyderabad",
     "name": "Hyderabad",
-    "title": "Balloon Decoration in Hyderabad | Parties & Weddings",
-    "description": "Book birthday, baby shower, wedding and office decor in Hyderabad with Event Wala Dost. Packages from Rs 1,999. Call 9602060414.",
-    "h1": "Balloon Decoration in Hyderabad for Big Family Groups and Cosy Surprises",
+    "title": "Balloon Decoration in Hyderabad",
+    "description": "Choose balloon decoration in Hyderabad from Rs 1,999 for a home surprise or a family function. Compare layouts for seated portraits and larger group photos.",
+    "h1": "Balloon Decoration in Hyderabad",
     "introduction": [
       "In a big family wedding photo, there is always one more person walking into the frame. First it is the couple, then both sets of parents, and soon every cousin who flew in for the weekend. By the final click, half the group has spilled past the edges of the backdrop. When planning balloon decoration in Hyderabad for a big family, start by counting everyone who will be in that largest group photo and deciding who will sit in front. That gives you a clear idea of how wide the balloon wall needs to be and how much space the photographer needs. Event Wala Dost serves all of Hyderabad, whether you are planning a quiet surprise for two or a house full of relatives."
     ],
@@ -461,6 +473,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Transparent pricing: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
+      {
+        "question": "Can you plan a setup for two families arriving at different times?",
+        "answer": "Tell us when each group expects to arrive. A separate photo spot near the seats lets early guests take pictures while the main stage stays ready."
+      },
       {
         "question": "How wide should our wedding photo backdrop be?",
         "answer": "Line up a sample row of chairs and measure from end to end, adding extra width for relatives standing on both sides."
@@ -600,9 +616,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "pune": {
     "slug": "pune",
     "name": "Pune",
-    "title": "Balloon Decoration in Pune | Personal Party Decor",
-    "description": "Plan a Pune birthday, anniversary, wedding or office event with Event Wala Dost. Packages from Rs 1,999. Call or WhatsApp 9602060414.",
-    "h1": "Balloon Decoration in Pune Built Around the Things You Love",
+    "title": "Balloon Decoration in Pune",
+    "description": "Plan balloon decoration in Pune from Rs 1,999. Choose a cake corner for a flat, a clubhouse backdrop or an office display and check the setup window.",
+    "h1": "Balloon Decoration in Pune",
     "introduction": [
       "Ask a ten-year-old what they want for their birthday and you will probably hear a full speech about cricket. Ask what balloon colours they want and you might just get a shrug. That actually makes planning easier. The shades on a favourite bat sticker or the jersey they wear to every match give you an instant colour plan. At Event Wala Dost, that is how we start planning balloon decoration in Pune: by asking what the person actually enjoys. The same simple idea works for a parent turning sixty, a couple celebrating ten years together or a teammate retiring from work. We decorate homes, offices and halls across Pune."
     ],
@@ -620,6 +636,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Most setups completed in 30-90 minutes"
     ],
     "faqs": [
+      {
+        "question": "What if the society allows only a short setup window?",
+        "answer": "Send the clubhouse access time and lift dimensions. We can discuss which pieces to assemble beforehand and what will fit through the door."
+      },
       {
         "question": "My child likes two different hobbies. How do we pick one for the birthday?",
         "answer": "Go with the hobby they talk about most right now, and save the second one for the cake or party games."

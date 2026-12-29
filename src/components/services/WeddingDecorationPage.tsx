@@ -1,5 +1,6 @@
+import { serviceBrief } from "../../lib/serviceBriefs";
+import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
-import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -171,7 +172,9 @@ export default function WeddingDecorationPage({
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
   const galleryImages = getServiceGallery(citySlug, serviceSlug);
   const location = citySuffix(cityName);
+  const brief = serviceBrief(citySlug, serviceSlug);
   const faqs = getFaqs(cityName);
+  if (brief) faqs.unshift({ question: brief.question, answer: brief.answer });
   const weddingKeyword = cityName
     ? `wedding decoration in ${cityName}`
     : "wedding decoration";
@@ -209,17 +212,17 @@ export default function WeddingDecorationPage({
             CELEBRATIONS DESIGNED BEAUTIFULLY
           </p>
           <h1 className={heroHeadingClassName}>
-            {cityOrGeneral(
+            {brief ? brief.title : <>{cityOrGeneral(
               cityName,
               "Wedding & Engagement Decoration in {city}",
               "Wedding & Engagement Decoration",
-            )}
+            )}</>}
           </h1>
           <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-            Elegant stage, backdrop, entrance and balloon-floral decoration for
+            {brief ? brief.intro : <>Elegant stage, backdrop, entrance and balloon-floral decoration for
             engagements, ring ceremonies, weddings, haldi, mehndi and sangeet
-            celebrations.
+            celebrations.</>}
           </p>
 
           <ServiceHeroBenefitChips items={heroFeatures} />
@@ -516,7 +519,7 @@ export default function WeddingDecorationPage({
           </div>
         </div>
       </section>
-      {cityName === "Jaipur" && <JaipurAreas tip="For an outdoor engagement in Sanganer, confirm the stage dimensions and reserve a covered spot in case of rain." />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
     </main>
   );
 }

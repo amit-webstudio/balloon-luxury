@@ -1,5 +1,6 @@
+import { serviceBrief } from "../../lib/serviceBriefs";
+import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
-import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import {
   TrackedBookLink,
@@ -102,7 +103,9 @@ export default function BirthdayDecorationPage({
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
   const galleryImages = getServiceGallery(citySlug, serviceSlug);
   const location = citySuffix(cityName);
+  const brief = serviceBrief(citySlug, serviceSlug);
   const faqs = getFaqs(cityName);
+  if (brief) faqs.unshift({ question: brief.question, answer: brief.answer });
   const cityKeyword = cityName
     ? `birthday decoration in ${cityName}`
     : "birthday decoration";
@@ -137,12 +140,12 @@ export default function BirthdayDecorationPage({
             PREMIUM BIRTHDAY DECOR
           </p>
           <h1 className={heroHeadingClassName}>
-            Birthday Decoration{location}
+            {brief ? brief.title : <>Birthday Decoration{location}</>}
           </h1>
           <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-            Premium birthday balloon decoration for kids birthdays, first
-            birthdays, surprise parties, home celebrations and venue setups.
+            {brief ? brief.intro : <>Premium birthday balloon decoration for kids birthdays, first
+            birthdays, surprise parties, home celebrations and venue setups.</>}
           </p>
 
           <ServiceHeroBenefitChips items={heroFeatures} />
@@ -389,7 +392,7 @@ export default function BirthdayDecorationPage({
           </div>
         </div>
       </section>
-      {cityName === "Jaipur" && <JaipurAreas tip="For a birthday in Mansarovar or Jagatpura, measure the cake table and leave room beside it for family photos." />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
     </main>
   );
 }

@@ -1,5 +1,6 @@
+import { serviceBrief } from "../../lib/serviceBriefs";
+import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
-import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -144,7 +145,9 @@ export default function AnniversaryDecorationPage({
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
   const galleryImages = getServiceGallery(citySlug, serviceSlug);
   const location = citySuffix(cityName);
+  const brief = serviceBrief(citySlug, serviceSlug);
   const faqs = getFaqs(cityName);
+  if (brief) faqs.unshift({ question: brief.question, answer: brief.answer });
   const cityKeyword = cityName
     ? `anniversary decoration in ${cityName}`
     : "anniversary decoration";
@@ -179,13 +182,13 @@ export default function AnniversaryDecorationPage({
             ROMANTIC CELEBRATION DECOR
           </p>
           <h1 className={heroHeadingClassName}>
-            Anniversary & Romantic Decoration{location}
+            {brief ? brief.title : <>Anniversary & Romantic Decoration{location}</>}
           </h1>
           <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-            Elegant balloon, flower, candle and fairy-light decoration for
+            {brief ? brief.intro : <>Elegant balloon, flower, candle and fairy-light decoration for
             anniversaries, proposals, romantic surprises and couple
-            celebrations.
+            celebrations.</>}
           </p>
 
           <ServiceHeroBenefitChips items={heroFeatures} />
@@ -484,7 +487,7 @@ export default function AnniversaryDecorationPage({
           </div>
         </div>
       </section>
-      {cityName === "Jaipur" && <JaipurAreas tip="For an anniversary dinner in C-Scheme, confirm table access and whether the restaurant permits candles before choosing lighting." />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
     </main>
   );
 }

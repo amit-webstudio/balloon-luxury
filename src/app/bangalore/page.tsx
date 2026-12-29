@@ -26,21 +26,15 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/bangalore",
-  keywords: [
-    "Balloon Decoration in Bangalore",
-    "Birthday Decoration Bangalore",
-    "Anniversary Decoration Bangalore",
-    "Baby Shower Decoration Bangalore",
-    "Room Decoration Bangalore",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/bangalore#localbusiness`,
+  "@id": `${siteUrl}/bangalore/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/bangalore`,
+  url: `${siteUrl}/bangalore/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,

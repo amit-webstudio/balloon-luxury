@@ -1,0 +1,235 @@
+const services = {
+  "birthday-decoration": "Birthday Decoration",
+  "anniversary-decoration": "Anniversary Decoration",
+  "baby-shower-decoration": "Baby Shower Decoration",
+  "car-decoration": "Car Decoration",
+  "corporate-events": "Corporate Event Decoration",
+  "custom-theme-decoration": "Custom Theme Decoration",
+  "room-decoration": "Room Decoration",
+  "wedding-decoration": "Wedding Decoration",
+};
+
+type Service = keyof typeof services;
+type Brief = [intro: string, question: string, answer: string];
+
+const briefs: Record<string, Record<Service, Brief>> = {
+  jaipur: {
+    "birthday-decoration": [
+      "At a Mansarovar birthday lunch, the whole family tends to gather behind the cake. A garland on one side leaves space for everyone in the picture.",
+      "Where should the birthday name go?",
+      "Mark the top of the cake on the wall in a photo. Place the name above that line so the candles and cake topper leave it visible.",
+    ],
+    "anniversary-decoration": [
+      "For a dinner in C-Scheme, bring a favourite wedding photo. We can pick two colours from it and frame the table without blocking the view across it.",
+      "Can I use old family photographs?",
+      "Send scans and keep the originals at home. A few larger prints are easier to see in evening light than a long strip of tiny ones.",
+    ],
+    "baby-shower-decoration": [
+      "A shaded corner in Vaishali Nagar can double as a seat for the guest of honour and a family photo spot. Choose the chair before sizing the backdrop.",
+      "How much space should we keep for grandparents?",
+      "Put two spare chairs beside the main seat and take a wide photo. We can size the balloon arch around the full group.",
+    ],
+    "car-decoration": [
+      "Planning a car boot surprise in Malviya Nagar? A photo of the open boot helps us fit flowers, a message and a gift below the hinges.",
+      "Can a tall gift box go inside the display?",
+      "Share its height and the depth of the boot. If it catches the lid, keep it beside the parked car for the reveal.",
+    ],
+    "corporate-events": [
+      "For a Tonk Road office opening, plan where visitors will queue before choosing a logo wall. The reception desk still needs a clear line of sight.",
+      "Which logo file should our office send?",
+      "A vector file and the approved brand colours help us size the sign. Include the width of the reception wall and the opening time.",
+    ],
+    "custom-theme-decoration": [
+      "A block print or an invitation can set the palette for a Raja Park party. Pick one motif for the backdrop and repeat it on the cake table.",
+      "Can the design match a printed invitation?",
+      "Send a daylight photo of the card and point out the detail you like. We can use that shape for the name board and simplify the rest.",
+    ],
+    "room-decoration": [
+      "For a hotel surprise near Ajmer Road, check when staff can open the room. A freestanding display works well where wall tape is restricted.",
+      "What if the hotel assigns the room at check-in?",
+      "Ask for a photo of the room category and its access rules. Choose pieces that can move easily if the layout changes.",
+    ],
+    "wedding-decoration": [
+      "For a Sanganer engagement, walk the route from the entrance to the stage. Keep the welcome sign where guests can stop without holding up the procession.",
+      "Can we reuse the engagement backdrop for family photos?",
+      "Choose a removable name panel and agree on a changeover time with the venue. Keep the frame in place between sessions.",
+    ],
+  },
+  pune: {
+    "birthday-decoration": [
+      "For a birthday in a Baner clubhouse, save a stretch of empty floor for games. A short balloon arch around the cake table keeps the play area open.",
+      "Can we put the cake table on wheels?",
+      "Yes, if the wheels lock. Keep the garland on its own stand so the table can move when the games start.",
+    ],
+    "anniversary-decoration": [
+      "Turn a Koregaon Park dinner into a walk through the years. A few dated photos along the wall can lead to a handwritten note at the table.",
+      "How do I choose pictures for a milestone anniversary?",
+      "Pick a photo from each chapter of your life together. Add the year below each one so guests can follow the story.",
+    ],
+    "baby-shower-decoration": [
+      "For a Kothrud dohale jevan, choose a fabric shade that works with the saree. A small flower border leaves room for the traditional ceremony.",
+      "Can the family bring its own swing?",
+      "Check the venue?s support and installation rules first. Send the swing width so the flowers can sit clear of its moving parts.",
+    ],
+    "car-decoration": [
+      "At a Wakad apartment, a parked hatchback can hide a birthday surprise until the lift doors open. Plan the approach before arranging the gifts.",
+      "How can I keep the surprise hidden from the balcony?",
+      "Choose a covered bay with permission and open the boot only when your friend reaches the parking level.",
+    ],
+    "corporate-events": [
+      "A Kharadi team celebration often shares space with a working office. Use a removable photo corner that can come down before the next shift.",
+      "What should we tell the facilities team?",
+      "Send the footprint of the display, the installation window and the pickup time. Ask which lift contractors can use.",
+    ],
+    "custom-theme-decoration": [
+      "For a cricket party in Viman Nagar, a scoreboard with the birthday age makes a useful centrepiece. Carry the team colours through to the table.",
+      "Can each guest have a personalised place card?",
+      "Share the final spelling list before printing. Keep a few blank cards for guests who join at the last minute.",
+    ],
+    "room-decoration": [
+      "For a surprise in a Hadapsar flat, build the scene around what the guest sees from the doorway. A single lit corner can be enough.",
+      "How do I show you the room while keeping it a surprise?",
+      "Send a short video from the door to the window and tell us which furniture must stay in place.",
+    ],
+    "wedding-decoration": [
+      "At a Hinjewadi lawn wedding, plan the welcome area for daylight and the stage for evening photos. A fabric sample helps match both settings.",
+      "Should the stage and entrance have the same flowers?",
+      "Repeat one flower or colour across both. Reserve the fuller arrangement for the spot where you expect most photographs.",
+    ],
+  },
+  bangalore: {
+    "birthday-decoration": [
+      "In a Whitefield clubhouse, the cake cutting might follow a noisy round of games. A low display gives small children a clear view from the front.",
+      "Where can we display return gifts?",
+      "Set a small table near the exit. Label the bags before the party so children can collect them on the way out.",
+    ],
+    "anniversary-decoration": [
+      "For an Indiranagar anniversary brunch, use the window light for portraits. A row of small vases leaves room on the table for coffee and plates.",
+      "What colours work well beside a bright window?",
+      "Soft colours show up better against a solid panel. Send a photo at brunch time so we can see where the glare falls.",
+    ],
+    "baby-shower-decoration": [
+      "A Jayanagar family gathering may include a traditional blessing and a sit-down meal. Keep the decorated seat away from the serving line.",
+      "Can we add a message in Kannada?",
+      "Send the final wording in Kannada and check a proof with a family member before the sign goes to print.",
+    ],
+    "car-decoration": [
+      "For a surprise near HSR Layout, a compact display can fit inside a sedan boot. Put the note at the front so it is the first thing they see.",
+      "What measurements do you need for a sedan?",
+      "Measure the opening at its narrowest point and the height under the open lid. A picture of the hinges helps too.",
+    ],
+    "corporate-events": [
+      "For a product demo in Bellandur, place the launch sign where remote viewers can read it. Test the backdrop through the meeting camera before guests arrive.",
+      "How do we keep the branding visible on a video call?",
+      "Share a screenshot from the room camera. Place the logo above seated head height and keep it inside the frame.",
+    ],
+    "custom-theme-decoration": [
+      "A space party in Koramangala can start with a single moon backdrop. Let children add stars with their names to a separate activity board.",
+      "Can we keep the activity board after the party?",
+      "Ask for a take-home board in the quote and check its dimensions against your car. Rental stands stay with the team.",
+    ],
+    "room-decoration": [
+      "A Marathahalli apartment bedroom may have little free wall space. A narrow bedside arrangement keeps the wardrobe and balcony doors usable.",
+      "Can the display sit in front of a mirrored wardrobe?",
+      "Check the reflection from the doorway first. A side angle can hide the stand and keep the mirror accessible.",
+    ],
+    "wedding-decoration": [
+      "For a morning ceremony in Hebbal, plan the flower work around the first family photographs. Reserve a separate spot for garlands and gifts.",
+      "How should we coordinate with the photographer?",
+      "Share the first shot time and the preferred camera angle. We can position the backdrop before the family gathers.",
+    ],
+  },
+  hyderabad: {
+    "birthday-decoration": [
+      "For a Jubilee Hills birthday with several generations, leave a clear strip in front of the cake table. That way everyone can gather for a wide photo.",
+      "Can we include a separate spot for a first birthday portrait?",
+      "A small mat and a low name sign work well beside the main backdrop. Take the portrait before guests gather for cake.",
+    ],
+    "anniversary-decoration": [
+      "For a Banjara Hills anniversary, set an old wedding portrait beside a new one. Two matching frames can tell the story without a long message.",
+      "How do we reveal the second picture during dinner?",
+      "Keep it covered until the toast. Ask the restaurant which side of the table staff need for service.",
+    ],
+    "baby-shower-decoration": [
+      "For a family celebration in Kondapur, a soft fabric panel behind the main seat keeps busy hall walls out of the pictures.",
+      "Can we keep the baby name a surprise?",
+      "Use a removable sign or a covered panel. Tell us who will unveil it so the fastening sits within reach.",
+    ],
+    "car-decoration": [
+      "A boot full of handwritten notes can make a Secunderabad homecoming feel personal. Keep the first envelope easy to reach when the lid opens.",
+      "How do I include messages from relatives abroad?",
+      "Collect short messages in one document and confirm the print size. A numbered bundle helps the recipient read them in order.",
+    ],
+    "corporate-events": [
+      "At a Hi Tech City hiring event, candidates need to find registration quickly. Place the welcome display above the desk and photos further inside.",
+      "Can the signs point visitors to different interview rooms?",
+      "Send a floor plan and final room names. Reusable holders let your team swap printed directions if rooms change.",
+    ],
+    "custom-theme-decoration": [
+      "For a Madhapur movie night, turn the invitation into a cinema ticket and use the same lettering on a small entrance sign.",
+      "Will the backdrop interfere with the projector?",
+      "Share the screen position and projector beam path. Keep shiny pieces away from the screen and place the photo spot near the entrance.",
+    ],
+    "room-decoration": [
+      "For a Gachibowli hotel stay, a tabletop welcome can be ready for a late arrival without covering the bed or unpacking space.",
+      "What if our arrival time changes?",
+      "Tell the hotel who can accept the setup. Share a revised arrival time before dispatch so we can check access again.",
+    ],
+    "wedding-decoration": [
+      "For a Manikonda reception with a long guest list, a second photo corner can ease the queue at the stage. Match it with one colour from the flowers.",
+      "Where should we put the family photo corner?",
+      "Choose a spot near the seating area with a clear route for older guests. Keep it away from the catering entrance.",
+    ],
+  },
+  chandigarh: {
+    "birthday-decoration": [
+      "For a Sector 17 birthday, check which wall stays in shade at cake time. A small arch there can work for both the cake and the family photos.",
+      "How can we avoid shadows across the birthday sign?",
+      "Take a photo at the planned party hour. If a tree casts a strong pattern, try the covered side of the venue.",
+    ],
+    "anniversary-decoration": [
+      "A Panchkula garden dinner feels more private with a few lights around the seating area. Keep the path to the table clear for guests.",
+      "Can we plan the reveal before sunset?",
+      "Choose a spot with the light behind the photographer and save the table lights for the second round of photos.",
+    ],
+    "baby-shower-decoration": [
+      "For a Mohali baby shower at home, arrange a comfortable chair near the family seating. A light floral frame can fit behind it without moving the sofa.",
+      "Can we fit a gift table beside the chair?",
+      "Measure the gap with the chair in place. A narrow side table works if guests can still walk past with gifts.",
+    ],
+    "car-decoration": [
+      "For a send-off in Zirakpur, decorate the parked car where the family can gather. Choose a message that reads clearly from the front gate.",
+      "Can we use a ribbon for the send-off photos?",
+      "Plan a removable bow while the car is parked. Remove loose decorations before the driver sets off.",
+    ],
+    "corporate-events": [
+      "At a Chandigarh Sector 35 store opening, fit the ribbon to the actual entrance width and leave space on both sides for the opening photo.",
+      "What if customers need to enter before the ribbon cutting?",
+      "Plan a separate entry with the manager or put the ribbon on a freestanding frame beside the doorway.",
+    ],
+    "custom-theme-decoration": [
+      "For a Kharar music party, turn a favourite playlist into table names. One record-shaped sign can tie the tables to the main backdrop.",
+      "Can guests leave song requests on the display?",
+      "Add a set of blank cards and a small box beside the sign. Give the cards to the DJ before the dance session.",
+    ],
+    "room-decoration": [
+      "For a room surprise in Manimajra, start with the wall opposite the door. A short banner and a pair of balloon clusters can frame a handwritten message.",
+      "Can I set out my own cake after the team leaves?",
+      "Reserve a clear tabletop away from the display. Share the cake box size so the arrangement leaves enough space.",
+    ],
+    "wedding-decoration": [
+      "For a New Chandigarh lawn ceremony, mark the aisle before choosing the flower stands. The couple and their families need room to walk together.",
+      "How should we mark the aisle for the decorator?",
+      "Send the seating plan and show where the first row starts. Confirm the walking width with the venue before placing stands.",
+    ],
+  },
+};
+
+export function serviceBrief(city: string, slug: string) {
+  const service = slug as Service;
+  const brief = briefs[city]?.[service];
+  if (!Array.isArray(brief)) return;
+  const [intro, question, answer] = brief;
+  const name = city[0].toUpperCase() + city.slice(1);
+  return { title: `${services[service]} in ${name}`, intro, question, answer };
+}

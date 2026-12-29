@@ -1,5 +1,6 @@
+import { serviceBrief } from "../../lib/serviceBriefs";
+import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
-import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -169,7 +170,9 @@ export default function CarDecorationPage({ cityName }: CarDecorationPageProps) 
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
   const galleryImages = getServiceGallery(citySlug, serviceSlug);
   const location = citySuffix(cityName);
+  const brief = serviceBrief(citySlug, serviceSlug);
   const faqs = getFaqs(cityName);
+  if (brief) faqs.unshift({ question: brief.question, answer: brief.answer });
   const carBootKeyword = cityName
     ? `car boot decoration in ${cityName}`
     : "car boot decoration";
@@ -207,17 +210,17 @@ export default function CarDecorationPage({ cityName }: CarDecorationPageProps) 
             SURPRISES ON WHEELS
           </p>
           <h1 className={heroHeadingClassName}>
-            {cityOrGeneral(
+            {brief ? brief.title : <>{cityOrGeneral(
               cityName,
               "Car Boot & Car Decoration in {city}",
               "Car Boot & Car Decoration",
-            )}
+            )}</>}
           </h1>
           <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-            Creative car boot surprise and car decoration for birthdays,
+            {brief ? brief.intro : <>Creative car boot surprise and car decoration for birthdays,
             anniversaries, proposals, romantic surprises and special
-            celebrations.
+            celebrations.</>}
           </p>
 
           <ServiceHeroBenefitChips items={heroFeatures} />
@@ -513,7 +516,7 @@ export default function CarDecorationPage({ cityName }: CarDecorationPageProps) 
           </div>
         </div>
       </section>
-      {cityName === "Jaipur" && <JaipurAreas tip="For a car surprise in Malviya Nagar, confirm parking access and send a photo of the open boot so the display clears the hinges." />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
     </main>
   );
 }

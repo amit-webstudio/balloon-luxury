@@ -1,5 +1,6 @@
+import { serviceBrief } from "../../lib/serviceBriefs";
+import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
-import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -172,7 +173,9 @@ export default function CorporateEventsPage({
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
   const galleryImages = getServiceGallery(citySlug, serviceSlug);
   const location = citySuffix(cityName);
+  const brief = serviceBrief(citySlug, serviceSlug);
   const faqs = getFaqs(cityName);
+  if (brief) faqs.unshift({ question: brief.question, answer: brief.answer });
   const corporateKeyword = cityName
     ? `corporate event decoration in ${cityName}`
     : "corporate event decoration";
@@ -210,17 +213,17 @@ export default function CorporateEventsPage({
             PROFESSIONAL EVENTS, BEAUTIFULLY PRESENTED
           </p>
           <h1 className={heroHeadingClassName}>
-            {cityOrGeneral(
+            {brief ? brief.title : <>{cityOrGeneral(
               cityName,
               "Corporate & Office Event Decoration in {city}",
               "Corporate & Office Event Decoration",
-            )}
+            )}</>}
           </h1>
           <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-            Professional decoration for office celebrations, corporate
+            {brief ? brief.intro : <>Professional decoration for office celebrations, corporate
             meetings, conferences, product launches, annual events and banquet
-            hall gatherings.
+            hall gatherings.</>}
           </p>
 
           <ServiceHeroBenefitChips items={heroFeatures} />
@@ -532,7 +535,7 @@ export default function CorporateEventsPage({
           </div>
         </div>
       </section>
-      {cityName === "Jaipur" && <JaipurAreas tip="For an office launch on Tonk Road, send the approved logo file and check loading bay hours before scheduling installation." />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
     </main>
   );
 }

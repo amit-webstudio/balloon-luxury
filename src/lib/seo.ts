@@ -1,5 +1,6 @@
+import { serviceBrief } from "./serviceBriefs";
 import type { Metadata } from "next";
-import { businessConfig } from "./business";
+import { businessConfig, packagePrices } from "./business";
 
 export const siteUrl = businessConfig.siteUrl;
 export const siteName = businessConfig.siteName;
@@ -94,6 +95,13 @@ export function createPageMetadata({
   path = "/",
   keywords = [],
 }: PageMetadataInput): Metadata {
+  const route = path.match(/^\/([^/]+)\/services\/([^/]+)\/?$/);
+  const brief = route && serviceBrief(route[1], route[2]);
+  if (brief) {
+    inputTitle = brief.title;
+    description = `${brief.title} from ?${packagePrices.silver}. ${brief.question} Compare three packages.`;
+    keywords = [brief.title];
+  }
   const title = inputTitle.includes("Event Wala Dost") ? inputTitle : `${inputTitle} | Event Wala Dost`;
   const canonicalPath = path === "/" ? "/" : `/${path.replace(/^\/|\/$/g, "")}/`;
   const url = new URL(canonicalPath, siteUrl).toString();

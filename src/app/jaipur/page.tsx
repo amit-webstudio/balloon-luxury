@@ -27,13 +27,7 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/jaipur",
-  keywords: [
-    "Balloon Decoration in Jaipur",
-    "Birthday Decoration Jaipur",
-    "Anniversary Decoration Jaipur",
-    "Baby Shower Decoration Jaipur",
-    "Room Decoration Jaipur",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {

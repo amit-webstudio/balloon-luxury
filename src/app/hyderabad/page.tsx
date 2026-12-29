@@ -26,21 +26,15 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/hyderabad",
-  keywords: [
-    "Balloon Decoration in Hyderabad",
-    "Birthday Decoration Hyderabad",
-    "Anniversary Decoration Hyderabad",
-    "Baby Shower Decoration Hyderabad",
-    "Room Decoration Hyderabad",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/hyderabad#localbusiness`,
+  "@id": `${siteUrl}/hyderabad/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/hyderabad`,
+  url: `${siteUrl}/hyderabad/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,

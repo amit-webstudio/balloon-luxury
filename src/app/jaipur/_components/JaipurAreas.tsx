@@ -20,7 +20,7 @@ function areaGuide(area: JaipurArea) {
   return `/blog/balloon-decoration-in-${slug}-jaipur/`;
 }
 
-export default function JaipurAreas({ tip }: { tip?: string }) {
+export default function JaipurAreas() {
   const [expanded, setExpanded] = useState(false);
 
   return (
@@ -37,7 +37,7 @@ export default function JaipurAreas({ tip }: { tip?: string }) {
             </h2>
 
             <p className="mx-auto mt-4 max-w-4xl text-sm leading-relaxed text-gray-600 sm:text-base">
-              {tip ?? "Share your locality, venue type and event time to check setup availability in Jaipur."}
+              Share your locality, venue type and event time to check setup availability in Jaipur.
             </p>
 
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">

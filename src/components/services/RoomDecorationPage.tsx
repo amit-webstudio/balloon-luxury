@@ -1,5 +1,6 @@
+import { serviceBrief } from "../../lib/serviceBriefs";
+import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
-import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -170,7 +171,9 @@ export default function RoomDecorationPage({
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
   const galleryImages = getServiceGallery(citySlug, serviceSlug);
   const location = citySuffix(cityName);
+  const brief = serviceBrief(citySlug, serviceSlug);
   const faqs = getFaqs(cityName);
+  if (brief) faqs.unshift({ question: brief.question, answer: brief.answer });
   const roomKeyword = cityName
     ? `room decoration in ${cityName}`
     : "room decoration";
@@ -208,17 +211,17 @@ export default function RoomDecorationPage({
             BEAUTIFUL SURPRISES IN PRIVATE SPACES
           </p>
           <h1 className={heroHeadingClassName}>
-            {cityOrGeneral(
+            {brief ? brief.title : <>{cityOrGeneral(
               cityName,
               "Room & Hotel Decoration in {city}",
               "Room & Hotel Decoration",
-            )}
+            )}</>}
           </h1>
           <ServiceHeroTrustStats />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-            Elegant balloon, flower, candle and fairy-light decoration for
+            {brief ? brief.intro : <>Elegant balloon, flower, candle and fairy-light decoration for
             birthdays, anniversaries, proposals, honeymoon stays and romantic
-            room surprises.
+            room surprises.</>}
           </p>
 
           <ServiceHeroBenefitChips items={heroFeatures} />
@@ -527,7 +530,7 @@ export default function RoomDecorationPage({
           </div>
         </div>
       </section>
-      {cityName === "Jaipur" && <JaipurAreas tip="For a hotel surprise near Ajmer Road, ask reception about guest access and wall adhesive rules before booking." />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
     </main>
   );
 }

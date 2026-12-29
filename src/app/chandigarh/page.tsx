@@ -27,21 +27,15 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/chandigarh",
-  keywords: [
-    "Balloon Decoration in Chandigarh",
-    "Birthday Decoration Chandigarh",
-    "Anniversary Decoration Chandigarh",
-    "Baby Shower Decoration Chandigarh",
-    "Room Decoration Chandigarh",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/chandigarh#localbusiness`,
+  "@id": `${siteUrl}/chandigarh/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/chandigarh`,
+  url: `${siteUrl}/chandigarh/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
