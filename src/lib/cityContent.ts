@@ -18,7 +18,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "jaipur",
     "name": "Jaipur",
     "title": "Balloon Decoration in Jaipur | Birthdays & Weddings",
-    "description": "Book balloon decoration in Jaipur with Event Wala Dost. Home, wedding and office decor from Rs 2,499. Call or WhatsApp 9602060414.",
+    "description": "Book balloon decoration in Jaipur with Event Wala Dost. Home, wedding and office decor from Rs 1,999. Call or WhatsApp 9602060414.",
     "h1": "Balloon Decoration in Jaipur for Family Parties and Office Events",
     "introduction": [
       "A small birthday lunch at home often grows fast. You start with four people, and by cake time, half the family has pulled up extra chairs. That pretty corner you picked in the morning can end up packed with cousins and snack plates. When we plan balloon decoration in Jaipur, our first question is simple: where will everyone stand when the cake is cut? Sometimes a wide wall behind the dining table works better than the main doorway. For a terrace party in the evening, the doorway might make more sense. At Event Wala Dost, we plan around your colours, your space and your guest count. We serve homes, halls and offices across Jaipur for birthdays, weddings and more."
@@ -34,12 +34,12 @@ export const cityContent: Record<string, CityPageContent> = {
       "Colour ideas picked from your own clothes, cake or home",
       "Wide setups that fit elders and cousins in family photos",
       "Home, hall and office decoration across Jaipur",
-      "Clear prices shared upfront: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+"
+      "Clear prices shared upfront: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
       {
         "question": "What are the prices for balloon decoration in Jaipur?",
-        "answer": "We have three packages: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+."
+        "answer": "We have three packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+."
       },
       {
         "question": "Can we use the same wall for lunch and cake cutting?",
@@ -71,7 +71,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "sikar",
     "name": "Sikar",
     "title": "Balloon Decoration in Sikar for Home & Family Events",
-    "description": "Planning a party in Sikar? Book birthday, baby shower, anniversary or wedding decor from Rs 2,499 with Event Wala Dost on 9602060414.",
+    "description": "Planning a party in Sikar? Book birthday, baby shower, anniversary or wedding decor from Rs 1,999 with Event Wala Dost on 9602060414.",
     "h1": "Balloon Decoration in Sikar for Your Next Family Celebration",
     "introduction": [
       "Someone is picking up the cake, another relative is sorting out the food, and you are in charge of decorating the house. Not sure where to begin? Stand at your main door and take a photo of the room just as it is. You might notice a clean wall over the sofa or a bright spot by the window with nice afternoon light. Send that photo to Event Wala Dost when you ask about balloon decoration in Sikar. Tell us what the occasion is and what budget you have in mind. Even if you are arranging everything from another city, a few quick photos from someone at home are enough to get started. We cover events all across Sikar."
@@ -86,7 +86,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "whyChooseUs": [
       "Easy planning with just one room photo on WhatsApp",
       "Practical layouts made for seated elders and young kids",
-      "Simple family budgets: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+      "Simple family budgets: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
       "Direct support on one phone and WhatsApp number"
     ],
     "faqs": [
@@ -124,7 +124,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "delhi-ncr",
     "name": "Delhi NCR",
     "title": "Balloon Decoration in Delhi NCR for Homes & Halls",
-    "description": "Need party decor in Delhi NCR? Event Wala Dost plans home, hall and office balloon setups from Rs 2,499. Book early on 9602060414.",
+    "description": "Need party decor in Delhi NCR? Event Wala Dost plans home, hall and office balloon setups from Rs 1,999. Book early on 9602060414.",
     "h1": "Balloon Decoration in Delhi NCR Planned Around Your Venue Time",
     "introduction": [
       "The invite says 7 pm, and the hall hands over the keys at 6 pm. In that one hour, the staff have to lay out tables, the cake has to reach, and you want a few clean photos before guests start walking in. If that sounds like your plan, start your search for balloon decoration in Delhi NCR by calling the venue first. Ask two clear questions: when can decorators enter, and what is allowed on the walls? Share those answers with Event Wala Dost. Sometimes a side wall is free and ready long before the dinner tables are set. We serve all of Delhi NCR for home parties, banquet halls and office gatherings."
@@ -140,7 +140,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Setups timed cleanly around strict hall entry slots",
       "Smart layouts that keep doorways and photo lines clear",
       "Services for both family gatherings and office events",
-      "Fixed package tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+"
+      "Fixed package tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
       {
@@ -177,7 +177,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "gurgaon",
     "name": "Gurgaon",
     "title": "Balloon Decoration in Gurgaon | Office & Home Decor",
-    "description": "Plan office parties and home celebrations across Gurgaon with Event Wala Dost. Packages start at Rs 2,499. Call or WhatsApp 9602060414.",
+    "description": "Plan office parties and home celebrations across Gurgaon with Event Wala Dost. Packages start at Rs 1,999. Call or WhatsApp 9602060414.",
     "h1": "Balloon Decoration in Gurgaon for Office Milestones and Home Parties",
     "introduction": [
       "At 5 pm on a Friday, the conference room still looks like a normal workday. By 6 pm, you want it ready for a colleague's farewell without giving away the surprise. In an office, good timing matters just as much as good colours. Before booking balloon decoration in Gurgaon for work, check the meeting room calendar first. Blocking a quiet slot in the afternoon gives us room to set up and gives your team time to test the mic or slides. And if you are hosting a family birthday at home that weekend, you can keep things much more relaxed. Event Wala Dost handles both office and home events across Gurgaon. Tell us who is coming, what you are marking and what space is free."
@@ -206,7 +206,7 @@ export const cityContent: Record<string, CityPageContent> = {
       },
       {
         "question": "What details do I need for a company budget approval for balloon decoration in Gurgaon?",
-        "answer": "Include the event date, chosen package and agreed items. Our packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+."
+        "answer": "Include the event date, chosen package and agreed items. Our packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+."
       },
       {
         "question": "Do we need building passes for your setup team?",
@@ -230,7 +230,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "mumbai",
     "name": "Mumbai",
     "title": "Balloon Decoration in Mumbai for Flats & Party Halls",
-    "description": "Smart balloon decoration in Mumbai flats and party halls. Keep space for guests, cake and photos. Packages from Rs 2,499 at Event Wala Dost.",
+    "description": "Smart balloon decoration in Mumbai flats and party halls. Keep space for guests, cake and photos. Packages from Rs 1,999 at Event Wala Dost.",
     "h1": "Balloon Decoration in Mumbai That Fits Comfortably in Your Space",
     "introduction": [
       "Before you start pushing the sofa against another wall, try one simple check. Open your main door fully, pull out a dining chair and imagine someone walking past with a tray of snacks. The clear wall left around that path is the best spot for balloon decoration in Mumbai flats. Often, a slim stretch next to the window works much better than the wall behind your TV. Adding a bit of height there gives you a clean photo corner without giving up even one chair. At Event Wala Dost, a short walkthrough video of your room as it normally sits helps us more than anything. Leave the furniture where it is and show us the tight corners too. We serve homes and party halls across Mumbai."
@@ -267,7 +267,7 @@ export const cityContent: Record<string, CityPageContent> = {
       },
       {
         "question": "How much do your decoration packages cost?",
-        "answer": "We have three options: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Share your room size so we can suggest the right one."
+        "answer": "We have three options: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Share your room size so we can suggest the right one."
       },
       {
         "question": "When do we pay the remaining amount?",
@@ -336,7 +336,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "chandigarh",
     "name": "Chandigarh",
     "title": "Balloon Decoration in Chandigarh | Home & Events",
-    "description": "Book birthday, anniversary, wedding or car decoration in Chandigarh with Event Wala Dost. Packages from Rs 2,499. Call 9602060414.",
+    "description": "Book birthday, anniversary, wedding or car decoration in Chandigarh with Event Wala Dost. Packages from Rs 1,999. Call 9602060414.",
     "h1": "Balloon Decoration in Chandigarh for Sunny Days and Evening Parties",
     "introduction": [
       "A winter birthday out in the afternoon sun feels great until you try clicking family photos and everyone is squinting at the camera. Before you fix the spot for the cake, stand there at the same hour your party will happen. Check where the sunlight falls and whether elders will be comfortable sitting there. That quick check makes it easy to choose between the verandah and the drawing room. For balloon decoration in Chandigarh, Event Wala Dost plans around your exact spot and picks shades that look good in that light. We serve all of Chandigarh, whether you are hosting a small tea party for friends or welcoming the whole extended family after a long gap."
@@ -352,7 +352,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Colours chosen for daylight or warm evening lighting",
       "Thoughtful ways to include older kids in welcome baby decor",
       "Options for both daytime gatherings and night surprises",
-      "Straightforward packages: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+"
+      "Straightforward packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
       {
@@ -389,7 +389,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "bangalore",
     "name": "Bangalore",
     "title": "Balloon Decoration in Bangalore | Flats & Offices",
-    "description": "Plan clubhouse birthdays, home parties and office events in Bangalore with Event Wala Dost. Packages from Rs 2,499. Call 9602060414.",
+    "description": "Plan clubhouse birthdays, home parties and office events in Bangalore with Event Wala Dost. Packages from Rs 1,999. Call 9602060414.",
     "h1": "Balloon Decoration in Bangalore for Clubhouses, Homes and Workplaces",
     "introduction": [
       "You have booked your apartment clubhouse for three hours. Does that slot include setup time? Always ask before sending out invites. A Saturday kids' party gets stressful fast if the earlier booking ends right when your guests start walking in. At Event Wala Dost, we plan balloon decoration in Bangalore around the real access window you get. Setup takes 30-90 minutes, so adjusting your slot by even half an hour can keep the whole afternoon calm. Once timings are sorted, picture how the kids will use the room. Putting the games near the entry and the cake corner further inside helps everyone settle in smoothly. We serve flats, clubhouses, offices and halls across Bangalore."
@@ -405,7 +405,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Custom themes built around real hobbies and interests",
       "Planning that respects apartment clubhouse rules",
       "Office layouts that look good both in person and on camera",
-      "Clear packages: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+"
+      "Clear packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
       {
@@ -442,7 +442,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "hyderabad",
     "name": "Hyderabad",
     "title": "Balloon Decoration in Hyderabad | Parties & Weddings",
-    "description": "Book birthday, baby shower, wedding and office decor in Hyderabad with Event Wala Dost. Packages from Rs 2,499. Call 9602060414.",
+    "description": "Book birthday, baby shower, wedding and office decor in Hyderabad with Event Wala Dost. Packages from Rs 1,999. Call 9602060414.",
     "h1": "Balloon Decoration in Hyderabad for Big Family Groups and Cosy Surprises",
     "introduction": [
       "In a big family wedding photo, there is always one more person walking into the frame. First it is the couple, then both sets of parents, and soon every cousin who flew in for the weekend. By the final click, half the group has spilled past the edges of the backdrop. When planning balloon decoration in Hyderabad for a big family, start by counting everyone who will be in that largest group photo and deciding who will sit in front. That gives you a clear idea of how wide the balloon wall needs to be and how much space the photographer needs. Event Wala Dost serves all of Hyderabad, whether you are planning a quiet surprise for two or a house full of relatives."
@@ -458,7 +458,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Backdrop width planned around your biggest family photo",
       "Birthday details placed right at kids' eye level",
       "Venue and wedding car enquiries handled together",
-      "Transparent pricing: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+"
+      "Transparent pricing: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
       {
@@ -508,7 +508,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For local families at home, a baby shower can be built around a traditional embroidered cloth with matching balloon shades. Welcome baby decoration can use the cute nickname everyone has been calling the baby for months. We also do balloon decoration in Udaipur for corporate events, from relaxed team dinners to welcome setups for colleagues flying in from other cities."
     ],
     "whyChooseUs": [
-      "Clear packages for trip budgets: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+      "Clear packages for trip budgets: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
       "Hotel room setups that keep your window view open",
       "Coordinated looks across multiple wedding functions",
       "Straightforward terms with 50% in advance and the rest after completion"
@@ -548,7 +548,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "noida",
     "name": "Noida",
     "title": "Balloon Decoration in Noida | Welcome Baby & Parties",
-    "description": "Plan a welcome baby setup, birthday or office party in Noida with Event Wala Dost. Packages from Rs 2,499. Call or WhatsApp 9602060414.",
+    "description": "Plan a welcome baby setup, birthday or office party in Noida with Event Wala Dost. Packages from Rs 1,999. Call or WhatsApp 9602060414.",
     "h1": "Balloon Decoration in Noida for New Arrivals and Home Milestones",
     "introduction": [
       "The older child has already coloured a welcome card. Grandparents have picked a sweet nickname. Meanwhile, everyone in the family WhatsApp group is waiting to hear what time the new parents leave the hospital. If you are handling balloon decoration in Noida for a baby's homecoming, start with those first two details while you wait on the timing. Pull colours straight from the sibling's drawing and check if the parents want the nickname on the wall. Keep the main doorway completely clear so nobody trips while carrying bags. At Event Wala Dost, we help Noida families celebrate every stage, from bringing a newborn home to the birthday when that same kid insists on picking every balloon colour themselves."
@@ -564,7 +564,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Personal setups inspired by kids' drawings and family keepsakes",
       "Clear walkways kept open for homecoming bags and strollers",
       "Thoughtful layouts for first birthdays and older kids alike",
-      "Upfront package rates: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+"
+      "Upfront package rates: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
       {
@@ -601,7 +601,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "pune",
     "name": "Pune",
     "title": "Balloon Decoration in Pune | Personal Party Decor",
-    "description": "Plan a Pune birthday, anniversary, wedding or office event with Event Wala Dost. Packages from Rs 2,499. Call or WhatsApp 9602060414.",
+    "description": "Plan a Pune birthday, anniversary, wedding or office event with Event Wala Dost. Packages from Rs 1,999. Call or WhatsApp 9602060414.",
     "h1": "Balloon Decoration in Pune Built Around the Things You Love",
     "introduction": [
       "Ask a ten-year-old what they want for their birthday and you will probably hear a full speech about cricket. Ask what balloon colours they want and you might just get a shrug. That actually makes planning easier. The shades on a favourite bat sticker or the jersey they wear to every match give you an instant colour plan. At Event Wala Dost, that is how we start planning balloon decoration in Pune: by asking what the person actually enjoys. The same simple idea works for a parent turning sixty, a couple celebrating ten years together or a teammate retiring from work. We decorate homes, offices and halls across Pune."
@@ -616,7 +616,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "whyChooseUs": [
       "Designs built around real hobbies instead of generic themes",
       "Space planned for guest games and activity corners",
-      "Three honest packages: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+      "Three honest packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
       "Most setups completed in 30-90 minutes"
     ],
     "faqs": [
@@ -654,7 +654,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "chennai",
     "name": "Chennai",
     "title": "Balloon Decoration in Chennai | Morning & Evening",
-    "description": "Hosting an early function or party in Chennai? Plan home, wedding and office decor from Rs 2,499 with Event Wala Dost on 9602060414.",
+    "description": "Hosting an early function or party in Chennai? Plan home, wedding and office decor from Rs 1,999 with Event Wala Dost on 9602060414.",
     "h1": "Balloon Decoration in Chennai for Morning Functions and Family Events",
     "introduction": [
       "When breakfast is set for 8 am, close relatives usually start arriving by 7:30 am. Keep that earlier time in mind when booking balloon decoration in Chennai for a morning function. Count backwards from the first knock at the door, and save a few quiet minutes for family photos before the crowd builds. Most setups take 30-90 minutes. Before picking your design, confirm who holds the keys and how early the hall or house can open. Event Wala Dost covers events across Chennai. A quick chat about your morning timeline helps us choose colours that show up well in early light while keeping walkways clear for breakfast guests."
@@ -667,7 +667,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "We also handle balloon decoration in Chennai for corporate events. At an early morning office meet, a simple display beside the breakfast counter points staff toward refreshments without blocking the serving line."
     ],
     "whyChooseUs": [
-      "Three straightforward packages: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+      "Three straightforward packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
       "Doorway layouts that leave room for your kolam and rituals",
       "Colour choices that connect baby shower and welcome home photos",
       "Easy payment split of 50% in advance and the rest after work is done"
@@ -707,7 +707,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "kolkata",
     "name": "Kolkata",
     "title": "Balloon Decoration in Kolkata | Home & Party Decor",
-    "description": "Celebrate birthdays, anniversaries and weddings in Kolkata with Event Wala Dost. Packages from Rs 2,499. Call or WhatsApp 9602060414.",
+    "description": "Celebrate birthdays, anniversaries and weddings in Kolkata with Event Wala Dost. Packages from Rs 1,999. Call or WhatsApp 9602060414.",
     "h1": "Balloon Decoration in Kolkata for Birthdays, Anniversaries and Adda",
     "introduction": [
       "In many homes, the real party begins after the cake is cut. The kids run off with their cousins, another plate of mishti comes out, and the elders settle in for a long adda. If that sounds like your house, do not shift your best chairs out of the way. Plan balloon decoration in Kolkata around the spots where people naturally sit and chat. Adding bright balloons above the main sofa puts everyone inside the birthday photos without pulling them away from a good conversation. Event Wala Dost serves homes, offices and halls across Kolkata. Tell us where your family sits and where the sweets are served. Even small details like that help pick the best cake corner."
@@ -723,7 +723,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Living room layouts that leave comfortable seating for adda",
       "Personal ideas drawn from old family photos and letters",
       "Setups for both cosy home parties and big functions",
-      "Clear package options: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+"
+      "Clear package options: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
       {
@@ -760,7 +760,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "agra",
     "name": "Agra",
     "title": "Balloon Decoration in Agra | Hotel & Wedding Surprises",
-    "description": "Planning a hotel surprise, anniversary room, birthday or wedding gathering in Agra? Talk to Event Wala Dost before you check in. Packages from Rs 2,499.",
+    "description": "Planning a hotel surprise, anniversary room, birthday or wedding gathering in Agra? Talk to Event Wala Dost before you check in. Packages from Rs 1,999.",
     "h1": "Balloon Decoration in Agra for Hotel Surprises and Trips",
     "introduction": [
       "Keeping a surprise trip secret is easy until the hotel calls to check your arrival time and your partner picks up. Before booking anything, decide which phone number the hotel and our team should use. If you want the room decorated as a surprise, ask the hotel if they allow balloons and who can let us in while you are out. Once those two things are clear, Event Wala Dost can plan your balloon decoration in Agra around your travel schedule. We work across the city for both tourists and local families. Whether you have a full afternoon or just the time you spend at dinner downstairs, share your timing and let us know if you want the window view kept open."
@@ -770,7 +770,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A romantic room looks personal when it connects to your story as a couple. You can pick colours from your first trip together and place an old postcard or photo near the bedside lamp. For a wedding anniversary, adding your anniversary year makes a neat spot for a photo to share with family back home.",
       "If you are celebrating a birthday in a hotel room, think about where your bags will stay. We can set up the balloons away from the luggage rack and keep the table clear for the cake. We also decorate for local family events, including baby shower lunches with visiting relatives and welcome baby setups at home.",
       "For weddings, many guests arrive from other cities and need an easy place to meet before heading out together. A bright balloon corner near the meeting area helps everyone spot the group quickly. We can also plan car decoration once your driver confirms the pickup time. For corporate events in Agra, offices often ask for a simple welcome corner where guests staying on different floors can gather before a meeting.",
-      "Tell us your check-in and outing timings before we lock in the spot. Our packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. You pay a 50% advance to confirm, and the remaining balance after the decoration is done."
+      "Tell us your check-in and outing timings before we lock in the spot. Our packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. You pay a 50% advance to confirm, and the remaining balance after the decoration is done."
     ],
     "whyChooseUs": [
       "Planned around your travel and check-in times",
@@ -813,7 +813,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "amritsar",
     "name": "Amritsar",
     "title": "Balloon Decoration in Amritsar | Big Family Gatherings",
-    "description": "Relatives visiting Amritsar? Plan birthday, anniversary or wedding balloon decoration with Event Wala Dost. Simple packages starting at Rs 2,499.",
+    "description": "Relatives visiting Amritsar? Plan birthday, anniversary or wedding balloon decoration with Event Wala Dost. Simple packages starting at Rs 1,999.",
     "h1": "Balloon Decoration in Amritsar When the Whole Family Is Home",
     "introduction": [
       "After long flights, train rides and packed cars, the whole family is finally under one roof. There is usually one free afternoon when nobody has to rush out, and everyone wants a proper group photo together. Start by counting how many elders need chairs, then see how many people can stand behind them without blocking the room light. For balloon decoration in Amritsar during a big family get-together, the width of the group matters much more than how big the house is. Event Wala Dost works across the entire city. If you are also celebrating someone who missed a birthday while living away, tell us their name so we can include them properly."
@@ -823,7 +823,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A late birthday feels just as special when all the cousins are around to cut the cake. We place the balloons high enough so the back row stays framed nicely, and keep the name slightly to one side so tall guests do not hide it. For a big wedding anniversary, we plan the layout with the couple seated in front and space for grandkids around them. Asking a few relatives who arrive early to help line up the chairs saves a lot of rush later.",
       "If a wedding is happening during the same family visit, a decorated spot at home gives relatives a clear place to meet between functions. For car decoration, just let us know which car is for the couple and which ones are picking up guests.",
       "For a baby shower with elders and young relatives together, we can leave room for grandparents to sit comfortably beside the parents. At a welcome baby celebration, setting the display in the main hall lets visitors click photos without crowding the bedroom. Couples who want a quiet evening after relatives head out can also book a romantic room setup.",
-      "Local businesses also call us for balloon decoration in Amritsar for corporate events, such as yearly team meetups where past staff are invited back. Our packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We take a 50% advance to book, and the rest once the work is finished."
+      "Local businesses also call us for balloon decoration in Amritsar for corporate events, such as yearly team meetups where past staff are invited back. Our packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We take a 50% advance to book, and the rest once the work is finished."
     ],
     "whyChooseUs": [
       "Wide layouts that fit both front and back rows",
@@ -866,7 +866,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "aurangabad",
     "name": "Aurangabad",
     "title": "Balloon Decoration in Aurangabad | Photo & Video Setups",
-    "description": "Want clean party backdrops for family portraits and phone videos in Aurangabad? Plan birthday and wedding decor with Event Wala Dost from Rs 2,499.",
+    "description": "Want clean party backdrops for family portraits and phone videos in Aurangabad? Plan birthday and wedding decor with Event Wala Dost from Rs 1,999.",
     "h1": "Balloon Decoration in Aurangabad Built for Photos and Videos",
     "introduction": [
       "Hold your phone sideways and the whole family fits in the frame. Turn it upright for a quick video, and suddenly the first and last letters of the birthday name get cut off. Before picking a huge backdrop, click two quick test photos of your empty wall, one wide and one upright. That shows you the exact middle area that appears in every shot. Keeping the main message inside that centre zone saves you from awkward crops later. Event Wala Dost provides balloon decoration in Aurangabad across the whole city for families who want clear group photos and neat phone clips to share. Let us know where you plan to stand while recording, especially if a pillar or big dining table limits how far back you can step."
@@ -876,7 +876,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For a birthday video, we keep the name close to the cake and the birthday person, letting the rest of the balloons spread gently toward the sides. That way, wide group photos look full, while close-up clips still show whose party it is. For an anniversary, placing the milestone date right between and above the couple keeps it visible in every frame.",
       "Our romantic room setups can frame a single cosy corner if you want to record a short welcome clip before your partner walks in. For a baby shower, we plan around a seated photo first so standing guests can join behind without hiding the main wording. A welcome baby backdrop works best with short, clear words that stay easy to read on a phone screen.",
       "At weddings, guests and couples are often filmed walking toward the camera, so we leave open floor space in front of the display. For car decoration, tell us where your photographer will stand when the couple steps inside. We also handle balloon decoration in Aurangabad for corporate events where speakers are filmed from two or three angles. Just check with your camera person where the tightest side shot ends.",
-      "Our packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups take 30-90 minutes. We collect a 50% advance upfront, with the balance paid after the decoration is ready."
+      "Our packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups take 30-90 minutes. We collect a 50% advance upfront, with the balance paid after the decoration is ready."
     ],
     "whyChooseUs": [
       "Designed to look good in both wide and upright phone shots",
@@ -919,7 +919,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "bhopal",
     "name": "Bhopal",
     "title": "Balloon Decoration in Bhopal | Garden & Home Parties",
-    "description": "Hosting a lawn birthday or evening party in Bhopal? Plan outdoor decor with an indoor backup. Explore Event Wala Dost packages from Rs 2,499.",
+    "description": "Hosting a lawn birthday or evening party in Bhopal? Plan outdoor decor with an indoor backup. Explore Event Wala Dost packages from Rs 1,999.",
     "h1": "Balloon Decoration in Bhopal for Lawns and Indoor Evenings",
     "introduction": [
       "Take a quick walk through your garden about an hour before sunset. The sunny patch you liked in the morning might be completely dark by evening, while the covered porch still has enough light for clear family pictures. If your party continues after dark, turn on the outdoor lights once and check how the area looks. Planning balloon decoration in Bhopal becomes much simpler once we compare both the daytime and evening views. Event Wala Dost works across the entire city, including gatherings that start outdoors for tea and move inside for dinner. Decide which moment matters most to you. Cutting the cake in soft daylight needs a very different spot from a surprise reveal after the lights come on."
@@ -929,7 +929,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "If a cool breeze usually picks up in the evening, place the birthday cake against a sheltered wall so the balloons stay steady. Adding a bright cluster over a garden bench gives friends a natural place to gather for photos. For an anniversary dinner, that same bench or seating idea can be moved inside behind the couple.",
       "We also set up romantic room decoration for couples returning from an evening outing, using soft tones that look warm under bedside lamps. For an afternoon baby shower, a shaded edge of the lawn keeps elders and guests out of direct sun. Putting a welcome baby display just inside a glass door greets visiting relatives even before they step in.",
       "For weddings, balloon decoration can guide guests smoothly from an open courtyard into the main hall. If you need car decoration, mention it early so we can coordinate where the driver parks. Offices booking balloon decoration in Bhopal for corporate events like outdoor team get-togethers should always pick a covered backup spot with enough seating in case rain starts suddenly.",
-      "Once you pick your space, choose from our three packages: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We ask for a 50% advance to confirm, and the remaining balance after the job is done."
+      "Once you pick your space, choose from our three packages: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We ask for a 50% advance to confirm, and the remaining balance after the job is done."
     ],
     "whyChooseUs": [
       "Planned for both daylight and evening lighting",
@@ -972,7 +972,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "bhubaneswar",
     "name": "Bhubaneswar",
     "title": "Balloon Decoration in Bhubaneswar | Family Ceremonies",
-    "description": "Planning a family ceremony, baby shower or birthday in Bhubaneswar? Event Wala Dost plans decor around seating and customs. Packages from Rs 2,499.",
+    "description": "Planning a family ceremony, baby shower or birthday in Bhubaneswar? Event Wala Dost plans decor around seating and customs. Packages from Rs 1,999.",
     "h1": "Balloon Decoration in Bhubaneswar for Family Traditions",
     "introduction": [
       "When elders in the house ask which way the chairs will face, listen to them before picking balloon colours. They may be keeping space clear for a blessing ritual or planning where the family will place gifts and trays. For balloon decoration in Bhubaneswar during traditional functions, we always start with those practical details first. Colours are easy to choose once we know who sits where and what needs to move during the event. Event Wala Dost serves homes and venues all over the city. If the same room is hosting a formal morning ceremony and a casual family lunch later, tell us how the setup changes in between. Often shifting just one row of chairs is enough."
@@ -982,7 +982,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For a baby shower, a wide balloon arch behind the parents gives relatives plenty of space to walk up and give blessings without crowding the frame. If there is a gift table on one side, we balance the colours toward the opposite side. For a welcome baby celebration, picking a shade from the traditional cloth used during the ceremony ties both days together nicely.",
       "Wedding decoration starts by looking at the path the couple will walk through. Let us know which parts of the doorway must stay free for rituals. For car decoration, we can match the border colour of a silk sari with neat secondary accents.",
       "When a birthday lunch uses the same sitting area, we shift the focus to a clear age number near the cake while leaving side tables free for food and gifts. For an anniversary, placing the couple's old wedding card between two balloon clusters adds a personal touch. Our romantic room setups can tuck the anniversary date into a private corner just for the two of you.",
-      "We also handle balloon decoration in Bhubaneswar for corporate events, like formal morning talks followed by team lunch. The break between the two is usually the best time for a group photo. Choose from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. Pay a 50% advance to confirm and the rest after we finish."
+      "We also handle balloon decoration in Bhubaneswar for corporate events, like formal morning talks followed by team lunch. The break between the two is usually the best time for a group photo. Choose from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. Pay a 50% advance to confirm and the rest after we finish."
     ],
     "whyChooseUs": [
       "Family rituals and seating rules respected first",
@@ -1025,7 +1025,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "coimbatore",
     "name": "Coimbatore",
     "title": "Balloon Decoration in Coimbatore | Milestone Birthdays",
-    "description": "Celebrating a 60th birthday, anniversary or work milestone in Coimbatore? Event Wala Dost plans warm seating and photo decor from Rs 2,499.",
+    "description": "Celebrating a 60th birthday, anniversary or work milestone in Coimbatore? Event Wala Dost plans warm seating and photo decor from Rs 1,999.",
     "h1": "Balloon Decoration in Coimbatore for 60th Birthdays & Milestones",
     "introduction": [
       "Fitting sixty years of memories onto one wall is never easy. Instead of pinning up a hundred tiny photos that nobody can see from their chair, pick three things that make everyone smile. An old school report, a picture from a first job, or the handwritten recipe everyone still asks Amma for on Sundays can say so much more. When you plan balloon decoration in Coimbatore for a big birthday milestone, tell us a few of those personal stories. Event Wala Dost serves families across the city. We will help you decide what goes behind the cake and what can sit on a side table for guests to browse over coffee, leaving space for a recent photo with the grandkids too."
@@ -1035,7 +1035,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For a 60th birthday, start with a comfortable chair and place the person's favourite colours right behind it. Put the age number beside the chair if the birthday guest prefers sitting comfortably rather than standing through dozens of photos. Nearby, a small table can hold printed copies of a favourite family recipe for relatives to take home.",
       "For a wedding anniversary, you can highlight the homes the couple has lived in with simple sketches or photos of their front doors. A romantic room setup can keep things simple with a nod to their very first house key. For weddings, tell us which family heirlooms you want in photos and how guests will greet the couple, and ask about car decoration for the ride home.",
       "At a baby shower, we plan the display around the gifts elders bring for the baby. Welcome baby decoration can include a short family blessing written out by a grandparent. For corporate events, balloon decoration in Coimbatore is a warm way to celebrate a retiring colleague's career with photos of their proudest projects and a blank album where coworkers can write notes.",
-      "Our packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups take 30-90 minutes. We take a 50% advance at booking, with the remaining balance due after setup is complete."
+      "Our packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups take 30-90 minutes. We take a 50% advance at booking, with the remaining balance due after setup is complete."
     ],
     "whyChooseUs": [
       "Thoughtful ideas beyond just a big number balloon",
@@ -1078,7 +1078,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "dehradun",
     "name": "Dehradun",
     "title": "Balloon Decoration in Dehradun | Verandah & Home Parties",
-    "description": "Hosting friends for tea on the verandah in Dehradun? Plan porch, garden and indoor balloon decoration with Event Wala Dost from Rs 2,499.",
+    "description": "Hosting friends for tea on the verandah in Dehradun? Plan porch, garden and indoor balloon decoration with Event Wala Dost from Rs 1,999.",
     "h1": "Balloon Decoration in Dehradun for Verandah Tea Parties",
     "introduction": [
       "One chair looks toward the hills, another catches the warm afternoon sun, and the best seat is already claimed by the family dog. A verandah already has plenty of charm before any balloons arrive, so there is no need to cover everything up. Adding simple colours along a plain pillar or on the wall behind the tea trolley is often all you need. When you talk to Event Wala Dost about balloon decoration in Dehradun, show us where the roof shade ends and which part of the floor gets wet if it rains. We cover the entire city. Even on a clear morning, knowing exactly where the cake and chairs can move if the weather shifts makes hosting much easier."
@@ -1088,7 +1088,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For an afternoon birthday tea, soft yellow balloons look fresh next to green potted plants. Leave a clean gap behind the tea trolley so anyone pouring cups does not have to lean over the cake. An anniversary tea for two works nicely at the open end of the verandah where you can enjoy the view.",
       "Our romantic room setups can borrow soft shades from the garden outside your bedroom window. For a baby shower, pick a cosy chair away from the chilly breeze. A gentle balloon arch behind it still works nicely even if chairs shift inside later. Placing welcome baby balloons just inside the front door keeps them dry while guests walk in and out.",
       "For weddings, we decorate porch and garden areas where relatives gather for tea before the main ceremony. Share the driver's arrival time if you need car decoration, and check for a covered parking spot. Planning balloon decoration in Dehradun for corporate events during a team retreat? A covered photo corner near the meeting room gives colleagues a neat spot to take pictures between sessions while daylight is still good.",
-      "Choose from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup usually takes 30-90 minutes. We require a 50% advance to confirm, and you pay the rest once the decoration is complete."
+      "Choose from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup usually takes 30-90 minutes. We require a 50% advance to confirm, and you pay the rest once the decoration is complete."
     ],
     "whyChooseUs": [
       "Practical designs for covered porches and verandahs",
@@ -1141,7 +1141,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "When siblings share a birthday, both names should get equal space, even if one name is much longer than the other. A single row of balloons above two cake stands can shift smoothly from green to yellow to pink. That way each child gets solo photos on their own side before standing together in the middle to blow out the candles.",
       "For a twin baby shower, two matching balloon arches with one shared greeting in the centre look neat and balanced. At a welcome baby celebration, letting older siblings pick the balloon colours helps them feel included. We also decorate joint anniversary dinners when two couples in the same family celebrate together, giving each couple their own milestone year clearly.",
       "Our romantic room decoration can blend two different favourite colours around the bed without clashing. For weddings, we can pick one colour from each family's outfit theme and carry the same shades into the car decoration. Need balloon decoration in Dhanbad for corporate events? When two office teams celebrate a joint win, we design a shared backdrop with equal room on both sides of the main title so everyone can read it from the back.",
-      "Our packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We collect a 50% advance upfront and the balance once the work is finished."
+      "Our packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We collect a 50% advance upfront and the balance once the work is finished."
     ],
     "whyChooseUs": [
       "Equal focus and space given to both kids",
@@ -1184,7 +1184,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "faridabad",
     "name": "Faridabad",
     "title": "Balloon Decoration in Faridabad | Shop & Office Openings",
-    "description": "Launching a new shop or office in Faridabad? Plan entrance decor, opening photos and family celebrations with Event Wala Dost from Rs 2,499.",
+    "description": "Launching a new shop or office in Faridabad? Plan entrance decor, opening photos and family celebrations with Event Wala Dost from Rs 1,999.",
     "h1": "Balloon Decoration in Faridabad for New Openings & Launches",
     "introduction": [
       "Fresh paint is drying, the new signboard is still covered, and boxes of sweets are stacked neatly behind the counter. Opening day is almost here. Before the first customer walks through the door, you will want a clear photo with everyone who helped build the place. Step outside across the street and check if the signboard fits in the frame above the group standing at the entrance. That quick check is the best place to start when planning balloon decoration in Faridabad for a launch. Event Wala Dost serves workplaces and homes across the city. If your family is doing a short morning prayer before opening, tell us how much room they need at the door and when the shutters go up."
@@ -1194,7 +1194,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For shop openings and corporate events, we plan entrance balloons that still look great once the doors swing wide open. Two tall balloon pillars on either side frame the doorway or reception counter while keeping the business name completely clear from the road and from inside. Let us know when you plan to uncover the board too.",
       "When your shop or office hits its first anniversary, bringing back the colours from opening day is a nice touch. A family birthday after closing hours can use a cosy setup around the owner's desk or seating area. For a wedding anniversary, placing a photo from the year the business started next to a recent photo of the couple makes a warm display.",
       "At home, we handle romantic room surprises, baby shower backdrops around family seating, and welcome baby setups that keep the main doorway easy to walk through. If wedding guests are leaving straight from a home gathering, we can time car decoration to finish before the family heads out. Share both timings when you ask about balloon decoration in Faridabad.",
-      "Choose from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes, so just make sure any fresh paint is fully dry before we arrive. Payment is 50% in advance and the remaining balance after completion."
+      "Choose from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes, so just make sure any fresh paint is fully dry before we arrive. Payment is 50% in advance and the remaining balance after completion."
     ],
     "whyChooseUs": [
       "Entrance setups that never block your signboard",
@@ -1247,7 +1247,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A clubhouse birthday often feels like two gatherings in one room. Kids want space for games while parents want chairs to sit and chat. Placing the cake table where both groups can see it, with a bright line of balloons overhead, naturally brings everyone together when it is time to cut the cake.",
       "For a baby shower, setting chairs in a wide curve with balloons behind the centre seat keeps everyone comfortable. If you are hosting a welcome baby setup up in your flat, a compact display works well when neighbours drop by in small groups. Inside apartments, we also plan anniversary dinners and romantic room setups, making smart use of free wall space next to wardrobes.",
       "If you are hosting a wedding gathering in the society hall, tell us which society gate the driver will use so we can coordinate car decoration. For corporate events in shared halls or clubhouses, share the exact room number and booking name so there is no mix-up if another event is happening next door. Also point out where keys are handed back at closing time.",
-      "Our packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes once we get hall access. Check with your society about cleanup rules beforehand. We take a 50% advance to confirm and the balance after the setup is done."
+      "Our packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes once we get hall access. Check with your society about cleanup rules beforehand. We take a 50% advance to confirm and the balance after the setup is done."
     ],
     "whyChooseUs": [
       "Planned around apartment society hall rules",
@@ -1290,7 +1290,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "goa",
     "name": "Goa",
     "title": "Balloon Decoration in Goa | Villa & Holiday Surprises",
-    "description": "Celebrating a birthday or anniversary on holiday in Goa? Arrange villa or stay decor with Event Wala Dost. Check host rules and book from Rs 2,499.",
+    "description": "Celebrating a birthday or anniversary on holiday in Goa? Arrange villa or stay decor with Event Wala Dost. Check host rules and book from Rs 1,999.",
     "h1": "Balloon Decoration in Goa for Holiday Trips with Friends",
     "introduction": [
       "Getting eight friends to agree on the same travel dates is usually the hardest part. Next comes keeping the birthday friend away from the villa for an hour without making them suspicious. Send them out for a relaxed lunch with the friend who is best at keeping a secret, while one person stays back to open the door for our team. For balloon decoration in Goa at a rented villa or hotel stay, Event Wala Dost first checks what the property host allows and when we can enter. We take bookings across Goa. Also check which spaces are shared, especially if other guests walk through the lounge or use the pool area."
@@ -1300,7 +1300,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A covered dining area inside the villa makes a simple, comfortable birthday spot. Keep the cake at one end and leave the other side open for friends walking in from outside. If you want the pool in your photos, we can set up indoors facing the glass or doorway so the balloons stay protected from wind and sun.",
       "For an anniversary holiday, placing two bright colours beside the breakfast table starts the day on a happy note. We can also set up romantic room decoration in the evening while you are out at dinner. Just get the host's okay before giving anyone access to a private bedroom.",
       "Wedding groups staying together often use a decorated lounge as a casual meeting point before heading to ceremonies. We plan car decoration once the vehicle and pickup spot are confirmed. For a weekend baby shower, a comfortable indoor sofa near everyone works well, and we also decorate welcome baby setups for local families at home. Pick a common room everyone can walk into without cutting through someone's bedroom.",
-      "Companies visiting for team offsites also book balloon decoration in Goa for corporate events, especially when remote teams meet face-to-face for the first time. Packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We collect a 50% advance upfront and the balance once the work is complete."
+      "Companies visiting for team offsites also book balloon decoration in Goa for corporate events, especially when remote teams meet face-to-face for the first time. Packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We collect a 50% advance upfront and the balance once the work is complete."
     ],
     "whyChooseUs": [
       "Careful with rented villa and property rules",
@@ -1343,7 +1343,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "guwahati",
     "name": "Guwahati",
     "title": "Balloon Decoration in Guwahati | Gifts & Family Events",
-    "description": "Plan a birthday, wedding or office farewell in Guwahati around family gifts and handwoven textiles. Explore Event Wala Dost decor from Rs 2,499.",
+    "description": "Plan a birthday, wedding or office farewell in Guwahati around family gifts and handwoven textiles. Explore Event Wala Dost decor from Rs 1,999.",
     "h1": "Balloon Decoration in Guwahati for Gifts and Family Functions",
     "introduction": [
       "At a farewell or family felicitation, there is always that special moment when someone presents a gamosa and everyone lifts their phone to take a picture. Often, the photo shows smiling faces, but the red-and-white weave gets lost against a busy wall. A clean, plain background solves that right away and lets the gift stand out clearly. For balloon decoration in Guwahati at family gatherings or honouring ceremonies, Event Wala Dost picks colours that match or contrast well with the gifts you plan to present. We serve the entire city. Show us where the presenter and guest will stand, and tell us if other family members or colleagues will step in right after for a group shot."
@@ -1353,7 +1353,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For corporate events and farewells, framing both sides of the stage or presentation spot leaves enough open width for several people to hold a gift together. Leave clear walking space for the guest to step up and down, plus a small side table ready for the next gift.",
       "We use the same thoughtful spacing for birthdays with a big surprise present. If you are gifting a bicycle, measure the full width of the handlebars so it fits cleanly beside the backdrop. A baby shower might highlight handmade baby clothes gifted by relatives, while welcome baby decor can neatly frame the shelf or corner where those first gifts sit.",
       "For wedding decoration, we pick soft backdrop shades that make the weave of a mekhela chador stand out clearly in photos. Once travel timings are fixed, ask us about car decoration too. For an anniversary gift, like a personal letter tucked inside a favourite book, romantic room decoration can spotlight the chair where it waits, with a coloured ribbon marking the right page.",
-      "For home or office balloon decoration in Guwahati, pick from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. Pay a 50% advance to confirm and the balance after the decoration is finished."
+      "For home or office balloon decoration in Guwahati, pick from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. Pay a 50% advance to confirm and the balance after the decoration is finished."
     ],
     "whyChooseUs": [
       "Backdrop colours chosen to make textiles pop in photos",
@@ -1396,7 +1396,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "indore",
     "name": "Indore",
     "title": "Balloon Decoration in Indore | Morning Birthday Surprises",
-    "description": "Plan a surprise birthday breakfast with poha and jalebi, or book wedding and office decor across Indore with Event Wala Dost from Rs 2,499.",
+    "description": "Plan a surprise birthday breakfast with poha and jalebi, or book wedding and office decor across Indore with Event Wala Dost from Rs 1,999.",
     "h1": "Balloon Decoration in Indore for Morning Surprises & Family Days",
     "introduction": [
       "Nothing beats the look on Dad's face when he walks in for his morning poha and sees the whole family waiting with balloons. Pulling off a breakfast surprise takes a bit of quiet teamwork, especially when he is usually the first one awake. Think about who can open the dining room quietly and which door he uses after his morning walk. Sharing those small details helps Event Wala Dost plan balloon decoration in Indore without spoiling the secret. We cover the entire city. Start with his usual wake-up or return time, leave a couple of minutes for everyone to tuck away their shoes, and let us know the exact window when our team can decorate quietly."
@@ -1406,7 +1406,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For a morning birthday, warm orange and white balloons above the breakfast table look bright and cheerful in natural window light. Leave a little space from the window frame so curtains still slide easily. For an anniversary breakfast, placing two cups from the couple's wedding crockery with neat balloon bunches behind them, plus a card tucked under the plate, adds a sweet second surprise.",
       "Our romantic room setups can highlight the dressing mirror where your partner gets ready each morning. For a baby shower brunch, light green balloons along a dining bench make it easy for elders and younger relatives to fit into one photo. Putting welcome baby balloons inside the living room works well if neighbours stop by early in the day.",
       "Wedding decoration can start right at the home entrance before the first relatives arrive, and we can schedule car decoration once you know when the driver reaches. Workplaces also book balloon decoration in Indore for corporate events such as team breakfast meetings to welcome new hires. A bright sign above the name cards helps newcomers find their table immediately.",
-      "Choose from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We collect a 50% advance to book and the rest once the work is done."
+      "Choose from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We collect a 50% advance to book and the rest once the work is done."
     ],
     "whyChooseUs": [
       "Quietly timed around your family's morning routine",
@@ -1449,7 +1449,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "jamshedpur",
     "name": "Jamshedpur",
     "title": "Balloon Decoration in Jamshedpur | Farewells & Milestones",
-    "description": "Planning a retirement farewell, work celebration or family event in Jamshedpur? Book Event Wala Dost for neat decor packages starting at Rs 2,499.",
+    "description": "Planning a retirement farewell, work celebration or family event in Jamshedpur? Book Event Wala Dost for neat decor packages starting at Rs 1,999.",
     "h1": "Balloon Decoration in Jamshedpur for Farewells & New Chapters",
     "introduction": [
       "On someone's last day before retirement, coworkers always remember a funny story that never makes it into the formal speech. Giving those memories a spot at the party makes the evening feel warm and real. A stack of note cards beside a photo from their first year at work gets even quiet colleagues writing. When planning balloon decoration in Jamshedpur for a farewell, think about when family members will reach and which coworkers can only drop in briefly between shifts. Event Wala Dost serves the entire city. We can plan a setup that looks complete for early drop-in guests and still feels cosy later in the evening when the guest of honour says a few words."
@@ -1459,7 +1459,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Retirement parties and corporate events often bring two or three generations of coworkers into the same room. A neat row of balloons above old team photos gives everyone a fun spot to find familiar faces. Leave blank space beside the photos so guests can fill in names and years. Set aside a quiet moment for a family photo with the retiring colleague too.",
       "Sometimes a retirement lands in the same week as a birthday. Placing the birthday greeting right over the cake table ensures both occasions get proper attention. At home, our anniversary and romantic room decoration can celebrate a couple's next chapter using colours inspired by a trip they have been planning.",
       "We also arrange office baby showers for expecting colleagues and welcome baby setups at home. For weddings, let us know if coworkers are hosting a separate welcome for the couple, and share the driver's pickup time and route if you need car decoration.",
-      "When asking about balloon decoration in Jamshedpur, pick the option that matches your room size: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We require a 50% advance upfront and collect the balance after completion."
+      "When asking about balloon decoration in Jamshedpur, pick the option that matches your room size: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We require a 50% advance upfront and collect the balance after completion."
     ],
     "whyChooseUs": [
       "Warm farewell setups that welcome family guests too",
@@ -1502,7 +1502,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "jodhpur",
     "name": "Jodhpur",
     "title": "Balloon Decoration in Jodhpur | Outfit-Matched Weddings",
-    "description": "Match your wedding, car or birthday balloons in Jodhpur to a favourite bandhani dupatta or outfit. Book Event Wala Dost from Rs 2,499.",
+    "description": "Match your wedding, car or birthday balloons in Jodhpur to a favourite bandhani dupatta or outfit. Book Event Wala Dost from Rs 1,999.",
     "h1": "Balloon Decoration in Jodhpur Matched to Wedding Outfits",
     "introduction": [
       "Lay a bandhani dupatta over a chair and step back to the far end of the room. Which colour catches your eye first? Up close you notice the tiny white dots, but from across the room it might be the bright yellow border that stands out most. That quick check makes colour choices easy when half the family wants red and the other half prefers pink. For balloon decoration in Jodhpur, Event Wala Dost can match colours using a clear daylight photo of your fabric along with a picture of your venue. We cover the entire city. You do not even need to show the full outfit if you want to keep your wedding look a surprise until the big day."
@@ -1512,7 +1512,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A deep red wedding entrance with touches of yellow higher up stays easy to spot even in a crowded gathering. Adding small white balloon accents along one side echoes the dots in traditional fabric nicely. For car decoration, we check which colours will actually stand out against the paint shade of the car.",
       "Birthday outfits often mix many bright shades, so picking the softest or least obvious colour for the backdrop helps the birthday person stand out in photos. An anniversary celebration can bring back the couple's original wedding colours in lighter tones, with a matching touch carried into a romantic room setup later that night.",
       "For a baby shower, the border of a family shawl makes a lovely colour guide behind the main chair. For a welcome baby setup, repeating one cheerful colour from that day ties both celebrations together. Offices booking balloon decoration in Jodhpur for corporate events can even match shades from their festive dinner invite. One quick fabric or card photo saves hours of guesswork.",
-      "Talk through your colour ideas while choosing from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. Pay a 50% advance to confirm and the rest once the decoration is ready."
+      "Talk through your colour ideas while choosing from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. Pay a 50% advance to confirm and the rest once the decoration is ready."
     ],
     "whyChooseUs": [
       "Easy colour matching from a quick fabric photo",
@@ -1555,7 +1555,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "kanpur",
     "name": "Kanpur",
     "title": "Balloon Decoration in Kanpur | Office & Family Milestones",
-    "description": "Celebrating a company anniversary, team win or family party in Kanpur? Compare decor packages from Rs 2,499 with Event Wala Dost.",
+    "description": "Celebrating a company anniversary, team win or family party in Kanpur? Compare decor packages from Rs 1,999 with Event Wala Dost.",
     "h1": "Balloon Decoration in Kanpur for Work Teams and Families",
     "introduction": [
       "The people who started your company still remember working from a single desk. Now the team can fill a whole hall, and you want the anniversary event to feel meaningful for the newest employee too. Find one old photo of that first desk and place it next to a photo of today's team. It immediately gives everyone something fun to talk about before speeches begin. Event Wala Dost provides balloon decoration in Kanpur across the entire city for offices, family-run businesses, and home parties. Tell us what you want guests to notice first when they walk in so we can frame your company story cleanly while keeping a cheerful party mood."
@@ -1565,7 +1565,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For corporate events, we plan around the flow of your schedule. A founder's talk needs a calm, neat background behind the mic, while the group photo corner can carry brighter colours along the sides. Keep an open walkway to the microphone so team members can easily step up to share stories from the early days, and add a handwritten note from the founder beside that first office photo.",
       "For an office birthday, decorating the chair of the teammate who usually arranges everyone else's cakes is always a hit. At home, a family anniversary uses a similar idea with two seats framed neatly under the milestone year, followed by a private romantic room setup for the couple.",
       "We also plan office baby showers with a spot where coworkers can write parenting tips for a teammate going on leave, plus warm welcome baby setups at home. For weddings, share your function schedule and let us know if you need car decoration ready before the baraat or departure.",
-      "When planning your budget for balloon decoration in Kanpur, choose from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups take 30-90 minutes. We collect a 50% advance upfront and the remaining half after we finish."
+      "When planning your budget for balloon decoration in Kanpur, choose from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups take 30-90 minutes. We collect a 50% advance upfront and the remaining half after we finish."
     ],
     "whyChooseUs": [
       "Thoughtful focus on the people behind every milestone",
@@ -1608,7 +1608,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "kochi",
     "name": "Kochi",
     "title": "Balloon Decoration in Kochi | Warm Homecoming Surprises",
-    "description": "Welcoming a loved one back home to Kochi? Plan a cosy homecoming dinner, room surprise or reunion decor with Event Wala Dost from Rs 2,499.",
+    "description": "Welcoming a loved one back home to Kochi? Plan a cosy homecoming dinner, room surprise or reunion decor with Event Wala Dost from Rs 1,999.",
     "h1": "Balloon Decoration in Kochi for Welcome-Home Days",
     "introduction": [
       "After months of video calls, the person you have missed is finally walking through the front door. You have cooked their favourite meal and promised to keep the first night relaxed. A warm little surprise right where they usually drop their keys can say everything without feeling over the top. When planning balloon decoration in Kochi for a homecoming, think about the familiar spot they will recognise right away, like an old wooden bench or the family photo shelf. Our team at Event Wala Dost covers homes and venues all around Kochi. Send us a quick photo of that spot along with a rough arrival time, leaving extra buffer for airport baggage and the drive home."
@@ -1618,7 +1618,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Celebrating an anniversary after living apart is a lovely time to lay out saved postcards or letters on a bench, matched with balloon shades picked from the stamps. For romantic room decoration, leave space near the door for heavy suitcases and build the surprise toward the far side of the room.",
       "If someone missed their birthday while away, celebrate it again over homecoming dinner using colours from the city they visited or their favourite shade from home. For a wedding homecoming, a clear welcome sign near the front hall greets arriving relatives carrying bags. If the same car is doing airport pickups and wedding duties, schedule car decoration right after the final airport run.",
       "At a baby shower, we can keep a neat spot for a laptop or tablet so relatives living abroad can join live on screen. Welcome baby setups can even display a short note sent by grandparents waiting to visit. Offices also book balloon decoration in Kochi for corporate events when a travelling project team finally returns home. Just pick the main group photo time once everyone is back in office.",
-      "Our packages are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes in most cases. Confirm who will be home to open the door. Payment is 50% in advance and the balance after we complete the work."
+      "Our packages are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes in most cases. Confirm who will be home to open the door. Payment is 50% in advance and the balance after we complete the work."
     ],
     "whyChooseUs": [
       "Flexible planning around flight and arrival updates",
@@ -1661,7 +1661,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "lucknow",
     "name": "Lucknow",
     "title": "Balloon Decoration in Lucknow | Family Story Decor",
-    "description": "Turn an old wedding photo into a warm anniversary setup in Lucknow. Book Event Wala Dost for couples, weddings and home parties from Rs 2,499.",
+    "description": "Turn an old wedding photo into a warm anniversary setup in Lucknow. Book Event Wala Dost for couples, weddings and home parties from Rs 1,999.",
     "h1": "Balloon Decoration in Lucknow Built Around Family Memories",
     "introduction": [
       "Do you remember what your parents wore on their wedding day? Looking through old cupboards and albums to find out is half the joy. You might find a soft pink dupatta or an old snapshot of your dad proudly showing off his wedding watch. Pick one small detail they will spot right away. It could guide the balloon colour behind their seats or inspire the milestone year placed above them. Event Wala Dost plans balloon decoration in Lucknow for families all over the city. If you want to keep family photos private, just send a close-up shot of a fabric corner instead. We will help choose shades that still look true to the original under your evening room lights."
@@ -1671,7 +1671,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A home anniversary gives relatives plenty of unhurried time to flip through old wedding albums. Place the albums on a low table beside the couple and frame their chairs with balloons in two soft shades of the same colour. You can even let guests guess the wedding year before opening the first page. Later, a romantic room setup can pair gentle lighting with a handwritten note waiting on the bedside table.",
       "For a birthday tea, take inspiration from crisp white chikankari on a coloured kurta: tiny white balloons dotted along a longer green band create a neat look from across the room. A baby shower works well with soft, calm colours behind the gift area, and welcome baby decoration later can repeat a smaller version of the same style.",
       "For weddings, we decorate welcome spaces where relatives greet the couple, and we can carry a touch of the entrance shade into your car decoration too. Offices also book balloon decoration in Lucknow for corporate events, sharing their company's early-day snapshots next to a fresh group photo of today's staff.",
-      "Compare our three packages before picking how much wall space to cover: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We take a 50% advance to confirm and the balance after the work is done."
+      "Compare our three packages before picking how much wall space to cover: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. We take a 50% advance to confirm and the balance after the work is done."
     ],
     "whyChooseUs": [
       "Warm ideas drawn straight from family photo albums",
@@ -1714,7 +1714,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "ludhiana",
     "name": "Ludhiana",
     "title": "Balloon Decoration in Ludhiana | Sports & Jersey Birthdays",
-    "description": "Build a fun sports-themed birthday or family party in Ludhiana around a favourite team jersey. Book Event Wala Dost from Rs 2,499 on 9602060414.",
+    "description": "Build a fun sports-themed birthday or family party in Ludhiana around a favourite team jersey. Book Event Wala Dost from Rs 1,999 on 9602060414.",
     "h1": "Balloon Decoration in Ludhiana for Sports Fans and Parties",
     "introduction": [
       "You can buy a brand-new birthday shirt, and your teenager will still walk downstairs in the same football jersey they have worn every weekend since March. Instead of fighting it, build the whole party around that jersey. Use their birthday age like a player number on the backdrop and tell their friends to wear any team shirt they like. Just one photo of the jersey is enough to start planning balloon decoration in Ludhiana with Event Wala Dost. We decorate homes and venues across the city for both family events and office days. Also tell us if a live match will be playing on TV during the party, because nobody wants balloons blocking the scoreboard in the final minute."
@@ -1724,7 +1724,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A match-day birthday works best when you plan two clear areas: keep chairs facing the TV screen, and give the cake its own side corner. A neat half-arch in home team colours makes a great photo spot where friends can pose facing away to show off their jersey numbers. Double-check which kit colour the team is wearing on match day too.",
       "For corporate events like an annual sports day, pick one central spot for medal photos so every winning team gets a turn under the balloons. Couples who met through a sport often love a subtle sports-themed baby shower with tiny baby shoes on the cake table, followed by a cheerful welcome baby setup greeting the newest member of the team.",
       "For anniversaries, you can highlight the year a couple watched their first game together, while a romantic room setup can frame a pair of old match tickets. At weddings, combining one favourite colour from each family at the entrance looks lively, and car decoration can repeat that same winning pair.",
-      "Pick a package that suits your gathering: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. Pay a 50% advance to confirm and the other 50% after we finish decorating."
+      "Pick a package that suits your gathering: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes. Pay a 50% advance to confirm and the other 50% after we finish decorating."
     ],
     "whyChooseUs": [
       "Smart room layouts that keep the TV screen clear",
@@ -1777,7 +1777,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For a wedding reception, placing a bright cluster right inside the main door guides guests straight toward the couple. If you need car decoration, let us know where the vehicle can park under a roof. Seeing the covered space around the car helps us plan the work without rushing in the rain.",
       "Moving a birthday indoors does not mean giving up on a cheerful cake corner. Pick a dry inner wall away from damp windows and use bright shades that lift the room. For an anniversary, a neat balloon arch behind two chairs on the dry side of the verandah looks warm and personal. Our romantic room decor leaves clear space near the windows so you can shut the shutters easily if a shower starts.",
       "At a baby shower, keep the walking path to the seats short, especially for elders stepping in from the rain. A welcome baby setup above an indoor table gives relatives a safe, dry spot for greeting cards. For corporate events, we arrange balloon decoration in Mangalore around the indoor lobby so wet umbrellas stay far from the sign-in desk and badge counter. Keeping a dry corner for raincoats also leaves more chairs free for guests.",
-      "Pick your tier from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups finish in 30-90 minutes. Booking takes a 50% advance, and the rest is paid once the work is finished."
+      "Pick your tier from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups finish in 30-90 minutes. Booking takes a 50% advance, and the rest is paid once the work is finished."
     ],
     "whyChooseUs": [
       "Dry indoor corners chosen for cards and gifts",
@@ -1830,7 +1830,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A surprise birthday car gift starts with the first view from the gate. If the family sees the side of the car first, we focus the main details along that side so the photos look great right away. Inside the house, a matching bunch of balloons near the table highlights the spot where the keys sit waiting.",
       "Wedding car decoration follows a tighter clock. Check with the driver about earlier errands so we know the exact window when the car is free before the couple leaves. For an anniversary, a surprise evening drive pairs nicely with a cosy dinner back home. Our romantic room decor can even echo the colour of the first car the couple bought together.",
       "We also handle baby shower setups and welcome baby displays indoors, leaving wide paths for family members carrying bags and baby items. Corporate events sometimes include handing over a company car or reward vehicle. When asking about balloon decoration in Meerut for a handover, let us know how the car will be parked and where the team will stand for photos.",
-      "Always check how the setup looks with the car doors open as well as shut. Confirm what you want for the car and the room before picking a tier. Our rates are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup usually takes 30-90 minutes. You pay 50% upfront to hold your slot and settle the remaining half after we wrap up."
+      "Always check how the setup looks with the car doors open as well as shut. Confirm what you want for the car and the room before picking a tier. Our rates are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup usually takes 30-90 minutes. You pay 50% upfront to hold your slot and settle the remaining half after we wrap up."
     ],
     "whyChooseUs": [
       "Vehicle decor planned around the first camera angle",
@@ -1883,7 +1883,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A birthday setup next to a favourite armchair can borrow its colours from a sofa cushion or a familiar shawl. Keeping the balloons framed along the outer edge lets relatives pull extra chairs close without knocking anything over. For an anniversary portrait, leave a small gap between the couple's chairs so grandchildren can stand right behind them for the photo.",
       "Placing an old wedding photo on a side table gives younger cousins a lovely talking point. We also prepare romantic room decoration for couples who want a quiet moment to exchange gifts after the guests leave. For a family wedding, we can decorate the seating area where elders greet visitors and arrange car decoration for the couple's departure later in the day.",
       "At a baby shower, a low table for gifts keeps everyone sitting together and talking easily. Welcome baby decor can pick up the soft colours of a handmade baby blanket. We also take care of balloon decoration in Mysore for corporate events, such as an afternoon farewell where long-time colleagues share memories over tea. Keeping an extra chair near the front makes it easy for speakers to take turns.",
-      "Package choices are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup needs 30-90 minutes in most homes. Reserve your date with a 50% advance and pay the remaining balance when decorating ends."
+      "Package choices are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup needs 30-90 minutes in most homes. Reserve your date with a 50% advance and pay the remaining balance when decorating ends."
     ],
     "whyChooseUs": [
       "Elders keep their most comfortable seats",
@@ -1936,7 +1936,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "An orange balloon backdrop feels lively and fresh against a light-coloured wall. Adding small bunches of cream balloons breaks up the bright shade so photos stay crisp and balanced. If two siblings share a birthday party, we give each child their own side and blend both favourite colours right above the cake table.",
       "Grown-up celebrations use colour in a more personal way. An anniversary couple might smile seeing the exact shade of the old orange scooter from their college days. Our romantic room decor can highlight that colour around a favourite framed picture. At a wedding, warm shades near the entrance create a welcoming mood, and our car decoration is planned to suit the paint colour of the vehicle.",
       "For a baby shower, we can tone bright shades down into soft peach and white. A welcome baby setup looks sweet with a simple rising sun design above the family surname. Corporate events are another great place to use team colours. Ask us about balloon decoration in Nagpur matching your office jersey shades for annual team days or friendly staff matches. Just confirm the shirt colours with the organiser first.",
-      "Choose your package from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Decoration typically takes 30-90 minutes. Confirm with 50% in advance and pay the rest after we complete the setup."
+      "Choose your package from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Decoration typically takes 30-90 minutes. Confirm with 50% in advance and pay the rest after we complete the setup."
     ],
     "whyChooseUs": [
       "Themes built around your child's favourite shade",
@@ -1989,7 +1989,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "An anniversary dinner looks classy with deep purple balloons mixed with gentle touches of pale green. Placing the display behind the couple's seats and keeping table bowls low lets everyone chat comfortably across the table. For a romantic room setup after dinner, softening deep purple into light lilac near the bedside lamp creates a calm, cosy feel.",
       "A garden birthday takes the same palette in a brighter direction. Let fresh green lead the setup and add small grape-like clusters of purple above the cake stand. At a baby shower, pale green paired with cream makes a pleasant frame around the gift corner. Welcome baby setups at home can carry that lightest green shade into a simple wall greeting.",
       "We plan wedding decoration around the colours already picked for the dining area and family clothes. For an evening send-off, ask about car decoration in a richer shade that shows up well under night lights. For balloon decoration in Nashik at corporate events like client dinners, keeping the event title clear right above the seating chart helps guests find their tables quickly. A small spotlight over the chart makes names easy to read.",
-      "Available tiers are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Expect 30-90 minutes for setup. A 50% advance locks in your slot, followed by the balance once everything is in place."
+      "Available tiers are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Expect 30-90 minutes for setup. A 50% advance locks in your slot, followed by the balance once everything is in place."
     ],
     "whyChooseUs": [
       "Natural colour pairings inspired by your dining table",
@@ -2042,7 +2042,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Welcome baby setups often focus on the front door, yet a living room display stays in sight all week while visitors drop by. We can match the colours from a sibling's drawing and leave clear wall space for the first family portrait. Before the baby arrives, a baby shower is a great time to ask older cousins to draw small welcome notes for the nursery.",
       "As the family grows, we help with birthday setups too. Leaving a neat space between two balloon columns gives you room to hang twelve monthly baby photos. For grandparents' anniversaries, adding short handwritten messages from every grandchild makes the wall deeply personal. In a romantic room setup, even one favourite handwritten note can guide the colours and layout.",
       "Wedding decor at home can highlight the main gate where relatives gather to greet guests. If you also need car decoration, share the car's free hours between family trips. We arrange balloon decoration in Patna for corporate events as well, including welcome sessions for new team members where a clear sign points visitors to the right room. A small notebook near the entrance lets guests leave warm notes.",
-      "Pricing covers Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup runs 30-90 minutes for most rooms. Pay 50% in advance to confirm and pay what remains after our team finishes."
+      "Pricing covers Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup runs 30-90 minutes for most rooms. Pay 50% in advance to confirm and pay what remains after our team finishes."
     ],
     "whyChooseUs": [
       "Room left for handmade family cards and drawings",
@@ -2095,7 +2095,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A courtyard birthday looks great from upstairs when you use a wide, curved balloon sweep along one main wall. Setting the cake table slightly forward keeps the birthday person clearly in view for every camera. For an anniversary dinner, seat the couple facing the gate so they can greet relatives as they walk in.",
       "Wedding decoration in a traditional house often has to work around multiple rooms opening into the same open space. We frame the main entrance cleanly while keeping side doors completely clear for family members running errands. Car decoration can carry one colour from the house gate straight onto the waiting car outside.",
       "For a baby shower, pick a shaded ground-floor seat where guests can stop comfortably to give blessings. Welcome baby decor placed near the base of the stairs lets people spot the greeting from both floors. Upstairs, we also create private romantic room setups for couples to enjoy quietly after dinner.",
-      "Pick a courtyard wall that stays out of direct sun until everyone arrives. For corporate events hosted in open courtyards, ask about balloon decoration in Prayagraj near the sign-in table where visitors collect passes. Select from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Most courtyard setups need 30-90 minutes. We collect a 50% advance before setup and the remaining 50% once the work is complete."
+      "Pick a courtyard wall that stays out of direct sun until everyone arrives. For corporate events hosted in open courtyards, ask about balloon decoration in Prayagraj near the sign-in table where visitors collect passes. Select from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Most courtyard setups need 30-90 minutes. We collect a 50% advance before setup and the remaining 50% once the work is complete."
     ],
     "whyChooseUs": [
       "Courtyard setups checked from ground and balcony views",
@@ -2148,7 +2148,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Your baby's favourite bedtime picture book can give you an instant birthday colour plan. A bright yellow moon on a deep blue page can become a cheerful balloon curve higher up the wall. Leaving the lower part of the wall plain keeps your baby's face and birthday outfit clear in close-up shots.",
       "At a baby shower, placing an open storybook on a side table lets relatives write short wishes for the child to read years later. A welcome baby setup can borrow a sweet line right from that first page. We also set up anniversary corners at home for parents celebrating quietly after the kids go to sleep. Our romantic room decor focuses on the cosy spot where you unwind at night.",
       "For family wedding gatherings, we arrange seating backdrops around the moments you want to photograph most. Car decoration depends on when the vehicle is free, so check the driver's timings before fixing a slot. We handle balloon decoration in Raipur for corporate events too, including office family days with games for kids and parents. Keeping a calm side room for feeding helps parents relax during longer afternoon gatherings.",
-      "Compare our three tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Plan for 30-90 minutes of setup time. A 50% advance confirms your booking, and the balance is due once we finish."
+      "Compare our three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Plan for 30-90 minutes of setup time. A 50% advance confirms your booking, and the balance is due once we finish."
     ],
     "whyChooseUs": [
       "Setup timed smoothly around your baby's nap",
@@ -2191,7 +2191,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "rajkot",
     "name": "Rajkot",
     "title": "Balloon Decoration in Rajkot | Party Games and Decor",
-    "description": "Host an evening of housie, snacks and family fun in Rajkot with Event Wala Dost. Balloon decoration packages start from Rs 2,499. Call 9602060414.",
+    "description": "Host an evening of housie, snacks and family fun in Rajkot with Event Wala Dost. Balloon decoration packages start from Rs 1,999. Call 9602060414.",
     "h1": "Balloon Decoration in Rajkot for Games, Snacks and Evening Fun",
     "introduction": [
       "The snack bowls are full, the housie tickets have been double-checked, and someone has already grabbed the seat directly under the fan. All the room needs now is a lively splash of colour. A family game night works best when everyone can clearly see the person calling out numbers or quiz clues. Before picking a backdrop wall, sit in the furthest chair in the room and check the view. Keeping a clean, plain gap behind the score board makes every round easier to follow. Event Wala Dost provides balloon decoration in Rajkot for homes and halls all across the city. Send us a photo from that back chair and tell us what games you have lined up between snack breaks."
@@ -2201,7 +2201,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For a birthday game night, outline the prize table with bright balloons and keep the cake tucked aside until the final winner steps up. Placing a small bunch of balloons in different shades helps mark each team's corner before play starts. For corporate events, we scale up that exact colour-coding so office teams spot their seating zones right away. Letting round winners pick the next game keeps the energy high.",
       "At a baby shower, set up seats so guests can share their baby guesses comfortably without leaving their chairs. Once the baby arrives, a welcome baby display can highlight the predictions that turned out right. Leave a few spare cards out for relatives who could not attend the earlier function.",
       "A wedding get-together often comes alive with a couple quiz. Seat both families across from each other with clear walking room for the quiz host in the middle. Car decoration can be scheduled neatly around the newlyweds' departure. After an anniversary quiz night at home, hide the sweetest personal clue inside a romantic room surprise upstairs.",
-      "Options for balloon decoration in Rajkot are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Allow 30-90 minutes for setup. Booking requires a 50% advance, with the rest paid once decorating is over."
+      "Options for balloon decoration in Rajkot are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Allow 30-90 minutes for setup. Booking requires a 50% advance, with the rest paid once decorating is over."
     ],
     "whyChooseUs": [
       "Clear views checked from the very back row",
@@ -2254,7 +2254,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A birthday singer needs a backdrop that looks neat whether they are seated or standing up. Running a clean band of balloons from the side of the keyboard up behind the mic frames the singer nicely. Always leave open room for the music stand so anyone needing lyrics can read them easily.",
       "For wedding sangeet or family dance nights, create a clear side waiting area for performers and keep the centre floor wide open for the final group number. We schedule car decoration to match the exact departure time you confirm with the driver. For an anniversary, pulling colours from a favourite old music album cover adds a warm personal touch. In a romantic room setup, placing a meaningful song title next to a handwritten note sets a lovely mood.",
       "We also set up baby shower backdrops for family singing sessions, making sure the parents-to-be have comfortable front seats. Welcome baby displays can feature a sweet line from a favourite lullaby. For corporate events, ask about balloon decoration in Ranchi for annual office talent shows and staff musical evenings. Remember to check with guitar players so they have plenty of room for the instrument neck.",
-      "Packages run Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes, so leave a buffer afterward for sound check. We take a 50% advance upfront and the balance upon completion."
+      "Packages run Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes, so leave a buffer afterward for sound check. We take a 50% advance upfront and the balance upon completion."
     ],
     "whyChooseUs": [
       "Stage layouts mapped around real instruments",
@@ -2307,7 +2307,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A birthday tea with close friends looks charming even if every guest has a different cup. Tying the room together with a neat row of balloons in the colour of that favourite rim pulls the whole table into one theme. Setting the cake on a slightly raised stand keeps it clearly visible over teapots and snack plates. For an anniversary, bring out the first pair of cups the couple bought for their home.",
       "Our romantic room decor can centre around a small evening tea tray set beside the window. At a baby shower tea, invite guests to tuck warm wishes inside empty teacups for the parents to keep. Those notes can later sit beside a welcome baby display at home for the couple to read whenever they have a quiet minute.",
       "During weddings, relatives often arrive at different hours throughout the day. A cheerful, decorated tea corner gives everyone a welcoming place to sit and catch up while waiting. If you need car decoration, check when the car will finish picking up guests from the station or airport. We also plan balloon decoration in Siliguri for corporate events, like casual welcome teas where new hires meet the team. Having a friendly colleague near the tea table helps start easy conversations.",
-      "Rates are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Most rooms take 30-90 minutes to decorate. Reserve your timing with a 50% advance and pay the second half after setup ends."
+      "Rates are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Most rooms take 30-90 minutes to decorate. Reserve your timing with a 50% advance and pay the second half after setup ends."
     ],
     "whyChooseUs": [
       "Simple colour palettes picked from everyday home items",
@@ -2360,7 +2360,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A striped woven cover makes picking birthday colours effortless. Repeat the thinnest stripe in your main balloon arch and use the wider stripe shade for small accent clusters. For a family anniversary, drape the neat cover along the back of the divan and leave open seat space beside the couple so relatives can sit down for photos.",
       "A baby shower at home works well around a divan backed with firm, supportive cushions and clear space at both ends for gift bags. Welcome baby decor can mirror the soft shades of a brand-new blanket picked out by the grandparents. For a romantic room surprise, keeping a simpler version of those stripes above the bedside table feels warm and uncluttered.",
       "We decorate homes for weddings too. Decide early which room will stay neat while everyone gets dressed, and save that room for family portraits. Car decoration can carry one strong accent stripe colour from your home entrance onto the car. For corporate events, balloon decoration in Solapur can celebrate local handloom styles during office cultural days where staff display favourite textiles from home. Letting each colleague share the story behind their piece makes the afternoon lively.",
-      "Budget options include Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup generally wraps up in 30-90 minutes. Confirm your slot with 50% in advance and clear the remaining sum once we are done."
+      "Budget options include Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup generally wraps up in 30-90 minutes. Confirm your slot with 50% in advance and clear the remaining sum once we are done."
     ],
     "whyChooseUs": [
       "Colour schemes built around fabrics you already love",
@@ -2413,7 +2413,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "On a long snack table, a birthday cake can sometimes get lost at the far end. A curved line of balloons dipping gently toward the cake stand shows everyone right where the candles will be lit. If two relatives share a birthday, use a second colour on the opposite side so both feel celebrated. Keeping serving spoons at both ends of a long table also keeps the food line moving.",
       "Anniversary lunches feel warm when the couple sits together along the long side of the table, with their wedding year framed on the wall right behind them. Later, our romantic room decor can bring one favourite shade from lunch into a peaceful evening setup for two.",
       "At a baby shower, a soft balloon frame behind the gift-opening chair makes photos neat and bright. Placing a welcome baby greeting near the dining area gives arriving relatives a friendly spot to gather while the parents get settled. We handle wedding entrances too, timing car decoration to match when the vehicle pulls in.",
-      "Need balloon decoration in Surat for corporate events over a team lunch? Send us your buffet setup so we keep serving trays completely easy to reach. Setting the drinking water station near the exit stops guests from walking back through the food queue. Our tiers are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups require 30-90 minutes. Booking asks for 50% in advance, and you pay the rest after the decoration is complete."
+      "Need balloon decoration in Surat for corporate events over a team lunch? Send us your buffet setup so we keep serving trays completely easy to reach. Setting the drinking water station near the exit stops guests from walking back through the food queue. Our tiers are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups require 30-90 minutes. Booking asks for 50% in advance, and you pay the rest after the decoration is complete."
     ],
     "whyChooseUs": [
       "Tabletop space kept fully free for snacks and dishes",
@@ -2466,7 +2466,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For a birthday feast, fresh leaf green and ivory balloons around a separate cake table look crisp and welcoming. Family members who finish eating in the first sitting can head right over for pictures while the next group sits down for lunch. At a baby shower, seat the mother-to-be at one end of the room so elders can bless her and hand over gifts comfortably before the meal starts.",
       "Welcome baby setups at home look sweet with a gentle green accent inspired by a fresh plantain leaf. For an anniversary lunch, warm gold balloons against an ivory or cream wall create a graceful frame beside a favourite couple portrait. In the evening, our romantic room decor can repeat that soft gold touch around a handwritten note.",
       "Our wedding decor helps guide guests smoothly from the ceremony room toward the dining hall. For car decoration, set aside a clear time window when the vehicle is not busy ferrying relatives back and forth. We also arrange balloon decoration in Thiruvananthapuram for corporate events, from office festive lunches to staff family get-togethers. Adding a small second photo corner near the exit helps guests click pictures smoothly as they leave in batches.",
-      "Choose among Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup usually needs 30-90 minutes. You pay 50% in advance when booking and clear the rest once our team finishes decorating."
+      "Choose among Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup usually needs 30-90 minutes. You pay 50% in advance when booking and clear the rest once our team finishes decorating."
     ],
     "whyChooseUs": [
       "Serving aisles kept open behind dining rows",
@@ -2509,7 +2509,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "vadodara",
     "name": "Vadodara",
     "title": "Balloon Decoration in Vadodara | Garba & Party Decor",
-    "description": "Host a lively garba night, birthday or wedding in Vadodara with Event Wala Dost. Space-smart balloon decor from Rs 2,499. Call 9602060414.",
+    "description": "Host a lively garba night, birthday or wedding in Vadodara with Event Wala Dost. Space-smart balloon decor from Rs 1,999. Call 9602060414.",
     "h1": "Balloon Decoration in Vadodara for Music and Dance Celebrations",
     "introduction": [
       "Play the opening beat of a garba track and watch a quiet family dinner turn into a moving dance circle within minutes. When cousins are already practising their steps, you know right away that the centre of the room must stay completely clear. Good balloon decoration in Vadodara starts along the outer edge of the dance floor. Think of bold, festive colours framing the musicians and a cheerful side corner where dancers can catch their breath and snap photos. Event Wala Dost covers the whole city. Tell us how many friends are joining and where the speakers will stand—even a quick hand sketch of the hall helps us see how wide the circle will grow."
@@ -2520,7 +2520,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Baby showers often include traditional family songs. We frame a neat row of seats for relatives singing together, placing the guest of honour comfortably in the centre. For a welcome baby display at home, a short, sweet line from a family lullaby above the living room sofa feels warm and memorable.",
       "An anniversary dance looks sharpest against an uncluttered background. If the couple prefers keeping things private, save their initials for a cosy romantic room setup later. We also handle balloon decoration in Vadodara for corporate events where office teams take turns performing and need clear walkways onto the stage.",
       "If you have a dance practice scheduled, share that timing with us. Seeing how far the front row steps during fast turns helps us keep balloons safely out of reach. Ask dancers which side they plan to enter from too.",
-      "Pricing starts with Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup typically runs 30-90 minutes. Hold your date with a 50% advance and settle the remaining half after we finish."
+      "Pricing starts with Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup typically runs 30-90 minutes. Hold your date with a 50% advance and settle the remaining half after we finish."
     ],
     "whyChooseUs": [
       "Open centre floors saved for full garba circles",
@@ -2573,7 +2573,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A rich Banarasi sari already carries plenty of shine and intricate detail. For wedding portraits, choose one plain base colour from the silk and keep just a light touch of gold near the outer edges of the backdrop. Leaving the centre simple lets the handwoven border stand out in every shot. Ask us about car decoration once you know which gate or side of the house the couple will depart from.",
       "For an anniversary celebration, bring a cherished wedding sari back out and match the balloons to a shade the couple loves from their wedding day. Our romantic room decor can highlight a few lines from a song close to their hearts. Birthday setups can follow a musical mood too, with balloon clusters rising and dipping like notes along the wall.",
       "Our baby shower layouts leave comfortable open floor or sofa space for relatives to sit together and sing. A welcome baby greeting can feature a loving nickname or phrase passed down in the family. We also manage balloon decoration in Varanasi for corporate events, from cultural music evenings to formal welcome setups for visiting guests. Check which side guests will walk toward the stage so the welcome display faces them directly.",
-      "Pick from Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup lasts 30-90 minutes in most homes. Pay 50% in advance to confirm and pay the balance once our decorating work is done."
+      "Pick from Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup lasts 30-90 minutes in most homes. Pay 50% in advance to confirm and pay the balance once our decorating work is done."
     ],
     "whyChooseUs": [
       "Calm, plain backgrounds that let silk weaves shine",
@@ -2626,7 +2626,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "A welcome baby setup works smoothly right through the whole naming ceremony. We leave a clean, framed gap beside the balloons where a relative can place or hold up a handwritten name card at the reveal moment. If you are planning a baby shower earlier, picking one signature colour or simple shape lets you bring that familiar touch back on naming day.",
       "Months later, that same name can shine at the first birthday right above a neat line of monthly baby pictures. For an anniversary, simple initials and a wedding date often feel more meaningful than a long message. Our romantic room decor can even include a sweet private pet name that stays just between the couple.",
       "Wedding gatherings have their own surprise moments too. Let us know when guests will first greet the couple and whether car decoration is needed before or after that ceremony. For corporate events, we arrange balloon decoration in Vijayawada for brand or new team name launches, keeping the big wording covered until the speaker is ready.",
-      "Assign one clear person to uncover the name before everyone takes their seats. Packages cover Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups finish within 30-90 minutes. Reserve with 50% in advance and pay the remaining amount after the work is finished."
+      "Assign one clear person to uncover the name before everyone takes their seats. Packages cover Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Most setups finish within 30-90 minutes. Reserve with 50% in advance and pay the remaining amount after the work is finished."
     ],
     "whyChooseUs": [
       "Secret baby names kept safe until the big reveal",
@@ -2679,7 +2679,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "For a coastal birthday theme, start with deep sea blue near the lower wall and blend into lighter sky blues as the balloons rise. Small tufts of white balloons along the edge hint at sea foam. Placing the cake on a warm sand-coloured stand completes the look without overloading the frame with blue.",
       "Anniversary setups can borrow shades from the evening sky on the day the couple first met. Our romantic room decor follows a soft sunset fade from warm peach to dusky pink right above two chairs. If your room faces the water, putting the brighter balloons on the side wall keeps the window view open and clear.",
       "At a baby shower, a gentle wave-shaped balloon line running behind a long family bench ties the seating together cleanly. For a welcome baby corner at home, a tiny white cloud tucked over pale blue balloons feels calm and cheerful. Wedding decor can carry soft coastal shades across the hall, while car decoration uses a deeper tone that stands out nicely in outdoor daylight.",
-      "Check when the natural light outside looks best before locking in your dinner hour. We also arrange balloon decoration in Visakhapatnam for corporate events, including evening team dinners overlooking the water after a full day of meetings. Package options are Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes for most spaces. Confirm with a 50% advance and pay the balance after completion."
+      "Check when the natural light outside looks best before locking in your dinner hour. We also arrange balloon decoration in Visakhapatnam for corporate events, including evening team dinners overlooking the water after a full day of meetings. Package options are Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+. Setup takes 30-90 minutes for most spaces. Confirm with a 50% advance and pay the balance after completion."
     ],
     "whyChooseUs": [
       "Real colour palettes picked from your own photos",

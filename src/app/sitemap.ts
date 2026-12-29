@@ -43,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   return routes.map((route) => ({
-    url: new URL(route.path, baseUrl).toString(),
+    url: new URL(route.path.replace(/\/?$/, "/"), baseUrl).toString(),
     lastModified,
     changeFrequency: "weekly",
     priority: route.priority,

@@ -58,7 +58,7 @@ export default function CityContentSection({ slug }: { slug: string }) {
             {services.map((service) => (
               <Link
                 key={service.slug}
-                href={`/${slug}/services/${service.slug}`}
+                href={`/${slug}/services/${service.slug}/`}
                 className="rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-medium text-neutral-200 transition hover:border-yellow-400 hover:text-yellow-300 sm:text-sm"
               >
                 {service.cityTitle} in {content.name}
@@ -76,19 +76,23 @@ export default function CityContentSection({ slug }: { slug: string }) {
               {displayedBlogs.map((post) => (
                 <Link
                   key={post.slug}
-                  href={`/blog/${post.slug}`}
+                  href={`/blog/${post.slug}/`}
                   className="rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-medium text-neutral-200 transition hover:border-yellow-400 hover:text-yellow-300 sm:text-sm"
                 >
                   {post.title}
                 </Link>
               ))}
               {matchingBlogs.length > displayedBlogs.length ? (
-                <Link
-                  href="/blog"
-                  className="rounded-full border border-yellow-400/50 bg-yellow-400/10 px-3.5 py-1.5 text-xs font-semibold text-yellow-300 transition hover:bg-yellow-400 hover:text-black sm:text-sm"
-                >
-                  View all decoration guides
-                </Link>
+                <details className="w-full text-neutral-200">
+                  <summary className="cursor-pointer text-yellow-300">View more {content.name} guides</summary>
+                  <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                    {matchingBlogs.slice(displayedBlogs.length).map((post) => (
+                      <li key={post.slug}>
+                        <Link href={`/blog/${post.slug}/`} className="hover:underline">{post.title}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
               ) : null}
             </div>
           </div>

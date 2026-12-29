@@ -39,14 +39,15 @@ export const metadata: Metadata = createPageMetadata({
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/jaipur#localbusiness`,
+  "@id": `${siteUrl}/jaipur/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/jaipur`,
+  url: `${siteUrl}/jaipur/`,
+  openingHours: businessConfig.openingHours,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
   description: content.description,
-  areaServed: ["Jaipur", ...jaipurAreas].map((area) => ({ "@type": "Place", name: area })),
+  areaServed: ["Jaipur", ...new Set(jaipurAreas)].map((area) => ({ "@type": "Place", name: area })),
 };
 
 export default function JaipurPage() {

@@ -1,3 +1,5 @@
+import { packagePrices } from "../../lib/business";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -23,8 +25,8 @@ type CorporateEventsPageProps = {
 
 const packages = [
   {
-    name: "Simple Office Event Setup",
-    amount: "4,999",
+    name: "Silver - Simple Office Event Setup",
+    amount: packagePrices.silver,
     includes: [
       "Balloon or minimal floral styling",
       "Welcome or celebration signage",
@@ -35,8 +37,8 @@ const packages = [
     ],
   },
   {
-    name: "Professional Corporate Setup",
-    amount: "9,999",
+    name: "Gold - Professional Corporate Setup",
+    amount: packagePrices.gold,
     includes: [
       "Custom branded backdrop",
       "Company logo or event signage",
@@ -48,8 +50,8 @@ const packages = [
     ],
   },
   {
-    name: "Premium Conference & Banquet Setup",
-    amount: "19,999",
+    name: "Luxury - Premium Conference & Banquet Setup",
+    amount: packagePrices.luxury,
     includes: [
       "Complete stage and backdrop styling",
       "Company branding and logo panels",
@@ -395,11 +397,11 @@ export default function CorporateEventsPage({
               </p>
               <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Pricing starts from{" "}
-                <span className="whitespace-nowrap">&#8377;4,999</span>
+                <span className="whitespace-nowrap">&#8377;{packagePrices.silver}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
                 Corporate and office event decoration packages start from
-                &#8377;4,999. Final pricing depends on venue size, branding,
+                &#8377;{packagePrices.silver}. Final pricing depends on venue size, branding,
                 backdrop, signage, stage requirements, lighting, props and
                 custom setup needs.
               </p>
@@ -530,6 +532,7 @@ export default function CorporateEventsPage({
           </div>
         </div>
       </section>
+      {cityName === "Jaipur" && <JaipurAreas tip="For an office launch on Tonk Road, send the approved logo file and check loading bay hours before scheduling installation." />}
     </main>
   );
 }

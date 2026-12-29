@@ -1,5 +1,3 @@
-const trimTrailingSlash = (value: string) => value.replace(/\/+$/, "");
-
 const withFallback = (value: string | undefined, fallback: string) =>
   value?.trim() || fallback;
 
@@ -8,9 +6,7 @@ const optionalPublicValue = (value: string | undefined) => {
   return trimmed.length > 0 ? trimmed : undefined;
 };
 
-const siteUrl = trimTrailingSlash(
-  withFallback(process.env.NEXT_PUBLIC_SITE_URL, "https://eventwaladost.com")
-);
+const siteUrl = "https://eventwaladost.com";
 const phoneNumber = withFallback(
   process.env.NEXT_PUBLIC_BUSINESS_PHONE,
   "+919602060414"
@@ -33,11 +29,9 @@ export const businessConfig = {
   whatsappNumber,
   whatsappBaseUrl: `https://wa.me/${whatsappNumber}`,
   ogImage: withFallback(process.env.NEXT_PUBLIC_OG_IMAGE, "/images/hero.jpg"),
-  priceRange: withFallback(process.env.NEXT_PUBLIC_PRICE_RANGE, "INR 2,499+"),
-  availabilityLabel: withFallback(
-    process.env.NEXT_PUBLIC_AVAILABILITY_LABEL,
-    "Available 24x7 For Bookings"
-  ),
+  priceRange: "INR 1,999-9,999+",
+  availabilityLabel: "Daily 09:00-23:00",
+  openingHours: "Mo-Su 09:00-23:00",
   instagramUrl: optionalPublicValue(process.env.NEXT_PUBLIC_INSTAGRAM_URL),
   facebookUrl: optionalPublicValue(process.env.NEXT_PUBLIC_FACEBOOK_URL),
   analytics: {
@@ -46,3 +40,5 @@ export const businessConfig = {
     metaPixelId: optionalPublicValue(process.env.NEXT_PUBLIC_META_PIXEL_ID),
   },
 } as const;
+
+export const packagePrices = { silver: "1,999", gold: "4,999", luxury: "9,999+" } as const;

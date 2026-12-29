@@ -1,3 +1,5 @@
+import { packagePrices } from "../../lib/business";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -23,8 +25,8 @@ type RoomDecorationPageProps = {
 
 const packages = [
   {
-    name: "Simple Room Surprise",
-    amount: "2,499",
+    name: "Silver - Simple Room Surprise",
+    amount: packagePrices.silver,
     includes: [
       "Balloon wall or ceiling decoration",
       "Birthday or anniversary foil banner",
@@ -35,8 +37,8 @@ const packages = [
     ],
   },
   {
-    name: "Premium Romantic Room Decor",
-    amount: "4,999",
+    name: "Gold - Premium Romantic Room Decor",
+    amount: packagePrices.gold,
     includes: [
       "Balloon garland or heart theme",
       "Rose petals or artificial flowers",
@@ -47,8 +49,8 @@ const packages = [
     ],
   },
   {
-    name: "Luxury Hotel Room Experience",
-    amount: "8,999",
+    name: "Luxury - Hotel Room Experience",
+    amount: packagePrices.luxury,
     includes: [
       "Complete room transformation",
       "Premium balloon and flower styling",
@@ -391,10 +393,10 @@ export default function RoomDecorationPage({
               </p>
               <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Pricing starts from{" "}
-                <span className="whitespace-nowrap">&#8377;2,499</span>
+                <span className="whitespace-nowrap">&#8377;{packagePrices.silver}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
-                Room and hotel decoration packages start from &#8377;2,499.
+                Room and hotel decoration packages start from &#8377;{packagePrices.silver}.
                 Final pricing depends on room size, theme, balloon work,
                 flowers, lights, photographs, customised messages, hotel access
                 and setup requirements.
@@ -525,6 +527,7 @@ export default function RoomDecorationPage({
           </div>
         </div>
       </section>
+      {cityName === "Jaipur" && <JaipurAreas tip="For a hotel surprise near Ajmer Road, ask reception about guest access and wall adhesive rules before booking." />}
     </main>
   );
 }

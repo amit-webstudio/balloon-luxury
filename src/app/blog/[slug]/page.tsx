@@ -35,18 +35,19 @@ export async function generateMetadata({
     };
   }
 
-  const canonicalPath = `/blog/${post.slug}`;
+  const title = post.seoTitle.includes("Event Wala Dost") ? post.seoTitle : `${post.seoTitle} | Event Wala Dost`;
+  const canonicalPath = `/blog/${post.slug}/`;
   const url = new URL(canonicalPath, siteUrl).toString();
 
   return {
-    title: post.seoTitle,
+    title,
     description: post.metaDescription,
     keywords: post.keywords,
     alternates: {
-      canonical: canonicalPath,
+      canonical: url,
     },
     openGraph: {
-      title: post.seoTitle,
+      title,
       description: post.metaDescription,
       url,
       siteName,
@@ -66,7 +67,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: post.seoTitle,
+      title,
       description: post.metaDescription,
       images: [post.featuredImage],
     },
@@ -88,7 +89,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
   if (!post) notFound();
 
   const relatedBlogs = getRelatedBlogPosts(post.relatedBlogSlugs);
-  const canonicalUrl = new URL(`/blog/${post.slug}`, siteUrl).toString();
+  const canonicalUrl = new URL(`/blog/${post.slug}/`, siteUrl).toString();
   const schemaImageUrl = new URL(post.featuredImage, siteUrl).toString();
   const tocItems = post.contentSections.filter(
     (section) => section.level === 2,

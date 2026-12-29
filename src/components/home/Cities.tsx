@@ -73,7 +73,7 @@ export default function Cities() {
             {[...homepageCities, ...homepageCities].map((city, index) => (
               <a
                 key={index}
-                href={`/${city.slug}`}
+                href={`/${city.slug}/`}
                 className="group relative aspect-[4/3] w-44 flex-shrink-0 overflow-hidden rounded-[22px] sm:w-52 md:w-60"
               >
 

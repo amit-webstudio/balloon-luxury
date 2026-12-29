@@ -1,3 +1,5 @@
+import { packagePrices } from "../../lib/business";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -23,8 +25,8 @@ type CustomThemeDecorationPageProps = {
 
 const packages = [
   {
-    name: "Essential Custom Theme",
-    amount: "7,999",
+    name: "Silver - Essential Custom Theme",
+    amount: packagePrices.silver,
     includes: [
       "Custom colour palette",
       "Basic themed backdrop",
@@ -35,8 +37,8 @@ const packages = [
     ],
   },
   {
-    name: "Premium Venue Theme",
-    amount: "17,999",
+    name: "Gold - Premium Venue Theme",
+    amount: packagePrices.gold,
     includes: [
       "Premium stage or backdrop",
       "Entrance decoration",
@@ -49,8 +51,8 @@ const packages = [
     ],
   },
   {
-    name: "Luxury Banquet Experience",
-    amount: "Custom Quote",
+    name: "Luxury - Banquet Experience",
+    amount: packagePrices.luxury,
     includes: [
       "Complete banquet hall or venue styling",
       "Custom-designed stage",
@@ -420,10 +422,10 @@ export default function CustomThemeDecorationPage({
               </p>
               <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Custom themes start from{" "}
-                <span className="whitespace-nowrap">&#8377;7,999</span>
+                <span className="whitespace-nowrap">&#8377;{packagePrices.silver}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
-                Custom theme decoration starts from &#8377;7,999. Final pricing
+                Custom theme decoration starts from &#8377;{packagePrices.silver}. Final pricing
                 is prepared after reviewing the event type, venue size,
                 reference design, colour theme, backdrop, stage, lighting,
                 props and other customised requirements.
@@ -440,14 +442,10 @@ export default function CustomThemeDecorationPage({
                     {item.name}
                   </h3>
                   <p className="mt-3 text-xs font-semibold uppercase tracking-[0.22em] text-purple-600">
-                    {item.amount === "Custom Quote" ? "Quote" : "From"}
+                    From
                   </p>
                   <p className="mt-1 text-3xl font-black text-gray-950">
-                    {item.amount === "Custom Quote" ? (
-                      item.amount
-                    ) : (
-                      <>&#8377;{item.amount}</>
-                    )}
+                    &#8377;{item.amount}
                   </p>
                   <ul className="mt-4 space-y-2 text-sm leading-6 text-gray-600">
                     {item.includes.map((feature) => (
@@ -587,6 +585,7 @@ export default function CustomThemeDecorationPage({
           </div>
         </div>
       </section>
+      {cityName === "Jaipur" && <JaipurAreas tip="For a themed party in Raja Park, share the stage width and ceiling height before choosing cutouts and props." />}
     </main>
   );
 }

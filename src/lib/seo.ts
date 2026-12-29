@@ -89,12 +89,13 @@ type PageMetadataInput = {
 };
 
 export function createPageMetadata({
-  title,
+  title: inputTitle,
   description,
   path = "/",
   keywords = [],
 }: PageMetadataInput): Metadata {
-  const canonicalPath = path === "/" ? "/" : `/${path.replace(/^\/|\/$/g, "")}`;
+  const title = inputTitle.includes("Event Wala Dost") ? inputTitle : `${inputTitle} | Event Wala Dost`;
+  const canonicalPath = path === "/" ? "/" : `/${path.replace(/^\/|\/$/g, "")}/`;
   const url = new URL(canonicalPath, siteUrl).toString();
 
   return {
@@ -102,7 +103,7 @@ export function createPageMetadata({
     description,
     keywords,
     alternates: {
-      canonical: canonicalPath,
+      canonical: url,
     },
     openGraph: {
       title,
@@ -150,7 +151,8 @@ export const localBusinessSchema = {
   name: siteName,
   description:
     "Luxury balloon decoration services for birthdays, anniversaries, baby showers, proposals and surprise celebrations across supported Event Wala Dost cities.",
-  url: siteUrl,
+  url: `${siteUrl}/`,
+  openingHours: businessConfig.openingHours,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,

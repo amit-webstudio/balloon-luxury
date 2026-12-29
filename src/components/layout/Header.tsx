@@ -15,7 +15,7 @@ import {
 
 const serviceLinks = getServiceMedia().map((service) => ({
   label: service.title,
-  href: `/services/${service.slug}`,
+  href: `/services/${service.slug}/`,
 }));
 
 export default function Header() {
@@ -193,7 +193,7 @@ export default function Header() {
                   {cities.map((city) => (
                     <Link
                       key={city.slug}
-                      href={`/${city.slug}`}
+                      href={`/${city.slug}/`}
                       onClick={() =>
                         handleCityClick(city.slug, "header_desktop")
                       }
@@ -238,7 +238,7 @@ export default function Header() {
                   {cities.map((city) => (
                     <Link
                       key={city.slug}
-                      href={`/${city.slug}`}
+                      href={`/${city.slug}/`}
                       onClick={() =>
                         handleCityClick(city.slug, "header_mobile")
                       }

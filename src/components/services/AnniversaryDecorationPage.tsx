@@ -1,3 +1,5 @@
+import { packagePrices } from "../../lib/business";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -23,9 +25,9 @@ type AnniversaryDecorationPageProps = {
 
 const packages = [
   {
-    name: "Simple Romantic Setup",
+    name: "Silver - Simple Romantic Setup",
     price: "From",
-    amount: "2,999",
+    amount: packagePrices.silver,
     includes: [
       "Heart balloons",
       "Happy Anniversary foil banner",
@@ -35,9 +37,9 @@ const packages = [
     ],
   },
   {
-    name: "Premium Anniversary Decor",
+    name: "Gold - Premium Anniversary Decor",
     price: "From",
-    amount: "5,999",
+    amount: packagePrices.gold,
     includes: [
       "Balloon arch or garland",
       "Romantic backdrop",
@@ -47,9 +49,9 @@ const packages = [
     ],
   },
   {
-    name: "Luxury Couple Surprise",
+    name: "Luxury - Couple Surprise",
     price: "From",
-    amount: "10,999",
+    amount: packagePrices.luxury,
     includes: [
       "Complete room or venue styling",
       "Premium backdrop",
@@ -341,11 +343,11 @@ export default function AnniversaryDecorationPage({
               </p>
               <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Pricing starts from{" "}
-                <span className="whitespace-nowrap">&#8377;2,999</span>
+                <span className="whitespace-nowrap">&#8377;{packagePrices.silver}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
                 Anniversary and romantic decoration packages start from
-                &#8377;2,999. Final pricing depends on the space, theme, flower
+                &#8377;{packagePrices.silver}. Final pricing depends on the space, theme, flower
                 work, lights, backdrop, props and custom requirements.
               </p>
             </div>
@@ -419,6 +421,14 @@ export default function AnniversaryDecorationPage({
             <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
               More celebration ideas
             </h2>
+            {citySlug && citySlug !== "ahmedabad" && (
+              <p className="mt-4 text-gray-700">
+                Planning a surprise in {cityName}? Compare{" "}
+                <Link className="underline" href={`/${citySlug}/services/room-decoration/`}>room decoration</Link>
+                {" "}and{" "}
+                <Link className="underline" href={`/${citySlug}/services/car-decoration/`}>car boot setups</Link>.
+              </p>
+            )}
           </div>
 
           <div className="grid gap-5 md:grid-cols-3">
@@ -474,6 +484,7 @@ export default function AnniversaryDecorationPage({
           </div>
         </div>
       </section>
+      {cityName === "Jaipur" && <JaipurAreas tip="For an anniversary dinner in C-Scheme, confirm table access and whether the restaurant permits candles before choosing lighting." />}
     </main>
   );
 }

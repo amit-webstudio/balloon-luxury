@@ -1,3 +1,5 @@
+import { packagePrices } from "../../lib/business";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -23,8 +25,8 @@ type BabyShowerDecorationPageProps = {
 
 const packages = [
   {
-    name: "Simple Baby Shower Setup",
-    amount: "2,999",
+    name: "Silver - Simple Baby Shower Setup",
+    amount: packagePrices.silver,
     includes: [
       "Pastel balloon garland",
       "Baby shower foil balloons",
@@ -34,8 +36,8 @@ const packages = [
     ],
   },
   {
-    name: "Premium Baby Shower Theme",
-    amount: "5,999",
+    name: "Gold - Premium Baby Shower Theme",
+    amount: packagePrices.gold,
     includes: [
       "Themed balloon arch",
       "Premium backdrop",
@@ -46,8 +48,8 @@ const packages = [
     ],
   },
   {
-    name: "Luxury Welcome Baby Decor",
-    amount: "10,999",
+    name: "Luxury - Welcome Baby Decor",
+    amount: packagePrices.luxury,
     includes: [
       "Complete home or venue styling",
       "Premium balloon and floral backdrop",
@@ -370,11 +372,11 @@ export default function BabyShowerDecorationPage({
               </p>
               <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Pricing starts from{" "}
-                <span className="whitespace-nowrap">&#8377;2,999</span>
+                <span className="whitespace-nowrap">&#8377;{packagePrices.silver}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
                 Baby shower and welcome baby decoration packages start from
-                &#8377;2,999. Final pricing depends on the selected theme,
+                &#8377;{packagePrices.silver}. Final pricing depends on the selected theme,
                 venue size, backdrop, balloon work, props, flowers, signage and
                 custom requirements.
               </p>
@@ -505,6 +507,7 @@ export default function BabyShowerDecorationPage({
           </div>
         </div>
       </section>
+      {cityName === "Jaipur" && <JaipurAreas tip="For a baby shower in Vaishali Nagar, reserve a shaded seat near the backdrop and keep the path to it clear." />}
     </main>
   );
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { packagePrices } from "../../lib/business";
 import { motion } from "framer-motion";
 import { trackBookingClick, trackWhatsAppClick } from "../../lib/tracking";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
@@ -7,7 +8,7 @@ import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp"
 const packages = [
   {
     name: "Silver",
-    price: "Rs. 2,499",
+    price: `Rs. ${packagePrices.silver}`,
     features: [
       "Basic balloon decoration",
       "Happy birthday foil",
@@ -19,7 +20,7 @@ const packages = [
   },
   {
     name: "Gold",
-    price: "Rs. 4,999",
+    price: `Rs. ${packagePrices.gold}`,
     features: [
       "Premium balloon setup",
       "LED decoration",
@@ -31,7 +32,7 @@ const packages = [
   },
   {
     name: "Luxury",
-    price: "Rs. 9,999+",
+    price: `Rs. ${packagePrices.luxury}`,
     features: [
       "Luxury backdrop setup",
       "Proposal or romantic decor",

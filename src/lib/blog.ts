@@ -760,6 +760,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedBlogSlugs: [
+      "balloon-decoration-trends-2026",
       "kids-birthday-decoration-ideas",
       "birthday-decoration-ideas-at-home-jaipur",
       "birthday-decoration-ideas-at-home-ahmedabad",
@@ -14489,7 +14490,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Balloon decoration prices in Jaipur: quick overview",
         level: 2,
         paragraphs: [
-          "Simple home balloon decoration usually starts from Rs. 2,499 onwards. Premium themed decoration usually starts from Rs. 4,999 onwards. Luxury customised setups usually start from Rs. 9,999 onwards. Wedding, corporate and banquet decoration is normally shared as a custom quote.",
+          "Simple home balloon decoration usually starts from Rs. 1,999 onwards. Premium themed decoration usually starts from Rs. 4,999 onwards. Luxury customised setups usually start from Rs. 9,999 onwards. Wedding, corporate and banquet decoration is normally shared as a custom quote.",
           "These are not guaranteed fixed prices. Balloon decoration packages Jaipur customers receive can vary by date, area, venue access, material selection, setup deadline and the amount of personalisation required.",
         ],
       },
@@ -14615,7 +14616,7 @@ export const blogPosts: BlogPost[] = [
         question:
           "What is the starting price for balloon decoration in Jaipur?",
         answer:
-          "Simple home balloon decoration in Jaipur usually starts from around Rs. 2,499 onwards, but this is only an indicative starting range. Final pricing depends on date, area, venue, materials, theme and customisation.",
+          "Simple home balloon decoration in Jaipur usually starts from around Rs. 1,999 onwards, but this is only an indicative starting range. Final pricing depends on date, area, venue, materials, theme and customisation.",
       },
       {
         question: "Does decoration price change by Jaipur area?",
@@ -15482,7 +15483,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Typical starting price ranges",
         level: 2,
         paragraphs: [
-          "Prices are indicative and may vary by city, venue, date, material availability, access rules and customisation. Simple balloon decoration usually starts from Rs. 2,499 onwards, premium themed decoration from Rs. 4,999 onwards, and luxury customised decoration from Rs. 9,999 onwards.",
+          "Prices are indicative and may vary by city, venue, date, material availability, access rules and customisation. Simple balloon decoration usually starts from Rs. 1,999 onwards, premium themed decoration from Rs. 4,999 onwards, and luxury customised decoration from Rs. 9,999 onwards.",
           "Large venue or banquet decoration is usually shared as a custom quote. These setups can include bigger stages, entrance decor, guest-table styling, lighting, florals and a larger installation team, so it is not practical to treat them as fixed-price packages.",
         ],
       },
@@ -15563,7 +15564,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What is the starting price for balloon decoration?",
         answer:
-          "Simple balloon decoration often starts from around Rs. 2,499 onwards, but the final price depends on the city, venue, date, theme, material quantity and customisation.",
+          "Simple balloon decoration often starts from around Rs. 1,999 onwards, but the final price depends on the city, venue, date, theme, material quantity and customisation.",
       },
       {
         question: "Why do decoration prices vary?",
@@ -19793,7 +19794,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Balloon decoration prices in Sikar: quick overview",
         level: 2,
         paragraphs: [
-          "Simple home balloon decoration usually starts from around Rs. 2,499 onwards. Premium themed decoration can start from around Rs. 4,999 onwards. Luxury or fully customised setups often begin from Rs. 9,999 or more. Wedding, banquet and large venue decoration is usually shared as a custom quote.",
+          "Simple home balloon decoration usually starts from around Rs. 1,999 onwards. Premium themed decoration can start from around Rs. 4,999 onwards. Luxury or fully customised setups often begin from Rs. 9,999 or more. Wedding, banquet and large venue decoration is usually shared as a custom quote.",
           "These are indicative ranges only. Final package amounts can vary by date, venue access, team time, theme complexity, materials and the amount of personalisation needed.",
         ],
       },
@@ -19865,7 +19866,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What is the starting price for balloon decoration in Sikar?",
         answer:
-          "Simple home balloon decoration in Sikar usually starts from around Rs. 2,499 onwards, though final pricing depends on date, area, venue, materials, theme and customisation.",
+          "Simple home balloon decoration in Sikar usually starts from around Rs. 1,999 onwards, though final pricing depends on date, area, venue, materials, theme and customisation.",
       },
       {
         question: "Does decoration price change by area in Sikar?",
@@ -20428,7 +20429,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-price-in-jaipur",
     "title": "Balloon Decoration Price in Jaipur",
-    "excerpt": "Jaipur mein balloon decoration ka price kitna hai? Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+ package, setup time aur booking details.",
+    "excerpt": "Jaipur mein balloon decoration ka price kitna hai? Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+ package, setup time aur booking details.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-06.webp",
     "imageAlt": "Balloon decoration packages and setups in Jaipur",
@@ -20436,8 +20437,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "Balloon Decoration Price in Jaipur | Silver ₹2,499 se Shuru",
-    "metaDescription": "Jaipur mein balloon decoration ka price kitna hai? Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+ package, setup time aur booking details.",
+    "seoTitle": "Balloon Decoration Price in Jaipur | Silver ₹1,999 se Shuru",
+    "metaDescription": "Jaipur mein balloon decoration ka price kitna hai? Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+ package, setup time aur booking details.",
     "keywords": [
       "balloon decoration price in Jaipur",
       "balloon decoration Jaipur packages",
@@ -20466,7 +20467,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke yahan teen package options rakhe gaye hain:",
-          "Silver: ₹2,499 — Starting package. Kam budget mein simple aur saaf decoration ke liye ye sahi option hai.",
+          "Silver: ₹1,999 — Starting package. Kam budget mein simple aur saaf decoration ke liye ye sahi option hai.",
           "Gold: ₹4,999 — Mid-range package. Thoda bhara hua look ya alag layout chahiye ho to log ye range dekhte hain.",
           "Luxury: ₹9,999+ — Bade setup ke liye. Yahan plus (+) ka matlab hai ki rate fixed nahi hai. Agar design aur setup bada ho, to kharcha ₹9,999 se upar ja sakta hai.",
           "Kaunse package mein kaunsa design aur kitna saaman aayega, ye booking se pehle call ya WhatsApp par poochh lein. Har ghar ka size alag hota hai, isliye pehle baat clear kar lene se baad mein koi confusion nahi hota."
@@ -20516,7 +20517,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Jaipur mein balloon decoration ka starting price kya hai?",
-        "answer": "Silver package ₹2,499 se shuru hota hai. Chhote ya simple setup ke liye ye budget mein fit rehta hai. Final rate booking se pehle bata diya jaata hai."
+        "answer": "Silver package ₹1,999 se shuru hota hai. Chhote ya simple setup ke liye ye budget mein fit rehta hai. Final rate booking se pehle bata diya jaata hai."
       },
       {
         "question": "Luxury package ka price fixed hai kya?",
@@ -20575,7 +20576,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-decoration-at-home-in-jaipur",
     "title": "Birthday Decoration at Home in Jaipur",
-    "excerpt": "Jaipur mein ghar par birthday decoration karwana hai? Design ideas, ₹2,499 se shuru packages, setup time aur booking ki simple jaankari.",
+    "excerpt": "Jaipur mein ghar par birthday decoration karwana hai? Design ideas, ₹1,999 se shuru packages, setup time aur booking ki simple jaankari.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-07.webp",
     "imageAlt": "Birthday balloon decoration at home in Jaipur",
@@ -20583,8 +20584,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "Birthday Decoration at Home in Jaipur | ₹2,499 se Packages",
-    "metaDescription": "Jaipur mein ghar par birthday decoration karwana hai? Design ideas, ₹2,499 se shuru packages, setup time aur booking ki simple jaankari.",
+    "seoTitle": "Birthday Decoration at Home in Jaipur | ₹1,999 se Packages",
+    "metaDescription": "Jaipur mein ghar par birthday decoration karwana hai? Design ideas, ₹1,999 se shuru packages, setup time aur booking ki simple jaankari.",
     "keywords": [
       "birthday decoration at home in Jaipur",
       "home birthday balloon decoration Jaipur",
@@ -20630,7 +20631,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke yahan ghar par birthday decoration teen packages mein aata hai:",
-          "Silver: ₹2,499 — Starting option, jo chhote kamre ya simple birthday corner ke liye sahi rehta hai.",
+          "Silver: ₹1,999 — Starting option, jo chhote kamre ya simple birthday corner ke liye sahi rehta hai.",
           "Gold: ₹4,999 — Mid-range package, jab aapko medium gathering ke liye thoda bada setup chahiye ho.",
           "Luxury: ₹9,999+ — Bade setup ke liye. Agar poora hall ya terrace ache se cover karna ho aur design bada ho, to kharcha ₹9,999 se upar ja sakta hai.",
           "Ghar ka size, design aur setup ki jagah dekhkar final kharcha tay hota hai. Kaunse package mein kya aayega, ye booking se pehle call ya WhatsApp par poochh lein, taaki baad mein koi confusion na rahe."
@@ -20717,7 +20718,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "1st-birthday-balloon-decoration-ideas-in-jaipur",
     "title": "1st Birthday Balloon Decoration Ideas in Jaipur",
-    "excerpt": "Jaipur mein bachche ke 1st birthday ke liye balloon decoration ideas, ₹2,499 se shuru package, setup time aur ghar par booking ki jaankari.",
+    "excerpt": "Jaipur mein bachche ke 1st birthday ke liye balloon decoration ideas, ₹1,999 se shuru package, setup time aur ghar par booking ki jaankari.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-03.webp",
     "imageAlt": "1st birthday balloon decoration in Jaipur",
@@ -20725,8 +20726,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "1st Birthday Balloon Decoration Ideas in Jaipur | ₹2,499 se",
-    "metaDescription": "Jaipur mein bachche ke 1st birthday ke liye balloon decoration ideas, ₹2,499 se shuru package, setup time aur ghar par booking ki jaankari.",
+    "seoTitle": "1st Birthday Balloon Decoration Ideas in Jaipur | ₹1,999 se",
+    "metaDescription": "Jaipur mein bachche ke 1st birthday ke liye balloon decoration ideas, ₹1,999 se shuru package, setup time aur ghar par booking ki jaankari.",
     "keywords": [
       "1st birthday balloon decoration ideas in Jaipur",
       "first birthday decoration Jaipur",
@@ -20768,7 +20769,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke yahan 1st birthday decoration ke liye teen simple packages hain:",
-          "Silver: ₹2,499 — Chhoti ghar ki party ya simple setup ke liye starting package.",
+          "Silver: ₹1,999 — Chhoti ghar ki party ya simple setup ke liye starting package.",
           "Gold: ₹4,999 — Mid-range option, ghar ke hall ya thodi badi family gathering ke liye.",
           "Luxury: ₹9,999+ — Bada function aur bada setup ho, to design aur size ke hisaab se kharcha ₹9,999 se upar ja sakta hai.",
           "Final kharcha aapke chune hue theme aur setup ke size par depend karta hai. Kaunse package mein kaunsa setup aur kitna saaman aayega, ye booking se pehle call ya WhatsApp par poochh lein, taaki koi confusion na rahe."
@@ -20839,7 +20840,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "anniversary-room-decoration-ideas-in-jaipur",
     "title": "Anniversary Room Decoration Ideas in Jaipur",
-    "excerpt": "Jaipur mein anniversary room decoration ideas: heart wala decor, LED fairy lights aur foil naam setup. Packages ₹2,499 se shuru.",
+    "excerpt": "Jaipur mein anniversary room decoration ideas: heart wala decor, LED fairy lights aur foil naam setup. Packages ₹1,999 se shuru.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/ewd-blog-anniversary-03.webp",
     "imageAlt": "Anniversary room decoration in Jaipur",
@@ -20847,8 +20848,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "Anniversary Room Decoration Ideas in Jaipur | ₹2,499 se",
-    "metaDescription": "Jaipur mein anniversary room decoration ideas: heart wala decor, LED fairy lights aur foil naam setup. Packages ₹2,499 se shuru.",
+    "seoTitle": "Anniversary Room Decoration Ideas in Jaipur | ₹1,999 se",
+    "metaDescription": "Jaipur mein anniversary room decoration ideas: heart wala decor, LED fairy lights aur foil naam setup. Packages ₹1,999 se shuru.",
     "keywords": [
       "anniversary room decoration ideas in Jaipur",
       "anniversary surprise room decor Jaipur",
@@ -20894,7 +20895,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke yahan anniversary room decoration teen packages mein milta hai:",
-          "Silver: ₹2,499 — Chhote kamre aur simple surprise ke liye shuruati package.",
+          "Silver: ₹1,999 — Chhote kamre aur simple surprise ke liye shuruati package.",
           "Gold: ₹4,999 — Thode bhare hue look ya combination ke liye mid-range package.",
           "Luxury: ₹9,999+ — Bada room ya bada setup ho, to kharcha design aur size ke hisaab se ₹9,999 se upar ja sakta hai.",
           "Kamre ka size aur design dekhkar final kharcha tay hota hai. Kaunse package mein kaunsa design aur kitna saaman aayega, ye booking se pehle call ya WhatsApp par zaroor poochh lein, taaki dono taraf baat bilkul saaf rahe aur koi confusion na ho."
@@ -20965,7 +20966,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "baby-shower-balloon-decoration-themes-in-jaipur",
     "title": "Baby Shower Balloon Decoration Themes in Jaipur",
-    "excerpt": "Jaipur mein baby shower balloon decoration themes: pastel, cartoon, ring backdrop, arch. ₹2,499 se packages aur 30-90 min mein ghar par setup.",
+    "excerpt": "Jaipur mein baby shower balloon decoration themes: pastel, cartoon, ring backdrop, arch. ₹1,999 se packages aur 30-90 min mein ghar par setup.",
     "category": "Jaipur Baby Celebrations",
     "featuredImage": "/images/blog/baby-shower-balloon-decoration-jaipur.webp",
     "imageAlt": "Baby shower pastel balloon decoration arch theme in Jaipur by Event Wala Dost",
@@ -20973,8 +20974,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "Baby Shower Balloon Decoration Themes in Jaipur | ₹2,499 se",
-    "metaDescription": "Jaipur mein baby shower balloon decoration themes: pastel, cartoon, ring backdrop, arch. ₹2,499 se packages aur 30-90 min mein ghar par setup.",
+    "seoTitle": "Baby Shower Balloon Decoration Themes in Jaipur | ₹1,999 se",
+    "metaDescription": "Jaipur mein baby shower balloon decoration themes: pastel, cartoon, ring backdrop, arch. ₹1,999 se packages aur 30-90 min mein ghar par setup.",
     "keywords": [
       "baby shower balloon decoration themes in Jaipur",
       "baby shower decoration Jaipur",
@@ -21026,7 +21027,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke yahan baby shower decoration ke teen packages hain:",
-          "Silver: ₹2,499 — Chhote ghar ke program ya simple backdrop ke liye starting package.",
+          "Silver: ₹1,999 — Chhote ghar ke program ya simple backdrop ke liye starting package.",
           "Gold: ₹4,999 — Medium gathering ya thode bade setup ke liye beech ka option.",
           "Luxury: ₹9,999+ — Hall ya bade setup ke liye, jahan design aur size ke hisaab se kharcha ₹9,999 se upar ja sakta hai.",
           "Final kharcha aapki jagah, design aur setup ke size par depend karta hai. Kaunse package mein kaunsa theme aur kitna saaman aayega, ye booking se pehle call ya WhatsApp par seedha poochh lein, taaki baad mein koi confusion na rahe."
@@ -21097,7 +21098,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "welcome-baby-decoration-at-home-in-jaipur",
     "title": "Welcome Baby Decoration at Home in Jaipur",
-    "excerpt": "Jaipur mein welcome baby decoration at home ke 12 simple ideas, Silver ₹2,499 se Luxury ₹9,999+ packages, 30-90 minute setup aur booking details.",
+    "excerpt": "Jaipur mein welcome baby decoration at home ke 12 simple ideas, Silver ₹1,999 se Luxury ₹9,999+ packages, 30-90 minute setup aur booking details.",
     "category": "Jaipur Baby Celebrations",
     "featuredImage": "/images/blog/welcome-baby-balloon-decoration-jaipur.webp",
     "imageAlt": "Welcome baby balloon decoration at home with teddy bear backdrop in Jaipur",
@@ -21105,8 +21106,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "Welcome Baby Decoration at Home in Jaipur | ₹2,499 Se Shuru",
-    "metaDescription": "Jaipur mein welcome baby decoration at home ke 12 simple ideas, Silver ₹2,499 se Luxury ₹9,999+ packages, 30-90 minute setup aur booking details.",
+    "seoTitle": "Welcome Baby Decoration at Home in Jaipur | ₹1,999 Se Shuru",
+    "metaDescription": "Jaipur mein welcome baby decoration at home ke 12 simple ideas, Silver ₹1,999 se Luxury ₹9,999+ packages, 30-90 minute setup aur booking details.",
     "keywords": [
       "welcome baby decoration at home in Jaipur",
       "newborn welcome balloon decor Jaipur",
@@ -21153,7 +21154,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Kaunsa design chunte hain aur setup kitna bada hai, us par final kharcha depend karta hai. Chhota ghar ka setup alag hota hai aur bada function alag. Booking se pehle call ya WhatsApp par poochh lein ki aapke design ke liye kaunsa package sahi rahega."
@@ -21179,7 +21180,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Welcome baby decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai. Booking se pehle call ya WhatsApp par pakka rate poochh lein."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai. Booking se pehle call ya WhatsApp par pakka rate poochh lein."
       },
       {
         "question": "Kya decoration ghar ke andar aur darwaze, dono par ho sakti hai?",
@@ -21230,7 +21231,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "car-decoration-for-birthday-surprise-in-jaipur",
     "title": "Car Decoration for Birthday Surprise in Jaipur",
-    "excerpt": "Jaipur mein birthday surprise ke liye car boot decoration ke 10 ideas, ₹2,499 se package, 30-90 minute setup aur booking ki poori jaankari.",
+    "excerpt": "Jaipur mein birthday surprise ke liye car boot decoration ke 10 ideas, ₹1,999 se package, 30-90 minute setup aur booking ki poori jaankari.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-car-06.webp",
     "imageAlt": "Car boot birthday surprise balloon decoration in Jaipur",
@@ -21239,7 +21240,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Car Decoration for Birthday Surprise in Jaipur | Event Wala Dost",
-    "metaDescription": "Jaipur mein birthday surprise ke liye car boot decoration ke 10 ideas, ₹2,499 se package, 30-90 minute setup aur booking ki poori jaankari.",
+    "metaDescription": "Jaipur mein birthday surprise ke liye car boot decoration ke 10 ideas, ₹1,999 se package, 30-90 minute setup aur booking ki poori jaankari.",
     "keywords": [
       "car decoration for birthday surprise in Jaipur",
       "car boot balloon decoration Jaipur",
@@ -21282,7 +21283,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Sirf car boot ka setup chahiye ya gaadi ke saath ghar, kamra ya photo backdrop bhi sajana hai, us hisaab se package badalta hai. Saath hi chune hue design aur setup kitna bada hai, us par bhi final kharcha depend karta hai. Booking se pehle call ya WhatsApp par poora plan bata dein ki kya kya karwana hai, phir hum aapko seedha bata denge ki kaunsa package aapke liye sahi rahega."
@@ -21309,7 +21310,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Car decoration ka price kya hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur is baat par depend karta hai ki sirf gaadi saja rahe hain ya saath mein ghar ya kamra bhi."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur is baat par depend karta hai ki sirf gaadi saja rahe hain ya saath mein ghar ya kamra bhi."
       },
       {
         "question": "Gaadi kahan khadi karni hogi?",
@@ -21360,7 +21361,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-arch-decoration-ideas-in-jaipur",
     "title": "Balloon Arch Decoration Ideas in Jaipur",
-    "excerpt": "Jaipur mein balloon arch decoration ke 12 ideas: birthday, anniversary, baby shower aur welcome baby ke liye. Packages ₹2,499 se shuru.",
+    "excerpt": "Jaipur mein balloon arch decoration ke 12 ideas: birthday, anniversary, baby shower aur welcome baby ke liye. Packages ₹1,999 se shuru.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-home-02.webp",
     "imageAlt": "Balloon arch decoration in Jaipur",
@@ -21369,7 +21370,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Arch Decoration Ideas in Jaipur | 12 Simple Designs",
-    "metaDescription": "Jaipur mein balloon arch decoration ke 12 ideas: birthday, anniversary, baby shower aur welcome baby ke liye. Packages ₹2,499 se shuru.",
+    "metaDescription": "Jaipur mein balloon arch decoration ke 12 ideas: birthday, anniversary, baby shower aur welcome baby ke liye. Packages ₹1,999 se shuru.",
     "keywords": [
       "balloon arch decoration ideas in Jaipur",
       "entry gate balloon arch Jaipur",
@@ -21416,7 +21417,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Arch ka size, rang aur saath mein kya kya jodna hai (jaise foil naam, foil number, ring backdrop, photo backdrop ya LED fairy lights), is par final kharcha depend karta hai. Chhoti arch ki zaroorat ho ya poore hall ke stage ki, booking se pehle bata dein taaki sahi package aur kharcha pehle hi saaf rahe."
@@ -21443,7 +21444,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Balloon arch ka price kitna hai?",
-        "answer": "Packages ₹2,499 (Silver), ₹4,999 (Gold) aur ₹9,999+ (Luxury) hain. Arch ke size aur chune hue design par final kharcha tay hota hai. Booking se pehle call ya WhatsApp par poochh lein."
+        "answer": "Packages ₹1,999 (Silver), ₹4,999 (Gold) aur ₹9,999+ (Luxury) hain. Arch ke size aur chune hue design par final kharcha tay hota hai. Booking se pehle call ya WhatsApp par poochh lein."
       },
       {
         "question": "Kya arch ghar ke andar lag sakti hai?",
@@ -21498,7 +21499,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "room-decoration-for-birthday-surprise-in-jaipur",
     "title": "Room Decoration for Birthday Surprise in Jaipur",
-    "excerpt": "Jaipur mein room decoration for birthday surprise ke 12 ideas: heart decor, LED lights, foil naam. ₹2,499 se package aur 30-90 minute setup.",
+    "excerpt": "Jaipur mein room decoration for birthday surprise ke 12 ideas: heart decor, LED lights, foil naam. ₹1,999 se package aur 30-90 minute setup.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-08.webp",
     "imageAlt": "Birthday room balloon decoration in Jaipur",
@@ -21506,8 +21507,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "Room Decoration for Birthday Surprise in Jaipur | ₹2,499+",
-    "metaDescription": "Jaipur mein room decoration for birthday surprise ke 12 ideas: heart decor, LED lights, foil naam. ₹2,499 se package aur 30-90 minute setup.",
+    "seoTitle": "Room Decoration for Birthday Surprise in Jaipur | ₹1,999+",
+    "metaDescription": "Jaipur mein room decoration for birthday surprise ke 12 ideas: heart decor, LED lights, foil naam. ₹1,999 se package aur 30-90 minute setup.",
     "keywords": [
       "room decoration for birthday surprise in Jaipur",
       "birthday surprise room decor Jaipur",
@@ -21554,7 +21555,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Kamre ka size aur chuna hua design dekhkar final kharcha tay hota hai. Chhote bedroom ka simple setup alag hota hai aur bade kamre mein multiple combinations alag. Kaunsa design kis package mein aayega, booking se pehle call ya WhatsApp par poochhkar clear kar lein."
@@ -21581,7 +21582,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Room decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha kamre ke size aur chune hue design par depend karta hai. Booking se pehle poochh sakte hain."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha kamre ke size aur chune hue design par depend karta hai. Booking se pehle poochh sakte hain."
       },
       {
         "question": "Kya surprise ke time koi aur ghar par hona chahiye?",
@@ -21628,7 +21629,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-decoration-ideas-for-girls-in-jaipur",
     "title": "Birthday Decoration Ideas for Girls in Jaipur",
-    "excerpt": "Jaipur mein ladkiyon ke birthday ke liye 12 decoration ideas: pastel, cartoon cutout, arch, foil naam aur ring backdrop. ₹2,499 se shuru.",
+    "excerpt": "Jaipur mein ladkiyon ke birthday ke liye 12 decoration ideas: pastel, cartoon cutout, arch, foil naam aur ring backdrop. ₹1,999 se shuru.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-06.webp",
     "imageAlt": "Girls birthday balloon decoration in Jaipur",
@@ -21637,7 +21638,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Decoration Ideas for Girls in Jaipur | 12 Best Ideas",
-    "metaDescription": "Jaipur mein ladkiyon ke birthday ke liye 12 decoration ideas: pastel, cartoon cutout, arch, foil naam aur ring backdrop. ₹2,499 se shuru.",
+    "metaDescription": "Jaipur mein ladkiyon ke birthday ke liye 12 decoration ideas: pastel, cartoon cutout, arch, foil naam aur ring backdrop. ₹1,999 se shuru.",
     "keywords": [
       "birthday decoration ideas for girls in Jaipur",
       "girls birthday balloon decor Jaipur",
@@ -21684,7 +21685,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Design, saath mein kya kya lagwana hai (jaise foil naam, number, lights ya backdrop) aur jagah kitni badi hai, is par final kharcha depend karta hai. Chhote ghar ka birthday alag hota hai aur bada hall ya terrace function alag. Booking se pehle call ya WhatsApp par apna plan aur budget bata dein, taaki hum aapko seedha bata sakein ki kaunsa package sahi rahega."
@@ -21718,7 +21719,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "question": "Price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design, saath ke options aur jagah ke size ke hisaab se tay hota hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design, saath ke options aur jagah ke size ke hisaab se tay hota hai."
       },
       {
         "question": "Setup mein kitna time lagta hai?",
@@ -21761,7 +21762,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-ideas-for-birthday-at-home-in-jaipur",
     "title": "Balloon Decoration Ideas for Birthday at Home in Jaipur",
-    "excerpt": "Jaipur mein ghar par birthday ke liye 13 balloon decoration ideas, jagah ke hisaab se design chunav, ₹2,499 se shuru package aur booking ki jaankari.",
+    "excerpt": "Jaipur mein ghar par birthday ke liye 13 balloon decoration ideas, jagah ke hisaab se design chunav, ₹1,999 se shuru package aur booking ki jaankari.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-04.webp",
     "imageAlt": "Birthday balloon decoration at home in Jaipur",
@@ -21770,7 +21771,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration Ideas for Birthday at Home in Jaipur",
-    "metaDescription": "Jaipur mein ghar par birthday ke liye 13 balloon decoration ideas, jagah ke hisaab se design chunav, ₹2,499 se shuru package aur booking ki jaankari.",
+    "metaDescription": "Jaipur mein ghar par birthday ke liye 13 balloon decoration ideas, jagah ke hisaab se design chunav, ₹1,999 se shuru package aur booking ki jaankari.",
     "keywords": [
       "balloon decoration ideas for birthday at home in Jaipur",
       "home birthday balloon setups Jaipur",
@@ -21844,7 +21845,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Final kharcha aapke design, setup ke size aur kitni cheezein saath chahiye (arch, naam, backdrop, lights), us par depend karta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par seedha pooch lein. Pehle clear rehne se baad mein koi confusion nahi hota."
@@ -21875,7 +21876,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Ghar par birthday decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
       },
       {
         "question": "Kya chhote flat mein bhi decoration ho sakti hai?",
@@ -21926,7 +21927,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "anniversary-decoration-ideas-at-home-in-jaipur",
     "title": "Anniversary Decoration Ideas at Home in Jaipur",
-    "excerpt": "Jaipur mein ghar par anniversary decoration ke 13 ideas: heart decor, LED fairy lights, foil naam, car boot. ₹2,499 se shuru package aur booking info.",
+    "excerpt": "Jaipur mein ghar par anniversary decoration ke 13 ideas: heart decor, LED fairy lights, foil naam, car boot. ₹1,999 se shuru package aur booking info.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/anniversary-balloon-decoration-jaipur.webp",
     "imageAlt": "Anniversary balloon decoration ring setup at home in Jaipur by Event Wala Dost",
@@ -21935,7 +21936,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Anniversary Decoration Ideas at Home in Jaipur | 13 Designs",
-    "metaDescription": "Jaipur mein ghar par anniversary decoration ke 13 ideas: heart decor, LED fairy lights, foil naam, car boot. ₹2,499 se shuru package aur booking info.",
+    "metaDescription": "Jaipur mein ghar par anniversary decoration ke 13 ideas: heart decor, LED fairy lights, foil naam, car boot. ₹1,999 se shuru package aur booking info.",
     "keywords": [
       "anniversary decoration ideas at home in Jaipur",
       "home anniversary balloon decor Jaipur",
@@ -22007,7 +22008,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Kamre ya jagah ka size, design aur saath mein kya-kya cheezein chahiye (jaise heart decor, foil naam, lights, ring backdrop ya car boot), final kharcha us par depend karta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein."
@@ -22038,7 +22039,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Anniversary decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
       },
       {
         "question": "Kya sirf ek kamre ki decoration ho sakti hai?",
@@ -22089,7 +22090,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "baby-shower-decoration-ideas-at-home-in-jaipur",
     "title": "Baby Shower Decoration Ideas at Home in Jaipur",
-    "excerpt": "Jaipur mein ghar par baby shower decoration ke 13 ideas: pastel, ring backdrop, arch, foil naam. ₹2,499 se shuru package aur booking ki poori jaankari.",
+    "excerpt": "Jaipur mein ghar par baby shower decoration ke 13 ideas: pastel, ring backdrop, arch, foil naam. ₹1,999 se shuru package aur booking ki poori jaankari.",
     "category": "Jaipur Baby Celebrations",
     "featuredImage": "/images/blog/baby-shower-balloon-decoration-jaipur.webp",
     "imageAlt": "Baby shower balloon decoration ideas at home in Jaipur by Event Wala Dost",
@@ -22098,7 +22099,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Baby Shower Decoration Ideas at Home in Jaipur | 13 Ideas",
-    "metaDescription": "Jaipur mein ghar par baby shower decoration ke 13 ideas: pastel, ring backdrop, arch, foil naam. ₹2,499 se shuru package aur booking ki poori jaankari.",
+    "metaDescription": "Jaipur mein ghar par baby shower decoration ke 13 ideas: pastel, ring backdrop, arch, foil naam. ₹1,999 se shuru package aur booking ki poori jaankari.",
     "keywords": [
       "baby shower decoration ideas at home in Jaipur",
       "home baby shower balloons Jaipur",
@@ -22170,7 +22171,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Design aur setup ke size par final kharcha depend karta hai. Kaunsa design kis package mein aayega aur kya-kya shamil hoga, ye booking se pehle call ya WhatsApp par pooch lein taaki baad mein koi confusion na rahe."
@@ -22201,7 +22202,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Baby shower decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size ke hisaab se hota hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size ke hisaab se hota hai."
       },
       {
         "question": "Kaunsa theme sabse zyada chalta hai?",
@@ -22248,7 +22249,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "welcome-baby-balloon-decoration-ideas-in-jaipur",
     "title": "Welcome Baby Balloon Decoration Ideas in Jaipur",
-    "excerpt": "Jaipur mein welcome baby balloon decoration ideas: ghar, darwaza, kamra aur car boot ke 13 design. ₹2,499 se shuru package aur booking jaankari.",
+    "excerpt": "Jaipur mein welcome baby balloon decoration ideas: ghar, darwaza, kamra aur car boot ke 13 design. ₹1,999 se shuru package aur booking jaankari.",
     "category": "Jaipur Baby Celebrations",
     "featuredImage": "/images/blog/welcome-baby-balloon-decoration-jaipur.webp",
     "imageAlt": "Welcome baby balloon decoration ideas with pastel teddy bear setup in Jaipur",
@@ -22257,7 +22258,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Welcome Baby Balloon Decoration Ideas in Jaipur | 13 Designs",
-    "metaDescription": "Jaipur mein welcome baby balloon decoration ideas: ghar, darwaza, kamra aur car boot ke 13 design. ₹2,499 se shuru package aur booking jaankari.",
+    "metaDescription": "Jaipur mein welcome baby balloon decoration ideas: ghar, darwaza, kamra aur car boot ke 13 design. ₹1,999 se shuru package aur booking jaankari.",
     "keywords": [
       "welcome baby balloon decoration ideas in Jaipur",
       "welcome baby door arch Jaipur",
@@ -22331,7 +22332,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Kitni jagah decoration karwani hai (kamra, darwaza, hall ya gaadi) aur kaunsa design chuna hai, final kharcha us par depend karta hai. Package mein kya-kya aayega, booking se pehle call ya WhatsApp par pooch lein."
@@ -22362,7 +22363,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Welcome baby decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur kitni jagah decoration ho rahi hai us par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur kitni jagah decoration ho rahi hai us par depend karta hai."
       },
       {
         "question": "Kya gaadi ki decoration bhi ho jaati hai?",
@@ -22413,7 +22414,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-decoration-ideas-for-boys-in-jaipur",
     "title": "Birthday Decoration Ideas for Boys in Jaipur",
-    "excerpt": "Jaipur mein ladkon ke birthday decoration ideas: cartoon cutout, black-gold, foil number, arch aur car boot. 13 design, ₹2,499 se shuru package.",
+    "excerpt": "Jaipur mein ladkon ke birthday decoration ideas: cartoon cutout, black-gold, foil number, arch aur car boot. 13 design, ₹1,999 se shuru package.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-05.webp",
     "imageAlt": "Boys birthday balloon decoration in Jaipur",
@@ -22422,7 +22423,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Decoration Ideas for Boys in Jaipur | 13 Designs",
-    "metaDescription": "Jaipur mein ladkon ke birthday decoration ideas: cartoon cutout, black-gold, foil number, arch aur car boot. 13 design, ₹2,499 se shuru package.",
+    "metaDescription": "Jaipur mein ladkon ke birthday decoration ideas: cartoon cutout, black-gold, foil number, arch aur car boot. 13 design, ₹1,999 se shuru package.",
     "keywords": [
       "birthday decoration ideas for boys in Jaipur",
       "boys birthday balloon decor Jaipur",
@@ -22494,7 +22495,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Design, jagah ka size aur saath mein kya-kya cheezein chahiye (cutout, foil naam/number, arch, lights ya car boot), final kharcha us par depend karta hai. Kaunsa design kis package mein aayega, booking se pehle call ya WhatsApp par pooch lein taaki koi confusion na rahe."
@@ -22533,7 +22534,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "question": "Price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
       },
       {
         "question": "Setup mein kitna time lagta hai?",
@@ -22576,7 +22577,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-for-anniversary-at-home-in-jaipur",
     "title": "Balloon Decoration for Anniversary at Home in Jaipur",
-    "excerpt": "Jaipur mein ghar par anniversary ke liye balloon decoration: 13 design ideas, Silver ₹2,499 se Luxury ₹9,999+ packages, advance aur setup ki poori jaankari.",
+    "excerpt": "Jaipur mein ghar par anniversary ke liye balloon decoration: 13 design ideas, Silver ₹1,999 se Luxury ₹9,999+ packages, advance aur setup ki poori jaankari.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/anniversary-balloon-decoration-jaipur.webp",
     "imageAlt": "Balloon decoration for anniversary at home in Jaipur by Event Wala Dost",
@@ -22584,8 +22585,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "Balloon Decoration for Anniversary at Home in Jaipur (₹2,499+)",
-    "metaDescription": "Jaipur mein ghar par anniversary ke liye balloon decoration: 13 design ideas, Silver ₹2,499 se Luxury ₹9,999+ packages, advance aur setup ki poori jaankari.",
+    "seoTitle": "Balloon Decoration for Anniversary at Home in Jaipur (₹1,999+)",
+    "metaDescription": "Jaipur mein ghar par anniversary ke liye balloon decoration: 13 design ideas, Silver ₹1,999 se Luxury ₹9,999+ packages, advance aur setup ki poori jaankari.",
     "keywords": [
       "balloon decoration for anniversary at home in Jaipur",
       "anniversary balloons at home Jaipur",
@@ -22658,7 +22659,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke teen package hain:",
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Final kharcha jagah ke size, chune gaye design aur saath ki cheezon (arch, naam, lights, backdrop) par depend karta hai. Luxury mein \"+\" ka matlab hai ki bada setup hone par kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein."
@@ -22697,7 +22698,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Anniversary decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size ke hisaab se tay hota hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size ke hisaab se tay hota hai."
       },
       {
         "question": "Kya sirf kamre ki decoration ho sakti hai?",
@@ -22748,7 +22749,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-party-decoration-ideas-in-jaipur",
     "title": "Birthday Party Decoration Ideas in Jaipur",
-    "excerpt": "Jaipur mein birthday party decoration ideas: bachche aur badon ke liye 14 design. Silver ₹2,499, Gold ₹4,999, Luxury ₹9,999+ packages aur booking jaankari.",
+    "excerpt": "Jaipur mein birthday party decoration ideas: bachche aur badon ke liye 14 design. Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+ packages aur booking jaankari.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-01.webp",
     "imageAlt": "Birthday party balloon decoration in Jaipur",
@@ -22756,8 +22757,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
-    "seoTitle": "Birthday Party Decoration Ideas in Jaipur | Packages from ₹2,499",
-    "metaDescription": "Jaipur mein birthday party decoration ideas: bachche aur badon ke liye 14 design. Silver ₹2,499, Gold ₹4,999, Luxury ₹9,999+ packages aur booking jaankari.",
+    "seoTitle": "Birthday Party Decoration Ideas in Jaipur | Packages from ₹1,999",
+    "metaDescription": "Jaipur mein birthday party decoration ideas: bachche aur badon ke liye 14 design. Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+ packages aur booking jaankari.",
     "keywords": [
       "birthday party decoration ideas in Jaipur",
       "kids and adults birthday decor Jaipur",
@@ -22831,7 +22832,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke paas teen package hain:",
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Design, setup ka size aur jagah dekhkar final kharcha tay hota hai. Chhoti ghar ki party ke liye chhota setup bhi sahi rehta hai, jabki zyada mehmaanon aur bade function ke liye bada setup lagta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein."
@@ -22862,7 +22863,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Birthday party decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design, setup ke size aur jagah par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design, setup ke size aur jagah par depend karta hai."
       },
       {
         "question": "Kya ghar aur hall, dono jagah decoration hoti hai?",
@@ -22917,7 +22918,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "baby-shower-decoration-price-in-jaipur",
     "title": "Baby Shower Decoration Price in Jaipur",
-    "excerpt": "Jaipur mein baby shower decoration price: Silver ₹2,499, Gold ₹4,999, Luxury ₹9,999+. 12 design ideas, cost factors, advance aur booking jaankari.",
+    "excerpt": "Jaipur mein baby shower decoration price: Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+. 12 design ideas, cost factors, advance aur booking jaankari.",
     "category": "Jaipur Baby Celebrations",
     "featuredImage": "/images/blog/baby-shower-balloon-decoration-jaipur.webp",
     "imageAlt": "Baby shower balloon decoration package setup in Jaipur by Event Wala Dost",
@@ -22925,8 +22926,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
-    "seoTitle": "Baby Shower Decoration Price in Jaipur | ₹2,499 to ₹9,999+",
-    "metaDescription": "Jaipur mein baby shower decoration price: Silver ₹2,499, Gold ₹4,999, Luxury ₹9,999+. 12 design ideas, cost factors, advance aur booking jaankari.",
+    "seoTitle": "Baby Shower Decoration Price in Jaipur | ₹1,999 to ₹9,999+",
+    "metaDescription": "Jaipur mein baby shower decoration price: Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+. 12 design ideas, cost factors, advance aur booking jaankari.",
     "keywords": [
       "baby shower decoration price in Jaipur",
       "baby shower packages Jaipur",
@@ -22935,14 +22936,14 @@ export const blogPosts: BlogPost[] = [
       "pastel baby shower price Jaipur",
       "baby shower booking Jaipur"
     ],
-    "introduction": "Baby shower ki tayyari mein sabse pehle jo sawal man mein aata hai, wo yahi hota hai ki decoration ka kul kharcha kitna hoga. Agar rate pehle se saaf hon, to baaki tayyariyan aur budget banana kaafi aasaan ho jaata hai. Baby shower decoration price in Jaipur Event Wala Dost ke yahan teen package mein rakha gaya hai: Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Is blog mein hum seedhe bata rahe hain ki final kharcha kin cheezon par badhta ya ghatta hai, baby shower ke liye kaunse 12 design mil sakte hain, bachat ke chhote tareeke aur booking ki poori process.",
+    "introduction": "Baby shower ki tayyari mein sabse pehle jo sawal man mein aata hai, wo yahi hota hai ki decoration ka kul kharcha kitna hoga. Agar rate pehle se saaf hon, to baaki tayyariyan aur budget banana kaafi aasaan ho jaata hai. Baby shower decoration price in Jaipur Event Wala Dost ke yahan teen package mein rakha gaya hai: Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Is blog mein hum seedhe bata rahe hain ki final kharcha kin cheezon par badhta ya ghatta hai, baby shower ke liye kaunse 12 design mil sakte hain, bachat ke chhote tareeke aur booking ki poori process.",
     "contentSections": [
       {
         "id": "cost-package-ke-hisaab-se",
         "heading": "Cost: package ke hisaab se",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Luxury ke saath \"+\" isliye laga hai kyunki agar design aur setup bada ho, to kharcha ₹9,999 se upar ja sakta hai. Aapke chune hue design ke liye kaunsa package sahi rahega, ye booking karne se pehle hi saaf bata diya jaata hai. Isliye call ya WhatsApp par apna design, jagah aur budget zaroor share karein, taaki aapko seedha jawab mil sake."
@@ -23028,7 +23029,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Baby shower decoration ka starting price kya hai?",
-        "answer": "Shuruati package Silver hai, jo ₹2,499 se shuru hota hai. Gold ₹4,999 aur Luxury ₹9,999+ mein hai."
+        "answer": "Shuruati package Silver hai, jo ₹1,999 se shuru hota hai. Gold ₹4,999 aur Luxury ₹9,999+ mein hai."
       },
       {
         "question": "Luxury package mein \"+\" ka matlab kya hai?",
@@ -23075,7 +23076,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "room-decoration-for-anniversary-in-jaipur",
     "title": "Room Decoration for Anniversary in Jaipur",
-    "excerpt": "Jaipur mein anniversary room decoration: 13 ideas, heart decor, fairy lights, foil naam. ₹2,499 se ₹9,999+ packages, booking aur surprise tips.",
+    "excerpt": "Jaipur mein anniversary room decoration: 13 ideas, heart decor, fairy lights, foil naam. ₹1,999 se ₹9,999+ packages, booking aur surprise tips.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/ewd-blog-anniversary-04.webp",
     "imageAlt": "Anniversary room decoration in Jaipur",
@@ -23084,7 +23085,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Room Decoration for Anniversary in Jaipur | 13 Ideas & Cost",
-    "metaDescription": "Jaipur mein anniversary room decoration: 13 ideas, heart decor, fairy lights, foil naam. ₹2,499 se ₹9,999+ packages, booking aur surprise tips.",
+    "metaDescription": "Jaipur mein anniversary room decoration: 13 ideas, heart decor, fairy lights, foil naam. ₹1,999 se ₹9,999+ packages, booking aur surprise tips.",
     "keywords": [
       "room decoration for anniversary in Jaipur",
       "anniversary bedroom decoration Jaipur",
@@ -23159,7 +23160,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke teen package hain:",
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Kamre ka size aur chuna hua design dekhkar final kharcha tay hota hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein."
@@ -23190,7 +23191,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Room decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha kamre ke size aur design par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha kamre ke size aur design par depend karta hai."
       },
       {
         "question": "Kya chhote kamre mein bhi decoration ho sakti hai?",
@@ -23241,7 +23242,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-ring-decoration-ideas-in-jaipur",
     "title": "Balloon Ring Decoration Ideas in Jaipur",
-    "excerpt": "Jaipur mein balloon ring decoration: birthday, anniversary, baby shower aur welcome baby ke 13 ideas. ₹2,499 se ₹9,999+ packages aur booking.",
+    "excerpt": "Jaipur mein balloon ring decoration: birthday, anniversary, baby shower aur welcome baby ke 13 ideas. ₹1,999 se ₹9,999+ packages aur booking.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-02.webp",
     "imageAlt": "Balloon ring backdrop decoration in Jaipur",
@@ -23250,7 +23251,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Ring Decoration Ideas in Jaipur | Price & Designs",
-    "metaDescription": "Jaipur mein balloon ring decoration: birthday, anniversary, baby shower aur welcome baby ke 13 ideas. ₹2,499 se ₹9,999+ packages aur booking.",
+    "metaDescription": "Jaipur mein balloon ring decoration: birthday, anniversary, baby shower aur welcome baby ke 13 ideas. ₹1,999 se ₹9,999+ packages aur booking.",
     "keywords": [
       "balloon ring decoration ideas in Jaipur",
       "ring backdrop balloon decoration Jaipur",
@@ -23324,7 +23325,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost ke paas teen package hain:",
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Ring ka size, chune gaye rang aur saath mein kya-kya cheezein chahiye (foil naam, foil number, LED fairy lights ya photo backdrop), un sab par final kharcha depend karta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein."
@@ -23355,7 +23356,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Balloon ring decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha ring ke size aur chune gaye design par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha ring ke size aur chune gaye design par depend karta hai."
       },
       {
         "question": "Kya ring ke beech mein naam ya number lag sakta hai?",
@@ -23462,7 +23463,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "The package options are:",
-          "Silver – ₹2,499",
+          "Silver – ₹1,999",
           "Gold – ₹4,999",
           "Luxury – ₹9,999+",
           "Choose a package according to the kind of setup you want and the space available. If you have a fixed budget, mention it while enquiring so the options can be discussed clearly. Do not assume that every room or reference photo will need the same arrangement. The final choice should be based on the setup being planned."
@@ -23516,7 +23517,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "question": "What are the birthday room decoration packages?",
-        "answer": "The listed packages are Silver at ₹2,499, Gold at ₹4,999 and Luxury at ₹9,999+."
+        "answer": "The listed packages are Silver at ₹1,999, Gold at ₹4,999 and Luxury at ₹9,999+."
       },
       {
         "question": "How much time does the decoration take?",
@@ -23607,7 +23608,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "The package prices are:",
-          "Silver – ₹2,499",
+          "Silver – ₹1,999",
           "Gold – ₹4,999",
           "Luxury – ₹9,999+",
           "You can discuss the package according to the kind of setup you want and the area available. A compact room arrangement and a wider venue arrangement may have different requirements. Share your preferred look and budget before confirming which option is suitable."
@@ -23662,7 +23663,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "question": "What are the package prices?",
-        "answer": "Silver is ₹2,499, Gold is ₹4,999 and Luxury is ₹9,999+."
+        "answer": "Silver is ₹1,999, Gold is ₹4,999 and Luxury is ₹9,999+."
       },
       {
         "question": "How long does anniversary decoration take?",
@@ -23753,7 +23754,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "The available package prices are:",
-          "Silver – ₹2,499",
+          "Silver – ₹1,999",
           "Gold – ₹4,999",
           "Luxury – ₹9,999+",
           "The package you choose should suit the kind of decoration you want and the space at your location. Share your budget and preferred arrangement while enquiring so the options can be discussed before confirmation."
@@ -23809,7 +23810,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "question": "What are the baby shower decoration prices?",
-        "answer": "Silver costs ₹2,499, Gold costs ₹4,999 and Luxury costs ₹9,999+."
+        "answer": "Silver costs ₹1,999, Gold costs ₹4,999 and Luxury costs ₹9,999+."
       },
       {
         "question": "How early should I plan the setup?",
@@ -23900,7 +23901,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "The package prices offered are:",
-          "Silver – ₹2,499",
+          "Silver – ₹1,999",
           "Gold – ₹4,999",
           "Luxury – ₹9,999+",
           "Think about the size of the room and the type of arrangement you want before choosing a package. Share your budget and reference with the team so you can discuss the available option. The package should be selected after considering the actual setup area rather than the room name alone."
@@ -23956,7 +23957,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "question": "What are the room decoration packages?",
-        "answer": "Silver is ₹2,499, Gold is ₹4,999 and Luxury is ₹9,999+."
+        "answer": "Silver is ₹1,999, Gold is ₹4,999 and Luxury is ₹9,999+."
       },
       {
         "question": "How much time is needed for the setup?",
@@ -24003,7 +24004,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-mansarovar-jaipur",
     "title": "Balloon Decoration in Mansarovar, Jaipur",
-    "excerpt": "Mansarovar, Jaipur mein birthday, anniversary aur baby shower ke liye balloon decoration. Silver ₹2,499 se shuru. Call ya WhatsApp se booking karein.",
+    "excerpt": "Mansarovar, Jaipur mein birthday, anniversary aur baby shower ke liye balloon decoration. Silver ₹1,999 se shuru. Call ya WhatsApp se booking karein.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-08.webp",
     "imageAlt": "Balloon decoration in Mansarovar, Jaipur",
@@ -24012,7 +24013,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Mansarovar Jaipur | Event Wala Dost",
-    "metaDescription": "Mansarovar, Jaipur mein birthday, anniversary aur baby shower ke liye balloon decoration. Silver ₹2,499 se shuru. Call ya WhatsApp se booking karein.",
+    "metaDescription": "Mansarovar, Jaipur mein birthday, anniversary aur baby shower ke liye balloon decoration. Silver ₹1,999 se shuru. Call ya WhatsApp se booking karein.",
     "keywords": [
       "balloon decoration in Mansarovar Jaipur",
       "birthday decoration Mansarovar Jaipur",
@@ -24062,7 +24063,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Final kharcha design, setup ke size aur saath mein chahiye cheezon (arch, naam, lights, backdrop) par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki setup bada ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aata hai, ye booking se pehle call ya WhatsApp par pooch lein. Isse baad mein koi confusion nahi rehta."
@@ -24113,7 +24114,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Mansarovar mein balloon decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
       },
       {
         "question": "Kya Mansarovar ke flat mein decoration ho sakti hai?",
@@ -24172,7 +24173,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-malviya-nagar-jaipur",
     "title": "Balloon Decoration in Malviya Nagar, Jaipur",
-    "excerpt": "Malviya Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹2,499 se. Call ya WhatsApp se book karein.",
+    "excerpt": "Malviya Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se book karein.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-07.webp",
     "imageAlt": "Balloon decoration in Malviya Nagar, Jaipur",
@@ -24181,7 +24182,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Malviya Nagar Jaipur | Event Wala Dost",
-    "metaDescription": "Malviya Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹2,499 se. Call ya WhatsApp se book karein.",
+    "metaDescription": "Malviya Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se book karein.",
     "keywords": [
       "balloon decoration in Malviya Nagar Jaipur",
       "birthday decoration Malviya Nagar Jaipur",
@@ -24232,7 +24233,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Kharcha design, jagah ke size aur saath chahiye cheezon par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein taaki uljhan na rahe."
@@ -24291,7 +24292,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Malviya Nagar mein balloon decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
       },
       {
         "question": "Kya flat mein bhi decoration ho sakti hai?",
@@ -24350,7 +24351,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-vaishali-nagar-jaipur",
     "title": "Balloon Decoration in Vaishali Nagar, Jaipur",
-    "excerpt": "Vaishali Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹2,499 se. Call ya WhatsApp se booking.",
+    "excerpt": "Vaishali Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se booking.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-home-03.webp",
     "imageAlt": "Balloon decoration in Vaishali Nagar, Jaipur",
@@ -24359,7 +24360,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Vaishali Nagar Jaipur | Event Wala Dost",
-    "metaDescription": "Vaishali Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹2,499 se. Call ya WhatsApp se booking.",
+    "metaDescription": "Vaishali Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se booking.",
     "keywords": [
       "balloon decoration in Vaishali Nagar Jaipur",
       "birthday decoration Vaishali Nagar Jaipur",
@@ -24407,7 +24408,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Final kharcha design, setup ke size aur saath mein kya-kya chahiye (arch, naam, lights, backdrop), us par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki setup bada hone par kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aata hai, ye booking se pehle hi call ya WhatsApp par pooch lein."
@@ -24467,7 +24468,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Vaishali Nagar mein balloon decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
       },
       {
         "question": "Kya Vaishali Nagar mein ghar par birthday decoration ho sakti hai?",
@@ -24526,7 +24527,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-party-decoration-in-jaipur",
     "title": "Birthday Party Decoration in Jaipur",
-    "excerpt": "Jaipur mein birthday party decoration: 14 design ideas, price Silver ₹2,499, Gold ₹4,999, Luxury ₹9,999+. Ghar, terrace ya hall mein setup. Call se book karein.",
+    "excerpt": "Jaipur mein birthday party decoration: 14 design ideas, price Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+. Ghar, terrace ya hall mein setup. Call se book karein.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-02.webp",
     "imageAlt": "Birthday party balloon decoration in Jaipur",
@@ -24535,7 +24536,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Birthday Party Decoration in Jaipur | Event Wala Dost",
-    "metaDescription": "Jaipur mein birthday party decoration: 14 design ideas, price Silver ₹2,499, Gold ₹4,999, Luxury ₹9,999+. Ghar, terrace ya hall mein setup. Call se book karein.",
+    "metaDescription": "Jaipur mein birthday party decoration: 14 design ideas, price Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+. Ghar, terrace ya hall mein setup. Call se book karein.",
     "keywords": [
       "birthday party decoration in Jaipur",
       "birthday balloon decoration Jaipur",
@@ -24606,7 +24607,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Design, setup ka size aur party ki jagah dekh kar final kharcha tay hota hai. Ghar ki chhoti party ke liye chhota setup bhi kaafi rehta hai, bada function ho to setup bhi bada lagta hai. Luxury mein \"+\" ka seedha matlab hai ki bada setup hone par kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, booking se pehle call ya WhatsApp par pooch lein."
@@ -24665,7 +24666,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Jaipur mein birthday party decoration ka price kitna hai?",
-        "answer": "Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
+        "answer": "Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+. Final kharcha design aur setup ke size par depend karta hai."
       },
       {
         "question": "Kya ghar par birthday decoration hoti hai?",
@@ -24720,7 +24721,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "best-balloon-decoration-in-jaipur",
     "title": "Best Balloon Decoration in Jaipur: Kaise Chunein",
-    "excerpt": "Jaipur mein achhi balloon decoration kaise chunein? 8 cheezein dekhein, 13 design ideas, Silver ₹2,499 se Luxury ₹9,999+ price aur booking ki jaankari.",
+    "excerpt": "Jaipur mein achhi balloon decoration kaise chunein? 8 cheezein dekhein, 13 design ideas, Silver ₹1,999 se Luxury ₹9,999+ price aur booking ki jaankari.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-01.webp",
     "imageAlt": "Balloon decoration in Jaipur",
@@ -24729,7 +24730,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Best Balloon Decoration in Jaipur: Kaise Chunein | Event Wala Dost",
-    "metaDescription": "Jaipur mein achhi balloon decoration kaise chunein? 8 cheezein dekhein, 13 design ideas, Silver ₹2,499 se Luxury ₹9,999+ price aur booking ki jaankari.",
+    "metaDescription": "Jaipur mein achhi balloon decoration kaise chunein? 8 cheezein dekhein, 13 design ideas, Silver ₹1,999 se Luxury ₹9,999+ price aur booking ki jaankari.",
     "keywords": [
       "best balloon decoration in Jaipur",
       "balloon decorator in Jaipur",
@@ -24795,7 +24796,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Final kharcha design, setup ke size aur saath chahiye cheezon par depend karta hai. Luxury mein \"+\" ka matlab hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, booking se pehle call ya WhatsApp par pooch lein. Kisi bhi decorator se yehi sawal poochna achha rehta hai."
@@ -24847,7 +24848,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Jaipur mein balloon decoration ka price kitna hota hai?",
-        "answer": "Event Wala Dost mein Silver ₹2,499, Gold ₹4,999 aur Luxury ₹9,999+ hai. Final kharcha design aur setup ke size par depend karta hai."
+        "answer": "Event Wala Dost mein Silver ₹1,999, Gold ₹4,999 aur Luxury ₹9,999+ hai. Final kharcha design aur setup ke size par depend karta hai."
       },
       {
         "question": "Kya aap Jaipur ke sabse achhe decorator hain?",
@@ -24906,7 +24907,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "home-decoration-in-jaipur",
     "title": "Home Decoration in Jaipur: Ghar Par Function Ki Balloon Decoration",
-    "excerpt": "Jaipur mein ghar par birthday, anniversary, baby shower ke liye balloon home decoration. 14 design ideas, Silver ₹2,499 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "excerpt": "Jaipur mein ghar par birthday, anniversary, baby shower ke liye balloon home decoration. 14 design ideas, Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-03.webp",
     "imageAlt": "Home balloon decoration in Jaipur",
@@ -24915,7 +24916,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Home Decoration in Jaipur for Birthday & Functions | Event Wala Dost",
-    "metaDescription": "Jaipur mein ghar par birthday, anniversary, baby shower ke liye balloon home decoration. 14 design ideas, Silver ₹2,499 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "metaDescription": "Jaipur mein ghar par birthday, anniversary, baby shower ke liye balloon home decoration. 14 design ideas, Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
     "keywords": [
       "home decoration in Jaipur",
       "balloon home decoration Jaipur",
@@ -24979,7 +24980,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Final kharcha design, jagah ke size aur saath chahiye cheezon (arch, naam, lights, backdrop) par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, ye booking se pehle call ya WhatsApp par pooch lein taaki koi confusion na rahe."
@@ -25043,7 +25044,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "question": "Kam budget mein kya ho sakta hai?",
-        "answer": "Silver package ₹2,499 se shuru hai. Chhote function ke liye ring backdrop ya foil naam kaafi rehta hai. Package mein kya aayega, booking se pehle pooch lein."
+        "answer": "Silver package ₹1,999 se shuru hai. Chhote function ke liye ring backdrop ya foil naam kaafi rehta hai. Package mein kya aayega, booking se pehle pooch lein."
       },
       {
         "question": "Kya design ki photo bhejna zaroori hai?",
@@ -25090,7 +25091,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "hotel-room-decoration-for-birthday-in-jaipur",
     "title": "Hotel Room Decoration for Birthday in Jaipur",
-    "excerpt": "Jaipur mein hotel room mein birthday surprise decoration: 13 design ideas, hotel se kya poochhein, price Silver ₹2,499 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "excerpt": "Jaipur mein hotel room mein birthday surprise decoration: 13 design ideas, hotel se kya poochhein, price Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-07.webp",
     "imageAlt": "Birthday room balloon decoration in Jaipur",
@@ -25099,7 +25100,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Hotel Room Decoration for Birthday in Jaipur | Event Wala Dost",
-    "metaDescription": "Jaipur mein hotel room mein birthday surprise decoration: 13 design ideas, hotel se kya poochhein, price Silver ₹2,499 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "metaDescription": "Jaipur mein hotel room mein birthday surprise decoration: 13 design ideas, hotel se kya poochhein, price Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
     "keywords": [
       "hotel room decoration for birthday in Jaipur",
       "hotel room surprise decoration Jaipur",
@@ -25161,7 +25162,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Final kharcha design aur kamre ke size par depend karta hai. Luxury mein \"+\" ka matlab hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Hotel ka koi alag charge ho to wo hamare price mein shamil nahi hota. Kaunsa design kis package mein aayega, booking se pehle pooch lein."
@@ -25262,7 +25263,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-at-home-in-jaipur",
     "title": "Balloon Decoration at Home in Jaipur",
-    "excerpt": "Jaipur mein ghar par balloon decoration: 13 design, kitni jagah chahiye, setup kaise hota hai. Silver ₹2,499 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "excerpt": "Jaipur mein ghar par balloon decoration: 13 design, kitni jagah chahiye, setup kaise hota hai. Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-05.webp",
     "imageAlt": "Balloon decoration at home in Jaipur",
@@ -25271,7 +25272,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration at Home in Jaipur | Event Wala Dost",
-    "metaDescription": "Jaipur mein ghar par balloon decoration: 13 design, kitni jagah chahiye, setup kaise hota hai. Silver ₹2,499 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "metaDescription": "Jaipur mein ghar par balloon decoration: 13 design, kitni jagah chahiye, setup kaise hota hai. Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
     "keywords": [
       "balloon decoration at home in Jaipur",
       "home balloon decoration Jaipur",
@@ -25333,7 +25334,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Cost",
         "level": 2,
         "paragraphs": [
-          "Silver: ₹2,499",
+          "Silver: ₹1,999",
           "Gold: ₹4,999",
           "Luxury: ₹9,999+",
           "Final kharcha design, setup ke size aur saath chahiye cheezon par depend karta hai. Luxury mein \"+\" ka matlab yehi hai ki bada setup ho to kharcha ₹9,999 se upar ja sakta hai. Kaunsa design kis package mein aayega, booking se pehle call ya WhatsApp par pooch lein taaki baat saaf rahe."
@@ -25451,7 +25452,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-ajmer-road-jaipur",
     "title": "Balloon Decoration on Ajmer Road, Jaipur, for Your First Party in a New Home",
-    "excerpt": "Planning your first party in a new home on Ajmer Road, Jaipur? Try 8 practical balloon ideas for bare walls and rented flats, with prices from ₹2,499.",
+    "excerpt": "Planning your first party in a new home on Ajmer Road, Jaipur? Try 8 practical balloon ideas for bare walls and rented flats, with prices from ₹1,999.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-06.webp",
     "imageAlt": "Balloon decoration on Ajmer Road, Jaipur",
@@ -25460,7 +25461,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration on Ajmer Road Jaipur | Event Wala Dost",
-    "metaDescription": "Planning your first party in a new home on Ajmer Road, Jaipur? Try 8 practical balloon ideas for bare walls and rented flats, with prices from ₹2,499.",
+    "metaDescription": "Planning your first party in a new home on Ajmer Road, Jaipur? Try 8 practical balloon ideas for bare walls and rented flats, with prices from ₹1,999.",
     "keywords": [
       "balloon decoration on Ajmer Road Jaipur",
       "balloon decoration in Ajmer Road Jaipur",
@@ -25512,7 +25513,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps three clear price tiers for balloon decoration:",
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "Jot down what you already have unpacked. One desk, two stools, and a clean bedsheet are often enough to pull the layout together. Hold off buying extra items until the wall plan is settled.",
@@ -25580,7 +25581,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-c-scheme-jaipur",
     "title": "Balloon Decoration in C-Scheme, Jaipur, for a Hotel Surprise",
-    "excerpt": "Planning a hotel surprise in C-Scheme, Jaipur? Check 8 balloon ideas for two, timing options around check-in, and prices starting at ₹2,499.",
+    "excerpt": "Planning a hotel surprise in C-Scheme, Jaipur? Check 8 balloon ideas for two, timing options around check-in, and prices starting at ₹1,999.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/ewd-blog-romantic-room-03.webp",
     "imageAlt": "Romantic room balloon decoration in C-Scheme, Jaipur",
@@ -25589,7 +25590,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in C-Scheme Jaipur | Event Wala Dost",
-    "metaDescription": "Planning a hotel surprise in C-Scheme, Jaipur? Check 8 balloon ideas for two, timing options around check-in, and prices starting at ₹2,499.",
+    "metaDescription": "Planning a hotel surprise in C-Scheme, Jaipur? Check 8 balloon ideas for two, timing options around check-in, and prices starting at ₹1,999.",
     "keywords": [
       "balloon decoration in C-Scheme Jaipur",
       "hotel room surprise decoration C-Scheme Jaipur",
@@ -25654,7 +25655,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost has three clear pricing options for balloon decoration:",
-          "Silver costs ₹2,499 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
+          "Silver costs ₹1,999 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
           "Silver and Gold sit ₹3,000 apart. Before choosing, ask how each option looks beside the exact same chair or desk in your room photo. If you are covering a hotel bill alongside decoration, keep both figures on separate lines in your budget.",
           "Confirm the final layout and total cost with the team. Personal items like notes, prints, books, and keepsakes for the ideas above are things you bring yourself.",
           "For both home and hotel bookings, setup takes 30–90 minutes. Confirm when the room is free before fixing a slot. Payment is split into 50% in advance and the remaining half after setup is complete.",
@@ -25716,7 +25717,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-jagatpura-jaipur",
     "title": "Balloon Decoration in Jagatpura, Jaipur",
-    "excerpt": "Plan balloon decoration in Jagatpura, Jaipur for a home or hotel. Read 8 room ideas, prices from ₹2,499 and a clear surprise birthday timeline.",
+    "excerpt": "Plan balloon decoration in Jagatpura, Jaipur for a home or hotel. Read 8 room ideas, prices from ₹1,999 and a clear surprise birthday timeline.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-home-02.webp",
     "imageAlt": "Balloon decoration in Jagatpura, Jaipur",
@@ -25724,8 +25725,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Balloon Decoration in Jagatpura Jaipur | From ₹2,499",
-    "metaDescription": "Plan balloon decoration in Jagatpura, Jaipur for a home or hotel. Read 8 room ideas, prices from ₹2,499 and a clear surprise birthday timeline.",
+    "seoTitle": "Balloon Decoration in Jagatpura Jaipur | From ₹1,999",
+    "metaDescription": "Plan balloon decoration in Jagatpura, Jaipur for a home or hotel. Read 8 room ideas, prices from ₹1,999 and a clear surprise birthday timeline.",
     "keywords": [
       "balloon decoration in Jagatpura Jaipur",
       "birthday decoration Jagatpura Jaipur",
@@ -25766,7 +25767,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much does balloon decoration in Jagatpura cost?",
         "level": 2,
         "paragraphs": [
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "Send Event Wala Dost a photo of the wall you have in mind along with your rough budget. If the room has built-in cupboards, snap the picture with one door swung open so the team can judge how much clearance it needs.",
@@ -25847,7 +25848,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-jaipur-near-me",
     "title": "Balloon Decoration in Jaipur Near Me",
-    "excerpt": "Searching for balloon decoration in Jaipur near me? Check 8 service areas, prices from ₹2,499, 30–90 minute setup and how to book a visit.",
+    "excerpt": "Searching for balloon decoration in Jaipur near me? Check 8 service areas, prices from ₹1,999, 30–90 minute setup and how to book a visit.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-02.webp",
     "imageAlt": "Balloon decoration in Jaipur",
@@ -25856,7 +25857,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Jaipur Near Me | Event Wala Dost",
-    "metaDescription": "Searching for balloon decoration in Jaipur near me? Check 8 service areas, prices from ₹2,499, 30–90 minute setup and how to book a visit.",
+    "metaDescription": "Searching for balloon decoration in Jaipur near me? Check 8 service areas, prices from ₹1,999, 30–90 minute setup and how to book a visit.",
     "keywords": [
       "balloon decoration in Jaipur near me",
       "balloon decorator near me Jaipur",
@@ -25899,7 +25900,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost has three price tiers for balloon decoration in Jaipur:",
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "To compare quotes fairly, share the exact same room photo and message with each decorator. Ask how much wall space the arrangement will cover, which colours are available, and what that quoted figure includes at your address. Confirm the final amount before paying any advance.",
@@ -25978,7 +25979,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-jhotwara-jaipur",
     "title": "Balloon Decoration in Jhotwara, Jaipur, for a Birthday at Home",
-    "excerpt": "Plan balloon decoration in Jhotwara, Jaipur, for a home birthday. Explore 8 fun ideas for games, cake tables and photos, with prices from ₹2,499.",
+    "excerpt": "Plan balloon decoration in Jhotwara, Jaipur, for a home birthday. Explore 8 fun ideas for games, cake tables and photos, with prices from ₹1,999.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-birthday-04.webp",
     "imageAlt": "Birthday balloon decoration at home in Jhotwara, Jaipur",
@@ -25986,8 +25987,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Balloon Decoration in Jhotwara Jaipur | From ₹2,499",
-    "metaDescription": "Plan balloon decoration in Jhotwara, Jaipur, for a home birthday. Explore 8 fun ideas for games, cake tables and photos, with prices from ₹2,499.",
+    "seoTitle": "Balloon Decoration in Jhotwara Jaipur | From ₹1,999",
+    "metaDescription": "Plan balloon decoration in Jhotwara, Jaipur, for a home birthday. Explore 8 fun ideas for games, cake tables and photos, with prices from ₹1,999.",
     "keywords": [
       "balloon decoration in Jhotwara Jaipur",
       "birthday decoration Jhotwara Jaipur",
@@ -26038,7 +26039,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does balloon decoration in Jhotwara cost?",
         "level": 2,
         "paragraphs": [
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "Let Event Wala Dost know which idea caught your eye and what spending limit feels comfortable. Ask plainly what the chosen package covers on your wall and confirm the final total before booking. Personal extras such as games, drawings, paper tickets, and snacks are things you arrange at home.",
@@ -26101,7 +26102,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-pratap-nagar-jaipur",
     "title": "Balloon Decoration in Pratap Nagar, Jaipur, for a Surprise Planned Together",
-    "excerpt": "Book balloon decoration in Pratap Nagar, Jaipur, from ₹2,499. See 8 sibling surprise ideas, sample costs and tips for coordinating setup at home.",
+    "excerpt": "Book balloon decoration in Pratap Nagar, Jaipur, from ₹1,999. See 8 sibling surprise ideas, sample costs and tips for coordinating setup at home.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/ewd-blog-backdrop-04.webp",
     "imageAlt": "Balloon decoration in Pratap Nagar, Jaipur",
@@ -26110,7 +26111,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Pratap Nagar Jaipur | Event Wala Dost",
-    "metaDescription": "Book balloon decoration in Pratap Nagar, Jaipur, from ₹2,499. See 8 sibling surprise ideas, sample costs and tips for coordinating setup at home.",
+    "metaDescription": "Book balloon decoration in Pratap Nagar, Jaipur, from ₹1,999. See 8 sibling surprise ideas, sample costs and tips for coordinating setup at home.",
     "keywords": [
       "balloon decoration in Pratap Nagar Jaipur",
       "anniversary decoration Pratap Nagar Jaipur",
@@ -26161,7 +26162,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three price options for balloon decoration:",
-          "Silver costs ₹2,499 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
+          "Silver costs ₹1,999 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
           "Work out upfront what each sibling plans to pitch in before choosing colours or wall size. Three siblings putting in ₹2,000 each gives ₹6,000 total — picking Gold leaves ₹1,001 remaining for other celebration plans.",
           "Ask clearly what the quoted price covers on your chosen wall. Put the agreed colours, date, and final total into one short message you can forward to the whole family, and keep family prints or handwritten cards ready at home ahead of setup.",
           "Setup at homes and hotels takes 30–90 minutes. Confirm when the room is free before locking a slot. Payment is split evenly: 50% in advance, with the remaining half due once setup finishes.",
@@ -26223,7 +26224,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-raja-park-jaipur",
     "title": "Balloon Decoration in Raja Park, Jaipur, for a Family Get-Together",
-    "excerpt": "Hosting a family lunch or birthday in Raja Park, Jaipur? Try 8 balloon ideas for shared living rooms, seated photo tips, and prices from ₹2,499.",
+    "excerpt": "Hosting a family lunch or birthday in Raja Park, Jaipur? Try 8 balloon ideas for shared living rooms, seated photo tips, and prices from ₹1,999.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-08.webp",
     "imageAlt": "Balloon decoration in Raja Park, Jaipur",
@@ -26232,7 +26233,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Raja Park Jaipur | Event Wala Dost",
-    "metaDescription": "Hosting a family lunch or birthday in Raja Park, Jaipur? Try 8 balloon ideas for shared living rooms, seated photo tips, and prices from ₹2,499.",
+    "metaDescription": "Hosting a family lunch or birthday in Raja Park, Jaipur? Try 8 balloon ideas for shared living rooms, seated photo tips, and prices from ₹1,999.",
     "keywords": [
       "balloon decoration in Raja Park Jaipur",
       "birthday decoration Raja Park Jaipur",
@@ -26283,7 +26284,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear pricing options for balloon decoration:",
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "Working within a fixed amount for the whole lunch? Total up food and cake first, then share what remains for balloons so the team can explain plainly how much of the wall fits within that budget.",
@@ -26347,7 +26348,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-sodala-jaipur",
     "title": "Balloon Decoration in Sodala, Jaipur, for an Anniversary Surprise",
-    "excerpt": "Plan an anniversary in Sodala, Jaipur, with 8 balloon ideas for homes or hotels. Check prices from ₹2,499, setup time and practical surprise timing.",
+    "excerpt": "Plan an anniversary in Sodala, Jaipur, with 8 balloon ideas for homes or hotels. Check prices from ₹1,999, setup time and practical surprise timing.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/anniversary-balloon-decoration-jaipur.webp",
     "imageAlt": "Anniversary balloon decoration surprise in Sodala, Jaipur by Event Wala Dost",
@@ -26356,7 +26357,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Sodala Jaipur | Event Wala Dost",
-    "metaDescription": "Plan an anniversary in Sodala, Jaipur, with 8 balloon ideas for homes or hotels. Check prices from ₹2,499, setup time and practical surprise timing.",
+    "metaDescription": "Plan an anniversary in Sodala, Jaipur, with 8 balloon ideas for homes or hotels. Check prices from ₹1,999, setup time and practical surprise timing.",
     "keywords": [
       "balloon decoration in Sodala Jaipur",
       "anniversary decoration Sodala Jaipur",
@@ -26407,7 +26408,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Anniversary balloon decoration prices in Sodala",
         "level": 2,
         "paragraphs": [
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "Share a clear photo of your room and explain which part of your plan you want the team to set up. Ask plainly what balloon layout fits your spending limit and confirm the final total before booking. Personal keepsakes, handwritten notes, and gifts are items you bring yourself.",
@@ -26470,7 +26471,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-in-tonk-road-jaipur",
     "title": "Balloon Decoration on Tonk Road, Jaipur, for an Evening Surprise",
-    "excerpt": "Planning an after-work birthday or anniversary on Tonk Road, Jaipur? Try 8 evening balloon ideas, a sample timeline, and prices starting at ₹2,499.",
+    "excerpt": "Planning an after-work birthday or anniversary on Tonk Road, Jaipur? Try 8 evening balloon ideas, a sample timeline, and prices starting at ₹1,999.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-07.webp",
     "imageAlt": "Balloon decoration on Tonk Road, Jaipur",
@@ -26479,7 +26480,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Tonk Road Jaipur | Event Wala Dost",
-    "metaDescription": "Planning an after-work birthday or anniversary on Tonk Road, Jaipur? Try 8 evening balloon ideas, a sample timeline, and prices starting at ₹2,499.",
+    "metaDescription": "Planning an after-work birthday or anniversary on Tonk Road, Jaipur? Try 8 evening balloon ideas, a sample timeline, and prices starting at ₹1,999.",
     "keywords": [
       "balloon decoration on Tonk Road Jaipur",
       "balloon decoration in Tonk Road Jaipur",
@@ -26531,7 +26532,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost has three clear pricing options for balloon decoration:",
-          "Silver at ₹2,499",
+          "Silver at ₹1,999",
           "Gold at ₹4,999",
           "Luxury at ₹9,999+",
           "If friends are splitting costs, lock a shared limit before forwarding design photos. Five friends contributing ₹1,000 each pool ₹5,000 — Gold fits right inside with ₹1 to spare.",
@@ -26595,7 +26596,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-decoration-in-jaipur",
     "title": "Birthday Decoration in Jaipur for Kids, Friends and Family",
-    "excerpt": "Explore 8 simple birthday balloon ideas for kids and adults in Jaipur. Home or hotel setup from ₹2,499, finished in 30–90 minutes.",
+    "excerpt": "Explore 8 simple birthday balloon ideas for kids and adults in Jaipur. Home or hotel setup from ₹1,999, finished in 30–90 minutes.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-06.webp",
     "imageAlt": "Birthday balloon decoration in Jaipur",
@@ -26603,8 +26604,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Birthday Decoration in Jaipur from ₹2,499 | Event Wala Dost",
-    "metaDescription": "Explore 8 simple birthday balloon ideas for kids and adults in Jaipur. Home or hotel setup from ₹2,499, finished in 30–90 minutes.",
+    "seoTitle": "Birthday Decoration in Jaipur from ₹1,999 | Event Wala Dost",
+    "metaDescription": "Explore 8 simple birthday balloon ideas for kids and adults in Jaipur. Home or hotel setup from ₹1,999, finished in 30–90 minutes.",
     "keywords": [
       "birthday decoration in Jaipur",
       "birthday balloon decoration Jaipur",
@@ -26645,7 +26646,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Birthday decoration prices in Jaipur",
         "level": 2,
         "paragraphs": [
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "When speaking with Event Wala Dost, mention which moment of the birthday matters most to you. Some families only want the cake corner dressed cleanly for photographs and prefer to leave the rest of the room plain.",
@@ -26717,7 +26718,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-decoration-in-jaipur-price-list",
     "title": "Birthday Decoration in Jaipur Price List",
-    "excerpt": "Check the birthday decoration in Jaipur price list: Silver ₹2,499, Gold ₹4,999, Luxury ₹9,999+, 50% advance splits, budgets and 8 room ideas.",
+    "excerpt": "Check the birthday decoration in Jaipur price list: Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+, 50% advance splits, budgets and 8 room ideas.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-03.webp",
     "imageAlt": "Birthday balloon decoration packages in Jaipur",
@@ -26725,8 +26726,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Birthday Decoration in Jaipur Price List | From ₹2,499",
-    "metaDescription": "Check the birthday decoration in Jaipur price list: Silver ₹2,499, Gold ₹4,999, Luxury ₹9,999+, 50% advance splits, budgets and 8 room ideas.",
+    "seoTitle": "Birthday Decoration in Jaipur Price List | From ₹1,999",
+    "metaDescription": "Check the birthday decoration in Jaipur price list: Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+, 50% advance splits, budgets and 8 room ideas.",
     "keywords": [
       "birthday decoration in Jaipur price list",
       "birthday decoration cost Jaipur",
@@ -26735,15 +26736,15 @@ export const blogPosts: BlogPost[] = [
       "birthday package advance payment Jaipur",
       "Event Wala Dost Jaipur"
     ],
-    "introduction": "How much should you keep aside for birthday balloons when you are also paying for cake and snacks? A practical place to begin is the decoration price itself — once that is fixed, you know what remains for the rest of the day. At Event Wala Dost, birthday decoration in Jaipur starts at ₹2,499. Our team visits your home or hotel to put the balloons up. Below is the complete birthday decoration in Jaipur price list, what the 50% advance works out to, sample budgets, and eight ways to stay comfortable with your spending.",
+    "introduction": "How much should you keep aside for birthday balloons when you are also paying for cake and snacks? A practical place to begin is the decoration price itself — once that is fixed, you know what remains for the rest of the day. At Event Wala Dost, birthday decoration in Jaipur starts at ₹1,999. Our team visits your home or hotel to put the balloons up. Below is the complete birthday decoration in Jaipur price list, what the 50% advance works out to, sample budgets, and eight ways to stay comfortable with your spending.",
     "contentSections": [
       {
         "id": "birthday-decoration-prices-and-advance-payments",
         "heading": "Birthday decoration prices and advance payments",
         "level": 2,
         "paragraphs": [
-          "Silver — ₹2,499: Half of this price is ₹999.50, paid in advance to hold the booking. The remaining ₹999.50 is due once the setup is complete.",
-          "Gold — ₹4,999: The 50% advance here comes to ₹2,499.50. You pay that amount to confirm and the other ₹2,499.50 after the work is finished.",
+          "Silver — ₹1,999: Half of this price is ₹999.50, paid in advance to hold the booking. The remaining ₹999.50 is due once the setup is complete.",
+          "Gold — ₹4,999: The 50% advance here comes to ₹1,999.50. You pay that amount to confirm and the other ₹1,999.50 after the work is finished.",
           "Luxury — ₹9,999+: At the starting price of ₹9,999, each half equals ₹4,999.50. If your agreed quote is higher than ₹9,999, work out the 50% advance from that final total."
         ]
       },
@@ -26777,7 +26778,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Three ways to work out your birthday budget",
         "level": 2,
         "paragraphs": [
-          "Suppose your total birthday budget at home is ₹4,000. Setting aside ₹2,499 for Silver leaves ₹2,001 for food and cake — write down what you expect to spend before locking in your guest count.",
+          "Suppose your total birthday budget at home is ₹4,000. Setting aside ₹1,999 for Silver leaves ₹2,001 for food and cake — write down what you expect to spend before locking in your guest count.",
           "If your budget is ₹8,000, picking Gold at ₹4,999 leaves ₹3,001. Take out a ₹1,200 cake you have already ordered and you still have ₹1,801 remaining for everything else.",
           "With a ₹15,000 total budget, a Luxury setup quoted at ₹9,999 leaves ₹5,001. If the final agreed quote reaches ₹11,000, the remaining amount drops to ₹4,000. Treat these purely as sample numbers — your actual cake, food, and room costs depend on what you choose to arrange."
         ]
@@ -26796,7 +26797,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "Is ₹2,000 enough for birthday decoration in Jaipur?",
-        "answer": "Yes. Silver sits at ₹2,499, which fits comfortably inside a ₹2,000 decoration budget. Tell the team your exact limit and double-check that your chosen layout stays within it."
+        "answer": "Yes. Silver sits at ₹1,999, which fits comfortably inside a ₹2,000 decoration budget. Tell the team your exact limit and double-check that your chosen layout stays within it."
       },
       {
         "question": "What does the plus sign after ₹9,999 mean?",
@@ -26908,7 +26909,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For reference, Event Wala Dost lists these prices for balloon decoration at homes and hotels in Jaipur:",
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "For an office or hotel gathering, ask Event Wala Dost whether the team can take on your specific event. Share the exact address, building access rules, and available setup window, and ask for a written quote before sending numbers forward for internal approval.",
@@ -27033,7 +27034,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For reference, Event Wala Dost lists these prices for balloon decoration at homes and hotels in Jaipur:",
-          "Silver costs ₹2,499 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
+          "Silver costs ₹1,999 and Gold costs ₹4,999. The Luxury price is ₹9,999+.",
           "Ask whether Event Wala Dost can set up balloons for your haldi at your specific address. Share the seating plan, outfit shades, and a wide photo of the wall, and get a confirmed balloon quote before adding it into your overall ceremony budget.",
           "Write down any flowers, stools, fabric, bowls, and ceremony items your family plans to arrange separately. Clarify plainly what the balloon quote covers so two relatives do not accidentally purchase the very same item twice.",
           "For home and hotel bookings, setup takes 30–90 minutes. Confirm when the room is free before fixing your slot. Payment splits evenly: 50% in advance, with the remaining half due once setup finishes.",
@@ -27095,7 +27096,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "kids-birthday-decoration-in-jaipur",
     "title": "Kids Birthday Decoration in Jaipur That Starts With Your Child’s Ideas",
-    "excerpt": "Plan kids birthday decoration in Jaipur with 8 fun balloon ideas built around your child’s drawings and games. Prices from ₹2,499 and 30–90 minute setup.",
+    "excerpt": "Plan kids birthday decoration in Jaipur with 8 fun balloon ideas built around your child’s drawings and games. Prices from ₹1,999 and 30–90 minute setup.",
     "category": "Jaipur Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-05.webp",
     "imageAlt": "Kids birthday balloon decoration in Jaipur",
@@ -27103,8 +27104,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Kids Birthday Decoration in Jaipur | From ₹2,499",
-    "metaDescription": "Plan kids birthday decoration in Jaipur with 8 fun balloon ideas built around your child’s drawings and games. Prices from ₹2,499 and 30–90 minute setup.",
+    "seoTitle": "Kids Birthday Decoration in Jaipur | From ₹1,999",
+    "metaDescription": "Plan kids birthday decoration in Jaipur with 8 fun balloon ideas built around your child’s drawings and games. Prices from ₹1,999 and 30–90 minute setup.",
     "keywords": [
       "kids birthday decoration in Jaipur",
       "children birthday balloon decoration Jaipur",
@@ -27157,7 +27158,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three price options for balloon decoration:",
-          "Silver at ₹2,499",
+          "Silver at ₹1,999",
           "Gold at ₹4,999",
           "Luxury at ₹9,999+",
           "If you already set ₹5,000 aside for decoration, ask how Gold looks behind your specific cake table. Looking to spend less? Ask how Silver pairs nicely with the drawings your child plans to hang beside it.",
@@ -27282,7 +27283,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For reference, Event Wala Dost lists these prices for balloon decoration at homes and hotels in Jaipur:",
-          "Silver at ₹2,499",
+          "Silver at ₹1,999",
           "Gold at ₹4,999",
           "Luxury at ₹9,999+",
           "Share a wide photo of the main chair and mention clearly that you are organising a mehndi. Ask Event Wala Dost whether the team can decorate your chosen area with balloons. Get a price covering the main seating wall first, then ask separately if considering a second wall.",
@@ -27346,7 +27347,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "party-decoration-in-jaipur",
     "title": "Party Decoration in Jaipur for a Get-Together at Home or in a Hotel",
-    "excerpt": "Plan party decoration in Jaipur with 8 balloon ideas for birthdays, anniversaries and baby showers. Prices from ₹2,499 and 30–90 minute setup.",
+    "excerpt": "Plan party decoration in Jaipur with 8 balloon ideas for birthdays, anniversaries and baby showers. Prices from ₹1,999 and 30–90 minute setup.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-05.webp",
     "imageAlt": "Party balloon decoration in Jaipur",
@@ -27354,8 +27355,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Party Decoration in Jaipur for Homes & Hotels | From ₹2,499",
-    "metaDescription": "Plan party decoration in Jaipur with 8 balloon ideas for birthdays, anniversaries and baby showers. Prices from ₹2,499 and 30–90 minute setup.",
+    "seoTitle": "Party Decoration in Jaipur for Homes & Hotels | From ₹1,999",
+    "metaDescription": "Plan party decoration in Jaipur with 8 balloon ideas for birthdays, anniversaries and baby showers. Prices from ₹1,999 and 30–90 minute setup.",
     "keywords": [
       "party decoration in Jaipur",
       "home party balloon decoration Jaipur",
@@ -27398,7 +27399,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost has three clear pricing options:",
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "Pick the main wall or corner you want dressed first. If you are thinking of placing balloons in two separate areas, ask for a quote that plainly includes both so you can compare it against sticking to just one main wall.",
@@ -27473,7 +27474,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "proposal-decoration-in-jaipur",
     "title": "Proposal Decoration in Jaipur for a Surprise at Home or in a Hotel",
-    "excerpt": "Planning a proposal at home or in a Jaipur hotel? Read 8 simple balloon decoration ideas, check prices from ₹2,499, and time the surprise well.",
+    "excerpt": "Planning a proposal at home or in a Jaipur hotel? Read 8 simple balloon decoration ideas, check prices from ₹1,999, and time the surprise well.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/room-balloon-decoration-jaipur.webp",
     "imageAlt": "Proposal room balloon decoration with red balloons in Jaipur by Event Wala Dost",
@@ -27481,8 +27482,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Proposal Decoration in Jaipur from ₹2,499 | Event Wala Dost",
-    "metaDescription": "Planning a proposal at home or in a Jaipur hotel? Read 8 simple balloon decoration ideas, check prices from ₹2,499, and time the surprise well.",
+    "seoTitle": "Proposal Decoration in Jaipur from ₹1,999 | Event Wala Dost",
+    "metaDescription": "Planning a proposal at home or in a Jaipur hotel? Read 8 simple balloon decoration ideas, check prices from ₹1,999, and time the surprise well.",
     "keywords": [
       "proposal decoration in Jaipur",
       "romantic proposal room decoration Jaipur",
@@ -27514,7 +27515,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost has three price options for proposal decoration:",
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "Begin with whatever amount feels comfortable to spend. If you have around ₹5,000 in mind, for instance, ask the team what the Gold option looks like on your specific wall. Take a quick photo from the doorway so the team can see the furniture and the floor space around it clearly.",
@@ -27656,7 +27657,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For reference, Event Wala Dost lists these prices for balloon decoration at homes and hotels in Jaipur:",
-          "Silver — ₹2,499",
+          "Silver — ₹1,999",
           "Gold — ₹4,999",
           "Luxury — ₹9,999+",
           "An outdoor quote depends on what the team can set up safely at your terrace. Send a wide shot of the open terrace, a closer view of the sheltered wall, and one picture of your indoor fallback room. Ask plainly which layout works best and confirm the final total for that choice.",
@@ -27720,7 +27721,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "welcome-baby-decoration-in-jaipur",
     "title": "Welcome Baby Decoration in Jaipur for Your Baby’s First Day Home",
-    "excerpt": "Plan a welcome baby decoration in Jaipur with 8 simple home balloon ideas, prices from ₹2,499, and timing tips around the family’s arrival.",
+    "excerpt": "Plan a welcome baby decoration in Jaipur with 8 simple home balloon ideas, prices from ₹1,999, and timing tips around the family’s arrival.",
     "category": "Jaipur Baby Celebrations",
     "featuredImage": "/images/blog/welcome-baby-balloon-decoration-jaipur.webp",
     "imageAlt": "Welcome baby balloon decoration at home in Jaipur by Event Wala Dost",
@@ -27728,8 +27729,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Welcome Baby Decoration in Jaipur from ₹2,499 | Event Wala Dost",
-    "metaDescription": "Plan a welcome baby decoration in Jaipur with 8 simple home balloon ideas, prices from ₹2,499, and timing tips around the family’s arrival.",
+    "seoTitle": "Welcome Baby Decoration in Jaipur from ₹1,999 | Event Wala Dost",
+    "metaDescription": "Plan a welcome baby decoration in Jaipur with 8 simple home balloon ideas, prices from ₹1,999, and timing tips around the family’s arrival.",
     "keywords": [
       "welcome baby decoration in Jaipur",
       "welcome baby balloon decoration Jaipur",
@@ -27760,7 +27761,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does welcome baby decoration in Jaipur cost?",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost has three price options: Silver at ₹2,499, Gold at ₹4,999, and Luxury at ₹9,999+.",
+          "Event Wala Dost has three price options: Silver at ₹1,999, Gold at ₹4,999, and Luxury at ₹9,999+.",
           "To pick the right one, picture the photograph you want to keep. Are you framing just the parents and baby in an armchair, or a wider group with grandparents, siblings, and cousins? A plain photo of the empty room helps the team see how much wall space is actually available.",
           "Share your budget and colour preferences openly. Ask what each option covers for your room and confirm the final total before booking, particularly if you are considering Luxury. If you want to add family drawings or a nickname card, prepare those yourself ahead of time."
         ]
@@ -33971,7 +33972,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance to confirm your booking, with the rest paid after work is done. Rs 9,999+ for Luxury is a starting rate, so check which parts of your chosen photo fit the package and confirm the final total beforehand.",
@@ -34079,7 +34080,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost works on a 50% advance, with the rest paid after work is finished. Ask for the final amount for your room and a clear list of what is included, because a package name alone leaves room for different expectations.",
@@ -34187,7 +34188,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is done. Because Rs 9,999+ for Luxury is a starting price, confirm which elements of your reference photo fit your package and get the final total before paying.",
@@ -34295,7 +34296,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance, and you pay the rest after work is completed. Use these three tiers to plan your budget, and check the exact layout and total with the team beforehand, especially if you are considering Luxury.",
@@ -34403,7 +34404,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Booking with Event Wala Dost requires a 50% advance, with the remaining balance paid after the work is done. Treat the 12 ideas above as starting points to talk through, and confirm the exact colours, size, and shape covered by your chosen package before making a payment.",
@@ -34511,7 +34512,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Rs 9,999+ for Luxury is a starting rate, so check which elements of your chosen photo fit your package and lock in the final amount beforehand.",
@@ -34619,7 +34620,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the remaining half paid after work is finished. Use these three tiers to fix your budget, and confirm the exact design and final total with the team beforehand, especially for Luxury.",
@@ -34685,7 +34686,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "baby-shower-decoration-price-in-bangalore",
     "title": "Baby Shower Decoration Price in Bangalore | Budget Guide",
-    "excerpt": "Check baby shower decoration prices in Bangalore, from Silver at Rs 2,499 to Luxury at Rs 9,999+. Explore 12 themes and plan setup around the main seat.",
+    "excerpt": "Check baby shower decoration prices in Bangalore, from Silver at Rs 1,999 to Luxury at Rs 9,999+. Explore 12 themes and plan setup around the main seat.",
     "category": "Bangalore Baby Celebrations",
     "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
     "imageAlt": "Baby shower balloon decoration in Bangalore",
@@ -34694,7 +34695,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Baby Shower Decoration Price in Bangalore | Budget Guide",
-    "metaDescription": "Check baby shower decoration prices in Bangalore, from Silver at Rs 2,499 to Luxury at Rs 9,999+. Explore 12 themes and plan setup around the main seat.",
+    "metaDescription": "Check baby shower decoration prices in Bangalore, from Silver at Rs 1,999 to Luxury at Rs 9,999+. Explore 12 themes and plan setup around the main seat.",
     "keywords": [
       "baby shower decoration price in bangalore",
       "baby shower decoration Bangalore",
@@ -34708,7 +34709,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance to confirm the slot, with the rest paid after work is completed. Keep in mind that Rs 9,999+ for Luxury is a starting figure—always check which parts of your reference photo fit your chosen package and confirm the final total before booking."
@@ -34835,7 +34836,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Rs 9,999+ for Luxury is a starting rate, so check which elements of your chosen photo fit your package and get the final figure confirmed upfront.",
@@ -34943,7 +34944,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the remaining balance paid after work is finished. Pick the section of the wall that matters most to you and confirm clearly what fits your agreed tier, remembering that Rs 9,999+ for Luxury is a starting rate.",
@@ -35055,7 +35056,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost works on a 50% advance, with the rest paid after work is completed. Focus on the part of the design you care about most and verify it against your agreed quote, remembering that Rs 9,999+ for Luxury is a starting rate.",
@@ -35163,7 +35164,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance when booking, with the rest paid after work is done. Decide which part of the wall matters most and check clearly what your agreed price covers, remembering that Rs 9,999+ for Luxury is a starting rate.",
@@ -35256,7 +35257,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance to confirm your booking, with the rest paid after work is done. Because Rs 9,999+ for Luxury is a starting rate, check which parts of your reference photo fit your chosen package and lock in the final quote beforehand."
@@ -35387,7 +35388,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance when booking, with the rest paid after work is finished. Use these three tiers to fix your budget, and confirm the exact layout and total with the team upfront, especially if you are considering Luxury.",
@@ -35499,7 +35500,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Focus on the corner you care about most and check clearly what your agreed price covers, remembering that Rs 9,999+ for Luxury is a starting rate.",
@@ -35611,7 +35612,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance to confirm your booking, with the rest paid after work is finished. Treat these 12 layouts as examples to discuss, and confirm the exact colours, size, and shape covered by your chosen tier before paying.",
@@ -35723,7 +35724,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Keep in mind that Rs 9,999+ for Luxury is a starting rate, so check which elements of your chosen photo fit your package and get the final quote confirmed upfront.",
@@ -35835,7 +35836,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to set your budget, and check the exact design and final total with the team first — especially for Luxury, which is a starting rate.",
@@ -35947,7 +35948,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pay a 50% advance to Event Wala Dost when booking and settle the rest after work is done. Keep in mind Luxury is a starting rate. Check which parts of your chosen reference photo fit your selected package and get the final figure confirmed upfront.",
@@ -36059,7 +36060,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pay a 50% advance to Event Wala Dost at booking and the rest after work is finished. Pick the exact part of the design you care about most and match it against your agreed quote. Luxury starts at Rs 9,999+, depending on your final layout.",
@@ -36171,7 +36172,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance to confirm booking, with the rest paid after work is finished. Choose the exact part of the setup you care about most and match it against the confirmed price. Luxury starts at Rs 9,999+, depending on your final design.",
@@ -36283,7 +36284,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is done. Always ask for the final amount for your space along with a clear list of what is included, because a package name alone can mean different things.",
@@ -36395,7 +36396,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Ask for the final amount for your clubhouse wall along with a clear list of what it covers, since a package name alone leaves room for mixed expectations.",
@@ -36507,7 +36508,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pay a 50% advance to Event Wala Dost at booking and the rest after work is done. Use these tiers to plan your budget, and confirm your exact design and total with the team — especially if considering Luxury, since Rs 9,999+ is a starting rate.",
@@ -36600,7 +36601,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the remaining balance paid after work is complete. Pick the part of the design you care about most and match it against your agreed price. Luxury starts at Rs 9,999+, depending on your wall size and final layout."
@@ -36731,7 +36732,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pay a 50% advance to Event Wala Dost at booking and the rest after work is finished. Treat these layouts as clear starting ideas to discuss — confirm the exact colours, ring coverage, and final quote covered by your chosen package before paying.",
@@ -36820,7 +36821,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Keep in mind that Rs 9,999+ for Luxury is a starting figure. Always check which pieces of your saved photo fit your chosen package and lock the final total before confirming."
@@ -36951,7 +36952,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pay a 50% advance to Event Wala Dost at booking and the rest after work is finished. Ask for the final amount for your home space along with a clear list of what it covers, because a package name alone can mean different things.",
@@ -37059,7 +37060,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to discuss — confirm the exact colours, size, and shape covered by your chosen package before making payment.",
@@ -37167,7 +37168,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to discuss — confirm the exact colours, size, and shape covered by your chosen package before making payment.",
@@ -37249,14 +37250,14 @@ export const blogPosts: BlogPost[] = [
       "birthday balloon decoration Bangalore",
       "Event Wala Dost Bangalore"
     ],
-    "introduction": "Talking through a birthday budget at home gets way easier once the whole family can see all three package rates sitting side by side. The tricky part is matching what you picture behind the birthday cake with what each price tier realistically covers. Start with a quick written priority list before calling anyone. Write down the must-haves for your cake-cutting photo and note what you would happily skip. Keep that short list right next to the package rates while comparing options so you stay focused on what actually shows up in pictures. Take Silver at Rs 2,499 as a practical starting point. If that is the budget you want to stick to, show the team the exact patch of wall directly behind the cake table. Ask clearly what fits inside Silver on that spot before thinking about decorating extra doors or corners.",
+    "introduction": "Talking through a birthday budget at home gets way easier once the whole family can see all three package rates sitting side by side. The tricky part is matching what you picture behind the birthday cake with what each price tier realistically covers. Start with a quick written priority list before calling anyone. Write down the must-haves for your cake-cutting photo and note what you would happily skip. Keep that short list right next to the package rates while comparing options so you stay focused on what actually shows up in pictures. Take Silver at Rs 1,999 as a practical starting point. If that is the budget you want to stick to, show the team the exact patch of wall directly behind the cake table. Ask clearly what fits inside Silver on that spot before thinking about decorating extra doors or corners.",
     "contentSections": [
       {
         "id": "event-wala-dost-package-prices",
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to set your target spend, and always confirm the exact design and final total with the team — especially if you are looking at Luxury, since Rs 9,999+ is a starting rate."
@@ -37383,7 +37384,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to discuss — confirm the exact colours, size, and shape covered by your chosen package before making payment.",
@@ -37491,7 +37492,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pay a 50% advance to Event Wala Dost at booking and the rest after work is finished. Ask for the final quote for your specific space along with a clear list of what it covers, since a package name alone leaves room for mixed expectations.",
@@ -37599,7 +37600,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Ask for the final amount for your venue along with a clear list of what it covers, because a package name alone can leave room for mixed expectations.",
@@ -37707,7 +37708,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance to confirm your slot, with the rest paid after work is finished. Always ask for the final amount for your exact bedroom wall and a clear list of what is included, since a package name alone leaves room for different expectations.",
@@ -37815,7 +37816,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Always ask for the exact final quote for your setup and a clear list of what is included, because a package name alone can mean different things to different people.",
@@ -37923,7 +37924,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to plan your event budget, and confirm the exact layout and total with the team upfront, especially if you are looking at Luxury.",
@@ -38031,7 +38032,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Ask for the final amount for your space and a clear list of what is covered, because a package name alone leaves room for different expectations.",
@@ -38139,7 +38140,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to plan your spend, and check the exact design and final quote with the team upfront, especially if you are considering Luxury.",
@@ -38247,7 +38248,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Treat the 12 ideas here as starting points to talk through, and confirm the exact colours, size, and shape covered by your chosen tier before making a payment.",
@@ -38355,7 +38356,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is done. Treat these 12 layouts as ideas to discuss, and confirm the exact colours, size, and shape covered by your chosen tier before paying.",
@@ -38463,7 +38464,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Because Rs 9,999+ for Luxury is a starting rate, check which elements of your chosen photo fit your package and get the final quote confirmed beforehand.",
@@ -38571,7 +38572,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to discuss, and confirm the exact colours, size, and shape covered by your chosen tier before sending payment.",
@@ -38679,7 +38680,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to budget for the balloons",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Focus on the part of the room that matters most to your reveal and confirm clearly what fits your agreed price, keeping in mind Rs 9,999+ for Luxury is a starting rate.",
@@ -38787,7 +38788,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to fix your budget, and confirm the exact design and final quote with the team upfront, especially if you are considering Luxury.",
@@ -38895,7 +38896,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to fix your budget, and check the exact design and total with the team upfront, especially if you are considering Luxury.",
@@ -39003,7 +39004,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Treat these 12 layouts as ideas to talk through, and confirm the exact colours, size, and shape covered by your chosen tier before paying.",
@@ -39115,7 +39116,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Focus on the sheltered wall that matters most and confirm clearly what fits your agreed price, keeping in mind Rs 9,999+ for Luxury is a starting rate.",
@@ -39227,7 +39228,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Use these three tiers to fix your budget, and confirm the exact layout and total with the team upfront, especially if you are considering Luxury.",
@@ -39335,7 +39336,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does the decoration cost?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost asks for a 50% advance at booking, with the rest paid after work is finished. Decide which wall matters most to your welcome moment and confirm clearly what fits your agreed tier, keeping in mind Rs 9,999+ for Luxury is a starting rate.",
@@ -39443,7 +39444,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost takes a 50% advance at booking, with the rest paid after work is finished. Always ask for the exact final amount for your space and a clear list of what is covered, because a package name alone leaves room for different expectations.",
@@ -39571,7 +39572,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps package rates simple in Pune so you can settle your budget first before locking a design:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury rate as a starting point. Share your wall measurements and confirm every included detail so the final quote is clear upfront.",
@@ -39699,7 +39700,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward packages in Pune so you can set your budget before picking a design:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means it is a starting rate. Confirm the size, colours, and exact work included in your package before booking.",
@@ -39827,7 +39828,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package options in Pune so families can settle a budget before picking a layout:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting rate. Check which parts of your chosen design are covered and confirm the full amount before paying anything.",
@@ -39955,7 +39956,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start by deciding your comfort budget for the bedside wall. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means it is a starting rate. Confirm the measurements, shades, and exact inclusions before booking.",
@@ -40083,7 +40084,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your shortlisted reference photo handy while comparing rates. Event Wala Dost offers three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign next to Luxury means it is a starting rate. Confirm the exact size, shades, and inclusions covered by your choice before booking.",
@@ -40211,7 +40212,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start by deciding how much you want to spend around the mother's armchair. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which parts of your chosen layout are included and confirm the exact total before booking.",
@@ -40339,7 +40340,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide your comfort budget for the parents' seating backdrop first. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting rate. Share your exact wall measurements and agree on every detail included in the final price before booking.",
@@ -40405,7 +40406,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "baby-shower-decoration-price-in-pune",
     "title": "Baby Shower Decoration Price in Pune",
-    "excerpt": "Baby Shower Decoration Price in Pune with Silver at Rs 2,499, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
+    "excerpt": "Baby Shower Decoration Price in Pune with Silver at Rs 1,999, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
     "category": "Pune Baby Celebrations",
     "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
     "imageAlt": "Baby shower balloon decoration in Pune",
@@ -40414,7 +40415,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Baby Shower Decoration Price in Pune",
-    "metaDescription": "Baby Shower Decoration Price in Pune with Silver at Rs 2,499, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
+    "metaDescription": "Baby Shower Decoration Price in Pune with Silver at Rs 1,999, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
     "keywords": [
       "baby shower decoration price in pune",
       "baby shower decoration Pune",
@@ -40467,7 +40468,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three clear packages in Pune so you can pick a budget comfort zone before choosing a specific wall shape:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask clearly which parts of your idea are covered and confirm the full quote before paying.",
@@ -40595,7 +40596,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your chosen reference photo ready when checking prices. Event Wala Dost offers three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting rate. Share your exact opening measurements and confirm every included detail before booking.",
@@ -40723,7 +40724,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start by deciding how much you want to spend on your widest clear wall. Event Wala Dost lists three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which parts of your idea are covered and confirm the full total before paying.",
@@ -40855,7 +40856,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide your comfort budget for the sofa wall first. Event Wala Dost offers three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting rate. Share your sofa wall measurements and agree on every included detail before confirming.",
@@ -40983,7 +40984,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your preferred reference photo handy while comparing packages. Event Wala Dost lists three clear rates in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which parts of your idea are covered and confirm the complete total before booking.",
@@ -41115,7 +41116,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start by deciding your budget for the wall beside the shelves. Event Wala Dost lists three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which parts of your idea are covered and confirm the full total before paying.",
@@ -41247,7 +41248,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package options in Pune so you can set your budget before locking a design:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means it is a starting rate. Confirm the size, colours, and exact work covered before booking.",
@@ -41379,7 +41380,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your chosen reference photo handy while comparing options. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting rate. Share your exact wall measurements and agree on every included detail before booking.",
@@ -41511,7 +41512,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide your budget for the lounge wall before choosing a specific shape. Event Wala Dost offers three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means it is a starting rate. Confirm the dimensions, colour mix, and exact inclusions before locking your booking.",
@@ -41643,7 +41644,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward packages in Pune so you can pick your budget before settling on a specific design:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which parts of your idea are covered and confirm the full total before paying.",
@@ -41775,7 +41776,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start by deciding your budget for the lunch table wall. Event Wala Dost offers three packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means Rs 9,999+ is a starting price. Confirm the exact width, shades, and work included in your option before booking.",
@@ -41907,7 +41908,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep a photo of your seating wall and your preferred idea ready when comparing packages for your Kothrud family day. Event Wala Dost lists three packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price rather than a fixed total. Check which details of your idea are covered and confirm the full amount before booking.",
@@ -42039,7 +42040,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep a quick photo of your back wall and favourite layout handy when checking budgets for your Magarpatta gathering. Event Wala Dost offers three packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means Rs 9,999+ is the starting price. Confirm the width, colours, and exact work covered in your choice before booking.",
@@ -42171,7 +42172,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your chosen layout picture handy while planning your budget. Event Wala Dost lists three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat Luxury as a starting price. Share your wall measurements and agree clearly on every detail included in the final amount.",
@@ -42303,7 +42304,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep a photo of your main wall and favourite layout handy when checking packages for your family celebration. Event Wala Dost offers three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price rather than a fixed total. Confirm which parts of your chosen idea are covered and agree on the full price before booking.",
@@ -42435,7 +42436,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear packages in Pune, making it easy to decide your brunch budget before locking a design:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price rather than a fixed total. Confirm which details of your design are covered and agree on the full amount beforehand.",
@@ -42567,7 +42568,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep a photo of your hall's short wall and your favourite outline handy when checking budgets for a Wakad society party. Event Wala Dost lists three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means Rs 9,999+ is a starting price. Confirm the exact size, shades, and work included before booking.",
@@ -42637,7 +42638,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-price-in-pune",
     "title": "Balloon Decoration Price in Pune",
-    "excerpt": "Balloon Decoration Price in Pune with Silver at Rs 2,499, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
+    "excerpt": "Balloon Decoration Price in Pune with Silver at Rs 1,999, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
     "category": "Pune Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-05.webp",
     "imageAlt": "Balloon decoration packages and setups in Pune",
@@ -42646,7 +42647,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration Price in Pune | A Package Guide",
-    "metaDescription": "Balloon Decoration Price in Pune with Silver at Rs 2,499, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
+    "metaDescription": "Balloon Decoration Price in Pune with Silver at Rs 1,999, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
     "keywords": [
       "balloon decoration price in pune",
       "balloon decoration in Pune",
@@ -42699,7 +42700,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start by deciding how much you want to spend on your feature wall. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means Rs 9,999+ is a starting price. Confirm exact dimensions, colours, and every detail included in your chosen option before paying.",
@@ -42831,7 +42832,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your chosen ring reference picture ready when comparing budgets. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat Luxury as a starting price. Share your space measurements and confirm every detail covered in the final quote before paying.",
@@ -42959,7 +42960,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start by deciding how much you want to spend on your main display. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price rather than a fixed total. Confirm which parts of your layout are covered and lock the full price before booking.",
@@ -43091,7 +43092,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep a quick photo of your sofa wall and chosen outline handy when comparing options for a home birthday. Event Wala Dost lists three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat Luxury as a starting price. Share your wall measurements and confirm every detail covered in your quote before booking.",
@@ -43219,7 +43220,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward packages in Pune, making it easy to settle your budget before picking a specific layout:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means Rs 9,999+ is a starting price. Confirm exact dimensions, colours, and included work before booking.",
@@ -43347,7 +43348,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start by deciding your budget for her photo corner. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat Luxury as a starting price rather than a fixed total. Share your wall measurements and confirm every detail covered in the final quote.",
@@ -43413,7 +43414,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-decoration-in-pune-price-list",
     "title": "Birthday Decoration in Pune Price List",
-    "excerpt": "Birthday Decoration in Pune Price List with Silver at Rs 2,499, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
+    "excerpt": "Birthday Decoration in Pune Price List with Silver at Rs 1,999, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
     "category": "Pune Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-01.webp",
     "imageAlt": "Birthday balloon decoration packages in Pune",
@@ -43422,7 +43423,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Decoration in Pune Price List | Compare Three Packages",
-    "metaDescription": "Birthday Decoration in Pune Price List with Silver at Rs 2,499, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
+    "metaDescription": "Birthday Decoration in Pune Price List with Silver at Rs 1,999, Gold at Rs 4,999 and Luxury at Rs 9,999+. Compare 14 ideas and booking terms.",
     "keywords": [
       "birthday decoration in pune price list",
       "birthday decoration Pune",
@@ -43475,7 +43476,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing straightforward with three packages in Pune, so you can match your budget cleanly before choosing a layout:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat Luxury as a starting price. Share your wall measurements and agree on every detail covered in the final price before paying.",
@@ -43603,7 +43604,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three clear packages in Pune so you can settle your birthday budget before locking a design:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means Rs 9,999+ is a starting price. Confirm exact dimensions, shades, and work covered in your choice before booking.",
@@ -43731,7 +43732,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep a photo of your cake-cutting wall and favourite outline ready when comparing options. Event Wala Dost lists three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price rather than a flat ceiling. Check which details of your layout are covered and confirm the total amount before booking.",
@@ -43859,7 +43860,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear packages in Pune, making it easy to plan your hall budget before locking a design:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means Rs 9,999+ is a starting price. Confirm exact dimensions, colours, and included work before paying.",
@@ -43987,7 +43988,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your chosen reference picture ready while comparing budgets. Here are the package prices from Event Wala Dost:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Confirm which elements of your layout are covered and lock the exact total before booking.",
@@ -44115,7 +44116,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide how much you want to spend on the open boot before picking a dense design. Event Wala Dost lists three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which parts of your chosen idea are covered and confirm the final cost before locking your slot.",
@@ -44243,7 +44244,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide your budget for the team photo area before locking a full wall layout. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which parts of your chosen layout are included and confirm the exact total before submitting for office approval.",
@@ -44371,7 +44372,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your chosen reference picture handy while comparing packages. Here are the package prices from Event Wala Dost:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Confirm which elements of your layout are covered and agree on the full rate before booking.",
@@ -44499,7 +44500,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your chosen layout picture handy while comparing packages. Here are the package prices from Event Wala Dost:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting point. Share your wall measurements and confirm every included detail in the final quote before booking.",
@@ -44627,7 +44628,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Pune package prices from Event Wala Dost to set your hotel room budget before picking a heavy layout:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which parts of your chosen idea are included and lock the exact figure before booking.",
@@ -44755,7 +44756,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Check these package rates from Event Wala Dost in Pune to fix your party budget before selecting a big wall design:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means pricing starts there. Confirm the exact wall width, colour list, and included items before booking.",
@@ -44883,7 +44884,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Pune package options from Event Wala Dost to set your mehndi budget before locking a full backdrop:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury rate as a starting point. Share your wall measurements and agree on exact inclusions before booking.",
@@ -45011,7 +45012,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide how much you want to spend on your gathering area before picking a full-wall design. Event Wala Dost offers three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting price. Share your wall measurements and confirm every included detail in the final quote.",
@@ -45139,7 +45140,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Pune package options from Event Wala Dost to set your budget before choosing a detailed shape:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting point. Share your room dimensions and confirm every included element before booking.",
@@ -45267,7 +45268,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide how much you want to spend on your reading corner before choosing a fuller layout. Event Wala Dost lists three straightforward packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting price. Share wall measurements and agree on exact inclusions before locking your booking.",
@@ -45395,7 +45396,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Pune package prices from Event Wala Dost to set your surprise budget before finalizing a layout:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which elements of your layout are covered and confirm the full rate before booking.",
@@ -45523,7 +45524,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep a reference photo ready while checking packages so your quote fits a compact room. Here are the package prices from Event Wala Dost:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means pricing starts there. Confirm wall width, colours, and exact scope before booking.",
@@ -45655,7 +45656,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide your budget for the sheltered terrace wall before settling on a larger layout. Event Wala Dost offers three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Confirm which parts of your chosen layout are included and agree on the full amount before locking your date.",
@@ -45787,7 +45788,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Keep your chosen layout picture handy while comparing options. Here are the package prices from Event Wala Dost:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "The plus sign on Luxury means pricing starts there. Confirm wall width, colours, and exact work covered before booking.",
@@ -45915,7 +45916,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Pune package options from Event Wala Dost to set your homecoming budget before picking a fuller layout:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Luxury is a starting price. Ask which elements of your chosen layout are included and confirm the exact total before booking.",
@@ -46043,7 +46044,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Decide your budget for the parents' seating corner before finalizing a larger design. Event Wala Dost offers three clear packages in Pune:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat the Luxury figure as a starting price. Share your wall measurements and agree on exact inclusions before booking.",
@@ -46153,7 +46154,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three clear packages in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these ideas as a starting point when speaking to the team. Confirm the exact colours, wall width, and final shape covered under your chosen tier before paying anything.",
@@ -46264,7 +46265,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package tiers in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share your chosen idea with the team along with a room photo and rough wall width. Ask clearly what your quote covers, especially if you combine touches from two different designs.",
@@ -46375,7 +46376,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three package prices for Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick your favourite idea and tell the team which part matters most if your dining wall needs a smaller layout. Confirm which package covers that version and lock in the final amount before booking.",
@@ -46486,7 +46487,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward package prices in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share one chosen layout with the team along with a room photo and rough wall width. Ask clearly what the quote covers, especially when combining touches from two different designs.",
@@ -46596,7 +46597,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Event Wala Dost prices to plan your Chandigarh room setup:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick your favourite idea and tell the team which section you want to keep if your bedroom wall calls for a compact layout. Ask which package fits that version and confirm the exact total before booking.",
@@ -46706,7 +46707,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a Chandigarh baby shower, compare these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share one chosen design with the team along with a room photo and rough wall width. Ask clearly what your quote covers, particularly if you combine details from two different ideas.",
@@ -46817,7 +46818,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward packages in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section you want to keep if your living room needs a smaller version. Ask which package covers that layout and confirm the final quote before booking.",
@@ -46927,7 +46928,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Compare these three Event Wala Dost packages for Chandigarh baby showers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Bring one favourite design to the team along with a room photo and rough wall width. Always verify what is included in the quote, especially if you combine details from two different layouts.",
@@ -47038,7 +47039,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package tiers in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share one selected idea with the team along with a room photo and approximate wall width. Ask clearly what the quote includes, especially if you combine touches from two designs.",
@@ -47149,7 +47150,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For Chandigarh celebrations, compare these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these shapes as a starting point for your chat with the team. Confirm the exact balloon colours, arch coverage, and final shape covered under your package before paying anything.",
@@ -47260,7 +47261,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Event Wala Dost prices to plan your home celebration in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section matters most if your room needs a compact version. Ask which package covers that layout and confirm the final quote before booking.",
@@ -47375,7 +47376,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three clear packages in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these layouts as a starting point for your chat with the team. Confirm the exact balloon shades, coverage width, and final shape included in your chosen package before paying anything.",
@@ -47486,7 +47487,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Event Wala Dost prices to plan your home birthday budget in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Bring one chosen layout to the team along with a room photo and rough wall width. Ask clearly what your quote covers, especially if you mix details from two ideas.",
@@ -47601,7 +47602,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Compare these three Event Wala Dost packages for Chandigarh bookings:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share one selected design with the team along with a room photo and rough wall width. Always double-check what your quote includes, particularly if you combine touches from two different ideas.",
@@ -47716,7 +47717,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Compare these three Event Wala Dost packages for Chandigarh celebrations:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section you want to keep if your wall needs a smaller version. Ask which package covers that layout and confirm the exact total before booking.",
@@ -47831,7 +47832,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Compare these three Event Wala Dost packages for celebrations in Kharar:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share one selected design with the team along with a room photo and approximate wall width. Always confirm what your quote includes, especially if you combine touches from two ideas.",
@@ -47946,7 +47947,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Compare these three Event Wala Dost packages for celebrations in Mohali:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section you want to keep if your room needs a compact version. Ask which package covers that layout and confirm the exact total before booking.",
@@ -48061,7 +48062,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Plan your Panchkula family event around these Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick one layout you like, note the rough wall width and share a photo with the team. Ask what the quoted total covers, especially if you combine parts of two ideas.",
@@ -48175,7 +48176,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package options for Sector 17 Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these layouts as starting points for a quick discussion with the team. Confirm exact shades, wall coverage and final shape in your preferred package before paying anything.",
@@ -48290,7 +48291,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a home or hall party in Zirakpur, compare these Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these layouts as conversation starters with the team. Confirm exact shades, wall coverage and final shape in your chosen package before making any payment.",
@@ -48405,7 +48406,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward package tiers in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these layouts as conversation starters when checking quotes. Confirm exact shades, width coverage and shape in your preferred package before paying anything.",
@@ -48520,7 +48521,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Plan your Chandigarh celebration budget around these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick one layout you like, note the approximate width and send a room photo to the team. Always confirm what is included in the quote, especially if you mix details from two ring ideas.",
@@ -48631,7 +48632,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a celebration in Chandigarh, compare these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Use these patterns as starting points for a quick chat with the team. Confirm exact colours, wall coverage and final layout in your preferred package before making any payment.",
@@ -48746,7 +48747,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Plan your Chandigarh birthday celebration around these Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick one layout you like, estimate the wall width and share a photo with the team. Confirm everything covered in your quoted total, especially if you combine parts from two different designs.",
@@ -48857,7 +48858,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Plan your home birthday in Chandigarh around these Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite idea and tell the team which part matters most if the wall size needs a smaller version. Ask which package covers that exact layout and confirm the total before booking.",
@@ -48967,7 +48968,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package tiers in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these designs as starting points for a quick discussion with the team. Confirm the exact shades, coverage width and shape covered in your preferred package before making any payment.",
@@ -49078,7 +49079,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a birthday party in Chandigarh, compare these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these layouts as conversation starters with the team. Confirm exact shades, wall coverage and final shape included in your chosen package before paying anything.",
@@ -49189,7 +49190,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For any birthday celebration in Chandigarh, compare these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section you want to keep if the setup needs a smaller footprint. Ask which package covers that exact version and confirm the final total before booking.",
@@ -49299,7 +49300,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Plan your Chandigarh birthday celebration around these Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section matters most if the wall size needs a smaller version. Ask which package fits that setup and confirm the total before booking.",
@@ -49409,7 +49410,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a birthday celebration in Mohali, compare these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these layouts as conversation starters with the team. Confirm the exact colour shades, wall coverage and final shape covered under your chosen package before paying anything.",
@@ -49520,7 +49521,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Plan your Panchkula birthday celebration around these Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section you want to keep if the wall needs a smaller version. Ask which package fits that setup and confirm the total before booking.",
@@ -49631,7 +49632,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a birthday party in Chandigarh, compare these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick one layout you like, share your rough wall width and send a room photo to the team. Always confirm what the quoted total covers, especially if you combine elements from two ideas.",
@@ -49741,7 +49742,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For birthday room setups in Chandigarh, compare these three Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these layouts as conversation starters with the team. Confirm the exact shades, wall coverage and shape covered under your preferred package before making any payment.",
@@ -49852,7 +49853,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Plan your Chandigarh car surprise around these Event Wala Dost packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick one layout you like, note your car boot size and share a quick photo with the team. Confirm everything included in the quoted amount, especially if you combine parts of two ideas.",
@@ -49963,7 +49964,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For an office event in Chandigarh, compare the three Event Wala Dost packages below:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share one chosen design with an approximate wall width and a clear room photo. Ask what the quote includes, especially if you combine details from two layouts.",
@@ -50073,7 +50074,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a celebration in Chandigarh, check the three Event Wala Dost packages below:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which part matters most if the display needs to be scaled down. Ask which package fits that version and confirm your final amount before booking.",
@@ -50183,7 +50184,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward package prices for Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Bring one favourite design to the team with a rough width and a clear photo of your spot. Ask what the quote includes, especially if you combine elements from two different ideas.",
@@ -50294,7 +50295,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a celebration in Chandigarh, compare the three Event Wala Dost packages below:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section you want to keep if the setup needs to fit a smaller wall. Confirm which package covers that version and lock in the final quote before booking.",
@@ -50404,7 +50405,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package prices for Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share one favourite layout with the team along with a rough width and a clear photo of the room. Check what the quote includes, especially if you combine parts from two different designs.",
@@ -50515,7 +50516,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward package rates for Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Bring one favourite design to the team with an approximate wall width and a room photo. Ask what the quote includes, especially if you combine parts from two different layouts.",
@@ -50626,7 +50627,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a celebration in Chandigarh, compare the three Event Wala Dost packages below:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Bring one chosen layout to the team with an approximate wall width and a photo of your spot. Ask clearly what the quote covers, especially if you combine parts from two designs.",
@@ -50737,7 +50738,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Event Wala Dost package prices to plan your party budget in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section you definitely want to keep if the display needs to fit a smaller wall. Confirm which package covers that version and verify the final total before booking.",
@@ -50848,7 +50849,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Event Wala Dost package prices to plan your proposal budget in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share one favourite idea and explain which part matters most if the display needs to fit a smaller wall. Confirm which package covers that exact size and check the final quote before booking.",
@@ -50959,7 +50960,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a quiet celebration in Chandigarh, compare the three Event Wala Dost packages below:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Bring one favourite layout to the team with a rough wall width and a clear photo of your room. Ask what the quote includes, especially if you combine parts from two different ideas.",
@@ -51070,7 +51071,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Event Wala Dost package rates to plan your anniversary budget in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which part matters most if the display needs to fit a smaller wall. Confirm which package covers that version and verify the final total before booking.",
@@ -51181,7 +51182,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a birthday surprise in Chandigarh, compare the three Event Wala Dost packages below:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section matters most if the display needs to fit a smaller room wall. Ask which package fits that version and confirm your final amount before booking.",
@@ -51292,7 +51293,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward package rates for Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Bring one favourite design to the team with an approximate wall width and a clear photo of your room. Ask what the quote includes, especially if you combine parts from two different layouts.",
@@ -51407,7 +51408,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these Event Wala Dost package prices to plan your terrace budget in Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section matters most if the display needs to fit a smaller indoor backup wall. Ask which package covers that version and verify the final total before booking.",
@@ -51521,7 +51522,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward package rates for Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and explain which section you want to keep if the display needs to fit a smaller home wall. Confirm which package covers that exact version and verify the final total before booking.",
@@ -51631,7 +51632,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward package rates for Chandigarh:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick a favourite layout and tell the team which section matters most if the display needs to fit a smaller home wall. Confirm which package covers that exact version and verify the final total before booking.",
@@ -51741,7 +51742,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a welcome celebration in Chandigarh, compare the three Event Wala Dost packages below:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Bring one favourite layout to the team with an approximate wall width and a clear photo of your room. Ask what the quote includes, especially if you combine elements from two different designs.",
@@ -51807,7 +51808,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-agra",
     "title": "Christmas Balloon Decoration Ideas in Agra — Santa’s Toy Train",
-    "excerpt": "Try 12 Christmas balloon designs in Agra using engine red, coal grey and gold. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Agra using engine red, coal grey and gold. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Agra Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-01.webp",
     "imageAlt": "Christmas balloon decoration ideas in Agra",
@@ -51816,7 +51817,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Agra | Santa’s Toy Train",
-    "metaDescription": "Try 12 Christmas balloon designs in Agra using engine red, coal grey and gold. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Agra using engine red, coal grey and gold. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in agra",
       "Christmas balloon decoration Agra",
@@ -51857,7 +51858,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Agra",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a smaller version of Santa’s Toy Train, ask Event Wala Dost to start with the farewell bunch with steam engines and quote the game marker with brass whistles as an add-on. Price the train by its finished length, because a crisp engine with two bold wheels looks much cleaner than cramped tiny carriages.",
@@ -52026,7 +52027,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-amritsar",
     "title": "Christmas Balloon Decoration Ideas in Amritsar",
-    "excerpt": "Find 12 Christmas balloon ideas for Amritsar, from reindeer heads to knitting needles. See how to mix sizes in Model Town and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Amritsar, from reindeer heads to knitting needles. See how to mix sizes in Model Town and plan a setup from Rs 1,999.",
     "category": "Amritsar Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-15.webp",
     "imageAlt": "Christmas balloon decoration ideas in Amritsar",
@@ -52035,7 +52036,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Amritsar | Knitted Christmas",
-    "metaDescription": "Find 12 Christmas balloon ideas for Amritsar, from reindeer heads to knitting needles. See how to mix sizes in Model Town and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Amritsar, from reindeer heads to knitting needles. See how to mix sizes in Model Town and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in amritsar",
       "Christmas balloon decoration Amritsar",
@@ -52077,7 +52078,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Amritsar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Send Event Wala Dost a clear photo of the spot you have picked for the cable stitches and main backdrop. Review every item included in your Knitted Christmas plan before paying the 50% advance, and keep 30-90 minutes free for setup, with the balance paid once the work is complete."
@@ -52169,7 +52170,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three simple package tiers for home and venue setups:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the snow post idea as a reference when you ask Event Wala Dost to price the twin bunches in Garkheda. For your Garkheda booking, setup takes 30-90 minutes and you confirm your slot with a 50% advance."
@@ -52270,7 +52271,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three clear package options.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share a photo of a leaf or flower shade you love along with a quick rough sketch of your layout. Confirm which exact colours and outlines fit within the agreed price, since room lighting can shift tones slightly.",
@@ -52372,7 +52373,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Bhopal",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Confirm how many full penguin figures appear in your quote and ask how many plain white balloons cover the ice around them.",
@@ -52422,7 +52423,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-bhubaneswar",
     "title": "Christmas Balloon Decoration Ideas in Bhubaneswar",
-    "excerpt": "Find 12 Christmas balloon ideas for Bhubaneswar, from cherry pairs to orange slices. See how to mix sizes in Patia and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Bhubaneswar, from cherry pairs to orange slices. See how to mix sizes in Patia and plan a setup from Rs 1,999.",
     "category": "Bhubaneswar Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-13.webp",
     "imageAlt": "Christmas balloon decoration ideas in Bhubaneswar",
@@ -52431,7 +52432,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Bhubaneswar | Christmas fruit market",
-    "metaDescription": "Find 12 Christmas balloon ideas for Bhubaneswar, from cherry pairs to orange slices. See how to mix sizes in Patia and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Bhubaneswar, from cherry pairs to orange slices. See how to mix sizes in Patia and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in bhubaneswar",
       "Christmas balloon decoration Bhubaneswar",
@@ -52473,7 +52474,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Bhubaneswar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know how many melon stripes you want included and mention any props or baskets you already have on hand. Plan for 30-90 minutes of setup time and a 50% advance on the agreed quote for the Christmas fruit market look, with the remaining balance settled after work is complete."
@@ -52574,7 +52575,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For Chandigarh bookings, Event Wala Dost offers three clear package tiers.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick your favourite stop from the street and check which sketch details translate cleanly into balloons. Confirm the exact number of scenes and final price for your chosen setup before booking.",
@@ -52633,7 +52634,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-chennai",
     "title": "Christmas Balloon Decoration Ideas in Chennai",
-    "excerpt": "Explore 12 ideas for Christmas balloons in Chennai, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas balloons in Chennai, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Chennai Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-12.webp",
     "imageAlt": "Christmas balloon decoration ideas in Chennai",
@@ -52642,7 +52643,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Chennai | 12 Designs",
-    "metaDescription": "Explore 12 ideas for Christmas balloons in Chennai, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas balloons in Chennai, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas balloon decoration ideas in chennai",
       "Christmas balloon decoration Chennai",
@@ -52676,7 +52677,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing clear across three package levels:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the midnight theme appeals to you, ask Event Wala Dost which package fits your version of the balloon clouds. For your Anna Nagar booking, setup takes 30-90 minutes and you confirm your slot with a 50% advance."
@@ -52733,7 +52734,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-coimbatore",
     "title": "Christmas Balloon Decoration Ideas in Coimbatore",
-    "excerpt": "Find 12 Christmas balloon ideas for Coimbatore, from sugar pearls to pretzel knots. See how to mix sizes in Peelamedu and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Coimbatore, from sugar pearls to pretzel knots. See how to mix sizes in Peelamedu and plan a setup from Rs 1,999.",
     "category": "Coimbatore Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-04.webp",
     "imageAlt": "Christmas balloon decoration ideas in Coimbatore",
@@ -52742,7 +52743,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Coimbatore | Gingerbread bakery",
-    "metaDescription": "Find 12 Christmas balloon ideas for Coimbatore, from sugar pearls to pretzel knots. See how to mix sizes in Peelamedu and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Coimbatore, from sugar pearls to pretzel knots. See how to mix sizes in Peelamedu and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in coimbatore",
       "Christmas balloon decoration Coimbatore",
@@ -52784,7 +52785,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Coimbatore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check the exact quote for building the waffle tiles and main backdrop with Event Wala Dost. Once all details are finalised, confirming your Peelamedu slot requires a 50% advance, with the rest paid after completion. Keep the spot around the waffle tiles clear for 30-90 minutes during setup."
@@ -52833,7 +52834,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-dehradun",
     "title": "Christmas Balloon Decoration Ideas in Dehradun",
-    "excerpt": "Find 12 Christmas balloon ideas for Dehradun, from icicles to wool hats. See how to mix sizes in Jakhan and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Dehradun, from icicles to wool hats. See how to mix sizes in Jakhan and plan a setup from Rs 1,999.",
     "category": "Dehradun Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-11.webp",
     "imageAlt": "Christmas balloon decoration ideas in Dehradun",
@@ -52842,7 +52843,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Dehradun | Snow over the hills",
-    "metaDescription": "Find 12 Christmas balloon ideas for Dehradun, from icicles to wool hats. See how to mix sizes in Jakhan and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Dehradun, from icicles to wool hats. See how to mix sizes in Jakhan and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in dehradun",
       "Christmas balloon decoration Dehradun",
@@ -52884,7 +52885,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Dehradun",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Sharing a quick hand sketch showing where the small pines and main clusters sit helps Event Wala Dost prepare an accurate quote. The team needs 30-90 minutes for setup in Jakhan, with a 50% advance to book and the balance paid after work is complete."
@@ -52933,7 +52934,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-delhi",
     "title": "Christmas Balloon Decoration Ideas in Delhi — The Nutcracker Parade",
-    "excerpt": "Try 12 Christmas balloon designs in Delhi using crimson, navy and brass. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Delhi using crimson, navy and brass. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Delhi Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-03.webp",
     "imageAlt": "Christmas balloon decoration ideas in Delhi",
@@ -52942,7 +52943,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Delhi | The Nutcracker Parade",
-    "metaDescription": "Try 12 Christmas balloon designs in Delhi using crimson, navy and brass. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Delhi using crimson, navy and brass. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in delhi",
       "Christmas balloon decoration Delhi",
@@ -52983,7 +52984,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Delhi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "A smart way to compare packages is to price the window border with tall hats on its own first, then ask for a second quote adding the mini landscape with toy soldiers. Compare the cost of two matching balloon soldiers against one detailed figure paired with painted silhouettes, and confirm the total height including the hats.",
@@ -53092,7 +53093,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear pricing tiers depending on the size and detailing you choose:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Use the candlelight idea as a reference when you ask Event Wala Dost to price the spiral column in Saraidhela. The setup window for Saraidhela is 30-90 minutes, with a 50% advance required at booking."
@@ -53141,7 +53142,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-faridabad",
     "title": "Christmas Balloon Decoration Ideas in Faridabad — Flights to the North Pole",
-    "excerpt": "Try 12 Christmas balloon designs in Faridabad using sky blue, white and red. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Faridabad using sky blue, white and red. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Faridabad Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-02.webp",
     "imageAlt": "Christmas balloon decoration ideas in Faridabad",
@@ -53150,7 +53151,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Faridabad | Flights to the North Pole",
-    "metaDescription": "Try 12 Christmas balloon designs in Faridabad using sky blue, white and red. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Faridabad using sky blue, white and red. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in faridabad",
       "Christmas balloon decoration Faridabad",
@@ -53191,7 +53192,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Faridabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can pair the game marker with propellers together with the window border with red planes, or pick just one piece for a smaller living room. Ask for both the wingspan and overall height of the balloon plane, and check whether the destination board needs its own separate stand.",
@@ -53249,7 +53250,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-ghaziabad",
     "title": "Christmas Balloon Decoration Ideas in Ghaziabad — The Penguin Party",
-    "excerpt": "Try 12 Christmas balloon designs in Ghaziabad using ink black, white and tangerine. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Ghaziabad using ink black, white and tangerine. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Ghaziabad Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-09.webp",
     "imageAlt": "Christmas balloon decoration ideas in Ghaziabad",
@@ -53258,7 +53259,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Ghaziabad | The Penguin Party",
-    "metaDescription": "Try 12 Christmas balloon designs in Ghaziabad using ink black, white and tangerine. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Ghaziabad using ink black, white and tangerine. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in ghaziabad",
       "Christmas balloon decoration Ghaziabad",
@@ -53299,7 +53300,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ghaziabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the photo timeline with penguin chicks is your first pick, ask for a quote on that piece alone and see how the budget shifts when you add the seat markers with orange beaks. Ask what it costs to make one tall penguin with two chicks, and confirm whether scarves and name cards are included.",
@@ -53357,7 +53358,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-goa",
     "title": "Christmas Balloon Decoration Ideas in Goa",
-    "excerpt": "Find 12 Christmas balloon ideas for Goa, from starfish to beach balls. See how to mix sizes in Candolim and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Goa, from starfish to beach balls. See how to mix sizes in Candolim and plan a setup from Rs 1,999.",
     "category": "Goa Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-01.webp",
     "imageAlt": "Christmas balloon decoration ideas in Goa",
@@ -53366,7 +53367,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Goa | Seaside Santa",
-    "metaDescription": "Find 12 Christmas balloon ideas for Goa, from starfish to beach balls. See how to mix sizes in Candolim and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Goa, from starfish to beach balls. See how to mix sizes in Candolim and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in goa",
       "Christmas balloon decoration Goa",
@@ -53408,7 +53409,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Goa",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for an itemised breakdown covering the sunglasses accents and any hired stands or frames. Arrange venue access for 30-90 minutes of setup and confirm your final Seaside Santa quote before sending the 50% advance, with the remaining balance settled after completion."
@@ -53500,7 +53501,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for a quick shade sample of your middle sky tone before confirming, and compare the quote for a simple three-colour blend against a wider multi-shade mix.",
@@ -53601,7 +53602,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package options to suit your home, shop, or party hall:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a quote on the balloon dots paired with the reindeer trail theme before picking your tier. Plan for a 50% advance in your Beltola budget and keep 30-90 minutes clear for setup."
@@ -53650,7 +53651,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-hyderabad",
     "title": "Christmas Balloon Decoration Ideas in Hyderabad",
-    "excerpt": "Find 12 Christmas balloon ideas for Hyderabad, from space stations to rockets. See how to mix sizes in Kondapur and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Hyderabad, from space stations to rockets. See how to mix sizes in Kondapur and plan a setup from Rs 1,999.",
     "category": "Hyderabad Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-07.webp",
     "imageAlt": "Christmas balloon decoration ideas in Hyderabad",
@@ -53659,7 +53660,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Hyderabad | Space sleigh",
-    "metaDescription": "Find 12 Christmas balloon ideas for Hyderabad, from space stations to rockets. See how to mix sizes in Kondapur and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Hyderabad, from space stations to rockets. See how to mix sizes in Kondapur and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in hyderabad",
       "Christmas balloon decoration Hyderabad",
@@ -53701,7 +53702,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before locking in your date, send Event Wala Dost the wall measurements around the planet bands and confirm every piece included in the quote. Allow 30-90 minutes for setup in Kondapur, with a 50% advance to confirm and the balance paid after work is complete."
@@ -53801,7 +53802,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Indore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check how many full reindeer faces your sketch calls for. Simple brown balloon clusters fill the trail cleanly between the more detailed reindeer characters.",
@@ -53903,7 +53904,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package tiers.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these twelve concepts as a starting menu to customise. Share a photo of your wall, your favourite silhouette, and the room colours you want to match, then check which version fits your budget and what the package includes.",
@@ -54005,7 +54006,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps package pricing transparent across three options:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know the exact bell choir touches you want with the spiral column so they can confirm the final price. Factor a 50% advance into your Sakchi budget and keep 30-90 minutes open for setup."
@@ -54054,7 +54055,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-jodhpur",
     "title": "Christmas Balloon Decoration Ideas in Jodhpur — Reindeer in the Desert",
-    "excerpt": "Try 12 Christmas balloon designs in Jodhpur using sand, cocoa and red. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Jodhpur using sand, cocoa and red. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Jodhpur Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-05.webp",
     "imageAlt": "Christmas balloon decoration ideas in Jodhpur",
@@ -54063,7 +54064,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Jodhpur | Reindeer in the Desert",
-    "metaDescription": "Try 12 Christmas balloon designs in Jodhpur using sand, cocoa and red. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Jodhpur using sand, cocoa and red. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in jodhpur",
       "Christmas balloon decoration Jodhpur",
@@ -54104,7 +54105,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Jodhpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can pair the mini landscape with velvet antlers together with the window border with hoof prints, or pick just one piece for a compact space. Price one complete reindeer first before expanding the herd, and use smaller flat cutouts in the background to suggest depth without raising the cost too much.",
@@ -54205,7 +54206,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Kanpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check how many matching bell pairs are included in your quote and confirm the rim width. A flat paper rim uses much less space than a shaped piece.",
@@ -54255,7 +54256,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-kochi",
     "title": "Christmas Balloon Decoration Ideas in Kochi",
-    "excerpt": "Find 12 Christmas balloon ideas for Kochi, from bead strings to locket shapes. See how to mix sizes in Kakkanad and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Kochi, from bead strings to locket shapes. See how to mix sizes in Kakkanad and plan a setup from Rs 1,999.",
     "category": "Kochi Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-04.webp",
     "imageAlt": "Christmas balloon decoration ideas in Kochi",
@@ -54264,7 +54265,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Kochi | Pearl garlands",
-    "metaDescription": "Find 12 Christmas balloon ideas for Kochi, from bead strings to locket shapes. See how to mix sizes in Kakkanad and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Kochi, from bead strings to locket shapes. See how to mix sizes in Kakkanad and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in kochi",
       "Christmas balloon decoration Kochi",
@@ -54306,7 +54307,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Kochi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "When reaching out to Event Wala Dost, share your satin bows sketch along with the exact hour guests arrive. Setup takes 30-90 minutes, and a 50% advance locks in your Kakkanad booking at the agreed rate, with the remaining balance settled after completion."
@@ -54398,7 +54399,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing simple across three ready packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the snow globe concept as a reference when you ask Event Wala Dost to price the floating bubbles in Salt Lake. Include a 50% advance in your Salt Lake budget and set aside 30-90 minutes for setup."
@@ -54498,7 +54499,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Lucknow",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask how many oversized baubles are included and what finish goes on their caps. Plain round balloons fill gaps between detailed pieces nicely.",
@@ -54548,7 +54549,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-ludhiana",
     "title": "Christmas Balloon Decoration Ideas in Ludhiana — Santa’s Bicycle Ride",
-    "excerpt": "Try 12 Christmas balloon designs in Ludhiana using racing red, mint and silver. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Ludhiana using racing red, mint and silver. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Ludhiana Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-10.webp",
     "imageAlt": "Christmas balloon decoration ideas in Ludhiana",
@@ -54557,7 +54558,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Ludhiana | Santa’s Bicycle Ride",
-    "metaDescription": "Try 12 Christmas balloon designs in Ludhiana using racing red, mint and silver. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Ludhiana using racing red, mint and silver. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in ludhiana",
       "Christmas balloon decoration Ludhiana",
@@ -54598,7 +54599,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ludhiana",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know if you want the present tower with bicycle wheels and the farewell bunch with handlebars quoted together or priced separately. Compare a full balloon bicycle against two balloon wheels mounted on an illustrated frame, and remember to count the full basket width when measuring your wall.",
@@ -54656,7 +54657,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-mangalore",
     "title": "Christmas Balloon Decoration Ideas in Mangalore",
-    "excerpt": "Explore 12 ideas for Christmas balloons in Mangalore, including the Candlelight theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas balloons in Mangalore, including the Candlelight theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Mangalore Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-02.webp",
     "imageAlt": "Christmas balloon decoration ideas in Mangalore",
@@ -54665,7 +54666,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Mangalore | 12 Designs",
-    "metaDescription": "Explore 12 ideas for Christmas balloons in Mangalore, including the Candlelight theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas balloons in Mangalore, including the Candlelight theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas balloon decoration ideas in mangalore",
       "Christmas balloon decoration Mangalore",
@@ -54699,7 +54700,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing clear across three simple package levels:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the winter moon artwork paired with a side arch fits your space, ask Event Wala Dost which package covers your version. Factor a 50% advance into your Bejai budget and leave 30-90 minutes clear for setup."
@@ -54748,7 +54749,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-meerut",
     "title": "Christmas Balloon Decoration Ideas in Meerut",
-    "excerpt": "Explore 12 ideas for Christmas balloons in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas balloons in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Meerut Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-09.webp",
     "imageAlt": "Christmas balloon decoration ideas in Meerut",
@@ -54757,7 +54758,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Meerut | 12 Designs",
-    "metaDescription": "Explore 12 ideas for Christmas balloons in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas balloons in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas balloon decoration ideas in meerut",
       "Christmas balloon decoration Meerut",
@@ -54791,7 +54792,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear pricing tiers for living rooms, terraces, shops, and venues:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Use the midnight clock idea as a reference when you ask Event Wala Dost to price the balloon border in Ganga Nagar. Allow 30-90 minutes for setup in Ganga Nagar and plan for a 50% advance to book."
@@ -54840,7 +54841,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-mumbai",
     "title": "Christmas Balloon Decoration Ideas in Mumbai — A Disco Christmas",
-    "excerpt": "Try 12 Christmas balloon designs in Mumbai using hot pink, silver and violet. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Mumbai using hot pink, silver and violet. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Mumbai Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-01.webp",
     "imageAlt": "Christmas balloon decoration ideas in Mumbai",
@@ -54849,7 +54850,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Mumbai | A Disco Christmas",
-    "metaDescription": "Try 12 Christmas balloon designs in Mumbai using hot pink, silver and violet. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Mumbai using hot pink, silver and violet. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in mumbai",
       "Christmas balloon decoration Mumbai",
@@ -54890,7 +54891,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a compact version of A Disco Christmas, ask Event Wala Dost to start with the farewell bunch with mirror balls and quote the seat markers with dance shoes as an add-on. Ask to compare regular silver and mirror-finish balloons side by side under similar lighting, and check both quotes for the exact same garland length.",
@@ -54999,7 +55000,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps rates straightforward across three package levels:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the parcel shop idea as a reference when you ask Event Wala Dost to price the twin bunches in Vijayanagar. Factor a 50% advance into your Vijayanagar budget and keep 30-90 minutes open for setup."
@@ -55091,7 +55092,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Nagpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Decide which toy deserves a full-size cutout and which ones belong on smaller cards. Send the wheel diameter along with your reference photo.",
@@ -55184,7 +55185,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package tiers to fit homes, cafés, and event rooms:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a quote on the half hoop paired with the snow globe theme before choosing your package. The setup window for College Road is 30-90 minutes, with a 50% advance required at booking."
@@ -55233,7 +55234,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-noida",
     "title": "Christmas Balloon Decoration Ideas in Noida — A Snow Globe in the Sky",
-    "excerpt": "Try 12 Christmas balloon designs in Noida using ice blue, white and lilac. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Noida using ice blue, white and lilac. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Noida Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-14.webp",
     "imageAlt": "Christmas balloon decoration ideas in Noida",
@@ -55242,7 +55243,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Noida | A Snow Globe in the Sky",
-    "metaDescription": "Try 12 Christmas balloon designs in Noida using ice blue, white and lilac. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Noida using ice blue, white and lilac. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in noida",
       "Christmas balloon decoration Noida",
@@ -55283,7 +55284,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Noida",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost if you want the seat markers with snow domes and the wish bunch with glass bubbles combined into one estimate or quoted separately. Always verify the inner diameter of each balloon globe, because two rings with the same outside width can offer very different standing space for portraits.",
@@ -55392,7 +55393,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Patna",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check whether the buckle is cut from shiny foil card or printed on a flat panel, and compare its width against your finished balloon column.",
@@ -55485,7 +55486,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing transparent across three clear package options:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For the ornament box setup in George Town, share the planned width of your balloon clouds with Event Wala Dost and ask for a full list of inclusions. Booking the balloon clouds in George Town requires a 50% advance, and setup takes 30-90 minutes."
@@ -55586,7 +55587,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use the Event Wala Dost package list below to plan your budget:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share a quick sketch of the instrument showing the main features you want people to recognize. Ask which shapes fit your wall size best, and confirm the final layout and exact total before paying.",
@@ -55645,7 +55646,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-raipur",
     "title": "Christmas Balloon Decoration Ideas in Raipur",
-    "excerpt": "Find 12 Christmas balloon ideas for Raipur, from reed beds to floating stars. See how to mix sizes in Telibandha and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Raipur, from reed beds to floating stars. See how to mix sizes in Telibandha and plan a setup from Rs 1,999.",
     "category": "Raipur Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-12.webp",
     "imageAlt": "Christmas balloon decoration ideas in Raipur",
@@ -55654,7 +55655,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Raipur | Reflections on water",
-    "metaDescription": "Find 12 Christmas balloon ideas for Raipur, from reed beds to floating stars. See how to mix sizes in Telibandha and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Raipur, from reed beds to floating stars. See how to mix sizes in Telibandha and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in raipur",
       "Christmas balloon decoration Raipur",
@@ -55696,7 +55697,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Raipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check with Event Wala Dost which package fits your plan for the water rings and other focal pieces. Finalize the exact quote for Reflections on water and book with a 50% advance. Keep a 30-90 minutes setup window free before guests arrive in Telibandha."
@@ -55745,7 +55746,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-rajkot",
     "title": "Christmas Balloon Decoration Ideas in Rajkot",
-    "excerpt": "Explore 12 ideas for Christmas balloons in Rajkot, including the Stocking row theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas balloons in Rajkot, including the Stocking row theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Rajkot Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-04.webp",
     "imageAlt": "Christmas balloon decoration ideas in Rajkot",
@@ -55754,7 +55755,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Rajkot | 12 Designs",
-    "metaDescription": "Explore 12 ideas for Christmas balloons in Rajkot, including the Stocking row theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas balloons in Rajkot, including the Stocking row theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas balloon decoration ideas in rajkot",
       "Christmas balloon decoration Rajkot",
@@ -55788,7 +55789,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing straightforward across three ready package tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a quote on the balloon dots paired with the Christmas pudding theme before picking a package. Allow 30-90 minutes for setup in Raiya Road and plan for a 50% advance to book."
@@ -55837,7 +55838,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-ranchi",
     "title": "Christmas Balloon Decoration Ideas in Ranchi",
-    "excerpt": "Find 12 Christmas balloon ideas for Ranchi, from toy springs to kites. See how to mix sizes in Lalpur and plan a setup from Rs 2,499.",
+    "excerpt": "Find 12 Christmas balloon ideas for Ranchi, from toy springs to kites. See how to mix sizes in Lalpur and plan a setup from Rs 1,999.",
     "category": "Ranchi Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-11.webp",
     "imageAlt": "Christmas balloon decoration ideas in Ranchi",
@@ -55846,7 +55847,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Ranchi | Santa’s toy shelf",
-    "metaDescription": "Find 12 Christmas balloon ideas for Ranchi, from toy springs to kites. See how to mix sizes in Lalpur and plan a setup from Rs 2,499.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Ranchi, from toy springs to kites. See how to mix sizes in Lalpur and plan a setup from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in ranchi",
       "Christmas balloon decoration Ranchi",
@@ -55888,7 +55889,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Ranchi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start by measuring the spot reserved for your spinning tops and ask Event Wala Dost for a written breakdown of every inclusion. For your Lalpur gathering, plan on a 50% advance along with a 30-90 minutes setup window before guests arrive."
@@ -55980,7 +55981,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing straightforward across three ready package tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a quote on the corner bunch paired with the ski lodge theme before selecting a package. The setup window for Sevoke Road is 30-90 minutes, with a 50% advance required at booking."
@@ -56072,7 +56073,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps package pricing transparent across three simple tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost the exact North Pole express details you want with the balloon dots so they can confirm your final rate. Allow 30-90 minutes for setup in Hotgi Road and plan for a 50% advance to book."
@@ -56164,7 +56165,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Surat",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for a rough sketch showing whether all snowball clusters share one main stand or require separate weighted bases, since that detail helps when comparing quotes.",
@@ -56257,7 +56258,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing clear across three simple package tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the pine forest idea as a reference when you ask Event Wala Dost to price the balloon tree in Pattom. Factor a 50% advance into your Pattom budget and leave 30-90 minutes open for setup."
@@ -56306,7 +56307,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-udaipur",
     "title": "Christmas Balloon Decoration Ideas in Udaipur — A Peacock Christmas",
-    "excerpt": "Try 12 Christmas balloon designs in Udaipur using teal, royal blue and copper. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "excerpt": "Try 12 Christmas balloon designs in Udaipur using teal, royal blue and copper. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "category": "Udaipur Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-01.webp",
     "imageAlt": "Christmas balloon decoration ideas in Udaipur",
@@ -56315,7 +56316,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Udaipur | A Peacock Christmas",
-    "metaDescription": "Try 12 Christmas balloon designs in Udaipur using teal, royal blue and copper. Find practical tips and Event Wala Dost packages from Rs 2,499.",
+    "metaDescription": "Try 12 Christmas balloon designs in Udaipur using teal, royal blue and copper. Find practical tips and Event Wala Dost packages from Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in udaipur",
       "Christmas balloon decoration Udaipur",
@@ -56356,7 +56357,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the game marker with feather fans is your favourite detail, price that item on its own first and see what changes when you add the balloon trail with teal baubles. Ask for a quick sketch of the feather fan with its widest point marked so you can compare quotes accurately.",
@@ -56465,7 +56466,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Vadodara",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Count the total sweet shapes in your sketch ahead of time. Each piece needs one balloon plus two paper twists, so check whether that finishing work is included in your estimate.",
@@ -56557,7 +56558,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Varanasi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before choosing a package, ask Event Wala Dost for a quote on the twin bunches with the sugar plum theme. Keep a 50% advance in your Lanka party budget and set aside 30-90 minutes for setup so everything is ready cleanly before guests arrive."
@@ -56606,7 +56607,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-balloon-decoration-ideas-in-vijayawada",
     "title": "Christmas Balloon Decoration Ideas in Vijayawada",
-    "excerpt": "Explore 12 ideas for Christmas balloons in Vijayawada, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas balloons in Vijayawada, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Vijayawada Christmas Balloon Ideas",
     "featuredImage": "/images/blog/christmas-decoration-07.webp",
     "imageAlt": "Christmas balloon decoration ideas in Vijayawada",
@@ -56615,7 +56616,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Vijayawada | 12 Designs",
-    "metaDescription": "Explore 12 ideas for Christmas balloons in Vijayawada, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas balloons in Vijayawada, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas balloon decoration ideas in vijayawada",
       "Christmas balloon decoration Vijayawada",
@@ -56648,7 +56649,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Vijayawada",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If you like the parcel shop theme, ask Event Wala Dost which package fits your version of the mini wreath. Plan for a 50% advance in your Patamata celebration budget and allow 30-90 minutes for setup before guests arrive."
@@ -56739,7 +56740,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Visakhapatnam",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the winter sky idea as your reference when asking Event Wala Dost to price the spiral column in Seethammadhara. Setup in Seethammadhara takes 30-90 minutes, and booking requires a 50% advance to confirm your slot."
@@ -56838,7 +56839,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Agra",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a smaller version of A Winter Sweet Shop, ask Event Wala Dost to start with the cake display with swirled sweets and quote the tree trims with striped awnings as an optional add-on. Count your paper bags and sweet boxes separately from the main counter display, and check whether the striped awning is a print or a reusable fabric piece you can keep.",
@@ -57065,7 +57066,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Amritsar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before locking in your booking, share exact measurements for the space around your steam curls with Event Wala Dost. Ask for a clear breakdown of included pieces and keep 30-90 minutes free for setup in Ranjit Avenue. Securing your date takes a 50% advance."
@@ -57114,7 +57115,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-in-aurangabad",
     "title": "Christmas Decoration in Aurangabad",
-    "excerpt": "Explore 12 ideas for Christmas decor in Aurangabad, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decor in Aurangabad, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Aurangabad Christmas Decoration",
     "featuredImage": "/images/blog/christmas-decoration-12.webp",
     "imageAlt": "Christmas decoration in Aurangabad",
@@ -57123,7 +57124,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Aurangabad | 12 Ideas",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Aurangabad, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Aurangabad, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration in aurangabad",
       "Christmas decoration Aurangabad",
@@ -57156,7 +57157,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Aurangabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost what you have in mind for the community noticeboard, including the nutcracker details, to confirm the final quote. Setup in CIDCO takes 30-90 minutes, with a 50% advance required at booking."
@@ -57257,7 +57258,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing transparent with three clear packages.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For smooth office approvals, send your wall width and chosen design to the team and request a written note of what the quote includes. If you are weighing the tree against the arch, check both rates before sending the final number to finance.",
@@ -57366,7 +57367,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Bhopal",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Measure the full waterline span before ordering shiny reflective paper. Often a narrow reflective strip handles the water effect beautifully while leaving the surrounding backdrop clean and calm.",
@@ -57467,7 +57468,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Bhubaneswar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Begin by measuring the space set aside for your gable roofs and ask Event Wala Dost for an itemized written list of inclusions. For your celebration in Saheed Nagar, plan on a 50% advance along with a 30-90 minutes setup window."
@@ -57568,7 +57569,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear package options.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Snap a quick photo standing right where your camera will go, and mention how many relatives need to fit in the widest shot. Ask which layout suits your wall best and confirm the final cost and inclusions before booking.",
@@ -57676,7 +57677,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Chennai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For the stocking row setup in Adyar, share the size of your carol stage with Event Wala Dost and ask for a full list of inclusions. Confirming the carol stage in Adyar takes a 50% advance, and setup requires 30-90 minutes."
@@ -57784,7 +57785,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Coimbatore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know how many button flower pieces you want included along with any cloth or craft supplies you already have ready. Budget 30-90 minutes for setup and a 50% advance on the finalized price for your Fabric Christmas display."
@@ -57884,7 +57885,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Dehradun",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share a quick photo of the corner planned for your deer tracks with Event Wala Dost. Review the full checklist for the Pine trail look before paying the 50% advance, and leave a 30-90 minutes setup window before guests arrive."
@@ -57983,7 +57984,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Delhi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "One way to compare packages is to price the party game with open books on its own first, then ask for a second quote adding the drinks menu with reading glasses. Count your books before ordering wrappers, as one rubber stamp and pad can cover every spare jacket plus the bookshop sign.",
@@ -58091,7 +58092,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Dhanbad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before picking a tier, ask Event Wala Dost for a quote on the front porch with the gingerbread lane theme. Setup in Hirapur takes 30-90 minutes, and confirming your slot calls for a 50% advance at booking."
@@ -58190,7 +58191,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Faridabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can bundle the gift wrap with garden robins together with the welcome board with toadstools, or keep things compact by picking just one focal piece for a smaller room. Price the main Christmas tree separately from the garden trail stops, and check how many clue cards can share the same freestanding wooden holders.",
@@ -58298,7 +58299,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ghaziabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the hanging garland with fair tents is your favourite element, price that piece on its own first and see what changes when you add the party game with prize wheels. List which stalls actually need full decorated front panels and which only need a tabletop sign, so trimming or adjusting a stall later stays simple.",
@@ -58407,7 +58408,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Goa",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "When reaching out to Event Wala Dost, share your preferred layout for the shutter slats along with the exact hour guests are expected. Setup takes 30-90 minutes, and a 50% advance locks in your Panjim booking at the agreed quote."
@@ -58499,7 +58500,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check beforehand whether your train engine will be a flat printed cutout, a 3D craft model, or a working toy set. Sharing a quick side sketch of your planned track helps finalize exact dimensions smoothly.",
@@ -58599,7 +58600,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Guwahati",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know what you have in mind for the cake display, including your toy workshop details, to confirm the exact price. Plan for a 50% advance in your Uzan Bazar budget and keep 30-90 minutes open for setup."
@@ -58699,7 +58700,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a clear breakdown covering the admit one slips and any hired props. Keep the room free for 30-90 minutes so setup finishes comfortably, and confirm the final Christmas cinema total before paying the 50% advance."
@@ -58808,7 +58809,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Indore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check early if you want a custom family name on the bakery sign. A plain board with a removable name strip is smart because it can be reused for future family gatherings.",
@@ -58911,7 +58912,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost shares three clear package tiers.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share a photo of your wall along with your favourite design from the list. Confirm which scale fits your budget and agree on exact details like tree height before locking your booking.",
@@ -59019,7 +59020,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Jamshedpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the carol night theme suits your event, ask Event Wala Dost which package fits your version of the community noticeboard. Booking the community noticeboard in Bistupur requires a 50% advance, and setup takes 30-90 minutes."
@@ -59118,7 +59119,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Jodhpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can bundle the hanging garland with blue doors together with the welcome board with white steps, or choose just one focal piece for a compact space. Ask for a quick sketch noting how many doors have working hinged flaps, because keeping plain painted doors along the far end saves time and budget.",
@@ -59228,7 +59229,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Kanpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Estimate roughly how many paper flowers will leave with guests before finalising numbers. Clarify clearly which baskets are borrowed for the evening and which paper blooms guests can keep.",
@@ -59329,7 +59330,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Kochi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost to confirm the making cost for the anchor pieces upfront. Once every detail is agreed, locking in your Fort Kochi slot requires a 50% advance. Keep the main wall clear for 30-90 minutes so setup runs smoothly without interruptions."
@@ -59420,7 +59421,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Kolkata",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For the candlelight setup in Ballygunge, send Event Wala Dost the exact size of your front porch and ask for a clear list of inclusions. Confirming a front porch setup in Ballygunge requires a 50% advance, with 30-90 minutes needed for setup."
@@ -59529,7 +59530,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Lucknow",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Send an exact count of your courtyard arches along with each opening's individual width. One broad overall wall measurement often misses how many separate hanging points are actually required.",
@@ -59629,7 +59630,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ludhiana",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know whether you want the table centres with wool balls and the hanging garland with cable knits bundled in one estimate or priced separately. Always clarify with family makers which handmade woollens are strictly on display and which pieces guests can take home, noting every borrowed piece on a simple return sheet.",
@@ -59687,7 +59688,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-in-mangalore",
     "title": "Christmas Decoration in Mangalore",
-    "excerpt": "Explore 12 ideas for Christmas decor in Mangalore, including the Village chapel theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decor in Mangalore, including the Village chapel theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Mangalore Christmas Decoration",
     "featuredImage": "/images/blog/christmas-decoration-03.webp",
     "imageAlt": "Christmas decoration in Mangalore",
@@ -59696,7 +59697,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Mangalore | 12 Ideas",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Mangalore, including the Village chapel theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Mangalore, including the Village chapel theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration in mangalore",
       "Christmas decoration Mangalore",
@@ -59729,7 +59730,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Mangalore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the sweet shop theme as your reference when asking Event Wala Dost to price the hall divider in Kadri. Keep a 50% advance in your Kadri celebration budget and leave 30-90 minutes open for setup."
@@ -59820,7 +59821,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Meerut",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know what you have in mind for the festive shelf, including the winter sky details, to check the exact price. Booking the festive shelf in Shastri Nagar requires a 50% advance, and setup takes 30-90 minutes."
@@ -59919,7 +59920,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a lighter setup of Christmas by the Sea, ask Event Wala Dost to start with the hanging garland with paper boats and quote the guest notes with starfish as an extra. Check early if boats arrive pre-folded or need work on site, since even small sails take time for a big dinner.",
@@ -60027,7 +60028,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Mysore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share your plans for the shop counter with Event Wala Dost, including the snow globe details, to confirm your exact quote. Set aside 30-90 minutes for setup in Gokulam and plan for a 50% advance to confirm your booking."
@@ -60128,7 +60129,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Nagpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Compare the price for individual paper blossoms against one printed orchard panel. Keep fresh oranges on your own shopping list unless agreed otherwise.",
@@ -60178,7 +60179,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-in-nashik",
     "title": "Christmas Decoration in Nashik",
-    "excerpt": "Explore 12 ideas for Christmas decor in Nashik, including the Nutcracker theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decor in Nashik, including the Nutcracker theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Nashik Christmas Decoration",
     "featuredImage": "/images/blog/christmas-decoration-14.webp",
     "imageAlt": "Christmas decoration in Nashik",
@@ -60187,7 +60188,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Nashik | 12 Ideas",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Nashik, including the Nutcracker theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Nashik, including the Nutcracker theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration in nashik",
       "Christmas decoration Nashik",
@@ -60220,7 +60221,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Nashik",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before choosing a package tier, ask Event Wala Dost for a quote on the garden party with the sleigh ride theme. Factor a 50% advance into your Gangapur Road celebration budget and set aside 30-90 minutes for setup."
@@ -60319,7 +60320,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Noida",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost clearly whether you want the table centres with film reels and the hanging garland with popcorn tubs priced together or separately. Keep your screen, seating, and speakers on your own list. Also ask what a custom printed entrance ticket display costs as an add-on.",
@@ -60437,7 +60438,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Patna",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Count how many family squares you have ready and measure one complete with its border. Ask upfront for the mounting price if you want Event Wala Dost to arrange everyone's squares on a shared display board.",
@@ -60529,7 +60530,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Prayagraj",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the tree farm theme catches your eye, ask Event Wala Dost which package fits your version of the hall divider. Booking the hall divider in Civil Lines requires a 50% advance, and setup takes 30-90 minutes."
@@ -60630,7 +60631,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward package prices.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share a photo of the wall or corner you want to decorate and ask which tier suits your preferred idea. Confirm the exact final design and price beforehand, especially if you are blending elements from two looks.",
@@ -60747,7 +60748,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Raipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Sending a rough hand sketch showing where you want the peppermint discs placed helps Event Wala Dost give a clear, accurate quote. The team needs 30-90 minutes for setup in Shankar Nagar, and confirming your slot requires a 50% advance."
@@ -60796,7 +60797,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-in-rajkot",
     "title": "Christmas Decoration in Rajkot",
-    "excerpt": "Explore 12 ideas for Christmas decor in Rajkot, including the Stocking row theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decor in Rajkot, including the Stocking row theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Rajkot Christmas Decoration",
     "featuredImage": "/images/blog/christmas-decoration-05.webp",
     "imageAlt": "Christmas decoration in Rajkot",
@@ -60805,7 +60806,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Rajkot | 12 Ideas",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Rajkot, including the Stocking row theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Rajkot, including the Stocking row theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration in rajkot",
       "Christmas decoration Rajkot",
@@ -60838,7 +60839,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Rajkot",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before picking a package tier, ask Event Wala Dost for a quote on the welcome board with the sugar plum theme. Factor a 50% advance into your Kalawad Road budget and set aside 30-90 minutes for setup."
@@ -60938,7 +60939,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Ranchi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check with Event Wala Dost upfront on which package covers your full plan for the window grids. Once your final Star lantern walk total is confirmed, a 50% advance locks in your slot. Keep the space free for 30-90 minutes before guests arrive in Morabadi so setup wraps up comfortably."
@@ -61029,7 +61030,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Siliguri",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a clear quote on the cake display with the Christmas cottage theme before picking a package. For your Pradhan Nagar booking, setup takes 30-90 minutes and a 50% advance confirms your slot."
@@ -61078,7 +61079,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-in-solapur",
     "title": "Christmas Decoration in Solapur",
-    "excerpt": "Explore 12 ideas for Christmas decor in Solapur, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decor in Solapur, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Solapur Christmas Decoration",
     "featuredImage": "/images/blog/christmas-decoration-11.webp",
     "imageAlt": "Christmas decoration in Solapur",
@@ -61087,7 +61088,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Solapur | 12 Ideas",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Solapur, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Solapur, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration in solapur",
       "Christmas decoration Solapur",
@@ -61120,7 +61121,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Solapur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the pine forest theme suits your community noticeboard, ask Event Wala Dost which package covers your exact version. For a Jule Solapur booking, setup takes 30-90 minutes and a 50% advance secures your slot."
@@ -61221,7 +61222,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Surat",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Trim any frayed ends off leftover ribbons first and measure the clean usable length you already own. Ask upfront how much fresh cloth needs to be added so the budget stays clear.",
@@ -61271,7 +61272,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-in-thiruvananthapuram",
     "title": "Christmas Decoration in Thiruvananthapuram",
-    "excerpt": "Explore 12 ideas for Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Thiruvananthapuram Christmas Decoration",
     "featuredImage": "/images/blog/christmas-decoration-10.webp",
     "imageAlt": "Christmas decoration in Thiruvananthapuram",
@@ -61280,7 +61281,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Thiruvananthapuram | 12 Ideas",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration in thiruvananthapuram",
       "Christmas decoration Thiruvananthapuram",
@@ -61313,7 +61314,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Thiruvananthapuram",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the Christmas cottage idea as a reference when asking Event Wala Dost to price your stair landing setup in Kowdiar. Factor a 50% advance into your Kowdiar budget and leave 30-90 minutes for setup."
@@ -61412,7 +61413,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the drinks menu with sailing boats is your top pick, ask Event Wala Dost to quote that item first and see how the total shifts when you add the table centres with ripples. Check how many tables truly need a boat scene. Often, one detailed lake display at the entry leaves plenty of room for small folded boats at dinner.",
@@ -61530,7 +61531,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Vadodara",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for a separate price comparing a reusable wooden letterbox against a neatly covered cardboard postbox. Both hold the exact same pile of postcards as long as the mail slot is cut wide enough.",
@@ -61580,7 +61581,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-in-varanasi",
     "title": "Christmas Decoration in Varanasi",
-    "excerpt": "Explore 12 ideas for Christmas decor in Varanasi, including the Toy workshop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decor in Varanasi, including the Toy workshop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Varanasi Christmas Decoration",
     "featuredImage": "/images/blog/christmas-decoration-01.webp",
     "imageAlt": "Christmas decoration in Varanasi",
@@ -61589,7 +61590,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Varanasi | 12 Ideas",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Varanasi, including the Toy workshop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Varanasi, including the Toy workshop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration in varanasi",
       "Christmas decoration Varanasi",
@@ -61622,7 +61623,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Varanasi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For the sleigh ride setup in Assi, send Event Wala Dost the exact size of your window scene and ask for a clear list of inclusions. Booking the window scene in Assi requires a 50% advance, and setup takes 30-90 minutes."
@@ -61671,7 +61672,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-in-vijayawada",
     "title": "Christmas Decoration in Vijayawada",
-    "excerpt": "Explore 12 ideas for Christmas decor in Vijayawada, including the Carol night theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decor in Vijayawada, including the Carol night theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Vijayawada Christmas Decoration",
     "featuredImage": "/images/blog/christmas-decoration-04.webp",
     "imageAlt": "Christmas decoration in Vijayawada",
@@ -61680,7 +61681,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Vijayawada | 12 Ideas",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Vijayawada, including the Carol night theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Vijayawada, including the Carol night theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration in vijayawada",
       "Christmas decoration Vijayawada",
@@ -61713,7 +61714,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Vijayawada",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a quote on the community noticeboard with the stocking row theme before choosing your tier. Booking the community noticeboard in Benz Circle requires a 50% advance, and setup takes 30-90 minutes."
@@ -61804,7 +61805,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Visakhapatnam",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the fir cones theme fits your hall divider, check with Event Wala Dost to confirm which package covers your layout. For MVP Colony bookings, the setup window is 30-90 minutes and a 50% advance confirms your date."
@@ -61853,7 +61854,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-agra",
     "title": "Christmas Decoration Price in Agra — Spend on One Good Photo",
-    "excerpt": "Compare Christmas decoration prices in Agra from Rs 2,499. Get 12 ideas for Spend on One Good Photo and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Agra from Rs 1,999. Get 12 ideas for Spend on One Good Photo and tips for your Event Wala Dost quote.",
     "category": "Agra Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-03.webp",
     "imageAlt": "Christmas decoration price in Agra",
@@ -61862,7 +61863,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Agra | Spend on One Good Photo",
-    "metaDescription": "Compare Christmas decoration prices in Agra from Rs 2,499. Get 12 ideas for Spend on One Good Photo and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Agra from Rs 1,999. Get 12 ideas for Spend on One Good Photo and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in agra",
       "Christmas decoration cost Agra",
@@ -61903,7 +61904,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Agra",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a smaller version of Spend on One Good Photo, ask Event Wala Dost to start with the hanging garland with moonlit roofs and list the memory wall with cut paper stars as an option. Base the quote on your real group width, requesting one price for a flat print and another for a deeper frame with side panels.",
@@ -62071,7 +62072,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-amritsar",
     "title": "Christmas Decoration Price in Amritsar",
-    "excerpt": "Compare Christmas decoration prices in Amritsar from Rs 2,499. See 12 ideas for Lawrence Road, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Amritsar from Rs 1,999. See 12 ideas for Lawrence Road, what to measure and which extras to ask about.",
     "category": "Amritsar Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-02.webp",
     "imageAlt": "Christmas decoration price in Amritsar",
@@ -62080,7 +62081,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Amritsar | Window shopping",
-    "metaDescription": "Compare Christmas decoration prices in Amritsar from Rs 2,499. See 12 ideas for Lawrence Road, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Amritsar from Rs 1,999. See 12 ideas for Lawrence Road, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in amritsar",
       "Christmas decoration cost Amritsar",
@@ -62122,7 +62123,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Amritsar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Confirm with Event Wala Dost upfront which package covers your plan for the striped boxes. Once your final Window shopping figure is agreed, booking takes a 50% advance. Keep the floor clear for 30-90 minutes before guests arrive in Lawrence Road so setup finishes comfortably."
@@ -62171,7 +62172,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-aurangabad",
     "title": "Christmas Decoration Price in Aurangabad",
-    "excerpt": "Explore 12 ideas for Christmas decoration costs in Aurangabad, including the Bell choir theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decoration costs in Aurangabad, including the Bell choir theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Aurangabad Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-09.webp",
     "imageAlt": "Christmas decoration price in Aurangabad",
@@ -62180,7 +62181,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Aurangabad | Packages",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Aurangabad, including the Bell choir theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Aurangabad, including the Bell choir theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration price in aurangabad",
       "Christmas decoration cost Aurangabad",
@@ -62213,7 +62214,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Aurangabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Gold to Luxury adds at least Rs 5,000 to your Aurangabad budget. If the Christmas books window panel catches your eye, check with Event Wala Dost to see which package fits. Booking the window panel in Samarth Nagar requires a 50% advance, and setup takes 30-90 minutes."
@@ -62285,7 +62286,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Bangalore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "These package rates give you a clear starting point. Because setups are not quoted at a flat per-foot rate, ask which tier fits the real measurements and layout you share, and confirm the final total before paying.",
@@ -62372,7 +62373,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-bhopal",
     "title": "Christmas Decoration Price in Bhopal",
-    "excerpt": "Compare Christmas decoration prices in Bhopal from Rs 2,499 and see how to budget for pine cones, tree skirts and details in MP Nagar.",
+    "excerpt": "Compare Christmas decoration prices in Bhopal from Rs 1,999 and see how to budget for pine cones, tree skirts and details in MP Nagar.",
     "category": "Bhopal Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-05.webp",
     "imageAlt": "Christmas decoration price in Bhopal",
@@ -62381,7 +62382,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Bhopal | A tree first estimate",
-    "metaDescription": "Compare Christmas decoration prices in Bhopal from Rs 2,499 and see how to budget for pine cones, tree skirts and details in MP Nagar.",
+    "metaDescription": "Compare Christmas decoration prices in Bhopal from Rs 1,999 and see how to budget for pine cones, tree skirts and details in MP Nagar.",
     "keywords": [
       "christmas decoration price in bhopal",
       "Christmas decoration cost Bhopal",
@@ -62403,7 +62404,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Bhopal",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for clear separate lines showing tree rental, ornaments, styling labour and return pickup. If you already own a good tree at home, open its branches, snap a quick photo and request a second quote without tree hire.",
@@ -62474,7 +62475,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-bhubaneswar",
     "title": "Christmas Decoration Price in Bhubaneswar",
-    "excerpt": "Compare Christmas decoration prices in Bhubaneswar from Rs 2,499. See 12 ideas for Chandrasekharpur, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Bhubaneswar from Rs 1,999. See 12 ideas for Chandrasekharpur, what to measure and which extras to ask about.",
     "category": "Bhubaneswar Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-15.webp",
     "imageAlt": "Christmas decoration price in Bhubaneswar",
@@ -62483,7 +62484,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Bhubaneswar | Apartment courtyard",
-    "metaDescription": "Compare Christmas decoration prices in Bhubaneswar from Rs 2,499. See 12 ideas for Chandrasekharpur, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Bhubaneswar from Rs 1,999. See 12 ideas for Chandrasekharpur, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in bhubaneswar",
       "Christmas decoration cost Bhubaneswar",
@@ -62525,7 +62526,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Bhubaneswar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "When messaging Event Wala Dost, mention your wooden benches setup and the time guests are due. Setup takes 30-90 minutes. A 50% advance secures your Chandrasekharpur booking at the agreed rate, with the rest paid once work is complete."
@@ -62598,7 +62599,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists these starting tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Confirm the exact final figure for both plans before choosing. Keep hall rent and food expenses separate so your balloon budget stays clear.",
@@ -62727,7 +62728,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Chennai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Upgrading from Silver to Gold costs Rs 3,000 more for your Chennai gathering. Ask Event Wala Dost for a quote on the table version with the Christmas books theme before picking your package. Set aside 30-90 minutes for setup in Mylapore and plan for a 50% advance to confirm your booking."
@@ -62784,7 +62785,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-coimbatore",
     "title": "Christmas Decoration Price in Coimbatore",
-    "excerpt": "Compare Christmas decoration prices in Coimbatore from Rs 2,499. See 12 ideas for Race Course, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Coimbatore from Rs 1,999. See 12 ideas for Race Course, what to measure and which extras to ask about.",
     "category": "Coimbatore Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-06.webp",
     "imageAlt": "Christmas decoration price in Coimbatore",
@@ -62793,7 +62794,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Christmas Decoration Price in Coimbatore | Dinner for two",
-    "metaDescription": "Compare Christmas decoration prices in Coimbatore from Rs 2,499. See 12 ideas for Race Course, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Coimbatore from Rs 1,999. See 12 ideas for Race Course, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in coimbatore",
       "Christmas decoration cost Coimbatore",
@@ -62835,7 +62836,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Coimbatore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a clear breakdown covering paired hearts and any hired props. Arrange a 30-90 minute setup window at your Race Course venue and confirm the final Dinner for two quote before sending the 50% advance."
@@ -62884,7 +62885,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-dehradun",
     "title": "Christmas Decoration Price in Dehradun",
-    "excerpt": "Compare Christmas decoration prices in Dehradun from Rs 2,499. See 12 ideas for Clement Town, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Dehradun from Rs 1,999. See 12 ideas for Clement Town, what to measure and which extras to ask about.",
     "category": "Dehradun Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-13.webp",
     "imageAlt": "Christmas decoration price in Dehradun",
@@ -62893,7 +62894,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Dehradun | Guest house welcome",
-    "metaDescription": "Compare Christmas decoration prices in Dehradun from Rs 2,499. See 12 ideas for Clement Town, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Dehradun from Rs 1,999. See 12 ideas for Clement Town, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in dehradun",
       "Christmas decoration cost Dehradun",
@@ -62935,7 +62936,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Dehradun",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Measure the space planned for your breakfast trays first and ask Event Wala Dost for a written breakdown of inclusions. Bookings in Clement Town require a 50% advance to lock in the date along with a 30-90 minute setup window before guests arrive."
@@ -62984,7 +62985,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-delhi",
     "title": "Christmas Decoration Price in Delhi — A Dinner Table Worth Pricing",
-    "excerpt": "Compare Christmas decoration prices in Delhi from Rs 2,499. Get 12 ideas for A Dinner Table Worth Pricing and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Delhi from Rs 1,999. Get 12 ideas for A Dinner Table Worth Pricing and tips for your Event Wala Dost quote.",
     "category": "Delhi Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-05.webp",
     "imageAlt": "Christmas decoration price in Delhi",
@@ -62993,7 +62994,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Delhi | A Dinner Table Worth Pricing",
-    "metaDescription": "Compare Christmas decoration prices in Delhi from Rs 2,499. Get 12 ideas for A Dinner Table Worth Pricing and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Delhi from Rs 1,999. Get 12 ideas for A Dinner Table Worth Pricing and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in delhi",
       "Christmas decoration cost Delhi",
@@ -63034,7 +63035,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Delhi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Compare packages clearly by pricing the welcome board with pear clusters alone first, then requesting a second total adding the hanging garland with cutlery bows. Get an estimate for four complete settings before scaling to eight, checking whether delivery and dressing carry fixed base charges.",
@@ -63142,7 +63143,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Dhanbad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Gold to Luxury adds at least Rs 5,000 for your Dhanbad celebration. If the cookie tin theme suits your space, ask Event Wala Dost which package covers your version of the reusable cloth. Booking the reusable cloth in Dhaiya requires a 50% advance, and setup takes 30-90 minutes."
@@ -63191,7 +63192,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-faridabad",
     "title": "Christmas Decoration Price in Faridabad — A Bakery Counter Quote",
-    "excerpt": "Compare Christmas decoration prices in Faridabad from Rs 2,499. Get 12 ideas for A Bakery Counter Quote and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Faridabad from Rs 1,999. Get 12 ideas for A Bakery Counter Quote and tips for your Event Wala Dost quote.",
     "category": "Faridabad Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-04.webp",
     "imageAlt": "Christmas decoration price in Faridabad",
@@ -63200,7 +63201,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Faridabad | A Bakery Counter Quote",
-    "metaDescription": "Compare Christmas decoration prices in Faridabad from Rs 2,499. Get 12 ideas for A Bakery Counter Quote and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Faridabad from Rs 1,999. Get 12 ideas for A Bakery Counter Quote and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in faridabad",
       "Christmas decoration cost Faridabad",
@@ -63241,7 +63242,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Faridabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can bundle the chair details with cupcakes alongside the photo panel with piping bags, or keep just one for a compact shop or room. Ask for separate figures for the indoor counter and the street-facing window view, since one smart layout often serves both when shoppers walk straight up from outside.",
@@ -63299,7 +63300,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-ghaziabad",
     "title": "Christmas Decoration Price in Ghaziabad — A Two-Room Estimate",
-    "excerpt": "Compare Christmas decoration prices in Ghaziabad from Rs 2,499. Get 12 ideas for A Two-Room Estimate and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Ghaziabad from Rs 1,999. Get 12 ideas for A Two-Room Estimate and tips for your Event Wala Dost quote.",
     "category": "Ghaziabad Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-11.webp",
     "imageAlt": "Christmas decoration price in Ghaziabad",
@@ -63308,7 +63309,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Ghaziabad | A Two-Room Estimate",
-    "metaDescription": "Compare Christmas decoration prices in Ghaziabad from Rs 2,499. Get 12 ideas for A Two-Room Estimate and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Ghaziabad from Rs 1,999. Get 12 ideas for A Two-Room Estimate and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in ghaziabad",
       "Christmas decoration cost Ghaziabad",
@@ -63349,7 +63350,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ghaziabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the party game with twin wreaths feels like your favourite piece, price that alone first and see how the total changes when adding guest notes with paired candles. Ask for the hallway or arch link to be priced on its own line so you know if cutting it still requires extra stands or cloth.",
@@ -63407,7 +63408,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-goa",
     "title": "Christmas Decoration Price in Goa",
-    "excerpt": "Compare Christmas decoration prices in Goa from Rs 2,499. See 12 ideas for Calangute, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Goa from Rs 1,999. See 12 ideas for Calangute, what to measure and which extras to ask about.",
     "category": "Goa Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-03.webp",
     "imageAlt": "Christmas decoration price in Goa",
@@ -63416,7 +63417,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Goa | Villa booking",
-    "metaDescription": "Compare Christmas decoration prices in Goa from Rs 2,499. See 12 ideas for Calangute, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Goa from Rs 1,999. See 12 ideas for Calangute, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in goa",
       "Christmas decoration cost Goa",
@@ -63458,7 +63459,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Goa",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Send Event Wala Dost a clear picture of the corner planned for your villa keys. Review the Villa booking inclusion list before sending the 50% advance, and set aside 30-90 minutes for setup in Calangute."
@@ -63507,7 +63508,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-gurgaon",
     "title": "Christmas Decoration Price in Gurgaon",
-    "excerpt": "Compare Christmas decoration prices in Gurgaon from Rs 2,499 and see how to budget for camera outlines, film strips and details in Sector 49.",
+    "excerpt": "Compare Christmas decoration prices in Gurgaon from Rs 1,999 and see how to budget for camera outlines, film strips and details in Sector 49.",
     "category": "Gurgaon Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-10.webp",
     "imageAlt": "Christmas decoration price in Gurgaon",
@@ -63516,7 +63517,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Gurgaon | 12 Ideas",
-    "metaDescription": "Compare Christmas decoration prices in Gurgaon from Rs 2,499 and see how to budget for camera outlines, film strips and details in Sector 49.",
+    "metaDescription": "Compare Christmas decoration prices in Gurgaon from Rs 1,999 and see how to budget for camera outlines, film strips and details in Sector 49.",
     "keywords": [
       "christmas decoration price in gurgaon",
       "Christmas decoration cost Gurgaon",
@@ -63530,7 +63531,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for both the overall frame width and the usable space inside the balloon border. Compare backdrop frames sized for the same number of people standing together.",
@@ -63609,7 +63610,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-guwahati",
     "title": "Christmas Decoration Price in Guwahati",
-    "excerpt": "Explore 12 ideas for Christmas decoration costs in Guwahati, including the Christmas market theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decoration costs in Guwahati, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Guwahati Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-02.webp",
     "imageAlt": "Christmas decoration price in Guwahati",
@@ -63618,7 +63619,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Guwahati | Packages",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Guwahati, including the Christmas market theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Guwahati, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration price in guwahati",
       "Christmas decoration cost Guwahati",
@@ -63651,7 +63652,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Guwahati",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Upgrading from Gold to Luxury adds at least Rs 5,000 for your Guwahati celebration. Ask Event Wala Dost for a quote on the layered card with the village chapel theme before locking in a package. For your Zoo Road booking, setup takes 30-90 minutes and requires a 50% advance."
@@ -63700,7 +63701,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-hyderabad",
     "title": "Christmas Decoration Price in Hyderabad",
-    "excerpt": "Compare Christmas decoration prices in Hyderabad from Rs 2,499. See 12 ideas for Gachibowli, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Hyderabad from Rs 1,999. See 12 ideas for Gachibowli, what to measure and which extras to ask about.",
     "category": "Hyderabad Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-09.webp",
     "imageAlt": "Christmas decoration price in Hyderabad",
@@ -63709,7 +63710,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Hyderabad | Community market",
-    "metaDescription": "Compare Christmas decoration prices in Hyderabad from Rs 2,499. See 12 ideas for Gachibowli, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Hyderabad from Rs 1,999. See 12 ideas for Gachibowli, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in hyderabad",
       "Christmas decoration cost Hyderabad",
@@ -63751,7 +63752,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Sending a quick rough sketch showing where your parcel bows sit helps Event Wala Dost prepare an accurate quote. The team requires 30-90 minutes for setup in Gachibowli, and a 50% advance secures your slot at the confirmed rate."
@@ -63808,7 +63809,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-indore",
     "title": "Christmas Decoration Price in Indore",
-    "excerpt": "Compare Christmas decoration prices in Indore from Rs 2,499 and see how to budget for lanterns, light beams and details in Sudama Nagar.",
+    "excerpt": "Compare Christmas decoration prices in Indore from Rs 1,999 and see how to budget for lanterns, light beams and details in Sudama Nagar.",
     "category": "Indore Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-01.webp",
     "imageAlt": "Christmas decoration price in Indore",
@@ -63817,7 +63818,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Indore | A candlelight look",
-    "metaDescription": "Compare Christmas decoration prices in Indore from Rs 2,499 and see how to budget for lanterns, light beams and details in Sudama Nagar.",
+    "metaDescription": "Compare Christmas decoration prices in Indore from Rs 1,999 and see how to budget for lanterns, light beams and details in Sudama Nagar.",
     "keywords": [
       "christmas decoration price in indore",
       "Christmas decoration cost Indore",
@@ -63831,7 +63832,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Indore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Compare a full hire price covering lights, batteries, and collection against decorating around your own lamps. Ask clearly how many lamps each version uses.",
@@ -63902,7 +63903,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-jaipur",
     "title": "Christmas Decoration Price in Jaipur | What to Ask Before Booking",
-    "excerpt": "Compare Christmas decoration prices in Jaipur from Rs 2,499. See how to describe 12 different balloon designs and check what your chosen quote covers.",
+    "excerpt": "Compare Christmas decoration prices in Jaipur from Rs 1,999. See how to describe 12 different balloon designs and check what your chosen quote covers.",
     "category": "Jaipur Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-11.webp",
     "imageAlt": "Christmas decoration price in Jaipur",
@@ -63911,7 +63912,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Jaipur | What to Ask Before Booking",
-    "metaDescription": "Compare Christmas decoration prices in Jaipur from Rs 2,499. See how to describe 12 different balloon designs and check what your chosen quote covers.",
+    "metaDescription": "Compare Christmas decoration prices in Jaipur from Rs 1,999. See how to describe 12 different balloon designs and check what your chosen quote covers.",
     "keywords": [
       "christmas decoration price in jaipur",
       "Christmas decoration cost Jaipur",
@@ -63925,10 +63926,10 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost Christmas decoration prices in Jaipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
-          "Silver opens the lineup at Rs 2,499, while the plus sign next to Luxury means custom large-scale designs can go higher than Rs 9,999. Always verify the exact inclusions for your chosen package before committing your budget.",
+          "Silver opens the lineup at Rs 1,999, while the plus sign next to Luxury means custom large-scale designs can go higher than Rs 9,999. Always verify the exact inclusions for your chosen package before committing your budget.",
           "Standard setup takes 30-90 minutes on site. Payment terms are straightforward: a 50% advance confirms your date, and the remaining half is paid after setup is finished.",
           "Jaipur service areas include Vaishali Nagar, Mansarovar, Malviya Nagar, Jagatpura, Raja Park, Jhotwara, Sanganer, and C-Scheme. Share your exact locality and full address right in your first message so the team can verify availability and travel timing."
         ]
@@ -63965,7 +63966,7 @@ export const blogPosts: BlogPost[] = [
     "faq": [
       {
         "question": "How much is half of the Silver price?",
-        "answer": "Half of Rs 2,499 comes to Rs 999.50. Always confirm your final agreed total and exact advance amount with Event Wala Dost before sending payment."
+        "answer": "Half of Rs 1,999 comes to Rs 999.50. Always confirm your final agreed total and exact advance amount with Event Wala Dost before sending payment."
       },
       {
         "question": "Can I assume Gold covers two walls?",
@@ -64054,7 +64055,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Jamshedpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Silver to Gold costs Rs 3,000 more for your Jamshedpur celebration. If the North Pole express theme catches your eye, ask Event Wala Dost which package covers your custom lettering version. Booking custom lettering in Kadma requires a 50% advance, and setup takes 30-90 minutes."
@@ -64103,7 +64104,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-jodhpur",
     "title": "Christmas Decoration Price in Jodhpur — The Reusable Christmas Kit",
-    "excerpt": "Compare Christmas decoration prices in Jodhpur from Rs 2,499. Get 12 ideas for The Reusable Christmas Kit and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Jodhpur from Rs 1,999. Get 12 ideas for The Reusable Christmas Kit and tips for your Event Wala Dost quote.",
     "category": "Jodhpur Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-07.webp",
     "imageAlt": "Christmas decoration price in Jodhpur",
@@ -64112,7 +64113,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Jodhpur | The Reusable Christmas Kit",
-    "metaDescription": "Compare Christmas decoration prices in Jodhpur from Rs 2,499. Get 12 ideas for The Reusable Christmas Kit and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Jodhpur from Rs 1,999. Get 12 ideas for The Reusable Christmas Kit and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in jodhpur",
       "Christmas decoration cost Jodhpur",
@@ -64153,7 +64154,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Jodhpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can pair the photo panel with wooden stars alongside the cake display with felt trees, or stick to just one in a smaller room. List items you plan to buy and keep in one column and rented pieces in another, including any collection charges for returned stands.",
@@ -64211,7 +64212,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-kanpur",
     "title": "Christmas Decoration Price in Kanpur",
-    "excerpt": "Compare Christmas decoration prices in Kanpur from Rs 2,499 and see how to budget for door knockers, gate posts and details in Civil Lines.",
+    "excerpt": "Compare Christmas decoration prices in Kanpur from Rs 1,999 and see how to budget for door knockers, gate posts and details in Civil Lines.",
     "category": "Kanpur Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-14.webp",
     "imageAlt": "Christmas decoration price in Kanpur",
@@ -64220,7 +64221,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Kanpur | Christmas entrance costs",
-    "metaDescription": "Compare Christmas decoration prices in Kanpur from Rs 2,499 and see how to budget for door knockers, gate posts and details in Civil Lines.",
+    "metaDescription": "Compare Christmas decoration prices in Kanpur from Rs 1,999 and see how to budget for door knockers, gate posts and details in Civil Lines.",
     "keywords": [
       "christmas decoration price in kanpur",
       "Christmas decoration cost Kanpur",
@@ -64234,7 +64235,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Kanpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Measure your clear doorway width with both doors open. Request one quote for a full arch and another for two side columns topped with an entrance sign.",
@@ -64305,7 +64306,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-kochi",
     "title": "Christmas Decoration Price in Kochi",
-    "excerpt": "Compare Christmas decoration prices in Kochi from Rs 2,499. See 12 ideas for Vyttila, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Kochi from Rs 1,999. See 12 ideas for Vyttila, what to measure and which extras to ask about.",
     "category": "Kochi Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-06.webp",
     "imageAlt": "Christmas decoration price in Kochi",
@@ -64314,7 +64315,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Kochi | Restaurant seating",
-    "metaDescription": "Compare Christmas decoration prices in Kochi from Rs 2,499. See 12 ideas for Vyttila, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Kochi from Rs 1,999. See 12 ideas for Vyttila, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in kochi",
       "Christmas decoration cost Kochi",
@@ -64356,7 +64357,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Kochi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before locking your booking, send Event Wala Dost exact measurements for the area around your reservation signs. Confirm every piece included in your tier, allow 30-90 minutes for setup in Vyttila, and factor a 50% advance into your booking plan."
@@ -64447,7 +64448,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Kolkata",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Moving from Gold to Luxury adds at least Rs 5,000 for your Kolkata celebration. Ask Event Wala Dost for a quote on the takeaway tags with the snowfall theme before choosing your package. For Gariahat bookings, setup takes 30-90 minutes and a 50% advance confirms your slot."
@@ -64504,7 +64505,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-lucknow",
     "title": "Christmas Decoration Price in Lucknow",
-    "excerpt": "Compare Christmas decoration prices in Lucknow from Rs 2,499 and see how to budget for shop signs, price tickets and details in Hazratganj.",
+    "excerpt": "Compare Christmas decoration prices in Lucknow from Rs 1,999 and see how to budget for shop signs, price tickets and details in Hazratganj.",
     "category": "Lucknow Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-05.webp",
     "imageAlt": "Christmas decoration price in Lucknow",
@@ -64513,7 +64514,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Lucknow | A shop window Christmas",
-    "metaDescription": "Compare Christmas decoration prices in Lucknow from Rs 2,499 and see how to budget for shop signs, price tickets and details in Hazratganj.",
+    "metaDescription": "Compare Christmas decoration prices in Lucknow from Rs 1,999 and see how to budget for shop signs, price tickets and details in Hazratganj.",
     "keywords": [
       "christmas decoration price in lucknow",
       "Christmas decoration cost Lucknow",
@@ -64527,12 +64528,12 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Lucknow",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Price the street-facing outside view first. Then request the add-on cost for finishing the inside face neatly, including any second lettering set and post-Christmas removal.",
           "Confirm your final Hazratganj total before paying the 50% advance. Keep a 30-90 minute window clear for setup and check transport to Hazratganj when comparing estimates.",
-          "Half of the Gold package comes to Rs 2,499.50 before add-ons. If you add extra custom pieces for toy soldiers, verify your updated total and matching 50% advance before transferring payment."
+          "Half of the Gold package comes to Rs 1,999.50 before add-ons. If you add extra custom pieces for toy soldiers, verify your updated total and matching 50% advance before transferring payment."
         ]
       },
       {
@@ -64598,7 +64599,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-ludhiana",
     "title": "Christmas Decoration Price in Ludhiana — A Family Hall Budget",
-    "excerpt": "Compare Christmas decoration prices in Ludhiana from Rs 2,499. Get 12 ideas for A Family Hall Budget and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Ludhiana from Rs 1,999. Get 12 ideas for A Family Hall Budget and tips for your Event Wala Dost quote.",
     "category": "Ludhiana Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-12.webp",
     "imageAlt": "Christmas decoration price in Ludhiana",
@@ -64607,7 +64608,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Ludhiana | A Family Hall Budget",
-    "metaDescription": "Compare Christmas decoration prices in Ludhiana from Rs 2,499. Get 12 ideas for A Family Hall Budget and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Ludhiana from Rs 1,999. Get 12 ideas for A Family Hall Budget and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in ludhiana",
       "Christmas decoration cost Ludhiana",
@@ -64648,7 +64649,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ludhiana",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know upfront if you want both the party game with banquet chairs and chair details with table numbers bundled or quoted separately. Verify whether quoted backdrop width counts side panels too. A clear comparison lists decorated width, usable stage area, and exact dressed table counts side by side.",
@@ -64706,7 +64707,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-mangalore",
     "title": "Christmas Decoration Price in Mangalore",
-    "excerpt": "Explore 12 ideas for Christmas decoration costs in Mangalore, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decoration costs in Mangalore, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Mangalore Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-04.webp",
     "imageAlt": "Christmas decoration price in Mangalore",
@@ -64715,7 +64716,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Mangalore | Packages",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Mangalore, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Mangalore, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration price in mangalore",
       "Christmas decoration cost Mangalore",
@@ -64748,7 +64749,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Mangalore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Silver to Gold costs Rs 3,000 more for your Mangalore celebration. If the nutcracker photo print catches your eye, ask Event Wala Dost which package fits your layout. Booking the photo print in Bendoor requires a 50% advance, and setup takes 30-90 minutes."
@@ -64797,7 +64798,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-meerut",
     "title": "Christmas Decoration Price in Meerut",
-    "excerpt": "Explore 12 ideas for Christmas decoration costs in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decoration costs in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Meerut Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-11.webp",
     "imageAlt": "Christmas decoration price in Meerut",
@@ -64806,7 +64807,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Meerut | Packages",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration price in meerut",
       "Christmas decoration cost Meerut",
@@ -64839,7 +64840,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Meerut",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Upgrading from Gold to Luxury adds at least Rs 5,000 for your Meerut gathering. For the pine forest design in Pallavpuram, send Event Wala Dost your takeaway tag dimensions and ask for a full list of inclusions. Allow 30-90 minutes for setup in Pallavpuram and plan for a 50% advance to book."
@@ -64888,7 +64889,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-mumbai",
     "title": "Christmas Decoration Price in Mumbai — A Shop Window Budget",
-    "excerpt": "Compare Christmas decoration prices in Mumbai from Rs 2,499. Get 12 ideas for A Shop Window Budget and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Mumbai from Rs 1,999. Get 12 ideas for A Shop Window Budget and tips for your Event Wala Dost quote.",
     "category": "Mumbai Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-03.webp",
     "imageAlt": "Christmas decoration price in Mumbai",
@@ -64897,7 +64898,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Mumbai | A Shop Window Budget",
-    "metaDescription": "Compare Christmas decoration prices in Mumbai from Rs 2,499. Get 12 ideas for A Shop Window Budget and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Mumbai from Rs 1,999. Get 12 ideas for A Shop Window Budget and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in mumbai",
       "Christmas decoration cost Mumbai",
@@ -64938,7 +64939,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a leaner version of A Shop Window Budget, ask Event Wala Dost to quote the gift wrap with shopping bags first and list tree trims with sale tags as an optional add-on. Check if your estimate lets you swap price cards mid-December, and confirm clearly who handles removal when January stock arrives.",
@@ -65046,7 +65047,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Mysore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Silver to Luxury adds at least Rs 8,000 for your Mysore celebration. Ask Event Wala Dost for a quote on the lighted outline with the Christmas cottage theme before choosing your package. Allow 30-90 minutes for setup in Jayalakshmipuram and plan for a 50% advance to book."
@@ -65095,7 +65096,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-nagpur",
     "title": "Christmas Decoration Price in Nagpur",
-    "excerpt": "Compare Christmas decoration prices in Nagpur from Rs 2,499 and see how to budget for direction signs, paired wreaths and details in Wardha Road.",
+    "excerpt": "Compare Christmas decoration prices in Nagpur from Rs 1,999 and see how to budget for direction signs, paired wreaths and details in Wardha Road.",
     "category": "Nagpur Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-02.webp",
     "imageAlt": "Christmas decoration price in Nagpur",
@@ -65104,7 +65105,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Nagpur | A two room budget",
-    "metaDescription": "Compare Christmas decoration prices in Nagpur from Rs 2,499 and see how to budget for direction signs, paired wreaths and details in Wardha Road.",
+    "metaDescription": "Compare Christmas decoration prices in Nagpur from Rs 1,999 and see how to budget for direction signs, paired wreaths and details in Wardha Road.",
     "keywords": [
       "christmas decoration price in nagpur",
       "Christmas decoration cost Nagpur",
@@ -65118,7 +65119,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Nagpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for three separate figures: the first room, the second room, and shifting pieces between them. Clarify early who will actually handle moving the setup during the gathering.",
@@ -65189,7 +65190,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-nashik",
     "title": "Christmas Decoration Price in Nashik",
-    "excerpt": "Explore 12 ideas for Christmas decoration costs in Nashik, including the Drum parade theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decoration costs in Nashik, including the Drum parade theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Nashik Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-09.webp",
     "imageAlt": "Christmas decoration price in Nashik",
@@ -65198,7 +65199,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Nashik | Packages",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Nashik, including the Drum parade theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Nashik, including the Drum parade theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration price in nashik",
       "Christmas decoration cost Nashik",
@@ -65231,7 +65232,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Nashik",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Silver to Gold costs Rs 3,000 more for your Nashik celebration. Share the cookie tin idea as a clear reference when asking Event Wala Dost to price a layered card setup in Panchavati. Keep a 50% advance ready in your Panchavati budget and allow 30-90 minutes for setup."
@@ -65280,7 +65281,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-noida",
     "title": "Christmas Decoration Price in Noida — Sharing a Clubhouse Bill",
-    "excerpt": "Compare Christmas decoration prices in Noida from Rs 2,499. Get 12 ideas for Sharing a Clubhouse Bill and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Noida from Rs 1,999. Get 12 ideas for Sharing a Clubhouse Bill and tips for your Event Wala Dost quote.",
     "category": "Noida Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-01.webp",
     "imageAlt": "Christmas decoration price in Noida",
@@ -65289,7 +65290,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Noida | Sharing a Clubhouse Bill",
-    "metaDescription": "Compare Christmas decoration prices in Noida from Rs 2,499. Get 12 ideas for Sharing a Clubhouse Bill and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Noida from Rs 1,999. Get 12 ideas for Sharing a Clubhouse Bill and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in noida",
       "Christmas decoration cost Noida",
@@ -65330,7 +65331,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Noida",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost whether you want guest notes with club badges and the shelf scene with family crests priced together or listed individually. Keep common items neatly above a clear subtotal, listing private family add-ons underneath alongside the family name covering each extra.",
@@ -65396,7 +65397,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-patna",
     "title": "Christmas Decoration Price in Patna",
-    "excerpt": "Compare Christmas decoration prices in Patna from Rs 2,499 and see how to budget for paper rosettes, folded trees and details in Patliputra Colony.",
+    "excerpt": "Compare Christmas decoration prices in Patna from Rs 1,999 and see how to budget for paper rosettes, folded trees and details in Patliputra Colony.",
     "category": "Patna Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-12.webp",
     "imageAlt": "Christmas decoration price in Patna",
@@ -65405,7 +65406,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Patna | A handmade Christmas quote",
-    "metaDescription": "Compare Christmas decoration prices in Patna from Rs 2,499 and see how to budget for paper rosettes, folded trees and details in Patliputra Colony.",
+    "metaDescription": "Compare Christmas decoration prices in Patna from Rs 1,999 and see how to budget for paper rosettes, folded trees and details in Patliputra Colony.",
     "keywords": [
       "christmas decoration price in patna",
       "Christmas decoration cost Patna",
@@ -65419,7 +65420,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Patna",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for two quotes: one for on-site assembly alone, and another covering crafting the paper pieces too. Add your own paper, printing, and travel expenses onto the DIY assembly figure for a fair comparison.",
@@ -65490,7 +65491,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-prayagraj",
     "title": "Christmas Decoration Price in Prayagraj",
-    "excerpt": "Explore 12 ideas for Christmas decoration costs in Prayagraj, including the Snowfall theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decoration costs in Prayagraj, including the Snowfall theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Prayagraj Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-15.webp",
     "imageAlt": "Christmas decoration price in Prayagraj",
@@ -65499,7 +65500,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Prayagraj | Packages",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Prayagraj, including the Snowfall theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Prayagraj, including the Snowfall theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration price in prayagraj",
       "Christmas decoration cost Prayagraj",
@@ -65532,7 +65533,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Prayagraj",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Silver to Luxury adds at least Rs 8,000 for your Prayagraj celebration. Ask Event Wala Dost for a quote on the rented stand with the ornament box theme before settling on a package. Booking in Tagore Town calls for a 50% advance and 30-90 minutes for setup."
@@ -65604,7 +65605,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration prices from Event Wala Dost in Pune",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "These are standard package figures. Using your own ornaments does not automatically create a discount, so ask for the exact quote covering the balloon layout you describe and confirm which personal items you will put up yourself.",
@@ -65691,7 +65692,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-raipur",
     "title": "Christmas Decoration Price in Raipur",
-    "excerpt": "Compare Christmas decoration prices in Raipur from Rs 2,499. See 12 ideas for Avanti Vihar, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Raipur from Rs 1,999. See 12 ideas for Avanti Vihar, what to measure and which extras to ask about.",
     "category": "Raipur Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-14.webp",
     "imageAlt": "Christmas decoration price in Raipur",
@@ -65700,7 +65701,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Raipur | Clubhouse lunch",
-    "metaDescription": "Compare Christmas decoration prices in Raipur from Rs 2,499. See 12 ideas for Avanti Vihar, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Raipur from Rs 1,999. See 12 ideas for Avanti Vihar, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in raipur",
       "Christmas decoration cost Raipur",
@@ -65742,7 +65743,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Raipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know how many lunch plates you need and mention any items your group already owns. Keep 30-90 minutes open for setup and plan for a 50% advance on the confirmed price for the Clubhouse lunch theme."
@@ -65833,7 +65834,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Rajkot",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Moving from Silver up to Luxury adds at least Rs 8,000 for your Rajkot celebration. Ask Event Wala Dost for a quote on the layered card setup with the snow post theme before choosing a tier. For bookings in Amin Marg, setup takes 30-90 minutes and calls for a 50% advance."
@@ -65882,7 +65883,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-ranchi",
     "title": "Christmas Decoration Price in Ranchi",
-    "excerpt": "Compare Christmas decoration prices in Ranchi from Rs 2,499. See 12 ideas for Kanke Road, what to measure and which extras to ask about.",
+    "excerpt": "Compare Christmas decoration prices in Ranchi from Rs 1,999. See 12 ideas for Kanke Road, what to measure and which extras to ask about.",
     "category": "Ranchi Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-13.webp",
     "imageAlt": "Christmas decoration price in Ranchi",
@@ -65891,7 +65892,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Ranchi | Hall stage guide",
-    "metaDescription": "Compare Christmas decoration prices in Ranchi from Rs 2,499. See 12 ideas for Kanke Road, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Ranchi from Rs 1,999. See 12 ideas for Kanke Road, what to measure and which extras to ask about.",
     "keywords": [
       "christmas decoration price in ranchi",
       "Christmas decoration cost Ranchi",
@@ -65933,7 +65934,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Ranchi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check the cost of preparing the script pages with Event Wala Dost before confirming. Once everything looks right, booking your Kanke Road slot takes a 50% advance. Keep the area around the script pages clear for 30-90 minutes during setup."
@@ -65982,7 +65983,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-siliguri",
     "title": "Christmas Decoration Price in Siliguri",
-    "excerpt": "Explore 12 ideas for Christmas decoration costs in Siliguri, including the Snow globe theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decoration costs in Siliguri, including the Snow globe theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Siliguri Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-05.webp",
     "imageAlt": "Christmas decoration price in Siliguri",
@@ -65991,7 +65992,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Siliguri | Packages",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Siliguri, including the Snow globe theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Siliguri, including the Snow globe theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration price in siliguri",
       "Christmas decoration cost Siliguri",
@@ -66024,7 +66025,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Siliguri",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Moving from Silver up to Luxury adds at least Rs 8,000 for your Siliguri celebration. If the snow post theme suits your room, ask Event Wala Dost which package covers your shelf-based version. For Matigara bookings, setup takes 30-90 minutes and requires a 50% advance to confirm."
@@ -66073,7 +66074,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-solapur",
     "title": "Christmas Decoration Price in Solapur",
-    "excerpt": "Explore 12 ideas for Christmas decoration costs in Solapur, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for Christmas decoration costs in Solapur, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Solapur Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-12.webp",
     "imageAlt": "Christmas decoration price in Solapur",
@@ -66082,7 +66083,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Solapur | Packages",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Solapur, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Solapur, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas decoration price in solapur",
       "Christmas decoration cost Solapur",
@@ -66115,7 +66116,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Solapur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Silver to Luxury adds at least Rs 8,000 for your Solapur celebration. If the Christmas market theme appeals to you, ask Event Wala Dost which package fits your rented-stand setup. For Vijapur Road bookings, setup takes 30-90 minutes and requires a 50% advance."
@@ -66164,7 +66165,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-surat",
     "title": "Christmas Decoration Price in Surat",
-    "excerpt": "Compare Christmas decoration prices in Surat from Rs 2,499 and see how to budget for gift tags, flat bows and details in Pal.",
+    "excerpt": "Compare Christmas decoration prices in Surat from Rs 1,999 and see how to budget for gift tags, flat bows and details in Pal.",
     "category": "Surat Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-04.webp",
     "imageAlt": "Christmas decoration price in Surat",
@@ -66173,7 +66174,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Surat | A gift wrap plan",
-    "metaDescription": "Compare Christmas decoration prices in Surat from Rs 2,499 and see how to budget for gift tags, flat bows and details in Pal.",
+    "metaDescription": "Compare Christmas decoration prices in Surat from Rs 1,999 and see how to budget for gift tags, flat bows and details in Pal.",
     "keywords": [
       "christmas decoration price in surat",
       "Christmas decoration cost Surat",
@@ -66187,7 +66188,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Surat",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Any quote for a gift-box wall should state who provides the cartons. Compare wrapping your own empty boxes against ordering ready-made display parcels.",
@@ -66300,7 +66301,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Thiruvananthapuram",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping from Silver to Gold costs Rs 3,000 more for your Thiruvananthapuram celebration. If the Christmas market look appeals to you, check with Event Wala Dost on which package covers your takeaway tags setup. Bookings in Sreekariyam need 30-90 minutes for setup and a 50% advance to confirm."
@@ -66349,7 +66350,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-udaipur",
     "title": "Christmas Decoration Price in Udaipur — A Courtyard on a Budget",
-    "excerpt": "Compare Christmas decoration prices in Udaipur from Rs 2,499. Get 12 ideas for A Courtyard on a Budget and tips for your Event Wala Dost quote.",
+    "excerpt": "Compare Christmas decoration prices in Udaipur from Rs 1,999. Get 12 ideas for A Courtyard on a Budget and tips for your Event Wala Dost quote.",
     "category": "Udaipur Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-03.webp",
     "imageAlt": "Christmas decoration price in Udaipur",
@@ -66358,7 +66359,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Udaipur | A Courtyard on a Budget",
-    "metaDescription": "Compare Christmas decoration prices in Udaipur from Rs 2,499. Get 12 ideas for A Courtyard on a Budget and tips for your Event Wala Dost quote.",
+    "metaDescription": "Compare Christmas decoration prices in Udaipur from Rs 1,999. Get 12 ideas for A Courtyard on a Budget and tips for your Event Wala Dost quote.",
     "keywords": [
       "christmas decoration price in udaipur",
       "Christmas decoration cost Udaipur",
@@ -66399,7 +66400,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the chair details with clay pots catch your eye first, price that piece alone and see how the quote changes after adding the drinks menu with olive branches. Separate the cost of trimming an existing stone arch from bringing in new framing, and keep a simple indoor backup plan ready in case winter wind picks up.",
@@ -66465,7 +66466,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-decoration-price-in-vadodara",
     "title": "Christmas Decoration Price in Vadodara",
-    "excerpt": "Compare Christmas decoration prices in Vadodara from Rs 2,499 and see how to budget for folded stars, small moons and details in Akota.",
+    "excerpt": "Compare Christmas decoration prices in Vadodara from Rs 1,999 and see how to budget for folded stars, small moons and details in Akota.",
     "category": "Vadodara Christmas Pricing",
     "featuredImage": "/images/blog/christmas-decoration-10.webp",
     "imageAlt": "Christmas decoration price in Vadodara",
@@ -66474,7 +66475,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Vadodara | Paper star budget",
-    "metaDescription": "Compare Christmas decoration prices in Vadodara from Rs 2,499 and see how to budget for folded stars, small moons and details in Akota.",
+    "metaDescription": "Compare Christmas decoration prices in Vadodara from Rs 1,999 and see how to budget for folded stars, small moons and details in Akota.",
     "keywords": [
       "christmas decoration price in vadodara",
       "Christmas decoration cost Vadodara",
@@ -66488,12 +66489,12 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Vadodara",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for two figures side by side: one large folded star versus a cluster of smaller stars covering the same width. Include the hanging frame in both quotes.",
           "Confirm the final total for your Akota address before paying the 50% advance. Allow 30-90 minutes for setup, and ask about transport to Akota when comparing totals.",
-          "On a Silver booking, half of Rs 2,499 comes to Rs 999.50. Confirm the revised total if you add extras, and keep the approved sketch of comet tails with your payment details."
+          "On a Silver booking, half of Rs 1,999 comes to Rs 999.50. Confirm the revised total if you add extras, and keep the approved sketch of comet tails with your payment details."
         ]
       },
       {
@@ -66601,7 +66602,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Varanasi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping from Silver to Gold costs Rs 3,000 more for your Varanasi celebration. Use the winter sky concept as a clear reference when asking Event Wala Dost to quote a reusable cloth setup in Mahmoorganj. Bookings in Mahmoorganj need 30-90 minutes for setup and a 50% advance."
@@ -66692,7 +66693,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Vijayawada",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Upgrading from Gold to Luxury adds at least Rs 5,000 for your Vijayawada celebration. If the sugar plum theme catches your eye, check with Event Wala Dost on which package fits your custom lettering setup. Bookings in Poranki take 30-90 minutes for setup and require a 50% advance."
@@ -66783,7 +66784,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Visakhapatnam",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Stepping up from Silver to Luxury adds at least Rs 8,000 for your Visakhapatnam celebration. Share the Christmas cottage idea as a clear reference when asking Event Wala Dost to quote stage wings in Dwaraka Nagar. Allow 30-90 minutes for setup in Dwaraka Nagar and plan a 50% advance to confirm."
@@ -66882,7 +66883,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Agra",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a smaller setup of Christmas Recipe Night, ask Event Wala Dost to start with the hanging garland with mixing bowls and quote the cake display with star biscuits as an optional extra. Confirm recipe card print costs once your final guest dish count is ready, or save a bit by writing headings by hand.",
@@ -67102,7 +67103,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Amritsar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Sharing a quick sketch of where the oven gloves will sit helps Event Wala Dost give an accurate quote. The team needs 30-90 minutes for setup in Green Avenue, and you should keep a 50% advance in mind when budgeting."
@@ -67193,7 +67194,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Aurangabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the ornament box idea appeals to your family, check with Event Wala Dost on which package covers your cousins' corner setup. Factor a 50% advance into your Osmanpura plan and leave 30-90 minutes on party day for setup."
@@ -67294,7 +67295,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For balloon decor, Event Wala Dost lists these packages.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick one main cinema design to discuss first and confirm its dimensions and final price. Your host checklist covers the movie selection, printed tickets, voting bowl, and snacks.",
@@ -67396,7 +67397,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Bhopal",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Count the craft tables and finished decor spots separately before requesting your final estimate. Check clearly whether craft supplies are included or arranged by the family.",
@@ -67497,7 +67498,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Bhubaneswar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Confirm the exact cost of preparing the glue pots with Event Wala Dost first. Once your plan is set, locking in your Nayapalli slot takes a 50% advance. Keep the spot around the glue pots clear for 30-90 minutes during setup."
@@ -67598,7 +67599,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear packages for home balloon decoration.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick one favourite detail from your tea set or living room to share with the team, then finalise the colours, placement, and total price for your balloon setup. You handle the tea, crockery, and snacks to match.",
@@ -67699,7 +67700,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Chennai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the sugar plum concept as your reference when asking Event Wala Dost to quote a return-gifts corner in Besant Nagar. Setup in Besant Nagar runs 30-90 minutes, with a 50% advance needed at booking."
@@ -67807,7 +67808,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Coimbatore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "When reaching out to Event Wala Dost, share your preferred design for the toast slices along with the exact hour guests are expected. Setup takes 30-90 minutes, and a 50% advance secures your Saibaba Colony booking at the confirmed rate."
@@ -67907,7 +67908,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Dehradun",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check with Event Wala Dost on which package best covers your plan for the library cards. Confirm your final quote for the Christmas reading club theme and pay a 50% advance to secure the date. Keep 30-90 minutes clear for setup before guests walk in at Vasant Vihar."
@@ -68006,7 +68007,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Delhi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Compare packages cleanly by asking Event Wala Dost to quote the hanging garland with tea kettles on its own first, then asking for a second total adding the window scene with cardamom pods. Decide if one central song chart works across both rooms, or whether printed sheets make more sense when chairs face different directions.",
@@ -68114,7 +68115,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Dhanbad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a holly snack-tray accent in Bank More, share your tray dimensions with Event Wala Dost and ask for a clear inclusions list. Setup in Bank More takes 30-90 minutes, with a 50% advance needed to book."
@@ -68213,7 +68214,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Faridabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can pair the welcome board with hand puppets alongside the shelf scene with stage curtains, or pick just one for a compact living room. Compare the rate for a full puppet booth against a lighter drape topped with a painted header, remembering to leave room behind for two kids swapping characters.",
@@ -68321,7 +68322,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ghaziabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the drinks menu with paper chains is your top pick, request a quote for that first and check the difference when you add the party game with paint brushes. Keep take-home craft supplies budgeted separately from the main backdrop, counting one kit per child.",
@@ -68430,7 +68431,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Goa",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before locking your date, share measurements of the space planned around the woven mats with Event Wala Dost. Confirm exactly which items are included in the quote and keep 30-90 minutes open for setup in Margao. Bookings are confirmed with a 50% advance."
@@ -68522,7 +68523,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Decide early how many complete place settings need decoration. If your final friend count is still shifting, ask for separate prices for the main dining table and extra coffee-table trays.",
@@ -68622,7 +68623,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Guwahati",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share your place-card preferences, including the fir cones details, with Event Wala Dost to confirm your final rate. Bookings in Six Mile require a 50% advance, and setup takes 30-90 minutes."
@@ -68722,7 +68723,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Send Event Wala Dost a quick photo of the wall planned for the album covers so the quote matches your exact space. Review the full checklist for the Family photo night setup before paying the 50% advance, and keep 30-90 minutes open for installation."
@@ -68822,7 +68823,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Indore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Keep food prep and decoration checklists separate. Once all serving bowls sit on the counter, measure the leftover width before picking the sign size.",
@@ -68924,7 +68925,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Here are Event Wala Dost package rates for Jaipur:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick the part of the morning you care about most, share your ideas clearly and confirm the final layout in writing. Breakfast dishes, games and gifts are things you organise at home.",
@@ -69025,7 +69026,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas decoration costs in Jamshedpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the polar bear idea appeals to your family, ask Event Wala Dost which package fits your kitchen hatch setup. Factor a 50% advance into your Sonari budget and leave 30-90 minutes for setup."
@@ -69124,7 +69125,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Jodhpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can pair the party game with playing cards and the shelf scene with dice together, or pick just one if your living room is compact. Check which games you already have at home and how many guests can play at once, so you only order new boards or signs for extra stations.",
@@ -69225,7 +69226,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Kanpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Keep your bakery backdrop budget separate from real aprons, takeaway boxes and baking supplies. Check your kitchen cupboards first to count how many reusable items you already own.",
@@ -69326,7 +69327,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Kochi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a written breakdown covering the cupcake cases and any hired props or stands. Arrange room access for 30-90 minutes of setup, confirm your final Cake exchange total before sending the 50% advance, and clear the remaining balance once decorating wraps up."
@@ -69375,7 +69376,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-party-decoration-at-home-in-kolkata",
     "title": "Christmas Party Decoration at Home in Kolkata",
-    "excerpt": "Explore 12 ideas for a Christmas party at home in Kolkata, including the Snow post theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for a Christmas party at home in Kolkata, including the Snow post theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Kolkata Christmas Party Ideas",
     "featuredImage": "/images/blog/christmas-decoration-14.webp",
     "imageAlt": "Christmas party decoration at home in Kolkata",
@@ -69384,7 +69385,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Kolkata | 12 Plans",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Kolkata, including the Snow post theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Kolkata, including the Snow post theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas party decoration at home in kolkata",
       "Christmas home decoration Kolkata",
@@ -69417,7 +69418,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Kolkata",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a sweet shop console display in New Alipore, share your table measurements with Event Wala Dost and ask for a clear inclusions list. Setup in New Alipore takes 30-90 minutes, with a 50% advance needed at booking."
@@ -69517,7 +69518,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Lucknow",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Decide early how many family story pages you want enlarged and double-check their print sizes. A small photo album placed right on the reading chair easily holds the extra snapshots.",
@@ -69617,7 +69618,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ludhiana",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know whether you want both the photo panel with soup bowls and the table centres with steam curls quoted together, or priced individually. Keep printing costs modest for story prompts: two or three shared sets are plenty if the soup mugs already carry individual name tags.",
@@ -69675,7 +69676,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-party-decoration-at-home-in-mangalore",
     "title": "Christmas Party Decoration at Home in Mangalore",
-    "excerpt": "Explore 12 ideas for a Christmas party at home in Mangalore, including the Stocking row theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for a Christmas party at home in Mangalore, including the Stocking row theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Mangalore Christmas Party Ideas",
     "featuredImage": "/images/blog/christmas-decoration-05.webp",
     "imageAlt": "Christmas party decoration at home in Mangalore",
@@ -69684,7 +69685,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Mangalore | 12 Plans",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Mangalore, including the Stocking row theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Mangalore, including the Stocking row theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas party decoration at home in mangalore",
       "Christmas home decoration Mangalore",
@@ -69718,7 +69719,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers clear starting tiers for home setups:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the village chapel idea as a reference when asking Event Wala Dost to quote your door greeting in Kankanady. Setup in Kankanady takes 30-90 minutes, with a 50% advance required at booking."
@@ -69810,7 +69811,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps home pricing clear across three fixed tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Use the North Pole express idea as a reference when you ask Event Wala Dost to price your balcony view in Saket. Factor a 50% advance into your Saket budget and leave 30-90 minutes for setup."
@@ -69909,7 +69910,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a compact take on A Window Seat Christmas, ask Event Wala Dost to quote the welcome board with city lights first and price the party game with window boxes separately. Share both your window width and actual seat depth, because a slim skyline on one base fits tight sills much better than separate models.",
@@ -69975,7 +69976,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-party-decoration-at-home-in-mysore",
     "title": "Christmas Party Decoration at Home in Mysore",
-    "excerpt": "Explore 12 ideas for a Christmas party at home in Mysore, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for a Christmas party at home in Mysore, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Mysore Christmas Party Ideas",
     "featuredImage": "/images/blog/christmas-decoration-11.webp",
     "imageAlt": "Christmas party decoration at home in Mysore",
@@ -69984,7 +69985,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Mysore | 12 Plans",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Mysore, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Mysore, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas party decoration at home in mysore",
       "Christmas home decoration Mysore",
@@ -70018,7 +70019,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear pricing tiers for home Christmas setups:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share what you want for your snack tray—including any gingerbread lane touches—when checking final pricing with Event Wala Dost. Plan for a 50% advance in your Kuvempunagar budget and leave 30-90 minutes for setup on party day."
@@ -70110,7 +70111,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Nagpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask for a layout that fits just inside the balcony door too, and confirm whether shifting the setup indoors before work starts changes the agreed price.",
@@ -70203,7 +70204,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps home decoration rates straightforward across three clear tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the reindeer trail look stands out to you, ask Event Wala Dost which package fits your version of the kitchen hatch best. Setup in Indira Nagar takes 30-90 minutes, with a 50% advance required at booking."
@@ -70302,7 +70303,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Noida",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost whether you want the cake display with toast stars and drinks menu with pancake stacks quoted together or separately. Price place settings for your confirmed breakfast guests first, and keep a few plain cards ready for extra names that come in after printing.",
@@ -70411,7 +70412,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Patna",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tally up how many game signs and prize tags you need once you settle on the number of rounds, and decide upfront who is bringing housie tickets and markers.",
@@ -70461,7 +70462,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-party-decoration-at-home-in-prayagraj",
     "title": "Christmas Party Decoration at Home in Prayagraj",
-    "excerpt": "Explore 12 ideas for a Christmas party at home in Prayagraj, including the Christmas market theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for a Christmas party at home in Prayagraj, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Prayagraj Christmas Party Ideas",
     "featuredImage": "/images/blog/christmas-decoration-01.webp",
     "imageAlt": "Christmas party decoration at home in Prayagraj",
@@ -70470,7 +70471,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Christmas Party Decoration at Home in Prayagraj | 12 Plans",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Prayagraj, including the Christmas market theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Prayagraj, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas party decoration at home in prayagraj",
       "Christmas home decoration Prayagraj",
@@ -70504,7 +70505,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing clear across three fixed tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a quote on your dining chairs using the parcel shop theme before choosing a package. Allow 30-90 minutes for setup in Katra and plan for a 50% advance to book."
@@ -70605,7 +70606,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost balloon decoration packages in Pune are priced clearly:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let the team know how much blank wall you need left clear for kids' drawings and confirm your agreed corner or outline design in writing. Craft paper, crayons and activities stay in your own hands.",
@@ -70715,7 +70716,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Raipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start by checking how much room you have for the playing cards display and ask Event Wala Dost for an itemised written list of inclusions. For a Samta Colony setup, plan for 30-90 minutes of setup time, a 50% advance to confirm and the balance after completion."
@@ -70807,7 +70808,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing clear across three fixed starting packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the stocking row idea as a reference when asking Event Wala Dost to quote your cousins' corner in University Road. Allow 30-90 minutes for setup in University Road and plan for a 50% advance to book."
@@ -70907,7 +70908,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Ranchi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know how many music notes you want included and which supplies you already have at home. Plan for 30-90 minutes of setup time and confirm your Choir supper booking with a 50% advance, paying the remaining balance once work finishes."
@@ -70956,7 +70957,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-party-decoration-at-home-in-siliguri",
     "title": "Christmas Party Decoration at Home in Siliguri",
-    "excerpt": "Explore 12 ideas for a Christmas party at home in Siliguri, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for a Christmas party at home in Siliguri, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Siliguri Christmas Party Ideas",
     "featuredImage": "/images/blog/christmas-decoration-06.webp",
     "imageAlt": "Christmas party decoration at home in Siliguri",
@@ -70965,7 +70966,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Siliguri | 12 Plans",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Siliguri, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Siliguri, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas party decoration at home in siliguri",
       "Christmas home decoration Siliguri",
@@ -70999,7 +71000,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers transparent pricing across three clear starting packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a reindeer trail dessert menu setup in Hakim Para, send Event Wala Dost your table or wall dimensions and ask for a clear list of inclusions. Setup in Hakim Para takes 30-90 minutes, and bookings are confirmed with a 50% advance."
@@ -71091,7 +71092,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing straightforward across three ready packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the robin idea as a reference when asking Event Wala Dost to quote your kitchen hatch setup in Saat Rasta. Setup in Saat Rasta takes 30-90 minutes, with a 50% advance required at booking."
@@ -71183,7 +71184,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Surat",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Make a quick note of the screen and speakers you already have at home, then request a focused decor quote covering just your ticket display and snack corner.",
@@ -71233,7 +71234,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "christmas-party-decoration-at-home-in-thiruvananthapuram",
     "title": "Christmas Party Decoration at Home in Thiruvananthapuram",
-    "excerpt": "Explore 12 ideas for a Christmas party at home in Thiruvananthapuram, including the Winter sky theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for a Christmas party at home in Thiruvananthapuram, including the Winter sky theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Thiruvananthapuram Christmas Party Ideas",
     "featuredImage": "/images/blog/christmas-decoration-12.webp",
     "imageAlt": "Christmas party decoration at home in Thiruvananthapuram",
@@ -71242,7 +71243,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Thiruvananthapuram | 12 Plans",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Thiruvananthapuram, including the Winter sky theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Thiruvananthapuram, including the Winter sky theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "christmas party decoration at home in thiruvananthapuram",
       "Christmas home decoration Thiruvananthapuram",
@@ -71276,7 +71277,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing straightforward across three ready home packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know what you have in mind for your dining chairs—including the Christmas cottage touches—to check final pricing. Setup in Vazhuthacaud takes 30-90 minutes, with a 50% advance required at booking."
@@ -71375,7 +71376,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the tree trims with checked squares are your favourite piece, ask for a price on those first and see what changes when you add the gift wrap with stitched trees. Decide early who will print and trim the family photographs before ordering your patchwork board, as mismatched sizes take extra cutting time.",
@@ -71484,7 +71485,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Vadodara",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For an early breakfast gathering, confirm in advance what time the decorating team can enter your house and whether an early morning slot changes the agreed total.",
@@ -71577,7 +71578,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers clear starting prices across three ready home packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Use the candlelight idea as a reference when asking Event Wala Dost to quote your snack tray corner in Sigra. Confirming your Sigra booking requires a 50% advance, and setup takes 30-90 minutes."
@@ -71669,7 +71670,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing clear across three fixed starting tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the sugar plum look feels right for your home, ask Event Wala Dost which package fits your place cards setup best. Keep a 50% advance ready in your Moghalrajpuram budget and allow 30-90 minutes for setup."
@@ -71761,7 +71762,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing straightforward across three ready home tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost what you have in mind for your door greeting—including the snowfall details—to check final pricing. Keep 30-90 minutes clear for setup in Rushikonda and plan for a 50% advance when booking."
@@ -71860,7 +71861,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Agra",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a compact office version of The December Post Room, ask Event Wala Dost to quote the takeaway tags with airmail stripes first and list the hanging garland with letter boxes as an optional add-on. Count how many plain envelopes and trays your office already stocks, and put your print spend into the postbox front and clear pickup sign.",
@@ -72080,7 +72081,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Amritsar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check how much floor and wall space you have for the postcards display first, then ask Event Wala Dost for an itemised written quote. For a White Avenue office setup, allow 30-90 minutes of setup time, confirm with a 50% advance and settle the remaining balance after completion."
@@ -72172,7 +72173,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing simple across three clear starting packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the holly idea as a reference when asking Event Wala Dost to quote your project gallery setup in Chikalthana. Build a 50% advance into your Chikalthana office budget and keep 30-90 minutes clear for smooth setup."
@@ -72273,7 +72274,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers clear office Christmas decoration packages in Bangalore:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Send both a screenshot from your actual conference camera and one normal wide photo of the wall, confirming upfront what fits your chosen package. Your office team manages the video bridge, laptops and camera rehearsal.",
@@ -72375,7 +72376,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Bhopal",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Finalise your chosen photos before checking print costs. Putting small candid shots together on one contact sheet alongside a single enlarged group photo keeps the board tidy and budget-friendly.",
@@ -72476,7 +72477,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Bhubaneswar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Ask Event Wala Dost for a clear breakdown covering the check marks and any hired props. Arrange building access for 30-90 minutes of setup and confirm the final Calendar of wins total before paying the 50% advance."
@@ -72577,7 +72578,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Here are the balloon package prices from Event Wala Dost.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share your chosen post office scenes along with the width of the desk or wall behind them. Confirm which balloon designs fit your chosen package and check the final total. Your office team can handle stationery and the internal card exchange.",
@@ -72679,7 +72680,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing clear across three fixed starting tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a winter sky pantry counter display in T. Nagar, send Event Wala Dost your counter measurements and request a clear list of inclusions. Keep a 50% advance ready in your T. Nagar budget and set aside 30-90 minutes for setup."
@@ -72787,7 +72788,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Coimbatore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before confirming your booking, share the wall measurements around the cursor arrows spot with Event Wala Dost. Ask which props come inside your selected tier, allow 30-90 minutes for setup in Saravanampatti, and plan for a 50% advance to lock in the slot."
@@ -72887,7 +72888,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Dehradun",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost roughly how many summit flags you want and mention any items your office already owns. Plan for 30-90 minutes of setup time and a 50% advance on the agreed Team trek quote."
@@ -72986,7 +72987,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Delhi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "A simple way to compare costs is to price the table centres with newspaper rolls by themselves first, then ask for an updated quote adding the cake display with press cameras. Always budget for one test print copy so you can fix typos or names before printing the large front page.",
@@ -73095,7 +73096,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing transparent across three clear starting packages:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost what you have in mind for your desk contest—including the reindeer trail details—to check final pricing. Confirming a desk contest setup in Bartand requires a 50% advance, with 30-90 minutes set aside for setup."
@@ -73194,7 +73195,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Faridabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can bundle the table centres with team jerseys and takeaway tags with goal posts together, or pick just one anchor piece for a smaller office. Check how many team names fit cleanly on one scoreboard before ordering extra panels, and ask about reusable number cards if your league runs several days.",
@@ -73302,7 +73303,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ghaziabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the tree trims with magnifying glasses stand out most, get a quote on those first and see how the total shifts when you add the window scene with footprints. Finalise your Secret Santa participant count before printing numbered case files, and keep a few plain spare envelopes handy for last-minute joiners.",
@@ -73411,7 +73412,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Goa",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Sending a quick floor sketch showing where the team flags will sit helps Event Wala Dost prepare an accurate quote. Keep 30-90 minutes open for setup in Mapusa and include a 50% advance in your party budget."
@@ -73503,7 +73504,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Compare the cost of one bold departure board plus a digital pass against printing individual paper tickets for every colleague.",
@@ -73603,7 +73604,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget in Guwahati",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If you like the cookie tin look for a G.S. Road office, send Event Wala Dost your lift lobby measurements and ask for the full list of inclusions. Plan for a 50% advance in your G.S. Road budget and keep 30-90 minutes free for setup."
@@ -73703,7 +73704,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check with Event Wala Dost which tier fits your online dots plan. Lock in the final Hybrid Christmas quote, book with a 50% advance, and reserve 30-90 minutes for calm setup before guests gather in HITEC City."
@@ -73803,7 +73804,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Indore",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check what it costs to swap player names on the main scoreboard. A board built with slide-in cards makes life easy when fun nominations keep coming in right up to lunch.",
@@ -73905,7 +73906,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a Christmas booking with Event Wala Dost, package rates stay straightforward.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Choose a concept that both the receptionist and office manager feel happy with. Confirm exact wall coverage and the final payable quote before sending it for approval.",
@@ -74006,7 +74007,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Planning your spend in Jamshedpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share the toy workshop concept as a reference when you ask Event Wala Dost to quote your Telco team photo wall. Confirming a Telco booking requires a 50% advance, and setup takes 30-90 minutes on site."
@@ -74105,7 +74106,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Jodhpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "You can pair the shelf scene with toy hammers with the welcome board with tool belts, or keep just one anchor piece for a compact staff room. Check whether your office already owns spare desks, trays, and rubber stamps, because a single printed dispatch board might be the only big piece you need to order.",
@@ -74206,7 +74207,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Kanpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Confirm your final count of department boards and voting boxes before placing the order. Reusable slide-in holders let your coordinator swap a team name quickly without replacing the whole board.",
@@ -74307,7 +74308,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Kochi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Send Event Wala Dost a quick photo of the corner planned for your passport stamps. Review every item included in your Desk travel club package before paying the 50% advance, and keep 30-90 minutes open for smooth setup."
@@ -74399,7 +74400,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas budgets transparent across three ready tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the toy workshop board suits your meeting room, ask Event Wala Dost which tier covers your exact version of the layout. For offices in New Town, set aside 30-90 minutes for installation and plan for a 50% advance to lock in your slot."
@@ -74499,7 +74500,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Lucknow",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Base your gift tag count on the confirmed headcount and check whether a handful of late-joiner labels can be printed right in the office.",
@@ -74599,7 +74600,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Ludhiana",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost whether you want both the hanging garland with clock faces and the tree trims with calendar pages priced together or listed separately. Confirm your teardown and collection window in writing, and include a spare pack of paper stars plus enough blank clock slices for every team on the roster.",
@@ -74657,7 +74658,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "office-christmas-decoration-in-mangalore",
     "title": "Office Christmas Decoration in Mangalore",
-    "excerpt": "Explore 12 ideas for office Christmas decor in Mangalore, including the North Pole express theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for office Christmas decor in Mangalore, including the North Pole express theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Mangalore Office Christmas Decor",
     "featuredImage": "/images/blog/christmas-decoration-06.webp",
     "imageAlt": "Office Christmas decoration in Mangalore",
@@ -74666,7 +74667,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Mangalore | 12 Themes",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Mangalore, including the North Pole express theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Mangalore, including the North Pole express theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "office christmas decoration in mangalore",
       "office Christmas decoration Mangalore",
@@ -74700,7 +74701,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas budgets simple with three clear package tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost what you have in mind for your staff raffle board, including any winter sky touches, to get a confirmed quote. Locking in a Hampankatta booking requires a 50% advance, with 30-90 minutes set aside for setup."
@@ -74749,7 +74750,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "office-christmas-decoration-in-meerut",
     "title": "Office Christmas Decoration in Meerut",
-    "excerpt": "Explore 12 ideas for office Christmas decor in Meerut, including the North Pole express theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for office Christmas decor in Meerut, including the North Pole express theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Meerut Office Christmas Decor",
     "featuredImage": "/images/blog/christmas-decoration-13.webp",
     "imageAlt": "Office Christmas decoration in Meerut",
@@ -74758,7 +74759,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Meerut | 12 Themes",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Meerut, including the North Pole express theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Meerut, including the North Pole express theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "office christmas decoration in meerut",
       "office Christmas decoration Meerut",
@@ -74792,7 +74793,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps workplace decor pricing straightforward across three ready options:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Tell Event Wala Dost what you have in mind for the team challenge, including the snow globe details, to confirm your final price. Factor a 50% advance into your Abu Lane celebration budget and leave 30-90 minutes free for setup."
@@ -74891,7 +74892,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "For a smaller office take on The Office Christmas Canteen, ask Event Wala Dost to quote the guest notes with diner stools first and add the welcome board with checkered floors as an option. Request one sturdy menu board with swappable paper inserts so all three lunch rounds share the same frame even if specials change.",
@@ -74957,7 +74958,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "office-christmas-decoration-in-mysore",
     "title": "Office Christmas Decoration in Mysore",
-    "excerpt": "Explore 12 ideas for office Christmas decor in Mysore, including the Christmas market theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for office Christmas decor in Mysore, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Mysore Office Christmas Decor",
     "featuredImage": "/images/blog/christmas-decoration-12.webp",
     "imageAlt": "Office Christmas decoration in Mysore",
@@ -74966,7 +74967,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Mysore | 12 Themes",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Mysore, including the Christmas market theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Mysore, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "office christmas decoration in mysore",
       "office Christmas decoration Mysore",
@@ -75000,7 +75001,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers straightforward pricing across three workplace tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before choosing a package, ask Event Wala Dost for a tailored quote on the video call backdrop with the ornament box theme. For offices around Hebbal, allow 30-90 minutes for installation and plan for a 50% advance to confirm your booking."
@@ -75092,7 +75093,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Nagpur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check early whether your pantry already supplies cups and trays. Ask for the menu board and festive coffee backdrop to be quoted separately from any refreshments.",
@@ -75185,7 +75186,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps workplace decor budgets simple across three ready tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Use the polar bear concept as your visual reference when asking Event Wala Dost to quote your lift lobby setup in Satpur. Factor a 50% advance into your Satpur celebration budget and keep 30-90 minutes free for installation."
@@ -75284,7 +75285,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Noida",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Let Event Wala Dost know whether you want the table centres with pixel trees and takeaway tags with game controllers quoted together or separately. Ask for a wipe-clean reusable scoreboard and test how cleanly the marker erases before paying for a full week's display.",
@@ -75393,7 +75394,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Patna",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check the rate for one large newspaper masthead with blank columns. Printing inside stories on the office printer gives your team editor extra time for last-minute edits.",
@@ -75486,7 +75487,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing straightforward across three ready options:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the nutcracker backdrop fits your team photo wall in Lukerganj, share the exact wall size with Event Wala Dost and ask for a clear list of inclusions. The setup window in Lukerganj is 30-90 minutes, with a 50% advance required at booking."
@@ -75587,7 +75588,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three clear packages for decoration.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Pick your designs and send a short note explaining what they represent. Confirm what your package covers and verify the final total. Cards, envelopes and lunch can be arranged separately by your office.",
@@ -75697,7 +75698,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Raipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Check the cost for adding the star badges with Event Wala Dost while finalising your plan. Once details are set, a 50% advance confirms your Pandri booking. Keep the space around the star badges clear for 30-90 minutes during setup."
@@ -75789,7 +75790,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing transparent across three clear tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the carol night setup suits your reception desk along Yagnik Road, send Event Wala Dost your desk measurements and request a full list of inclusions. Allow 30-90 minutes for installation in Yagnik Road and plan for a 50% advance to confirm your booking."
@@ -75889,7 +75890,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages for Ranchi",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "When contacting Event Wala Dost, share your speaker cones design along with the exact time guests are due. Setup takes 30-90 minutes, and a 50% advance secures your Harmu office slot at the agreed price."
@@ -75981,7 +75982,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing simple across three clear options:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the bell choir setup fits your video call corner on Hill Cart Road, share the space measurements with Event Wala Dost and ask for a full list of inclusions. Factor a 50% advance into your Hill Cart Road budget and keep 30-90 minutes free for setup."
@@ -76030,7 +76031,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "office-christmas-decoration-in-solapur",
     "title": "Office Christmas Decoration in Solapur",
-    "excerpt": "Explore 12 ideas for office Christmas decor in Solapur, including the Tree farm theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for office Christmas decor in Solapur, including the Tree farm theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Solapur Office Christmas Decor",
     "featuredImage": "/images/blog/christmas-decoration-14.webp",
     "imageAlt": "Office Christmas decoration in Solapur",
@@ -76039,7 +76040,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Solapur | 12 Themes",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Solapur, including the Tree farm theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Solapur, including the Tree farm theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "office christmas decoration in solapur",
       "office Christmas decoration Solapur",
@@ -76073,7 +76074,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing simple across three ready tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the gingerbread lane look fits your thank you wall, ask Event Wala Dost which tier covers your version of the board. For a Railway Lines booking, installation takes 30-90 minutes and requires a 50% advance."
@@ -76165,7 +76166,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Surat",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Count how many diary pages your office can print in-house and ask for a separate quote covering the oversized diary cover and binding.",
@@ -76215,7 +76216,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "office-christmas-decoration-in-thiruvananthapuram",
     "title": "Office Christmas Decoration in Thiruvananthapuram",
-    "excerpt": "Explore 12 ideas for office Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "excerpt": "Explore 12 ideas for office Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "category": "Thiruvananthapuram Office Christmas Decor",
     "featuredImage": "/images/blog/christmas-decoration-13.webp",
     "imageAlt": "Office Christmas decoration in Thiruvananthapuram",
@@ -76224,7 +76225,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Office Christmas Decoration in Thiruvananthapuram | 12 Themes",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 2,499 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
     "keywords": [
       "office christmas decoration in thiruvananthapuram",
       "office Christmas decoration Thiruvananthapuram",
@@ -76258,7 +76259,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas budgets simple across three ready tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the candlelight look suits your lift lobby, check with Event Wala Dost to see which package fits your space. For bookings around Kazhakkoottam, setup takes 30-90 minutes with a 50% advance required to confirm."
@@ -76357,7 +76358,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost packages in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the memory wall with vinyl records is your favourite piece, ask for a quote on that first and see what changes when you add the window scene with treble clefs. Count one record sleeve per song nomination, test a sample on the office printer first, and reserve larger professional prints for the main music club sign.",
@@ -76466,7 +76467,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices in Vadodara",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Decide early if the office can arrange speakers. Keep any audio costs separate from the printed playlist and radio decorations.",
@@ -76559,7 +76560,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing clear across three straightforward options:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the toy workshop theme fits your desk contest in Cantonment, share your desk dimensions with Event Wala Dost and request a full list of inclusions. Factor a 50% advance into your Cantonment budget and leave 30-90 minutes free for setup."
@@ -76651,7 +76652,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing transparent across three straightforward options:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share what you have in mind for the shift handover corner, including the Christmas books details, with Event Wala Dost to confirm your final quote. Factor a 50% advance into your Governorpet budget and keep 30-90 minutes free for setup."
@@ -76743,7 +76744,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas pricing transparent across three straightforward tiers:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "If the drum parade setup suits your reception desk in Siripuram, send Event Wala Dost your desk measurements and ask for a full list of inclusions. Confirming a Siripuram booking requires a 50% advance, with 30-90 minutes set aside for setup."
@@ -76951,7 +76952,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these package rates as a starting guide for a candid phone backdrop. Discuss your exact design with Event Wala Dost first—including any paper bits you plan to make yourself—and confirm the final quote and inclusions together.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirming a slot takes a 50% advance, with the rest paid after work. Service is available across Bangalore. Share an example of the crop you like when discussing the layout."
         ]
       },
@@ -77067,7 +77068,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before picking a package for your flexible portrait wall, tell Event Wala Dost which part of the setup matters most. These ideas are starting points, so confirm the exact items and final cost for your space beforehand.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Booking requires a 50% advance, with the rest paid after work. The team works across Chandigarh. Mention the biggest group size you expect when discussing the layout."
         ]
       },
@@ -77183,7 +77184,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "When setting up a portrait panel near a carved door, point out what furniture or woodwork already sits there. Ask Event Wala Dost to confirm exact package items and total pricing before paying.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirm your booking with a 50% advance and pay the rest after work. In Jaipur, service is available in areas including Durgapura and Vidhyadhar Nagar. Share a photo of the fixed panel when discussing your layout."
         ]
       },
@@ -77299,7 +77300,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Jot down a quick wish list for your video-friendly wall and circle the single element you care about most. Walk through that list with Event Wala Dost so you get a clear final price and know exactly what is included.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Locking your date requires a 50% advance, with the rest paid after work. Bookings are open across Pune. Mention whether you shoot mostly vertical clips or wide shots when discussing the design."
         ]
       },
@@ -77531,7 +77532,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "When decorating between two bookcases, mention what shelving or lighting already occupies that wall. Check with Event Wala Dost to confirm exact inclusions and total pricing before paying.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "A 50% advance secures your booking, and the remaining balance is paid after work. Bookings are available across Bangalore. Share the narrowest gap between your shelves while planning the curve."
         ]
       },
@@ -77647,7 +77648,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a seated settee arch, pick your favourite concept plus one simpler backup, then confirm exact inclusions with Event Wala Dost. One reference image alone never lists every item in a tier.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "A 50% advance confirms your slot, with the rest paid after work. Service is available across Chandigarh. Share your settee's width when discussing the arch layout."
         ]
       },
@@ -77763,7 +77764,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "List the top details you want near your double doors and underline the single must-have piece. Share that shortlist with Event Wala Dost to lock in exact inclusions and final pricing.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Securing your slot takes a 50% advance, with the rest paid after work. In Jaipur, service is available in areas including Malviya Nagar and Bani Park. Mention the clear space behind both open shutters while planning."
         ]
       },
@@ -77879,7 +77880,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before choosing a package for a layered curve around a rounded archway, tell Event Wala Dost which part of the doorway you want highlighted. Treat these ideas as inspiration and verify exact items and final rates for your home.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "You pay a 50% advance to lock in the date and pay the remaining half once the arch is complete. Event Wala Dost provides balloon decoration across Pune. Mention the height where your doorway begins curving when discussing the plan."
         ]
       },
@@ -78111,7 +78112,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Treat these rates as a practical guide while shaping a plant-friendly indoor display. Review your chosen design with Event Wala Dost upfront—including any paper pieces you plan to prep yourself—so exact items and total cost stay crystal clear.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Securing a date takes a 50% advance, with the rest paid after work. Service covers Bangalore. Mention how tall your indoor plants stand when discussing layout height."
         ]
       },
@@ -78227,7 +78228,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before picking a package for your silver and charcoal setup, let Event Wala Dost know which single highlight matters most. Treat these twelve concepts as starting ideas and verify exact items and total cost for your hall upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirming a booking requires a 50% advance, with the rest paid after work. The team covers venues across Chandigarh. Mention the exact surface finish you want on 2027 when discussing the layout."
         ]
       },
@@ -78342,7 +78343,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for New Year Balloon Decoration Ideas in Chennai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "If you like pieces from two separate designs, circle them on your reference pictures and confirm the exact total for your mix before booking. Every concept is only a starting point, so check what items the quoted price covers."
         ]
       },
@@ -78455,7 +78456,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for New Year Balloon Decoration Ideas in Delhi NCR",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Request the planned width and spread in writing before confirming, since tight phone photos hide true scale. Each idea here serves as a starting reference, so confirm exactly which items your package covers."
         ]
       },
@@ -78568,7 +78569,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Pricing and packages for New Year Balloon Decoration Ideas in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Measure the actual wall you have before picking a reference image. Check how much of your preferred look fits that width and request the confirmed quote for that exact scale. Every idea here is a starting base, so verify the included pieces before locking in."
         ]
       },
@@ -78681,7 +78682,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package costs for New Year Balloon Decoration Ideas in Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Decide early how much of your wall you want covered in the final portrait, then ask for a quote matching that exact spread. Every look above acts as a starting reference, so confirm the exact items included in your chosen tier."
         ]
       },
@@ -78795,7 +78796,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "When designing a deep blue setup beside golden drapes, let Event Wala Dost know what curtains or wall hangings already sit there. Confirm exact package inclusions and final rates before confirming your booking.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "A 50% advance secures your slot, with the rest paid after work. In Jaipur, service is available in areas including Mansarovar and Jagatpura. Share a close picture of your curtain shade while planning."
         ]
       },
@@ -78910,7 +78911,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Budget and packages for New Year Balloon Decoration Ideas in Kolkata",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Jot down the exact final look you choose—especially if you compared two or three options—and verify the quoted price against that written list before paying. Each concept here is a starting base, so confirm what items your chosen package covers."
         ]
       },
@@ -79023,7 +79024,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Pricing and packages for New Year Balloon Decoration Ideas in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep a short checklist beside you while discussing your design and tick off only the items the team confirms inside your chosen tier. Every concept is a starting point, so confirm exact package inclusions before booking."
         ]
       },
@@ -79136,7 +79137,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package costs for New Year Balloon Decoration Ideas in Noida",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Before calling, separate items you already have at home from the pieces you want quoted so the conversation stays clear and quick. Every design above serves as a starting base—confirm which exact items your package includes."
         ]
       },
@@ -79250,7 +79251,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Jot down a brief list for your bright sofa corner and underline the single element you care about most. Run that shortlist past Event Wala Dost so exact package items and total pricing stay clear upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Reserve your date by paying a 50% advance, then settle the rest once setup wraps up. Service is available across Pune. Share a wide shot showing your full sofa while discussing the layout."
         ]
       },
@@ -79365,7 +79366,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for New Year Balloon Decoration Ideas in Sikar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Highlight the single detail you care about most and ask the team how that section scales to your actual wall width. Every look here is a starting point, so confirm the exact inclusions covered inside your quoted package."
         ]
       },
@@ -79478,7 +79479,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package costs for New Year Balloon Decoration Ideas in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep your favourite reference photo open while discussing pricing so you can review exact silhouette, shades, and any lettering together. Every idea here is a starting point—verify every specific item covered inside your package."
         ]
       },
@@ -79708,7 +79709,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a hall singalong, pick one favourite look and a simpler second option before calling. A photo alone never shows everything covered, so verify details with Event Wala Dost first.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Pay a 50% advance to confirm your booking, with the balance due after work. The team works across Bangalore—remember to point out the singer's spot when discussing the layout."
         ]
       },
@@ -79824,7 +79825,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Write a quick list for your living-room dance setup and underline the one piece you care about most. Run that list past Event Wala Dost and confirm the exact total and inclusions upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Booking requires a 50% advance, with the rest paid after work. Event Wala Dost serves customers across Chandigarh. Point out the patch of floor reserved for dancing while planning your layout."
         ]
       },
@@ -79940,7 +79941,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these package figures as a starting point for your friendship gallery. Go through the design with Event Wala Dost first—including anything you plan to put up yourself—and confirm the final items and total together.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Booking takes a 50% advance, with the rest settled after work. Across Jaipur, service covers areas including Sanganer and Raja Park. Share your plans for hanging friendship photos while working out the layout."
         ]
       },
@@ -80056,7 +80057,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "While planning a potluck supper, tell the team what decor items you already own at home. Always confirm the exact items covered and total cost with Event Wala Dost before paying.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Booking requires a 50% advance, with the rest paid after work finishes. Service covers Pune, so point out where the potluck spread will sit while planning your layout."
         ]
       },
@@ -80288,7 +80289,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Draft a quick shortlist for your open-kitchen get-together and highlight the single element you care about most. Walk Event Wala Dost through your list so you confirm exact items and total pricing upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Booking needs a 50% advance, with the rest paid after work completes. Event Wala Dost handles balloon decoration across Bangalore—just share a snapshot taken directly from your kitchen counter while discussing layout options."
         ]
       },
@@ -80404,7 +80405,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Start with these three standard ranges while planning your timer photo corner. Review your chosen design with Event Wala Dost first—noting anything you intend to set up yourself—and lock in the exact items and final price together.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Locking in your slot takes a 50% advance upfront, with the balance cleared once work wraps up. Bookings cover venues across Chandigarh, so let the team know the exact horizontal width your camera timer shot covers."
         ]
       },
@@ -80519,7 +80520,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Budgeting for New Year decoration in Chennai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Decide early how much bare wall you want covered in your main photo and request a quote built around that exact spread. All twelve looks above act as ideas, so confirm the exact pieces included inside your package before booking."
         ]
       },
@@ -80632,7 +80633,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Budgeting for New Year decoration in Delhi NCR",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Point out the one highlight you definitely want kept and ask the team how it scales to your actual wall width. All twelve looks above are open suggestions, so confirm exact package items before confirming your booking."
         ]
       },
@@ -80745,7 +80746,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year decoration in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep your favourite sample image open while discussing pricing so you review silhouette, shades, and lettering clearly. All twelve looks above act as ideas, so confirm exact package items before locking in your booking."
         ]
       },
@@ -80858,7 +80859,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year decoration in Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Begin with the exact wall space you have, check how much of your sample design fits comfortably, and get a confirmed figure for that scaled version. All twelve looks above are suggestions, so verify the exact pieces inside your chosen package before booking."
         ]
       },
@@ -80972,7 +80973,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before locking in a package for your family portrait wall, tell Event Wala Dost which elements from your reference picture matter most. Treat the twelve looks above as flexible starting points and confirm exact inclusions and total pricing for your room.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirming a booking requires a 50% advance, with the rest paid after work wraps up. Across Jaipur, service covers areas including Malviya Nagar and Vaishali Nagar—just share how many relatives you hope to fit inside your main portrait while planning the layout."
         ]
       },
@@ -81087,7 +81088,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year decoration in Kolkata",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep a simple written checklist handy during your call and tick off only the exact pieces confirmed inside your chosen tier. Every idea above acts as a starting suggestion, so verify your full package inclusions before booking."
         ]
       },
@@ -81200,7 +81201,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year decoration in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Go through your wish list before calling and separate items you already own from items you want quoted. That makes pricing much simpler. All twelve ideas above are suggestions, so verify the exact inclusions in your chosen package before booking."
         ]
       },
@@ -81313,7 +81314,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year decoration in Noida",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Ask for the proposed width and height in writing before confirming. A close phone picture rarely shows how far a design truly spreads across a room. All twelve ideas above are suggestions—confirm exact package items before booking."
         ]
       },
@@ -81427,7 +81428,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "When organizing a dining-room celebration, shortlist one first-choice look plus a simpler backup before asking for numbers. A saved photo alone never spells out package contents, so verify both options directly with Event Wala Dost.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "A 50% advance confirms your slot, and you pay the remaining amount after the setup finishes. Event Wala Dost serves homes across Pune—be sure to point out where your cake table sits while going over the layout."
         ]
       },
@@ -81542,7 +81543,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year decoration in Sikar",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "If you like parts of two separate designs, mark those exact details on the reference pictures and ask for the total for your combination before committing. All twelve looks above are suggestions—confirm exact package items before booking."
         ]
       },
@@ -81655,7 +81656,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year decoration in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Whenever you compare multiple variations during your enquiry, write down the exact agreed version and check the final figure against it before paying. Treat these twelve looks as starting points, and always double-check what your chosen tier covers before confirming."
         ]
       },
@@ -81885,7 +81886,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "When mapping out a garland turning across two walls, mention any curtains, stands, or props already waiting at your venue. Confirm exact inclusions and total cost with Event Wala Dost before confirming payment.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Reserving your date requires a 50% advance upfront, with the balance settled once decorators finish. Bookings cover venues across Bangalore—just mark both endpoints of your planned garland clearly while talking through the layout."
         ]
       },
@@ -82001,7 +82002,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a skinny feature wall, pick one main choice plus a simpler backup before asking for numbers. Saved photos never show full package inclusions on their own, so review both ideas with Event Wala Dost first.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Booking takes a 50% advance, with the rest paid after work completes. Service covers homes across Chandigarh—make sure to text your exact measured wall width when discussing layout choices."
         ]
       },
@@ -82116,7 +82117,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Chennai for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Request the planned dimensions in writing whenever comparing quotes, since a tight phone crop rarely shows how wide a setup spreads across a real flat. Those figures reflect the standard package tiers—always verify exact item inclusions for your chosen concept."
         ]
       },
@@ -82229,7 +82230,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Delhi NCR for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep a brief checklist beside you while discussing your chosen design, ticking off only what the team explicitly confirms under your budget. These figures represent the standard package tiers, so verify exact item inclusions for your specific setup separately."
         ]
       },
@@ -82342,7 +82343,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Gurgaon for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Spot elements you love across two separate photos? Circle those exact pieces on the screenshots and ask for one clear quote covering your combined pick before committing. These figures reflect package tiers—confirm specific inclusions separately for your design."
         ]
       },
@@ -82455,7 +82456,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Hyderabad for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Identify the single feature you would truly hate giving up, and ask the decorators to describe how that exact element scales in your room. These figures cover the standard package tiers—always confirm exact inclusions separately for your chosen setup."
         ]
       },
@@ -82569,7 +82570,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Jot down a tight shortlist for your single decorated bay and underline the single feature you care about most. Walk Event Wala Dost through that list so you lock in exact inclusions and final pricing upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirming a date takes a 50% advance, with the rest paid after work wraps up. Across Jaipur, service covers areas including Tonk Road and Ajmer Road—share the exact width of your target bay when talking through the layout."
         ]
       },
@@ -82684,7 +82685,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Kolkata for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Begin with your actual wall measurements rather than guessing from online shots. Check how much of your favourite design truly fits inside your home and confirm the exact total for that tailored version. Package figures reflect base tiers—verify exact inclusions separately."
         ]
       },
@@ -82797,7 +82798,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Mumbai for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep your chosen inspiration picture open while reviewing rates, walking cleanly through core silhouette, shades, and any lettering involved. Package figures indicate base tiers—always confirm exact inclusions separately for your planned design."
         ]
       },
@@ -82910,7 +82911,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Noida for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Write down the exact final concept your group picked—especially after debating several options—and verify the total quote against that list before sending payment. Package prices represent standard tiers, so confirm exact inclusions separately."
         ]
       },
@@ -83024,7 +83025,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before choosing a package for a co-hosted gathering, show Event Wala Dost the exact elements both friends want to keep. Treat the twelve layouts above as starting inspiration and verify your exact inclusions and final figure for your space.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "To hold your booking, pay a 50% advance first and settle the remainder once installation wraps up. Event Wala Dost handles balloon decoration across Pune—just share the two priority features you both agreed on while discussing your layout."
         ]
       },
@@ -83139,7 +83140,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Sikar for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Sort through your wish list beforehand and separate items already sitting at home from elements you want priced—that keeps discussions quick and clear. Package rates reflect base tiers, so verify exact inclusions separately for your chosen setup."
         ]
       },
@@ -83252,7 +83253,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "New Year Decoration Price in Udaipur for 31 December",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Decide early how much blank wall you want visible in finished photos and request a quote matching that exact outline. Package numbers represent base tiers—confirm specific inclusions separately for your chosen layout."
         ]
       },
@@ -83482,7 +83483,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Make a short checklist for your long-distance midnight call setup and circle the single element you care about most. Walk Event Wala Dost through that list so exact inclusions and total pricing are clear upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirming your booking takes a 50% advance, and the rest is cleared once the setup is complete. Event Wala Dost handles balloon decoration across Bangalore—just tell the team which laptop, tablet, or phone you are using for the call while discussing your layout."
         ]
       },
@@ -83598,7 +83599,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these figures as a guide for a TV countdown room. Review the layout with Event Wala Dost first, including any cards you plan to make yourself, and confirm exact items and total cost together.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Pay a 50% advance and the rest after work. You can book across Chandigarh. Share where the television sits when discussing the layout."
         ]
       },
@@ -83715,7 +83716,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before picking a package for your countdown video spot, tell Event Wala Dost which part of the design matters most to you. Treat these twelve ideas as suggestions and confirm exact items and total pricing for your wall before booking.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "To block your date, pay a 50% advance upfront and settle the rest once work finishes. In Jaipur, service covers areas including Sodala and Sanganer. Mention your planned camera position when discussing the layout."
         ]
       },
@@ -83832,7 +83833,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "When planning both an early and a late countdown, share one favourite idea and a simpler backup choice with Event Wala Dost. Checking exact items upfront helps because a single picture alone never shows everything a package covers.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Lock in your slot with a 50% advance and clear the remaining balance once setup wraps up. Event Wala Dost serves customers across Pune. Mention the time of your first countdown when discussing the layout."
         ]
       },
@@ -84066,7 +84067,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before picking a package for a workday-to-dinner switch, show Event Wala Dost which part of the wall matters most to you. Treat these twelve concepts as starting ideas and verify exact items and pricing for your flat before confirming.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "A 50% advance locks your booking, and you pay the balance after the setup is done. Our decoration team handles home setups across Bangalore. Let the team know when your final work call ends when discussing the layout."
         ]
       },
@@ -84183,7 +84184,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before booking a seated family setup, let Event Wala Dost know what chairs, tables, or pieces are already in the room. Always confirm the exact items included and total cost before paying.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "You pay a 50% advance to lock your date and the balance after work is done. You can book home balloon setups with Event Wala Dost anywhere in Chandigarh. Mention the height of your armchairs when planning the layout."
         ]
       },
@@ -84299,7 +84300,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year party decoration at home in Chennai",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Pick out the one feature you would truly miss if dropped, and ask the decorators how that piece scales inside your drawing room. Always check exact package inclusions before confirming—every look above serves as inspiration."
         ]
       },
@@ -84412,7 +84413,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year party decoration at home in Delhi NCR",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Review your wish list early and separate home items you already own from pieces you want quoted—that single habit makes calls much quicker. All twelve concepts above are inspiration ideas, so verify exact package inclusions before booking."
         ]
       },
@@ -84525,7 +84526,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year party decoration at home in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Decide how much bare wall should show around your balloons and ask for rates matching that outline. Always confirm exact inclusions inside your chosen package before booking—every design above serves purely as inspiration."
         ]
       },
@@ -84638,7 +84639,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Budget guide for New Year party decoration at home in Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost offers three clear tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost offers three clear tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "If you like elements from two different pictures, mark the parts you want and ask for the total for your exact mix before committing. Always ask what is included before choosing, since the ideas above are shared as inspiration."
         ]
       },
@@ -84752,7 +84753,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a floor-seating games room, pick one favourite look above along with a simpler backup choice and share both with Event Wala Dost. Always confirm exact inclusions and total pricing rather than guessing from a photo alone.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Pay a 50% advance to confirm and the rest after work. In Jaipur, service covers areas including Raja Park and C-Scheme. Let the team know how much clear floor space your games need when discussing the layout."
         ]
       },
@@ -84868,7 +84869,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year party decoration at home in Kolkata",
         "level": 2,
         "paragraphs": [
-          "Pricing from Event Wala Dost comes in three clear tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Pricing from Event Wala Dost comes in three clear tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep your reference picture open while discussing the quote and talk through the main shape, colour shades, and any lettering. Confirm which items are included before booking, as the twelve ideas above are for inspiration only."
         ]
       },
@@ -84981,7 +84982,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Pricing for New Year party decoration at home in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost keeps packages straightforward: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost keeps packages straightforward: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "If you discuss several options before booking, write down the exact version you agree on and verify the final figure against it before paying. Ask which items are included before deciding, since these twelve ideas are for inspiration."
         ]
       },
@@ -85094,7 +85095,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year party decoration at home in Noida",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost keeps package rates simple: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost keeps package rates simple: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep a brief checklist handy during booking and tick off only the items confirmed for your chosen tier. Check what is included before finalising, as the designs above are for inspiration."
         ]
       },
@@ -85208,7 +85209,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these numbers as a rough guide for a window-seat setup. Walk through the layout with Event Wala Dost first, mentioning any paper tickets or small items you plan to prep at home, and confirm exact items and total cost together.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirm your booking with a 50% advance and pay the rest after setup finishes. The team serves flats and homes across Pune. Share the width of your window seat when discussing the layout."
         ]
       },
@@ -85324,7 +85325,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What to budget for New Year party decoration at home in Sikar",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost offers three straightforward tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost offers three straightforward tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Close-up phone photos rarely show how wide a display actually runs, so ask for the proposed size in writing. Check which details are included before choosing, and treat the twelve examples above as inspiration."
         ]
       },
@@ -85437,7 +85438,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Budget guide for New Year party decoration at home in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost keeps pricing transparent across three tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost keeps pricing transparent across three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Begin with the actual wall space you have, check how much of your saved reference fits comfortably, and get a confirmed figure for that exact version. Ask which pieces are included before deciding, since the examples above are for inspiration."
         ]
       },
@@ -85668,7 +85669,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a drop-in office celebration, pick one favourite idea above and a simpler second option, then review both with Event Wala Dost. Confirming exact inclusions beats guessing from a single photo alone.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Secure your office slot with a 50% advance and pay the remaining half once work ends. The team works across Bangalore. Share the time windows when colleagues will drop by while discussing the layout."
         ]
       },
@@ -85785,7 +85786,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Jot down a quick wish list for your shift-change celebration and highlight the one piece that matters most. Share it with Event Wala Dost to confirm exact inclusions and final pricing before paying.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Set aside a 50% advance to book and pay the rest after work. Event Wala Dost serves customers across Chandigarh. Tell the team the exact overlap time between shifts when discussing the layout."
         ]
       },
@@ -85901,7 +85902,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Chennai",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost offers three clear office tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost offers three clear office tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Before asking for a quote, separate items your office already has from what you need supplied—it keeps discussions quick and transparent. Verify the agreed item list before submitting it for internal approval, as the ideas above are shared as inspiration rather than fixed package contents."
         ]
       },
@@ -86014,7 +86015,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Delhi NCR",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost offers three clear tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost offers three clear tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Whenever several design options get discussed internally, write down the exact version your team selects and check the final quote against it before paying or seeking approval. The twelve ideas above are for inspiration rather than fixed package lists."
         ]
       },
@@ -86127,7 +86128,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Gurgaon",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost keeps office pricing clear across three tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost keeps office pricing clear across three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Highlight the one visual detail your team would really miss if cut, and ask how that piece scales to your room size. Verify the final item list before seeking internal approval, keeping in mind that the twelve ideas above are for inspiration rather than fixed package contents."
         ]
       },
@@ -86240,7 +86241,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Hyderabad",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost offers three clear tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost offers three clear tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Close-up reference pictures rarely show true width, so ask for the expected size in writing and confirm the full agreed list before getting approval. Remember that the twelve layouts here are for inspiration rather than fixed package contents."
         ]
       },
@@ -86354,7 +86355,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use the figures below as a starting guide for a pantry photo corner. Walk through your layout with Event Wala Dost first, mentioning any handmade boards or cards your team brings,and confirm exact items and total cost upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Pay a 50% advance to confirm and the balance after work. In Jaipur, service covers areas including Pratap Nagar and Jhotwara. Mention when the pantry clears up while discussing the layout."
         ]
       },
@@ -86470,7 +86471,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Kolkata",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost offers three clear pricing tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost offers three clear pricing tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Decide first how much of the background wall you want visible in finished photos and ask for a quote built around that footprint. Confirm the full item list before requesting office approval, since the twelve ideas above are for inspiration rather than fixed package contents."
         ]
       },
@@ -86583,7 +86584,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Mumbai",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost keeps office pricing simple across three tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost keeps office pricing simple across three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Begin with the actual wall space you have, see how much of your reference picture fits cleanly, and confirm the quote for that version. Double-check the agreed list before getting internal approval, keeping in mind that the twelve ideas here are for inspiration rather than fixed package contents."
         ]
       },
@@ -86696,7 +86697,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Noida",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost keeps office packages straightforward: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost keeps office packages straightforward: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Keep your sample picture open while reviewing the quote and walk through the main shape, shades, and lettering together. Verify the agreed list before getting internal sign-off, since these twelve ideas are for inspiration rather than fixed package contents."
         ]
       },
@@ -86810,7 +86811,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before locking in a package for a hybrid team toast, tell Event Wala Dost what screens, boards, or props are already in the room. Confirm exact items covered and total cost before making payment.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Pay a 50% advance to confirm and settle the balance after work. Service covers offices across Pune. Share the exact wall width visible on your video call when planning the layout."
         ]
       },
@@ -86926,7 +86927,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Sikar",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost offers three clear pricing tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost offers three clear pricing tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Bring a brief checklist to your booking call and tick off only the items confirmed for your selected tier. Verify that final list before seeking internal approval, keeping in mind that the twelve ideas here are for inspiration rather than fixed package contents."
         ]
       },
@@ -87039,7 +87040,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Package prices for office New Year decoration in Udaipur",
         "level": 2,
         "paragraphs": [
-          "Event Wala Dost keeps office pricing clear across three tiers: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Event Wala Dost keeps office pricing clear across three tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "If you like elements from two different reference shots, circle those exact pieces and ask for the total for your specific mix before committing. Confirm the full agreed list before getting internal approval, since the twelve ideas here are shared as inspiration rather than fixed package contents."
         ]
       },
@@ -87270,7 +87271,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before settling on a package for a covered bench and photo nook, tell Event Wala Dost which part of the wall matters most to you. Treat these twelve ideas as starting suggestions and verify exact items and total pricing for your terrace before booking.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirm your terrace date with a 50% advance and pay the remainder after work is done. Event Wala Dost sets up terrace parties all across Bangalore. Share the exact width available under your roof cover when discussing the layout."
         ]
       },
@@ -87387,7 +87388,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before booking a sheltered tea corner, let Event Wala Dost know what chairs, tables, or walls you already have upstairs. Confirm the exact items covered and total price upfront before paying.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "To hold your slot, pay a 50% advance upfront and clear the balance after setup. Event Wala Dost handles rooftop and terrace setups across Chandigarh. Mention your indoor backup tea spot when planning the layout."
         ]
       },
@@ -87504,7 +87505,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "For a sheltered terrace lounge, pick one top idea and one simpler backup before calling Event Wala Dost. A single photo never shows everything included, so confirm each package detail directly.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Pay a 50% advance to confirm your date and the balance after work. In Jaipur, service covers areas including Bani Park and Sitapura. Mention your covered terrace space when discussing the layout."
         ]
       },
@@ -87620,7 +87621,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Treat these tiers as a clear starting guide for a covered rooftop dinner. Walk through your preferred design with Event Wala Dost beforehand, mention any pieces you are arranging yourself, and confirm the final inclusions and total together.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirm your booking with a 50% advance and pay the rest after work. The team works across Pune. Share your covered seating plan while discussing the layout."
         ]
       },

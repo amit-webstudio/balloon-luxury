@@ -57,7 +57,7 @@ export default function Footer() {
         </div>
 
         <div className="lg:min-w-[18rem]">
-          <h3 className="text-center text-lg font-bold">Services</h3>
+          <h3 className="text-center text-lg font-bold"><Link href="/services/">Services</Link></h3>
 
           <div className="mt-5 grid gap-x-8 gap-y-4 text-gray-400 min-[430px]:grid-cols-2">
             {footerServices.map((service) => (
@@ -72,11 +72,11 @@ export default function Footer() {
           <h3 className="text-lg font-bold">Explore</h3>
 
           <div className="mt-5 flex flex-col gap-3 text-gray-400">
-            <Link href="/blog">Blog</Link>
-            <Link href="/city">Select City</Link>
+            <Link href="/blog/">Blog</Link>
+            <Link href="/city/">Select City</Link>
             <Link href="/#gallery">Gallery</Link>
             <Link href="/#trust">Trust</Link>
-            <Link href="/contact-us">Contact Us</Link>
+            <Link href="/contact-us/">Contact Us</Link>
           </div>
         </div>
 
@@ -85,7 +85,7 @@ export default function Footer() {
 
           <div className="mt-4 grid gap-x-8 gap-y-3 text-gray-400 min-[360px]:grid-cols-2 sm:mt-5">
             {cities.map((city) => (
-              <a key={city.slug} href={`/${city.slug}`}>
+              <a key={city.slug} href={`/${city.slug}/`}>
                 {city.name}
               </a>
             ))}
@@ -138,16 +138,16 @@ export default function Footer() {
 
       <div className="mx-auto mt-10 max-w-7xl border-t border-white/10 pt-6">
         <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-gray-500">
-          <Link href="/privacy-policy" className="transition hover:text-white">
+          <Link href="/privacy-policy/" className="transition hover:text-white">
             Privacy Policy
           </Link>
-          <Link href="/terms-and-conditions" className="transition hover:text-white">
+          <Link href="/terms-and-conditions/" className="transition hover:text-white">
             Terms & Conditions
           </Link>
-          <Link href="/cancellation-refund-policy" className="transition hover:text-white">
+          <Link href="/cancellation-refund-policy/" className="transition hover:text-white">
             Cancellation & Refund
           </Link>
-          <Link href="/contact-us" className="transition hover:text-white">
+          <Link href="/contact-us/" className="transition hover:text-white">
             Contact Us
           </Link>
           <button

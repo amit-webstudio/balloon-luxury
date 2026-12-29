@@ -50,7 +50,11 @@ export default function FAQ({
     },
   ];
 
-  const faqItems = faqs ?? defaultFaqs;
+  const items = faqs ?? defaultFaqs;
+  const key = (question: string) => question.trim().toLowerCase().replace(/\?$/, "");
+  const faqItems = items.filter((item, index) =>
+    items.findIndex((other) => key(other.question) === key(item.question)) === index
+  );
 
   // FAQ Schema for SEO
   const faqSchema = {

@@ -1,3 +1,5 @@
+import { packagePrices } from "../../lib/business";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import {
   TrackedBookLink,
@@ -22,23 +24,23 @@ type BirthdayDecorationPageProps = {
 
 const packages = [
   {
-    name: "Basic Birthday Decor",
+    name: "Silver - Basic Birthday Decor",
     price: "From",
-    amount: "2,499",
+    amount: packagePrices.silver,
     includes:
       "Balloon garland, foil balloons, birthday banner, basic backdrop",
   },
   {
-    name: "Premium Birthday Decor",
+    name: "Gold - Premium Birthday Decor",
     price: "From",
-    amount: "4,999",
+    amount: packagePrices.gold,
     includes:
       "Theme backdrop, balloon arch, cake table decor, name banner, fairy lights",
   },
   {
-    name: "Luxury Birthday Decor",
+    name: "Luxury - Birthday Decor",
     price: "From",
-    amount: "9,999",
+    amount: packagePrices.luxury,
     includes:
       "Full theme setup, premium props, photo corner, cake table, lights, on-site setup",
   },
@@ -255,7 +257,7 @@ export default function BirthdayDecorationPage({
                 Pricing & how to book
               </h3>
               <p className="mt-4 text-base leading-8 text-gray-700">
-                Birthday decoration starts from &#8377;2,499. Final pricing
+                Birthday decoration starts from &#8377;{packagePrices.silver}. Final pricing
                 depends on theme, backdrop, balloon work, cake table, lights,
                 props, location and customization. Share your date, city,
                 reference photo and budget on WhatsApp, and we will suggest the
@@ -274,10 +276,10 @@ export default function BirthdayDecorationPage({
                 Pricing
               </p>
               <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
-                Pricing starts from <span className="whitespace-nowrap">&#8377;2,499</span>
+                Pricing starts from <span className="whitespace-nowrap">&#8377;{packagePrices.silver}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
-                Birthday decoration packages start from &#8377;2,499 and can
+                Birthday decoration packages start from &#8377;{packagePrices.silver} and can
                 increase based on theme, balloon work, backdrop, cake table,
                 lights, props, location and custom requirements.
               </p>
@@ -387,6 +389,7 @@ export default function BirthdayDecorationPage({
           </div>
         </div>
       </section>
+      {cityName === "Jaipur" && <JaipurAreas tip="For a birthday in Mansarovar or Jagatpura, measure the cake table and leave room beside it for family photos." />}
     </main>
   );
 }

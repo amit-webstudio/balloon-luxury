@@ -1,3 +1,5 @@
+import { packagePrices } from "../../lib/business";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -23,8 +25,8 @@ type CarDecorationPageProps = {
 
 const packages = [
   {
-    name: "Simple Car Boot Surprise",
-    amount: "2,499",
+    name: "Silver - Simple Car Boot Surprise",
+    amount: packagePrices.silver,
     includes: [
       "Basic balloon decoration",
       "Birthday or anniversary banner",
@@ -35,8 +37,8 @@ const packages = [
     ],
   },
   {
-    name: "Premium Car Boot Decor",
-    amount: "4,999",
+    name: "Gold - Premium Car Boot Decor",
+    amount: packagePrices.gold,
     includes: [
       "Themed balloon styling",
       "Custom message or name",
@@ -48,8 +50,8 @@ const packages = [
     ],
   },
   {
-    name: "Luxury Car Surprise Setup",
-    amount: "8,999",
+    name: "Luxury - Car Surprise Setup",
+    amount: packagePrices.luxury,
     includes: [
       "Complete car boot styling",
       "Premium balloons and flowers",
@@ -377,10 +379,10 @@ export default function CarDecorationPage({ cityName }: CarDecorationPageProps) 
               </p>
               <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Pricing starts from{" "}
-                <span className="whitespace-nowrap">&#8377;2,499</span>
+                <span className="whitespace-nowrap">&#8377;{packagePrices.silver}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
-                Car boot and car decoration packages start from &#8377;2,499.
+                Car boot and car decoration packages start from &#8377;{packagePrices.silver}.
                 Final pricing depends on the vehicle size, theme, balloon work,
                 flowers, lights, photographs, props, location and custom
                 requirements.
@@ -511,6 +513,7 @@ export default function CarDecorationPage({ cityName }: CarDecorationPageProps) 
           </div>
         </div>
       </section>
+      {cityName === "Jaipur" && <JaipurAreas tip="For a car surprise in Malviya Nagar, confirm parking access and send a photo of the open boot so the display clears the hinges." />}
     </main>
   );
 }

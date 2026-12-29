@@ -1,3 +1,5 @@
+import { packagePrices } from "../../lib/business";
+import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
 import Link from "next/link";
 import FallbackImage from "../home/FallbackImage";
@@ -23,8 +25,8 @@ type WeddingDecorationPageProps = {
 
 const packages = [
   {
-    name: "Simple Engagement Setup",
-    amount: "7,999",
+    name: "Silver - Simple Engagement Setup",
+    amount: packagePrices.silver,
     includes: [
       "Basic engagement backdrop",
       "Balloon or artificial flower styling",
@@ -35,8 +37,8 @@ const packages = [
     ],
   },
   {
-    name: "Premium Ring Ceremony Decor",
-    amount: "14,999",
+    name: "Gold - Premium Ring Ceremony Decor",
+    amount: packagePrices.gold,
     includes: [
       "Premium stage backdrop",
       "Floral and balloon styling",
@@ -48,8 +50,8 @@ const packages = [
     ],
   },
   {
-    name: "Luxury Wedding Celebration Decor",
-    amount: "29,999",
+    name: "Luxury - Wedding Celebration Decor",
+    amount: packagePrices.luxury,
     includes: [
       "Complete stage styling",
       "Premium floral backdrop",
@@ -380,11 +382,11 @@ export default function WeddingDecorationPage({
               </p>
               <h2 className="mt-3 font-serif text-4xl italic leading-tight gradient-heading sm:text-6xl">
                 Pricing starts from{" "}
-                <span className="whitespace-nowrap">&#8377;7,999</span>
+                <span className="whitespace-nowrap">&#8377;{packagePrices.silver}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
                 Wedding and engagement decoration packages start from
-                &#8377;7,999. Final pricing depends on the function, venue size,
+                &#8377;{packagePrices.silver}. Final pricing depends on the function, venue size,
                 stage, backdrop, flower work, draping, lighting, props and
                 customised requirements.
               </p>
@@ -514,6 +516,7 @@ export default function WeddingDecorationPage({
           </div>
         </div>
       </section>
+      {cityName === "Jaipur" && <JaipurAreas tip="For an outdoor engagement in Sanganer, confirm the stage dimensions and reserve a covered spot in case of rain." />}
     </main>
   );
 }
