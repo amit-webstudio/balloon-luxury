@@ -2436,9 +2436,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "ranchi": {
     "slug": "ranchi",
     "name": "Ranchi",
-    "title": "Balloon Decoration in Ranchi | Music Night Parties",
-    "description": "Set up a home stage for singing, dance and birthdays in Ranchi with Event Wala Dost. Book music night, wedding and office decor on 9602060414.",
-    "h1": "Balloon Decoration in Ranchi for Live Music and Family Shows",
+    "title": "Balloon Decoration in Ranchi",
+    "description": "Balloon Decoration in Ranchi from Rs 1,999. Arrange a music night or family celebration with a backdrop that leaves room for instruments, performers and guests.",
+    "areas": ["Lalpur", "Morabadi", "Kanke Road", "Doranda", "Harmu"],
+    "h1": "Balloon Decoration in Ranchi",
     "introduction": [
       "Your uncle has been rehearsing his favourite old song all week, and the kids have finally settled on their dance routine. Now someone needs to fit a keyboard, two microphones and a lively group of performers into the living room or hall. Before pushing all the furniture against the walls, ask the musicians to mark where they need to sit. The open wall space right behind them gives you the best guide for the backdrop. Event Wala Dost handles balloon decoration in Ranchi across the whole city, from casual home singing nights to full family variety shows. If you have a performance list, share it with us so we know which side of the stage needs to stay open for entries."
     ],
@@ -2456,6 +2457,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Setup wrapped up cleanly before rehearsals begin"
     ],
     "faqs": [
+      {
+        "question": "What stage measurements do musicians need to share?",
+        "answer": "Send the footprint of the largest instrument along with the positions of music stands and seats."
+      },
       {
         "question": "When should we decide the exact spot for the mic stand?",
         "answer": "Mark the singer's position first so we can centre the backdrop neatly behind them."

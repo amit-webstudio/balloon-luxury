@@ -1735,6 +1735,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Put a small programme board at the performers' entrance facing away from the guests.",
     ],
   },
+  "ranchi": {
+    "birthday-decoration": [
+      "A Lalpur birthday singalong can have a printed song list near the cake and a stool for the performer.",
+      "Where should guests put their requests?",
+      "Set a box of blank slips beside the song list and collect them before the first set.",
+    ],
+    "anniversary-decoration": [
+      "In Morabadi, celebrate an anniversary by displaying the couple's favourite concert dates in a row of framed tickets.",
+      "Can we use a ticket without its barcode?",
+      "Cover the code on a copy and keep the event name and date visible.",
+    ],
+    "baby-shower-decoration": [
+      "A Doranda shower can collect lullaby suggestions from the family on illustrated music cards.",
+      "How can we save suggestions in different languages?",
+      "Ask guests to write the song title in their own script and add the singer's name.",
+    ],
+    "car-decoration": [
+      "A surprise concert invitation can appear in a parked car with a paper microphone and a backstage-style pass.",
+      "Can we keep the actual booking private?",
+      "Display a handmade pass with the date and give the recipient the booking details separately.",
+    ],
+    "corporate-events": [
+      "For a Harmu award evening, check the background from the lectern and from the band positions.",
+      "How should we accommodate a drum kit?",
+      "Get the full kit dimensions from the musicians and leave access for setup before placing the backdrop.",
+    ],
+    "custom-theme-decoration": [
+      "A Kanke Road music party can use instrument silhouettes as table signs and a record sleeve for each menu.",
+      "Can we show guests which instruments to try?",
+      "Put a matching silhouette on the activity table and have a host introduce each instrument.",
+    ],
+    "room-decoration": [
+      "Turn a quiet room into a listening corner with two chairs, a small speaker and a handwritten dedication.",
+      "How can we avoid visible wires in the picture?",
+      "Choose a position close to the power point and photograph the room from the opposite side.",
+    ],
+    "wedding-decoration": [
+      "For a live wedding set, plan the flower panels around the musicians' sightlines to each other.",
+      "Can the singer walk to the front edge?",
+      "Agree on a clear performance zone and keep stands outside the rehearsal marks.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
