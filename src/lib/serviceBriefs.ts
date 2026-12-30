@@ -2071,6 +2071,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Ask both families to approve one shared proof before printing the welcome panel.",
     ],
   },
+  "visakhapatnam": {
+    "birthday-decoration": [
+      "A Seethammadhara birthday can turn a child's beach drawing into a cake backdrop with a paper sun and waves.",
+      "Can we preserve the original drawing?",
+      "Enlarge a scan for the backdrop and put the original in a small frame on the side table.",
+    ],
+    "anniversary-decoration": [
+      "For an MVP Colony anniversary, pair a shoreline picture from an early trip with one taken this year.",
+      "How do we match two different horizons?",
+      "Crop copies to a similar height and line up the water across the two frames.",
+    ],
+    "baby-shower-decoration": [
+      "A Dwaraka Nagar shower can use soft sea colours around a family seat with a basket of shell-shaped wish cards.",
+      "Can the cards become a nursery print?",
+      "Arrange the signed shapes on a backing sheet and photograph the layout before framing.",
+    ],
+    "car-decoration": [
+      "For a parked car reveal in Rushikonda, tuck a coastal route card into a beach bag with the first gift.",
+      "How do we manage a breezy parking spot?",
+      "Keep papers inside the zipped bag and move the reveal under cover if needed.",
+    ],
+    "corporate-events": [
+      "A Siripuram office welcome can use a panoramic team picture behind the registration counter.",
+      "How do we stop faces being hidden by the desk?",
+      "Mark the counter height on the print proof and place the team photograph above that line.",
+    ],
+    "custom-theme-decoration": [
+      "Build a harbour theme from blue paper boats and a large illustrated lighthouse beside the guest book.",
+      "Can each boat carry a table number?",
+      "Write the numbers on upright sails and test the view from across the table.",
+    ],
+    "room-decoration": [
+      "For a room overlooking the water, use the view as part of the surprise and put a low greeting below the sill.",
+      "Will the window wash out the message?",
+      "Try the greeting at an angle to the glass and check the exposure on a phone.",
+    ],
+    "wedding-decoration": [
+      "A coastal wedding palette can follow the colour of the sky at ceremony time and deepen for the evening.",
+      "Can we change the look without rebuilding the stage?",
+      "Keep the main fabric neutral and swap a few accent panels during the dinner break.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

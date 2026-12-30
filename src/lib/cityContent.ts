@@ -2901,9 +2901,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "visakhapatnam": {
     "slug": "visakhapatnam",
     "name": "Visakhapatnam",
-    "title": "Balloon Decoration in Visakhapatnam | Coastal Themes",
-    "description": "Bring sea blues and sandy tones to your Visakhapatnam celebration. Book birthday, wedding and office balloon decor with Event Wala Dost on 9602060414.",
-    "h1": "Balloon Decoration in Visakhapatnam Inspired by Coastal Colours",
+    "title": "Balloon Decoration in Visakhapatnam",
+    "description": "Balloon Decoration in Visakhapatnam from Rs 1,999. Use a favourite coastal photograph to choose colours for a home party, anniversary dinner or wedding stage.",
+    "areas": ["Seethammadhara", "MVP Colony", "Dwaraka Nagar", "Rushikonda", "Siripuram"],
+    "h1": "Balloon Decoration in Visakhapatnam",
     "introduction": [
       "Snap a picture of the sea on two different evenings and compare them side by side. One evening might be cool silver and slate grey, while the next brings a soft pink glow across the sky that looks right at home beside a birthday cake. If you are looking for balloon decoration in Visakhapatnam, your phone gallery is already full of fresh colour ideas. Pick a coastal photo you love, even from an ordinary evening walk. Event Wala Dost serves homes and halls across the city. We talk through how those colours will look indoors against a cream wall or next to a wide window, especially if you want the outside view visible in your party pictures."
     ],
@@ -2921,6 +2922,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Easy coastal colour ideas adapted for indoor walls"
     ],
     "faqs": [
+      {
+        "question": "Which seaside picture works best for colours?",
+        "answer": "Choose a picture taken in natural light and point out the band of sky or water you want to repeat."
+      },
       {
         "question": "Can we give a party a seaside feel without using blue?",
         "answer": "Yes. Warm sand, soft pearl white and evening coral shades suggest the coast in a subtle way."
