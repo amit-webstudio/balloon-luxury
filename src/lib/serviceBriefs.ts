@@ -1861,6 +1861,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Hold two paper strips against the chair back and compare them from the aisle.",
     ],
   },
+  "surat": {
+    "birthday-decoration": [
+      "An Adajan birthday can feature a table of small snacks and a birthday number on the wall above it.",
+      "Can the snacks come out in rounds?",
+      "Use removable trays with the same footprint and keep the permanent decorations off the serving surface.",
+    ],
+    "anniversary-decoration": [
+      "For a Vesu anniversary dinner, tuck a personal message into each menu and frame the couple's place settings with flowers.",
+      "Can guests sign the menus as keepsakes?",
+      "Reserve a blank back page and leave pens on a dry side table.",
+    ],
+    "baby-shower-decoration": [
+      "In Pal, a baby shower buffet can finish at a wish station where guests collect a small gift.",
+      "How can the wish station stay accessible during lunch?",
+      "Put it beyond the last serving dish with a separate approach from the seats.",
+    ],
+    "car-decoration": [
+      "Arrange a box of favourite treats inside the parked car as the first hint of a surprise meal.",
+      "Can the welcome card double as a menu?",
+      "Fold it into two panels with the greeting outside and the courses within.",
+    ],
+    "corporate-events": [
+      "For an Athwa team lunch, keep the logo above the buffet line and use small department signs on the tables.",
+      "Where can we take photographs before food arrives?",
+      "Use the end wall beside the hall entrance so servers can prepare the buffet independently.",
+    ],
+    "custom-theme-decoration": [
+      "A City Light dessert party can use a colour chart for the sweets and a different shape for every flavour.",
+      "How can we mark the dessert names clearly?",
+      "Print labels in dark lettering on a light background and match the shape to the tray.",
+    ],
+    "room-decoration": [
+      "For a living room dinner, decorate the wall behind the low table and keep each corner free for plates.",
+      "Can we cover a glass table without hiding it?",
+      "Use a narrow runner between settings and leave the edges visible.",
+    ],
+    "wedding-decoration": [
+      "At a wedding dinner, station floral markers at the start of each dining row to help families find their seats.",
+      "Can we change a row assignment during service?",
+      "Use a removable name card in each marker and give the updated list to the host.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

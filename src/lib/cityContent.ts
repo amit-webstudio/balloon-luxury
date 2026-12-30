@@ -2610,9 +2610,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "surat": {
     "slug": "surat",
     "name": "Surat",
-    "title": "Balloon Decoration in Surat | Home and Table Decor",
-    "description": "Planning a birthday tea or family dinner in Surat? Set up your food table and room neatly with Event Wala Dost. Call or WhatsApp 9602060414.",
-    "h1": "Balloon Decoration in Surat Planned Around the Family Table",
+    "title": "Balloon Decoration in Surat",
+    "description": "Balloon Decoration in Surat from Rs 1,999. Plan home celebrations and dinner tables with space for serving dishes, guest seating and a family photo corner.",
+    "areas": ["Adajan", "Vesu", "Pal", "City Light", "Athwa"],
+    "h1": "Balloon Decoration in Surat",
     "introduction": [
       "At almost any gathering in Surat, someone arrives carrying an extra box of hot locho just when you think the dining table cannot hold another plate. Always leave a little spare table space for surprises like that. The smartest balloon decoration in Surat uses the wall right behind the table so every inch of tabletop stays free for food. Stand where your guests will line up for snacks and look straight ahead. That quick check tells you if the birthday name will sit clearly above the serving dishes or hide behind a tall cake box. Event Wala Dost serves every part of Surat. A photo of your table with a few real serving bowls on it helps us plan much better than a shot of an empty room."
     ],
@@ -2630,6 +2631,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Fast planning straight from one dining table photo"
     ],
     "faqs": [
+      {
+        "question": "How much of the dining table can we decorate?",
+        "answer": "Set out the largest serving dishes first and send a picture of the gaps left between them."
+      },
       {
         "question": "How high should we place the birthday name on the wall?",
         "answer": "Put an empty cake box on the table first and leave a clean gap above it so the letters stay visible."
