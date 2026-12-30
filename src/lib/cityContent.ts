@@ -2668,9 +2668,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "thiruvananthapuram": {
     "slug": "thiruvananthapuram",
     "name": "Thiruvananthapuram",
-    "title": "Balloon Decoration in Thiruvananthapuram | Family Decor",
-    "description": "Host a traditional family lunch, first birthday or wedding in Thiruvananthapuram with Event Wala Dost. Book home balloon decor on 9602060414.",
-    "h1": "Balloon Decoration in Thiruvananthapuram for Family Celebrations Over Lunch",
+    "title": "Balloon Decoration in Thiruvananthapuram",
+    "description": "Balloon Decoration in Thiruvananthapuram from Rs 1,999. Plan a family meal or ceremony with room for seating, flower displays and clear serving aisles.",
+    "areas": ["Pattom", "Kowdiar", "Sreekariyam", "Vazhuthacaud", "Kazhakkoottam"],
+    "h1": "Balloon Decoration in Thiruvananthapuram",
     "introduction": [
       "A family lunch served on banana leaves always needs more elbow room than people expect. Lay down one leaf, set a steel tumbler beside it, and see how far someone has to lean in to serve dishes cleanly. Multiply that across a full row of hungry guests and you will see why keeping the narrow aisle behind chairs clear matters so much. Giving your balloon backdrop its own dedicated wall keeps servers moving comfortably. At Event Wala Dost, we design balloon decoration in Thiruvananthapuram across the city, including home feasts served in two or three sittings. Let us know how long the lunch tables stay up and whether the room will be cleared later for photos or relaxed family chats."
     ],
@@ -2688,6 +2689,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Separate photo spaces so dining stays uncrowded"
     ],
     "faqs": [
+      {
+        "question": "Which part of the venue should stay open?",
+        "answer": "Ask the dining team to mark its route from the kitchen before measuring the space for the main frame."
+      },
       {
         "question": "What is the best photo to share of our dining space?",
         "answer": "Snap one full place setting with a chair pulled back as if someone is seated."

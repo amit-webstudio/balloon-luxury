@@ -1903,6 +1903,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Use a removable name card in each marker and give the updated list to the host.",
     ],
   },
+  "thiruvananthapuram": {
+    "birthday-decoration": [
+      "For a Pattom birthday, place the cake beside the family seats so older guests can join without crossing the serving line.",
+      "Can the birthday child greet each table?",
+      "Arrange a clear circuit around the chairs and finish beside the cake.",
+    ],
+    "anniversary-decoration": [
+      "A Kowdiar anniversary lunch can pair a small family portrait at each table with a single larger one at the entrance.",
+      "How can we choose a picture for each table?",
+      "Pick a shared memory that includes the relatives seated there and add a short caption.",
+    ],
+    "baby-shower-decoration": [
+      "In Sreekariyam, a family shower can use a half arch on the wall side of the chair to leave the aisle open.",
+      "Can the seat turn towards the blessing table?",
+      "Check the full turning space before positioning the flowers and footrest.",
+    ],
+    "car-decoration": [
+      "A parked car greeting can start a family celebration with a basket of folded invitation cards.",
+      "How do we distribute cards to several households?",
+      "Tie each set with its own label and arrange them in the order relatives are expected.",
+    ],
+    "corporate-events": [
+      "For a Kazhakkoottam conference, leave a corridor between the display boards and the first dining row.",
+      "How should we plan for delegates carrying bags?",
+      "Ask for a staffed storage point near check-in and keep bags out of the seating aisles.",
+    ],
+    "custom-theme-decoration": [
+      "A Vazhuthacaud celebration can take its colours from a family meal served on green leaves with bright flower accents.",
+      "Can we use leaf shapes on a welcome board?",
+      "A broad paper silhouette frames short names while the actual serving leaves stay on the tables.",
+    ],
+    "room-decoration": [
+      "A room welcome can carry a simple message in Malayalam beside a favourite family picture.",
+      "How should I send Malayalam lettering?",
+      "Send the final text in an editable message and check a proof for spelling and line breaks.",
+    ],
+    "wedding-decoration": [
+      "A wedding meal with several sittings benefits from a clear waiting spot and a sign at each row entrance.",
+      "Can we show which sitting is open?",
+      "Use a reversible card at the entry desk and have the dining coordinator turn it between groups.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
