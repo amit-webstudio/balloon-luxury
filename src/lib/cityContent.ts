@@ -2843,9 +2843,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "vijayawada": {
     "slug": "vijayawada",
     "name": "Vijayawada",
-    "title": "Balloon Decoration in Vijayawada | Naming Ceremony",
-    "description": "Organising a naming day in Vijayawada? Plan family seating, secret name reveals and welcome baby decor with Event Wala Dost. Call 9602060414.",
-    "h1": "Balloon Decoration in Vijayawada for Naming Ceremonies at Home",
+    "title": "Balloon Decoration in Vijayawada",
+    "description": "Balloon Decoration in Vijayawada from Rs 1,999. Arrange a naming ceremony, baby welcome or family party. Plan how to keep the name private until the reveal.",
+    "areas": ["Patamata", "Benz Circle", "Poranki", "Moghalrajpuram", "Governorpet"],
+    "h1": "Balloon Decoration in Vijayawada",
     "introduction": [
       "You have kept the baby's name a closely guarded secret for weeks. Now relatives are arriving from all over to hear it, and the last thing you want is a banner at the doorway spoiling the reveal too early. A cheerful balloon backdrop in the family's favourite colours welcomes everyone warmly while keeping the big news under wraps until the exact moment. When you book balloon decoration in Vijayawada for a naming ceremony, tell us who is allowed to verify the spelling and when the name will be announced. Event Wala Dost serves families across the city. Walk us through the morning's order, including where the grandparents will sit and which way the baby will face for the first group portrait."
     ],
@@ -2863,6 +2864,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Details verified only with your chosen family contact"
     ],
     "faqs": [
+      {
+        "question": "Who should approve a confidential sign?",
+        "answer": "Choose one family contact for the spelling proof and agree on a neutral label for delivery."
+      },
       {
         "question": "Can we skip letters completely until the naming ritual?",
         "answer": "Yes. We can build the main backdrop using only colours and clean shapes."

@@ -2029,6 +2029,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Leave extra width in the standing row and keep floor pieces away from trailing fabric.",
     ],
   },
+  "vijayawada": {
+    "birthday-decoration": [
+      "A Patamata birthday can open with the child's nickname behind a curtain and finish with the full name in photographs.",
+      "Can we reveal the sign after the birthday song?",
+      "Give one adult the release ribbon and practise opening the curtain before guests arrive.",
+    ],
+    "anniversary-decoration": [
+      "For a Benz Circle anniversary dinner, hide a new family portrait behind a copy of the wedding invitation.",
+      "Can we keep the invitation intact?",
+      "Print a copy on a hinged card so the original stays in its album.",
+    ],
+    "baby-shower-decoration": [
+      "At a Poranki shower, use an empty central frame for family wishes until the name is announced.",
+      "Can we add the name after the blessing?",
+      "Prepare a separate insert and give it to the person leading the reveal.",
+    ],
+    "car-decoration": [
+      "Turn the open boot of a parked car into a private welcome for grandparents with a sealed name card.",
+      "How do we stop the name showing through?",
+      "Use an opaque envelope with a plain outer sleeve and check it against the light.",
+    ],
+    "corporate-events": [
+      "For a Governorpet unveiling, keep the product name covered while guests gather at the stage.",
+      "Can the team rehearse with a substitute sign?",
+      "Use a blank panel of the same size and install the final artwork only after the rehearsal.",
+    ],
+    "custom-theme-decoration": [
+      "A Moghalrajpuram alphabet party can lead guests from picture clues to the first letter of a name.",
+      "Can the clue cards work in Telugu?",
+      "Share the chosen characters and ask a family member to check each illustrated match.",
+    ],
+    "room-decoration": [
+      "Make the first room welcome personal with a handwritten name card beside a picture of the family.",
+      "Can the room be photographed before the reveal?",
+      "Take a wide shot with the card closed and wait for permission before photographing the name.",
+    ],
+    "wedding-decoration": [
+      "For a wedding entrance, place names in both scripts on one central panel with flowers to either side.",
+      "Who should check the order of the names?",
+      "Ask both families to approve one shared proof before printing the welcome panel.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
