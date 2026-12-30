@@ -1231,6 +1231,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Collect messages in a book with a single thank-you on the cover and place it by the entrance.",
     ],
   },
+  "kochi": {
+    "birthday-decoration": [
+      "For a Kakkanad birthday, collect short greetings from friends overseas and project them beside the cake.",
+      "Can the garland go above the screen?",
+      "Test the full projection first and keep the frame outside the lit rectangle.",
+    ],
+    "anniversary-decoration": [
+      "At a Fort Kochi anniversary stay, use a luggage tag from an old holiday as the starting point for a travel album.",
+      "What if the tag is too faded to read?",
+      "Pair a scan with a typed destination and year on a separate card.",
+    ],
+    "baby-shower-decoration": [
+      "An Edappally shower can bring two households together around a table of baby photos from both sides.",
+      "Can guests guess who is in the photographs?",
+      "Number the frames and keep the answers inside an envelope with the parents.",
+    ],
+    "car-decoration": [
+      "For an airport homecoming, make the parked car the second stop after bags are unloaded at home.",
+      "How do we time the surprise with baggage collection?",
+      "Have the pickup contact message the host after leaving the terminal so the display goes out at home.",
+    ],
+    "corporate-events": [
+      "In Panampilly Nagar, a welcome board for a visiting team can carry a simple walking map to the meeting rooms.",
+      "Can the same board greet a second group?",
+      "Slide in a fresh team card and keep the route panel in place.",
+    ],
+    "custom-theme-decoration": [
+      "Build a Vyttila party around illustrated postcards from the places the family has lived.",
+      "How do we group several cards from one place?",
+      "Use a separate pocket behind the main postcard for extra photographs and notes.",
+    ],
+    "room-decoration": [
+      "A room prepared for a late arrival can have one soft light and a note pointing to the next morning's plans.",
+      "Can I leave space for an open suitcase?",
+      "Place the welcome basket on the writing desk and leave the bench and floor beside it clear.",
+    ],
+    "wedding-decoration": [
+      "For a wedding with relatives on different flights, set aside a greeting board at the hotel as well as the hall.",
+      "Which times belong on the hotel board?",
+      "List the next transfer and ceremony with the coordinator's contact for schedule changes.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

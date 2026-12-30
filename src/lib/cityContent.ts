@@ -1740,9 +1740,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "kochi": {
     "slug": "kochi",
     "name": "Kochi",
-    "title": "Balloon Decoration in Kochi | Warm Homecoming Surprises",
-    "description": "Welcoming a loved one back home to Kochi? Plan a cosy homecoming dinner, room surprise or reunion decor with Event Wala Dost from Rs 1,999.",
-    "h1": "Balloon Decoration in Kochi for Welcome-Home Days",
+    "title": "Balloon Decoration in Kochi",
+    "description": "Balloon Decoration in Kochi from Rs 1,999. Coordinate a flight arrival, surprise visit or family function. Share a local contact for room and gate access.",
+    "areas": ["Kakkanad", "Fort Kochi", "Vyttila", "Edappally", "Panampilly Nagar"],
+    "h1": "Balloon Decoration in Kochi",
     "introduction": [
       "After months of video calls, the person you have missed is finally walking through the front door. You have cooked their favourite meal and promised to keep the first night relaxed. A warm little surprise right where they usually drop their keys can say everything without feeling over the top. When planning balloon decoration in Kochi for a homecoming, think about the familiar spot they will recognise right away, like an old wooden bench or the family photo shelf. Our team at Event Wala Dost covers homes and venues all around Kochi. Send us a quick photo of that spot along with a rough arrival time, leaving extra buffer for airport baggage and the drive home."
     ],
@@ -1760,6 +1761,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Thoughtful ideas for catching up on missed birthdays"
     ],
     "faqs": [
+      {
+        "question": "What should I do when a flight is delayed?",
+        "answer": "Send the revised arrival window to the host before dispatch and agree when to bring out fresh items."
+      },
       {
         "question": "What if a flight gets delayed at the last minute?",
         "answer": "Message us as soon as you get the update and confirm that someone can still let us in at the new time."
