@@ -601,6 +601,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Arrange them by arrival time and keep a short checklist with the family host.",
     ],
   },
+  "amritsar": {
+    "birthday-decoration": [
+      "For a Model Town birthday, let cousins write their names on paper pennants while the cake comes out.",
+      "Can we hang the pennants afterwards?",
+      "Leave an empty ribbon beside the main sign and clip the signed flags to it after the group picture.",
+    ],
+    "anniversary-decoration": [
+      "At a Ranjit Avenue anniversary lunch, pair a wedding portrait with a new picture taken in the same pose.",
+      "What if the old print is tiny?",
+      "Scan the original at high resolution and test a small enlargement before ordering the frame.",
+    ],
+    "baby-shower-decoration": [
+      "In Green Avenue, a family shower can include a chair for each grandmother beside the expectant parent.",
+      "How can the seats look coordinated?",
+      "Repeat a single fabric colour on all three chairs and reserve the fuller flowers for the middle seat.",
+    ],
+    "car-decoration": [
+      "Park beside the family gate and put the welcome message inside the boot so everyone can see it from the steps.",
+      "Can children hand over the gifts?",
+      "Arrange a separate handover spot on the porch after the parked car has been unpacked.",
+    ],
+    "corporate-events": [
+      "A Lawrence Road shop anniversary calls for a group picture with the original team. Frame the store name above them.",
+      "How can staff join between shifts?",
+      "Mark one standing position and photograph each shift against the same sign for a matching pair of prints.",
+    ],
+    "custom-theme-decoration": [
+      "A phulkari pattern can inspire a bright party border while the centre stays plain for names.",
+      "Can we feature a family textile?",
+      "Display a photograph of the embroidery and pick out its two strongest colours for the table.",
+    ],
+    "room-decoration": [
+      "In White Avenue, an upstairs room can hold a quiet surprise after a busy family dinner.",
+      "How do we keep guests from walking in early?",
+      "Ask one host to look after the key and bring the couple upstairs when the room is ready.",
+    ],
+    "wedding-decoration": [
+      "Plan a welcome arch around the largest family group likely to arrive together. Keep the greeting line to one side.",
+      "Can the arch appear in full-length photos?",
+      "Share the distance from the arch to the opposite wall so the photographer has room to step back.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

@@ -870,9 +870,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "amritsar": {
     "slug": "amritsar",
     "name": "Amritsar",
-    "title": "Balloon Decoration in Amritsar | Big Family Gatherings",
-    "description": "Relatives visiting Amritsar? Plan birthday, anniversary or wedding balloon decoration with Event Wala Dost. Simple packages starting at Rs 1,999.",
-    "h1": "Balloon Decoration in Amritsar When the Whole Family Is Home",
+    "title": "Balloon Decoration in Amritsar",
+    "description": "Balloon Decoration in Amritsar from Rs 1,999. Choose a family photo layout, plan seating for elders and compare packages for a home or hall.",
+    "areas": ["Model Town", "Ranjit Avenue", "Lawrence Road", "Green Avenue", "White Avenue"],
+    "h1": "Balloon Decoration in Amritsar",
     "introduction": [
       "After long flights, train rides and packed cars, the whole family is finally under one roof. There is usually one free afternoon when nobody has to rush out, and everyone wants a proper group photo together. Start by counting how many elders need chairs, then see how many people can stand behind them without blocking the room light. For balloon decoration in Amritsar during a big family get-together, the width of the group matters much more than how big the house is. Event Wala Dost works across the entire city. If you are also celebrating someone who missed a birthday while living away, tell us their name so we can include them properly."
     ],
@@ -890,6 +891,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "One booking contact for multiple family functions"
     ],
     "faqs": [
+      {
+        "question": "How do I estimate backdrop width for a large family?",
+        "answer": "Line up the chairs for your first row and send their combined width. Add a little space for people standing at either end."
+      },
       {
         "question": "What if one family member is arriving late?",
         "answer": "Leave a small open spot on the side and click a quick second group photo before dinner."
