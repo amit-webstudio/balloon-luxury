@@ -16364,7 +16364,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How much does balloon decoration cost in Chandigarh?",
         level: 2,
         paragraphs: [
-          "Balloon decoration price in Chandigarh depends on event type, venue type, decoration size, balloon quantity, backdrop, flowers, lights, customised names or signage, travel location, setup timing, installation team and design complexity.",
+          "Balloon decoration in Chandigarh starts at Rs 1,999 for the Silver package. Your final quote depends on event type, venue type, decoration size, balloon quantity, backdrop, flowers, lights, customised names or signage, travel location, setup timing, installation team and design complexity.",
           "A simple home setup usually needs fewer materials and less installation time than a banquet hall, wedding stage or custom theme setup. For an accurate quote, share your event date, venue photos, exact location and preferred design instead of relying on a generic package estimate.",
         ],
       },
