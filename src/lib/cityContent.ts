@@ -1856,9 +1856,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "ludhiana": {
     "slug": "ludhiana",
     "name": "Ludhiana",
-    "title": "Balloon Decoration in Ludhiana | Sports & Jersey Birthdays",
-    "description": "Build a fun sports-themed birthday or family party in Ludhiana around a favourite team jersey. Book Event Wala Dost from Rs 1,999 on 9602060414.",
-    "h1": "Balloon Decoration in Ludhiana for Sports Fans and Parties",
+    "title": "Balloon Decoration in Ludhiana",
+    "description": "Balloon Decoration in Ludhiana from Rs 1,999. Plan a jersey birthday, match-night gathering or family event while keeping the screen and seating in view.",
+    "areas": ["Model Town", "Sarabha Nagar", "Civil Lines", "BRS Nagar", "Focal Point"],
+    "h1": "Balloon Decoration in Ludhiana",
     "introduction": [
       "You can buy a brand-new birthday shirt, and your teenager will still walk downstairs in the same football jersey they have worn every weekend since March. Instead of fighting it, build the whole party around that jersey. Use their birthday age like a player number on the backdrop and tell their friends to wear any team shirt they like. Just one photo of the jersey is enough to start planning balloon decoration in Ludhiana with Event Wala Dost. We decorate homes and venues across the city for both family events and office days. Also tell us if a live match will be playing on TV during the party, because nobody wants balloons blocking the scoreboard in the final minute."
     ],
@@ -1876,6 +1877,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Separate photo corner kept away from the match crowd"
     ],
     "faqs": [
+      {
+        "question": "How do I check the view from the back row?",
+        "answer": "Sit in the furthest chair and photograph the television with the planned table in place."
+      },
       {
         "question": "What if friends show up wearing rival team jerseys?",
         "answer": "No problem at all. A neutral middle section keeps group photos of both sides looking neat."

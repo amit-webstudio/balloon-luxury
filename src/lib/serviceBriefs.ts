@@ -1315,6 +1315,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Show the immediate families on the board and put longer stories in an album below.",
     ],
   },
+  "ludhiana": {
+    "birthday-decoration": [
+      "A Model Town birthday can put a favourite jersey number above the cake and leave the television free for kickoff.",
+      "Can the number differ from the birthday age?",
+      "Put the jersey number on the wall and save the actual age for the candles.",
+    ],
+    "anniversary-decoration": [
+      "At a Sarabha Nagar anniversary, turn two favourite teams into a friendly match card with the wedding date.",
+      "How do we make rival colours work together?",
+      "Use one colour for each place setting and a common white centrepiece.",
+    ],
+    "baby-shower-decoration": [
+      "For a BRS Nagar shower, a little team sheet can introduce relatives by the roles they want to play.",
+      "What can we use instead of a baby name?",
+      "Put a family nickname at the top and leave the final shirt number blank.",
+    ],
+    "car-decoration": [
+      "A cricket kit bag in the boot can hide a surprise ticket for a family match day.",
+      "How do we keep real tickets protected?",
+      "Wrap a printed invitation around the bat handle and leave the actual tickets with the host.",
+    ],
+    "corporate-events": [
+      "For a Focal Point sports day, make a results board that the winning team can stand beside.",
+      "Can we update scores between rounds?",
+      "Use removable number cards and nominate a scorekeeper who can change them from the side.",
+    ],
+    "custom-theme-decoration": [
+      "A Civil Lines watch party can give guests paper pennants and a space for half-time predictions.",
+      "Where can we hang the prediction cards?",
+      "Put the board beside the snack table away from the screen and speaker stands.",
+    ],
+    "room-decoration": [
+      "Surprise a returning player with a medal display on the room desk and a note from the squad.",
+      "Can we include a signed jersey without pins?",
+      "Use a broad hanger on a garment stand and keep the signatures facing the doorway.",
+    ],
+    "wedding-decoration": [
+      "At a wedding reception, a playful team photo can follow the formal portraits without changing the stage.",
+      "How can we organise the team picture quickly?",
+      "Pack the hand-held signs by row and give each group a captain to distribute them.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
