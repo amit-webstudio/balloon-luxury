@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import { notFound } from "next/navigation";
 
+import AreaList from "../../components/city/AreaList";
 import Hero from "../../components/home/Hero";
 import CityContentSection from "../../components/city/CityContentSection";
 import { businessConfig } from "../../lib/business";
@@ -39,13 +40,7 @@ export async function generateMetadata({
     title: content.title,
     description: content.description,
     path: `/${content.slug}`,
-    keywords: [
-      `Balloon Decoration in ${content.name}`,
-      `Birthday Decoration ${content.name}`,
-      `Anniversary Decoration ${content.name}`,
-      `Baby Shower Decoration ${content.name}`,
-      `Room Decoration ${content.name}`,
-    ],
+    keywords: [content.h1],
   });
 }
 
@@ -62,11 +57,12 @@ export default async function NewCityPage({
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "@id": `${siteUrl}/${content.slug}#localbusiness`,
+    "@id": `${siteUrl}/${content.slug}/#localbusiness`,
     name: siteName,
-    url: `${siteUrl}/${content.slug}`,
+    url: `${siteUrl}/${content.slug}/`,
     image: new URL(ogImage, siteUrl).toString(),
     telephone: phoneNumber,
+    openingHours: businessConfig.openingHours,
     priceRange: businessConfig.priceRange,
     description: content.description,
     areaServed: [
@@ -74,6 +70,7 @@ export default async function NewCityPage({
         "@type": "City",
         name: content.name,
       },
+      ...(content.areas ?? []).map((name) => ({ "@type": "Place", name })),
     ],
   };
 
@@ -90,6 +87,7 @@ export default async function NewCityPage({
       <Services city={content.name} />
       <Gallery city={content.name} />
       <Reviews city={content.name} />
+      {content.areas && <AreaList city={content.name} areas={content.areas} />}
       <FAQ city={content.name} faqs={content.faqs} />
       <CityContentSection slug={content.slug} />
       <CTA city={content.name} />

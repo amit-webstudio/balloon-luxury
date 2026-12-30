@@ -559,6 +559,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Ask for portable arrangements and agree on who will move them. Pick the second position before guests arrive.",
     ],
   },
+  "agra": {
+    "birthday-decoration": [
+      "In Kamla Nagar, a birthday cake on a sideboard leaves the centre of the room free for family photos.",
+      "Can I fit a second cake for guests?",
+      "Keep the larger serving cake in the kitchen and bring it out after the first photographs.",
+    ],
+    "anniversary-decoration": [
+      "For a Tajganj hotel anniversary, frame a postcard from your first trip together beside the window.",
+      "Can I leave the postcard with reception?",
+      "Use a copy in a sealed envelope with the booking reference and agree on a collection time.",
+    ],
+    "baby-shower-decoration": [
+      "A Sikandra baby shower can make room for three generations with a decorated bench and two loose chairs.",
+      "Where can we keep the blessing trays?",
+      "Set a small table at the open end of the bench so relatives can reach the trays between photos.",
+    ],
+    "car-decoration": [
+      "For a station pickup, save the boot reveal until the car is parked at home. Build the display on a removable tray.",
+      "What about the suitcases?",
+      "Unload them first and ask a relative to slide the prepared tray into the empty boot.",
+    ],
+    "corporate-events": [
+      "In Sanjay Place, a launch board can help visitors find the right floor before the formal welcome.",
+      "Can the sign double as a directory?",
+      "Use a removable strip for directions and lift it off before the team photograph.",
+    ],
+    "custom-theme-decoration": [
+      "Turn a travel journal into a party theme with luggage labels for place cards and a map behind the cake.",
+      "Which map should we print?",
+      "Mark two or three meaningful stops on a simple route so the details stay legible from the table.",
+    ],
+    "room-decoration": [
+      "A narrow console in a guest room can hold a letter and flowers without hiding the view from the bed.",
+      "What if the hotel changes our room?",
+      "Choose tabletop pieces that fit on a desk or bedside unit and confirm access when the key is issued.",
+    ],
+    "wedding-decoration": [
+      "For a Dayal Bagh wedding, sort welcome baskets by household and display a large family name above the collection table.",
+      "Can the guests collect baskets in batches?",
+      "Arrange them by arrival time and keep a short checklist with the family host.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

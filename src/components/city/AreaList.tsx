@@ -21,11 +21,13 @@ export default function AreaList({ city, areas, guide }: {
           </li>
         ))}
       </ul>
-      <button type="button" aria-controls={id} aria-expanded={expanded}
-        className="rounded-full bg-neutral-950 px-6 py-3 font-semibold text-white"
-        onClick={() => setExpanded(!expanded)}>
-        {expanded ? "View Less" : "View More"}
-      </button>
+      {areas.length > 8 && (
+        <button type="button" aria-controls={id} aria-expanded={expanded}
+          className="rounded-full bg-neutral-950 px-6 py-3 font-semibold text-white"
+          onClick={() => setExpanded(!expanded)}>
+          {expanded ? "View Less" : "View More"}
+        </button>
+      )}
       {guide && <Link href={guide} className="ml-4 text-purple-800 underline">{city} area guide</Link>}
     </section>
   );

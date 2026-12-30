@@ -1,5 +1,6 @@
 export type CityPageContent = {
   slug: string;
+  areas?: string[];
   name: string;
   title: string;
   description: string;
@@ -811,9 +812,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "agra": {
     "slug": "agra",
     "name": "Agra",
-    "title": "Balloon Decoration in Agra | Hotel & Wedding Surprises",
-    "description": "Planning a hotel surprise, anniversary room, birthday or wedding gathering in Agra? Talk to Event Wala Dost before you check in. Packages from Rs 1,999.",
-    "h1": "Balloon Decoration in Agra for Hotel Surprises and Trips",
+    "title": "Balloon Decoration in Agra",
+    "description": "Balloon Decoration in Agra from Rs 1,999. Plan a hotel surprise, birthday tea or wedding welcome around check-in. Ask about access before choosing your setup.",
+    "areas": ["Kamla Nagar", "Tajganj", "Sikandra", "Dayal Bagh", "Sanjay Place"],
+    "h1": "Balloon Decoration in Agra",
     "introduction": [
       "Keeping a surprise trip secret is easy until the hotel calls to check your arrival time and your partner picks up. Before booking anything, decide which phone number the hotel and our team should use. If you want the room decorated as a surprise, ask the hotel if they allow balloons and who can let us in while you are out. Once those two things are clear, Event Wala Dost can plan your balloon decoration in Agra around your travel schedule. We work across the city for both tourists and local families. Whether you have a full afternoon or just the time you spend at dinner downstairs, share your timing and let us know if you want the window view kept open."
     ],
@@ -831,6 +833,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Easy meeting spots for out-of-town wedding or work groups"
     ],
     "faqs": [
+      {
+        "question": "Which hotel entrance should I share with the team?",
+        "answer": "Ask reception for the supplier gate and the name of the person meeting us there. Guest and delivery entrances may differ."
+      },
       {
         "question": "Should I send my room number before I reach Agra?",
         "answer": "Wait until the hotel gives you the final room number, then share it using the contact plan you set up with reception."

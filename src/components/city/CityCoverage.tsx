@@ -1,3 +1,5 @@
+import { getCityContent } from "../../lib/cityContent";
+import AreaList from "./AreaList";
 import Link from "next/link";
 import JaipurAreas from "../../app/jaipur/_components/JaipurAreas";
 import PuneAreas from "../../app/pune/_components/PuneAreas";
@@ -32,7 +34,8 @@ const coverage = {
 
 export default function CityCoverage({ slug, name }: { slug: string; name: string }) {
   const Areas = coverage[slug as keyof typeof coverage];
-  if (!Areas) return null;
+  const districts = getCityContent(slug)?.areas;
+  if (!Areas && !districts) return null;
   return (
     <aside className="bg-white text-center text-gray-800">
       <div className="mx-auto max-w-3xl space-y-2 px-5 pt-10">
@@ -42,7 +45,7 @@ export default function CityCoverage({ slug, name }: { slug: string; name: strin
         <p>Silver &#8377;{packagePrices.silver} &middot; Gold &#8377;{packagePrices.gold} &middot; Luxury &#8377;{packagePrices.luxury}</p>
         <p>Booking hours &middot; {businessConfig.availabilityLabel}</p>
       </div>
-      <Areas />
+      {districts ? <AreaList city={name} areas={districts} /> : <Areas />}
     </aside>
   );
 }
