@@ -14876,9 +14876,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "balloon-decoration-ideas-by-budget",
-    title: "Balloon Decoration Ideas by Budget: ₹2,500 to Luxury Event Setups",
+    title: "Balloon Decoration Ideas by Budget, Starting at ₹1,999",
     excerpt:
-      "Explore balloon decoration ideas for different budgets, from simple home setups starting around ₹2,500 to premium themes and luxury venue decoration.",
+      "Compare Silver at ₹1,999, Gold at ₹4,999 and Luxury from ₹9,999. See how room size, materials and theme choices affect your quote.",
     category: "Decoration Planning Guides",
     featuredImage:
       "/images/blog/ewd-blog-backdrop-02.webp",
@@ -14916,10 +14916,10 @@ export const blogPosts: BlogPost[] = [
       },
       {
         id: "balloon-decoration-ideas-around-2500",
-        heading: "Balloon decoration ideas around ₹2,500",
+        heading: "Silver starts at ₹1,999",
         level: 2,
         paragraphs: [
-          "Around ₹2,500, balloon decoration ideas by budget should stay compact and focused. Suitable options may include a small balloon garland, a birthday or anniversary foil banner, two or three coordinated colours, basic wall decoration, simple cake and gift placement and limited fairy lights.",
+          "For a small room, start with the Silver package at ₹1,999. Pick one wall for the balloons and banner, then position the cake table in front. Ask which colours and extras are available for your date.",
           "This range is generally more suitable for bedrooms, small living rooms and compact home celebrations. It should not be treated as a guaranteed fixed price because balloon decoration price can change with city, date, material quality, travel and exact setup requirements.",
         ],
       },
@@ -15033,9 +15033,9 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        question: "What balloon decoration is possible around ₹2,500?",
+        question: "What is the starting price for balloon decoration?",
         answer:
-          "Around ₹2,500, a compact setup may include a small balloon garland, foil banner, two or three colours, basic wall decor and simple cake placement, depending on city, date, travel and material availability.",
+          "Silver starts at ₹1,999. Share a photo of the room and your event date to confirm the design, any travel charges and the final quote.",
       },
       {
         question: "Is ₹5,000 enough for a themed birthday decoration?",

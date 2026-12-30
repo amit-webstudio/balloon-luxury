@@ -88,7 +88,18 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
 
   if (!post) notFound();
 
-  const relatedBlogs = getRelatedBlogPosts(post.relatedBlogSlugs);
+  const relatedBlogs = getRelatedBlogPosts(post.relatedBlogSlugs).map((related) => {
+    // Preserve the published teaser on the frozen Ahmedabad pricing article.
+    if (post.slug !== "balloon-decoration-price-ahmedabad" ||
+        related.slug !== "balloon-decoration-ideas-by-budget") return related;
+
+    return {
+      ...related,
+      title: "Balloon Decoration Ideas by Budget: ₹2,500 to Luxury Event Setups",
+      excerpt:
+        "Explore balloon decoration ideas for different budgets, from simple home setups starting around ₹2,500 to premium themes and luxury venue decoration.",
+    };
+  });
   const canonicalUrl = new URL(`/blog/${post.slug}/`, siteUrl).toString();
   const schemaImageUrl = new URL(post.featuredImage, siteUrl).toString();
   const tocItems = post.contentSections.filter(
@@ -112,6 +123,8 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
     dateModified: post.updatedDate,
     mainEntityOfPage: canonicalUrl,
   };
+  // Keep Ahmedabad article breadcrumbs unchanged during the city review.
+  const breadcrumbSlash = post.slug.includes("ahmedabad") ? "" : "/";
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -120,13 +133,13 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: siteUrl,
+        item: `${siteUrl}${breadcrumbSlash}`,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Blog",
-        item: new URL("/blog", siteUrl).toString(),
+        item: `${siteUrl}/blog${breadcrumbSlash}`,
       },
       {
         "@type": "ListItem",
