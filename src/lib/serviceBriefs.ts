@@ -1357,6 +1357,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Pack the hand-held signs by row and give each group a captain to distribute them.",
     ],
   },
+  "mangalore": {
+    "birthday-decoration": [
+      "For a Bejai birthday, keep the paper birthday letters on an interior wall and save the tiled porch for arrivals.",
+      "How can we move the cake in from outside?",
+      "Leave a clear path to a dry side table before the guests take their seats.",
+    ],
+    "anniversary-decoration": [
+      "A Kadri anniversary dinner can start with a small photo book waiting under a folded napkin.",
+      "Can we protect the album during dinner?",
+      "Display it on a side shelf after the first toast and keep drinks on the dining table.",
+    ],
+    "baby-shower-decoration": [
+      "In Bendoor, a baby shower gift table can hold a covered box for cards beside the larger parcels.",
+      "How should we separate envelopes from gifts?",
+      "Label the box clearly and give the host a small list for noting who brought each parcel.",
+    ],
+    "car-decoration": [
+      "A parked vehicle under a carport can shelter the gift reveal when outdoor plans change.",
+      "How can we keep the open boot out of the rain?",
+      "Check the roof line with the lid raised and move the reveal indoors if water reaches the opening.",
+    ],
+    "corporate-events": [
+      "A Hampankatta workshop can use an indoor sign facing the glass doors so visitors see it from under cover.",
+      "Will glare make the sign hard to read?",
+      "Test a matte print from the entrance at guest arrival time before choosing the final angle.",
+    ],
+    "custom-theme-decoration": [
+      "Bring a seaside idea indoors in Kankanady with layered paper waves and a boat-shaped guest book.",
+      "Can we make the waves fit a low ceiling?",
+      "Build them across the table front and keep the tallest crest below the tabletop.",
+    ],
+    "room-decoration": [
+      "A reading nook away from the balcony makes a dry spot for a welcome letter and framed pictures.",
+      "Should the flower vase share the same shelf?",
+      "Use a separate stool so the pages can be opened without moving water around the prints.",
+    ],
+    "wedding-decoration": [
+      "For a wedding hall with two entrances, put a small shared symbol on both signs to help guests find the family.",
+      "What happens if the outdoor entrance closes?",
+      "Keep a spare direction card with the usher and update it to point to the covered door.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

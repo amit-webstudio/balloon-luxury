@@ -1914,9 +1914,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "mangalore": {
     "slug": "mangalore",
     "name": "Mangalore",
-    "title": "Balloon Decoration in Mangalore | Indoor Party Ideas",
-    "description": "Keep your Mangalore celebration dry and lively when it rains. Contact Event Wala Dost on 9602060414 for indoor, birthday and wedding balloon decor.",
-    "h1": "Balloon Decoration in Mangalore for Rainy Days and Indoor Parties",
+    "title": "Balloon Decoration in Mangalore",
+    "description": "Balloon Decoration in Mangalore from Rs 1,999. Choose an indoor party corner with a dry place for gifts, a clear entrance and space for family photographs.",
+    "areas": ["Bejai", "Kadri", "Bendoor", "Kankanady", "Hampankatta"],
+    "h1": "Balloon Decoration in Mangalore",
     "introduction": [
       "Nothing spoils a welcome photo faster than someone shaking out a wet umbrella right beside the camera. Covered porches are useful in Mangalore when the rain starts, yet they quickly get crowded with footwear and bags. Moving the welcome setup a few steps inside lets guests dry off first and actually enjoy the colours. When you book balloon decoration in Mangalore during wet weather, Event Wala Dost helps you work smoothly with your indoor rooms. We serve homes and halls across the city. Just tell us where guests leave their shoes and which windows stay closed when heavy rain blows in."
     ],
@@ -1934,6 +1935,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Bright indoor colour plans for cloudy days"
     ],
     "faqs": [
+      {
+        "question": "Where should guests leave wet umbrellas?",
+        "answer": "Reserve a stand just inside the covered entrance and set the card table further into the room."
+      },
       {
         "question": "Where should guests keep wet umbrellas?",
         "answer": "Place an umbrella stand near the outer edge of the covered porch so water stays outside."
