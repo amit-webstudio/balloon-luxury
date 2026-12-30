@@ -99,7 +99,7 @@ export function createPageMetadata({
   const brief = route && serviceBrief(route[1], route[2]);
   if (brief) {
     inputTitle = brief.title;
-    description = `${brief.title} from ?${packagePrices.silver}. ${brief.question} Compare three packages.`;
+    description = `${brief.title} from Rs ${packagePrices.silver}. ${brief.question} Compare three packages.`;
     keywords = [brief.title];
   }
   const title = inputTitle.includes("Event Wala Dost") ? inputTitle : `${inputTitle} | Event Wala Dost`;

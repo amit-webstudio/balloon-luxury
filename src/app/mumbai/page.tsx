@@ -26,24 +26,19 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/mumbai",
-  keywords: [
-    "Balloon Decoration in Mumbai",
-    "Birthday Decoration Mumbai",
-    "Anniversary Decoration Mumbai",
-    "Baby Shower Decoration Mumbai",
-    "Room Decoration Mumbai",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/mumbai#localbusiness`,
+  "@id": `${siteUrl}/mumbai/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/mumbai`,
+  url: `${siteUrl}/mumbai/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: [{ "@type": "City", name: "Mumbai" }],
 };

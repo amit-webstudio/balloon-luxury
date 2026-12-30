@@ -233,9 +233,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "mumbai": {
     "slug": "mumbai",
     "name": "Mumbai",
-    "title": "Balloon Decoration in Mumbai for Flats & Party Halls",
-    "description": "Smart balloon decoration in Mumbai flats and party halls. Keep space for guests, cake and photos. Packages from Rs 1,999 at Event Wala Dost.",
-    "h1": "Balloon Decoration in Mumbai That Fits Comfortably in Your Space",
+    "title": "Balloon Decoration in Mumbai",
+    "description": "Book balloon decoration in Mumbai from Rs 1,999. Choose a compact home display or a larger society hall setup and plan lift access before the party.",
+    "h1": "Balloon Decoration in Mumbai",
     "introduction": [
       "Before you start pushing the sofa against another wall, try one simple check. Open your main door fully, pull out a dining chair and imagine someone walking past with a tray of snacks. The clear wall left around that path is the best spot for balloon decoration in Mumbai flats. Often, a slim stretch next to the window works much better than the wall behind your TV. Adding a bit of height there gives you a clean photo corner without giving up even one chair. At Event Wala Dost, a short walkthrough video of your room as it normally sits helps us more than anything. Leave the furniture where it is and show us the tight corners too. We serve homes and party halls across Mumbai."
     ],
@@ -253,6 +253,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Fast planning via a quick room video on WhatsApp"
     ],
     "faqs": [
+      {
+        "question": "What if my building only allows deliveries through a service lift?",
+        "answer": "Share the lift booking slot, door width and entry gate. We can split a large backdrop into smaller pieces and assemble it upstairs."
+      },
       {
         "question": "How should I record a room video for my Mumbai flat?",
         "answer": "Walk slowly from the front door toward the party corner and make sure both the floor and ceiling show in the clip."

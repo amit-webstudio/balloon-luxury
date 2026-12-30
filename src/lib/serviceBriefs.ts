@@ -223,6 +223,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Send the seating plan and show where the first row starts. Confirm the walking width with the venue before placing stands.",
     ],
   },
+  "mumbai": {
+    "birthday-decoration": [
+      "In a Bandra West flat, a birthday garland above the sideboard leaves the dining table free for cake and snacks.",
+      "Can we use the sideboard as a cake stand?",
+      "Check its depth against the cake board. Leave space behind the cake for the name sign and in front for candles.",
+    ],
+    "anniversary-decoration": [
+      "For a Juhu dinner, let the window frame your anniversary photo. A narrow row of flowers below the sill keeps the view open.",
+      "Will a sunset photo work indoors?",
+      "Try a phone photo from your seat at the same hour. If faces look dark, turn the chairs towards the window.",
+    ],
+    "baby-shower-decoration": [
+      "At a Powai baby shower, a low floral border around a wide bench gives relatives room to sit beside the parents.",
+      "Can we tuck gifts behind the bench?",
+      "Keep gifts on a separate table by the entrance so guests can reach them without stepping through the photo area.",
+    ],
+    "car-decoration": [
+      "An Andheri West parking bay may leave little room for a grand reveal. A shallow box of notes fits neatly inside the open boot.",
+      "How much clearance does the boot need?",
+      "Open it fully in the intended bay and photograph the gap above the lid and behind the bumper before ordering a sign.",
+    ],
+    "corporate-events": [
+      "For a Lower Parel office launch, a narrow branded panel beside reception can double as a photo wall after registration.",
+      "Can the panel move after check-in?",
+      "Ask for a portable base and measure both positions. Agree on a handover time with the reception team.",
+    ],
+    "custom-theme-decoration": [
+      "Bring a favourite ticket stub to a Worli film party. Its colours and lettering can guide the invitation board and table cards.",
+      "Could each table have its own film name?",
+      "Send the seating list with a film beside each table number. Keep the numbers large enough to read from the aisle.",
+    ],
+    "room-decoration": [
+      "In a Thane bedroom with sliding cupboards, a message over the headboard keeps the floor clear for a surprise arrival.",
+      "Can I avoid fixings on the headboard?",
+      "Send a side view of the bed. A slim stand beside it can hold the message without attaching anything to the furniture.",
+    ],
+    "wedding-decoration": [
+      "At a Navi Mumbai reception, stagger the welcome sign and the guest book so one group can sign while another takes photos.",
+      "Where should we place a seating chart?",
+      "Choose a point before the hall doors where guests can step aside to check their table without blocking arrivals.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
