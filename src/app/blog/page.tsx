@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import FallbackImage from "../../components/home/FallbackImage";
+import { canShowBlogImage } from "../../lib/blogImages.mjs";
 import { getAllBlogPosts, getFeaturedBlogPost } from "../../lib/blog";
 import { createPageMetadata } from "../../lib/seo";
 
@@ -25,27 +26,30 @@ function BlogCard({
   post: ReturnType<typeof getAllBlogPosts>[number];
   featured?: boolean;
 }) {
+  const showImage = canShowBlogImage(post.featuredImage);
   return (
     <Link
       href={`/blog/${post.slug}`}
       className={`group overflow-hidden rounded-[28px] border border-white bg-white shadow-lg shadow-purple-950/5 ring-1 ring-black/5 transition hover:-translate-y-1 hover:shadow-xl ${
-        featured ? "grid lg:grid-cols-[1.05fr_0.95fr]" : "flex h-full flex-col"
+        featured && showImage ? "grid lg:grid-cols-[1.05fr_0.95fr]" : "flex h-full flex-col"
       }`}
     >
-      <div
-        className={`relative overflow-hidden bg-gray-100 ${
-          featured ? "min-h-[300px] lg:min-h-[420px]" : "h-56"
-        }`}
-      >
-        <FallbackImage
-          src={post.featuredImage}
-          alt={post.imageAlt}
-          fill
-          sizes={featured ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 33vw, 100vw"}
-          className="object-cover transition duration-700 group-hover:scale-110"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
-      </div>
+      {showImage && (
+        <div
+          className={`relative overflow-hidden bg-gray-100 ${
+            featured ? "min-h-[300px] lg:min-h-[420px]" : "h-56"
+          }`}
+        >
+          <FallbackImage
+            src={post.featuredImage}
+            alt={post.imageAlt}
+            fill
+            sizes={featured ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 33vw, 100vw"}
+            className="object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
+        </div>
+      )}
 
       <div className={`flex flex-1 flex-col ${featured ? "p-6 sm:p-8 lg:p-10" : "p-5 sm:p-6"}`}>
         <p className="text-xs font-semibold uppercase tracking-[0.28em] text-purple-600">

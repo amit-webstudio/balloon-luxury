@@ -39,12 +39,10 @@ export type CityMediaConfig = {
   serviceGalleries?: readonly ServiceGalleryOverride[];
 };
 
-const HOME_HERO_IMAGE =
-  "/images/hero/home-hero-premium-balloon-decoration-desktop.webp";
-const HOME_HERO_MOBILE_IMAGE =
-  "/images/hero/home-hero-premium-balloon-decoration-mobile.webp";
+const HOME_HERO_IMAGE = "/images/placeholder.svg";
+const HOME_HERO_MOBILE_IMAGE = HOME_HERO_IMAGE;
 
-const cityCardImages: Partial<Record<CitySlug, string>> = {
+const configuredCityImages: Partial<Record<CitySlug, string>> = {
   jaipur: "/images/cities/jaipur-balloon-decoration.webp",
   ahmedabad: "/images/cities/ahmedabad-balloon-decoration.webp",
   chandigarh: "/images/cities/Chandigarh-balloon-decoration.webp",
@@ -98,20 +96,37 @@ const cityCardImages: Partial<Record<CitySlug, string>> = {
   visakhapatnam: "/images/blog/ewd-blog-backdrop-03.webp",
 };
 
+// Keep city mappings intact while publishing only available city cards.
+const availableCityCards = new Set(["jaipur", "mumbai", "chennai", "kolkata", "udaipur"]);
+const cityCardImages = Object.fromEntries(
+  Object.entries(configuredCityImages).filter(([slug, path]) =>
+    !path.startsWith("/images/cities/") || availableCityCards.has(slug),
+  ),
+);
+
 const serviceCardImages: Record<string, string> = {
   "birthday-decoration":
-    "/images/services/home/birthday-decoration-card.webp",
+    "/images/blog/ewd-blog-birthday-01.webp",
   "anniversary-decoration":
-    "/images/services/home/anniversary-decoration-card.webp",
+    "/images/blog/ewd-blog-anniversary-01.webp",
   "baby-shower-decoration":
-    "/images/services/home/baby-shower-decoration-card.webp",
-  "room-decoration": "/images/services/home/room-decoration-card.webp",
-  "wedding-decoration": "/images/services/home/wedding-decoration-card.webp",
-  "car-decoration": "/images/services/home/car-decoration-card.webp",
-  "corporate-events": "/images/services/home/corporate-events-card.webp",
+    "/images/blog/ewd-blog-baby-shower-01.webp",
+  "room-decoration": "/images/blog/ewd-blog-romantic-room-01.webp",
+  "wedding-decoration": "/images/blog/ewd-blog-wedding-08.webp",
+  "car-decoration": "/images/blog/ewd-blog-car-01.webp",
+  "corporate-events": "/images/blog/ewd-blog-home-03.webp",
   "custom-theme-decoration":
-    "/images/services/home/custom-theme-decoration-card.webp",
+    "/images/blog/ewd-blog-backdrop-05.webp",
 };
+
+// These shared replacements must not introduce photos on frozen pages.
+const reusedImages = new Set(Object.values(serviceCardImages));
+
+function visibleMedia(citySlug: string | undefined, image: MediaImage): MediaImage {
+  return citySlug === "ahmedabad" && reusedImages.has(image.src)
+    ? { src: HOME_HERO_IMAGE, alt: "" }
+    : image;
+}
 
 const birthdayServiceFallback =
   serviceCardImages["birthday-decoration"] ?? HOME_HERO_IMAGE;
@@ -1468,6 +1483,11 @@ export function getCityCardImage(citySlug: string): string {
 export function getServiceMedia(citySlug?: string): ServiceMediaItem[] {
   const overrides = getCityConfig(citySlug)?.serviceCards;
 
+  if (citySlug === "ahmedabad") {
+    return defaultMedia.serviceCards.map((service) =>
+      reusedImages.has(service.image) ? { ...service, image: HOME_HERO_IMAGE, alt: "" } : service,
+    );
+  }
   if (!overrides?.length) return [...defaultMedia.serviceCards];
 
   return defaultMedia.serviceCards.map((service) => {
@@ -1502,7 +1522,7 @@ export function getServiceCardMedia(
 export function getCityGallery(citySlug?: string): GalleryMediaItem[] {
   const gallery = getCityConfig(citySlug)?.gallery;
 
-  return gallery?.length ? [...gallery] : [...defaultMedia.gallery];
+  return (gallery?.length ? gallery : defaultMedia.gallery).map((image) => visibleMedia(citySlug, image));
 }
 
 export function getGalleryMedia(citySlug?: string): GalleryMediaItem[] {
@@ -1520,7 +1540,7 @@ export function getServiceHeroMedia(
     (item) => item.slug === serviceSlug,
   )?.image;
 
-  return cityServiceHero ?? defaultServiceHero ?? getCityHero(citySlug);
+  return visibleMedia(citySlug, cityServiceHero ?? defaultServiceHero ?? getCityHero(citySlug));
 }
 
 export function getServiceGallery(
@@ -1535,7 +1555,7 @@ export function getServiceGallery(
   )?.images;
 
   if (cityServiceGallery?.length) return [...cityServiceGallery];
-  if (defaultServiceGallery?.length) return [...defaultServiceGallery];
+  if (defaultServiceGallery?.length) return defaultServiceGallery.map((image) => visibleMedia(citySlug, image));
 
   return getCityGallery(citySlug);
 }

@@ -8,6 +8,7 @@ import {
   getBlogPostBySlug,
   getRelatedBlogPosts,
 } from "../../../lib/blog";
+import { canShowBlogImage } from "../../../lib/blogImages.mjs";
 import { siteName, siteUrl } from "../../../lib/seo";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../../lib/whatsapp";
 
@@ -35,6 +36,7 @@ export async function generateMetadata({
     };
   }
 
+  const showImage = canShowBlogImage(post.featuredImage);
   const title = post.seoTitle.includes("Event Wala Dost") ? post.seoTitle : `${post.seoTitle} | Event Wala Dost`;
   const canonicalPath = `/blog/${post.slug}/`;
   const url = new URL(canonicalPath, siteUrl).toString();
@@ -51,14 +53,14 @@ export async function generateMetadata({
       description: post.metaDescription,
       url,
       siteName,
-      images: [
+      images: showImage ? [
         {
           url: post.featuredImage,
           width: 1200,
           height: 630,
           alt: post.imageAlt,
         },
-      ],
+      ] : [],
       locale: "en_IN",
       type: "article",
       publishedTime: post.publishedDate,
@@ -66,10 +68,10 @@ export async function generateMetadata({
       authors: [post.author],
     },
     twitter: {
-      card: "summary_large_image",
+      card: showImage ? "summary_large_image" : "summary",
       title,
       description: post.metaDescription,
-      images: [post.featuredImage],
+      images: showImage ? [post.featuredImage] : [],
     },
   };
 }
@@ -101,7 +103,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
     };
   });
   const canonicalUrl = new URL(`/blog/${post.slug}/`, siteUrl).toString();
-  const schemaImageUrl = new URL(post.featuredImage, siteUrl).toString();
+  const showImage = canShowBlogImage(post.featuredImage);
   const tocItems = post.contentSections.filter(
     (section) => section.level === 2,
   );
@@ -110,7 +112,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.metaDescription,
-    image: schemaImageUrl,
+    image: showImage ? new URL(post.featuredImage, siteUrl).toString() : undefined,
     author: {
       "@type": "Organization",
       name: post.author,
@@ -193,20 +195,22 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
           </div>
         </header>
 
-        <section className="px-4 pb-12 sm:px-6 md:pb-16">
-          <div className="mx-auto max-w-6xl">
-            <div className="relative min-h-[360px] overflow-hidden rounded-[34px] bg-gray-100 shadow-xl shadow-purple-950/10 sm:min-h-[520px]">
-              <FallbackImage
-                src={post.featuredImage}
-                alt={post.imageAlt}
-                fill
-                priority
-                sizes="(min-width: 1024px) 90vw, 100vw"
-                className="object-cover"
-              />
+        {showImage && (
+          <section className="px-4 pb-12 sm:px-6 md:pb-16">
+            <div className="mx-auto max-w-6xl">
+              <div className="relative min-h-[360px] overflow-hidden rounded-[34px] bg-gray-100 shadow-xl shadow-purple-950/10 sm:min-h-[520px]">
+                <FallbackImage
+                  src={post.featuredImage}
+                  alt={post.imageAlt}
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 90vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        )}
 
         <section className="px-4 pb-12 sm:px-6 md:pb-16">
           <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[280px_1fr]">
