@@ -2320,9 +2320,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "raipur": {
     "slug": "raipur",
     "name": "Raipur",
-    "title": "Balloon Decoration in Raipur | First Birthday Decor",
-    "description": "Planning a first birthday in Raipur? Build a gentle cake corner around your baby's routine with Event Wala Dost. Call or WhatsApp 9602060414.",
-    "h1": "Balloon Decoration in Raipur for a Happy First Birthday at Home",
+    "title": "Balloon Decoration in Raipur",
+    "description": "Balloon Decoration in Raipur from Rs 1,999. Plan a first birthday, family lunch or office occasion around the time your guests can join. Compare three packages.",
+    "areas": ["Telibandha", "Shankar Nagar", "Avanti Vihar", "Samta Colony", "Pandri"],
+    "h1": "Balloon Decoration in Raipur",
     "introduction": [
       "Guests can wait until four in the evening, while a toddler's afternoon nap waits for nobody. A first birthday always runs on your baby's clock. The smartest way to plan is starting with the half hour when your little one is usually smiling and rested. Take your relaxed family photos during that window and save the bigger cake moment for when relatives arrive. At Event Wala Dost, we plan balloon decoration in Raipur for families across the city who want a joyful day without stressing the baby. Tell us which bedroom must stay quiet for nap time and where your baby likes to sit and play after waking up."
     ],
@@ -2340,6 +2341,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Quiet rooms left completely undisturbed"
     ],
     "faqs": [
+      {
+        "question": "Can we plan around an unpredictable nap?",
+        "answer": "Put the most important family picture first and keep the rest of the programme flexible."
+      },
       {
         "question": "Can we take family photos before changing the baby into party clothes?",
         "answer": "Yes. Clicking a few pictures in comfy home clothes first keeps your baby relaxed."

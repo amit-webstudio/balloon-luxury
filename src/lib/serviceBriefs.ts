@@ -1651,6 +1651,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Put them beyond the landing so guests have room to turn and meet the family.",
     ],
   },
+  "raipur": {
+    "birthday-decoration": [
+      "For a first birthday in Telibandha, set up the little portrait seat before the cake table so the first smile is easy to catch.",
+      "Can we finish the baby's photos early?",
+      "Take a few pictures with the parents as soon as the child is comfortable and save larger groups for later.",
+    ],
+    "anniversary-decoration": [
+      "For a Shankar Nagar anniversary, bring out a second framed portrait after the younger guests have gone home.",
+      "Can we have a quiet toast after the family lunch?",
+      "Keep two place settings aside and arrange a small flower tray for the second sitting.",
+    ],
+    "baby-shower-decoration": [
+      "An Avanti Vihar shower can use a resting chair just outside the main photo corner.",
+      "How do we keep visits short for the parent?",
+      "Invite small groups in turn and leave a break between the ceremony and pictures.",
+    ],
+    "car-decoration": [
+      "A parked boot surprise can carry a tiny pair of shoes and a note for the grandparents.",
+      "How should I photograph something so small?",
+      "Put the shoes on a plain raised box and take a close-up before the family gathers.",
+    ],
+    "corporate-events": [
+      "At a Pandri office family day, a play table near the photo wall gives waiting families something to do.",
+      "Can we include staggered team photos?",
+      "Assign a short window to each group and leave a free slot near the end for late arrivals.",
+    ],
+    "custom-theme-decoration": [
+      "In Samta Colony, a first-year party can pair each month with a small illustration of a new skill.",
+      "What if we missed a month of pictures?",
+      "Use a date card describing a sound, gesture or favourite toy from that month.",
+    ],
+    "room-decoration": [
+      "For a family room welcome, set the display up near the entrance and leave a quieter sleeping area at the far end.",
+      "How can we take pictures without disturbing a nap?",
+      "Finish the room photographs before the family arrives and save portraits for a later window.",
+    ],
+    "wedding-decoration": [
+      "A daytime wedding with young guests benefits from a shaded group portrait area close to the family seats.",
+      "Which portraits should we arrange first?",
+      "Start with households that have small children and let them return to their seats between ceremonies.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
