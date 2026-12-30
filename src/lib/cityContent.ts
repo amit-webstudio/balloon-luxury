@@ -2378,9 +2378,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "rajkot": {
     "slug": "rajkot",
     "name": "Rajkot",
-    "title": "Balloon Decoration in Rajkot | Party Games and Decor",
-    "description": "Host an evening of housie, snacks and family fun in Rajkot with Event Wala Dost. Balloon decoration packages start from Rs 1,999. Call 9602060414.",
-    "h1": "Balloon Decoration in Rajkot for Games, Snacks and Evening Fun",
+    "title": "Balloon Decoration in Rajkot",
+    "description": "Balloon Decoration in Rajkot from Rs 1,999. Design a party for games, stage activities and family photographs. Check the view from the back seats before booking.",
+    "areas": ["Raiya Road", "Kalawad Road", "Amin Marg", "University Road", "Yagnik Road"],
+    "h1": "Balloon Decoration in Rajkot",
     "introduction": [
       "The snack bowls are full, the housie tickets have been double-checked, and someone has already grabbed the seat directly under the fan. All the room needs now is a lively splash of colour. A family game night works best when everyone can clearly see the person calling out numbers or quiz clues. Before picking a backdrop wall, sit in the furthest chair in the room and check the view. Keeping a clean, plain gap behind the score board makes every round easier to follow. Event Wala Dost provides balloon decoration in Rajkot for homes and halls all across the city. Send us a photo from that back chair and tell us what games you have lined up between snack breaks."
     ],
@@ -2398,6 +2399,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Easy layouts for family quizzes and prizes"
     ],
     "faqs": [
+      {
+        "question": "Can we keep the centre of the room clear?",
+        "answer": "Mark the largest game area first and choose wall or tabletop pieces that stay outside it."
+      },
       {
         "question": "How can guests tell which team they belong to quickly?",
         "answer": "Pick one bold balloon colour per team and repeat that shade right at their table."

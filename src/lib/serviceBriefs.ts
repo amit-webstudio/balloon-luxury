@@ -1693,6 +1693,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Start with households that have small children and let them return to their seats between ceremonies.",
     ],
   },
+  "rajkot": {
+    "birthday-decoration": [
+      "For a Raiya Road birthday, let the scoreboard become the birthday sign once the final game ends.",
+      "Can we reuse a game board for cake time?",
+      "Prepare a panel with the child's name that clips over the scores.",
+    ],
+    "anniversary-decoration": [
+      "At a Kalawad Road anniversary, ask guests to match old photographs with stories told by the couple.",
+      "How can guests at the back follow the game?",
+      "Number the enlarged prints and give each table a matching list of clues.",
+    ],
+    "baby-shower-decoration": [
+      "Amin Marg shower guests can fill in family predictions on small cards while waiting for lunch.",
+      "How do we include seated guests in the games?",
+      "Give each table a card bundle and let one person read out the answers.",
+    ],
+    "car-decoration": [
+      "Make a parked vehicle the final checkpoint for a family treasure hunt with a prize chest in the boot.",
+      "How do we keep players away from moving cars?",
+      "Finish the game in a closed private space or bring the chest indoors.",
+    ],
+    "corporate-events": [
+      "For a Yagnik Road sales meet, put the target chart high enough to read above the last row of chairs.",
+      "How large should the score numbers be?",
+      "Print one number at the suggested size and check it from the farthest seat.",
+    ],
+    "custom-theme-decoration": [
+      "Build a board-game party near University Road with coloured table markers and a giant paper dice prop.",
+      "Can we play without laying a track on the floor?",
+      "Move counters on a wall chart and give each group a turn from their seats.",
+    ],
+    "room-decoration": [
+      "A room surprise can start with a puzzle on the pillow and end with a photo behind a folding screen.",
+      "How many clues fit a small room?",
+      "Three distinct stops are usually enough to lead from the bed to the final picture.",
+    ],
+    "wedding-decoration": [
+      "At a wedding sangeet, keep the main floor open and put family name signs beside the waiting groups.",
+      "Can we show the running order discreetly?",
+      "Put a small programme board at the performers' entrance facing away from the guests.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
