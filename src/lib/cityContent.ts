@@ -2030,9 +2030,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "mysore": {
     "slug": "mysore",
     "name": "Mysore",
-    "title": "Balloon Decoration in Mysore | Family Tea Parties",
-    "description": "Host a warm afternoon birthday or anniversary in Mysore with Event Wala Dost. Simple balloon decor ideas for tea, cake and family photos. Call 9602060414.",
-    "h1": "Balloon Decoration in Mysore for a Relaxed Afternoon with Grandparents",
+    "title": "Balloon Decoration in Mysore",
+    "description": "Balloon Decoration in Mysore from Rs 1,999. Plan a family tea, milestone birthday or reception around comfortable seating and a clear path to the table.",
+    "areas": ["Vijayanagar", "Gokulam", "Jayalakshmipuram", "Kuvempunagar", "Hebbal"],
+    "h1": "Balloon Decoration in Mysore",
     "introduction": [
       "A plate of Mysore pak on the centre table usually means guests are on their way. This time, let the grandparents sit back and be the guests of honour while the rest of the family handles the tea and cake. When families talk to us about balloon decoration in Mysore, we first ask which chairs elders prefer so they stay comfortable throughout the visit. Event Wala Dost serves every part of the city. You can keep their normal afternoon routine intact and still greet them with a cheerful room when they walk in for tea and coffee."
     ],
@@ -2050,6 +2051,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Neat backgrounds made for relaxed family portraits"
     ],
     "faqs": [
+      {
+        "question": "Can the furniture stay in its usual place?",
+        "answer": "Show us where everyone likes to sit and we can plan the decoration along the remaining wall."
+      },
       {
         "question": "How can we set up a surprise in a room used all day?",
         "answer": "Book setup while your grandparents are resting in another room or out for their usual walk."

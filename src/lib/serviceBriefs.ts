@@ -1441,6 +1441,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Agree on a single coordinator and finish the photographs before clearing all loose decor and people.",
     ],
   },
+  "mysore": {
+    "birthday-decoration": [
+      "For a Vijayanagar birthday tea, use a low cake stand so the guest of honour can see the children opposite.",
+      "How can we display tall number balloons?",
+      "Move the numbers to the wall behind the main chair and keep the table at serving height.",
+    ],
+    "anniversary-decoration": [
+      "At a Gokulam anniversary, arrange favourite teacups beside a picture of the couple at their first home.",
+      "Can the cups still be used for tea?",
+      "Photograph the setting before guests arrive and move the picture to a shelf for service.",
+    ],
+    "baby-shower-decoration": [
+      "A Jayalakshmipuram shower can seat older relatives close to the guest of honour and leave one chair for changing portraits.",
+      "How should we arrange a photo rotation?",
+      "Keep the main seats fixed and ask each household to join from the open side.",
+    ],
+    "car-decoration": [
+      "Reveal a small tea hamper in the parked car before taking a visiting parent indoors.",
+      "What if the hamper has delicate china?",
+      "Put the wrapped set in a firm basket after parking and carry it inside before opening each piece.",
+    ],
+    "corporate-events": [
+      "A Hebbal retirement tea can feature one note from each year of service on a freestanding board.",
+      "Can the retiree keep all the cards?",
+      "Use removable clips and provide an envelope large enough for the full set.",
+    ],
+    "custom-theme-decoration": [
+      "Turn a Kuvempunagar tea table into a garden scene with hand-painted plant labels for each dish.",
+      "Can we add the dish names that morning?",
+      "Prepare blank labels in holders and let the host write the menu when the food arrives.",
+    ],
+    "room-decoration": [
+      "A chair beside the window can become the centre of a room surprise with one cushion and a stack of letters.",
+      "How do I keep the reading light usable?",
+      "Position the letters on the side away from the lamp switch and keep the cord clear.",
+    ],
+    "wedding-decoration": [
+      "For a wedding tea between ceremonies, give elders a quiet decorated seating row near the refreshments.",
+      "Can the same seats appear in family portraits?",
+      "Choose a simple wall behind them and keep the serving trolley to the side.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
