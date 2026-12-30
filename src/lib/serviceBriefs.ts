@@ -1609,6 +1609,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Number the backs and bring a portfolio large enough to lay the drawings flat.",
     ],
   },
+  "prayagraj": {
+    "birthday-decoration": [
+      "In George Town, put the birthday age on a round cake table so relatives upstairs can see it during the song.",
+      "Can the guests on the balcony join the photo?",
+      "Test a wide shot from the opposite side and decide where each group should stand.",
+    ],
+    "anniversary-decoration": [
+      "A Civil Lines anniversary can use a ring of petals around the central table and two chairs facing the family.",
+      "How can we keep the petals out of the walkway?",
+      "Use a shallow tray on the table instead of scattering them across the floor.",
+    ],
+    "baby-shower-decoration": [
+      "For a Tagore Town shower, bring the main seat into the shaded side of the courtyard and leave the middle for visitors.",
+      "How can we check the shade before booking?",
+      "Take a photo at the planned blessing hour and mark the chair position on it.",
+    ],
+    "car-decoration": [
+      "A courtyard reveal can use the same family initials on the gate and a gift in the parked car.",
+      "Which direction should the boot face?",
+      "Pick a parked position where the lid opens towards the gathering without blocking the gate.",
+    ],
+    "corporate-events": [
+      "For a Katra trade gathering, make the registration desk easy to find from the upper gallery.",
+      "Should the desk sign face upwards?",
+      "Keep a clear upright label and repeat its symbol on a flat tabletop panel visible from above.",
+    ],
+    "custom-theme-decoration": [
+      "A Lukerganj kite theme can bring bright paper shapes to the courtyard walls without filling the open sky.",
+      "How should we hang a kite collection?",
+      "Use a framed grid along one wall and keep trailing strings within the frame.",
+    ],
+    "room-decoration": [
+      "Create a quiet room surprise upstairs with a card inviting the guest to look down into the decorated courtyard.",
+      "Can the family wait out of sight?",
+      "Rehearse the view from the doorway and choose a waiting spot behind the inside wall.",
+    ],
+    "wedding-decoration": [
+      "For a home wedding, sketch the courtyard from above and leave a path between the stairs and the main seats.",
+      "Can flower stands frame the bottom step?",
+      "Put them beyond the landing so guests have room to turn and meet the family.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

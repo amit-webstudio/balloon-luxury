@@ -2262,9 +2262,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "prayagraj": {
     "slug": "prayagraj",
     "name": "Prayagraj",
-    "title": "Balloon Decoration in Prayagraj | Courtyard Parties",
-    "description": "Bring relatives together at home in Prayagraj. Talk to Event Wala Dost on 9602060414 for courtyard birthdays, weddings and family party decor.",
-    "h1": "Balloon Decoration in Prayagraj Built Around a Family Courtyard",
+    "title": "Balloon Decoration in Prayagraj",
+    "description": "Balloon Decoration in Prayagraj from Rs 1,999. Choose a courtyard design that works from the ground and balcony. Plan space for family meals and group pictures.",
+    "areas": ["George Town", "Civil Lines", "Tagore Town", "Katra", "Lukerganj"],
+    "h1": "Balloon Decoration in Prayagraj",
     "introduction": [
       "Standing on the upstairs balcony tells you almost everything about how a courtyard party will unfold. Early guests settle near the doorway, kids take over the stairs, and uncles pull chairs into the centre to talk. Snapping one photo from upstairs before your function reveals walking paths you might miss from the ground floor. When planning balloon decoration in Prayagraj, Event Wala Dost looks at both angles so the setup looks inviting from the gate and neat from the balcony above. We cover homes and venues across the city. Let us know which doors stay busy, especially the route from the kitchen where hot snacks will be carried out."
     ],
@@ -2282,6 +2283,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Designs that visually link downstairs and upstairs"
     ],
     "faqs": [
+      {
+        "question": "Can you check the layout from an upstairs room?",
+        "answer": "Send one picture looking down and another facing the wall from the main entrance."
+      },
       {
         "question": "What should I capture in the balcony photo?",
         "answer": "Try to include the front gate, the stairs and every room door opening onto the courtyard."
