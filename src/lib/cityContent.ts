@@ -1160,9 +1160,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "dehradun": {
     "slug": "dehradun",
     "name": "Dehradun",
-    "title": "Balloon Decoration in Dehradun | Verandah & Home Parties",
-    "description": "Hosting friends for tea on the verandah in Dehradun? Plan porch, garden and indoor balloon decoration with Event Wala Dost from Rs 1,999.",
-    "h1": "Balloon Decoration in Dehradun for Verandah Tea Parties",
+    "title": "Balloon Decoration in Dehradun",
+    "description": "Balloon Decoration in Dehradun from Rs 1,999. Compare covered verandah, garden and living room setups with an indoor option for changing weather.",
+    "areas": ["Jakhan", "Rajpur Road", "Clement Town", "Vasant Vihar", "Ballupur"],
+    "h1": "Balloon Decoration in Dehradun",
     "introduction": [
       "One chair looks toward the hills, another catches the warm afternoon sun, and the best seat is already claimed by the family dog. A verandah already has plenty of charm before any balloons arrive, so there is no need to cover everything up. Adding simple colours along a plain pillar or on the wall behind the tea trolley is often all you need. When you talk to Event Wala Dost about balloon decoration in Dehradun, show us where the roof shade ends and which part of the floor gets wet if it rains. We cover the entire city. Even on a clear morning, knowing exactly where the cake and chairs can move if the weather shifts makes hosting much easier."
     ],
@@ -1180,6 +1181,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Weather backup spots planned with you upfront"
     ],
     "faqs": [
+      {
+        "question": "What if rain reaches the verandah?",
+        "answer": "Send a picture showing the dry line on the floor so the display can sit well inside it."
+      },
       {
         "question": "Can we keep the outdoor view open behind our seats?",
         "answer": "Yes. We can decorate the side pillars and keep the middle completely clear."

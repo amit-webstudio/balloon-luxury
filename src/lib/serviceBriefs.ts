@@ -811,6 +811,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Give each side the same number of frames and ask for captions of a similar length.",
     ],
   },
+  "dehradun": {
+    "birthday-decoration": [
+      "In Jakhan, use a porch pillar for the birthday colours and keep the cake under the deepest part of the roof.",
+      "Can the games move inside at short notice?",
+      "Pick activities that fit the living room rug and keep the props together in a basket.",
+    ],
+    "anniversary-decoration": [
+      "For a Rajpur Road anniversary tea, arrange two seats near the verandah rail with flowers on a low stool.",
+      "Where should we take a picture if the garden is wet?",
+      "Shoot from the doorway towards the seated couple with the garden behind them.",
+    ],
+    "baby-shower-decoration": [
+      "A Clement Town family shower can begin outdoors with a second seat ready inside for the guest of honour.",
+      "Do we need two flower frames?",
+      "A matching pair of chair ribbons connects the seats without a second full setup.",
+    ],
+    "car-decoration": [
+      "Start a holiday surprise with a packed picnic basket inside a stationary car under the porch.",
+      "How should I present a folded blanket?",
+      "Roll it behind the basket and tie a card to the strap so the destination stays visible.",
+    ],
+    "corporate-events": [
+      "For a Ballupur training day, welcome visitors on the porch and put the badge table inside the doorway.",
+      "How can late arrivals find the training room?",
+      "Leave a small arrow panel at the entrance after the welcome desk closes.",
+    ],
+    "custom-theme-decoration": [
+      "A pine forest theme in Vasant Vihar can use layered paper hills behind a family photograph.",
+      "How do I choose the shades of green?",
+      "Pick a light and dark shade from one landscape picture and alternate them across the layers.",
+    ],
+    "room-decoration": [
+      "A room with a mountain view needs very little on the window side. Use a reading chair for the first surprise note.",
+      "Can we keep the curtains working?",
+      "Keep the frame on the opposite wall and test the curtain track before handing over.",
+    ],
+    "wedding-decoration": [
+      "For a verandah wedding lunch, arrange guest tables parallel to the house and leave the inner path open for serving.",
+      "Can we move the aisle flowers under cover?",
+      "Agree on a sheltered spot for each freestanding arrangement before the guests arrive.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
