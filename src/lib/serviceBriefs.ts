@@ -1525,6 +1525,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Arrange small fabric samples side by side and take a single photograph under the hall lights.",
     ],
   },
+  "nashik": {
+    "birthday-decoration": [
+      "A College Road birthday supper can start with a tiny party hat at each plate and a taller birthday sign behind the cake.",
+      "Can we keep the centre free for sharing plates?",
+      "Use the chair backs for colour and put the cake on a separate trolley.",
+    ],
+    "anniversary-decoration": [
+      "For a Gangapur Road anniversary, take the green from a favourite glass and repeat it in the menu lettering.",
+      "Will coloured glass change the flower colours?",
+      "View the flowers beside the empty glasses in the actual dinner light before confirming the mix.",
+    ],
+    "baby-shower-decoration": [
+      "At an Indira Nagar baby shower, tuck a small wish card inside each folded napkin.",
+      "When should the cards be collected?",
+      "Invite guests to write before the meal and pass a basket around just before plates arrive.",
+    ],
+    "car-decoration": [
+      "A surprise dinner can begin with the menu hidden in a parked car and a flower marking each seat inside.",
+      "Can the menu reveal the restaurant name?",
+      "Put the name on a second fold so the guest sees the occasion first.",
+    ],
+    "corporate-events": [
+      "For a Satpur business dinner, reserve space for a short award presentation between courses.",
+      "How do we clear the table for awards?",
+      "Use a separate display console beside the host and bring each award forward as it is announced.",
+    ],
+    "custom-theme-decoration": [
+      "A Panchavati harvest party can pair grape colours with kraft-paper menus and small illustrated place cards.",
+      "How do we keep dark shades from dominating?",
+      "Use pale cloth over the table and repeat the darker colour only in lettering and ribbon.",
+    ],
+    "room-decoration": [
+      "For a room dinner, let the shape of the table decide whether to use one small arrangement or several bud vases.",
+      "How can we leave room for a hotel tray?",
+      "Get the tray width from room service and mark its spot before arranging the table.",
+    ],
+    "wedding-decoration": [
+      "A wedding dining aisle can carry the same flower shade as the ceremony entrance in small repeating bunches.",
+      "Can we keep the servers' route clear?",
+      "Fix the colour to the table ends facing the guests and keep the service side bare.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

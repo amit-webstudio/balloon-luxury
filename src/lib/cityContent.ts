@@ -2146,9 +2146,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "nashik": {
     "slug": "nashik",
     "name": "Nashik",
-    "title": "Balloon Decoration in Nashik | Dinner Party Themes",
-    "description": "Hosting a dinner party in Nashik? Plan grape and garden balloon colours for birthdays, anniversaries and family meals with Event Wala Dost.",
-    "h1": "Balloon Decoration in Nashik for Evening Dinners with Friends",
+    "title": "Balloon Decoration in Nashik",
+    "description": "Balloon Decoration in Nashik from Rs 1,999. Use a favourite dinner setting to plan an anniversary, birthday or reception. Compare table and backdrop options.",
+    "areas": ["College Road", "Gangapur Road", "Panchavati", "Indira Nagar", "Satpur"],
+    "h1": "Balloon Decoration in Nashik",
     "introduction": [
       "A simple bowl of green and purple grapes on the dining table can solve your party colour dilemma in seconds. Notice how pale green lifts the darker purple, and a cream tablecloth pulls both shades together. If you are looking for balloon decoration in Nashik for a home dinner, starting with colours already on your table keeps the whole room looking natural. Event Wala Dost covers all of Nashik. Tell us what your evening lights look like, how close the dining chairs sit to the wall, and whether guests will have starters outside before sitting down to eat."
     ],
@@ -2166,6 +2167,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Flexible setups for both indoor dining and gardens"
     ],
     "faqs": [
+      {
+        "question": "What should I show you from the dining room?",
+        "answer": "Set one place as you want it to look and photograph it with the table and surrounding chairs."
+      },
       {
         "question": "Does dark purple look too dull under evening lights?",
         "answer": "Mix it with cream balloons and check how the shades look under your actual dining room bulbs."
