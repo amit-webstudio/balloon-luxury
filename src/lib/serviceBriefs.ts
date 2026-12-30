@@ -433,6 +433,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Agree on a review time with the hall and nominate one relative to confirm the names, seating and flower placement.",
     ],
   },
+  "kolkata": {
+    "birthday-decoration": [
+      "For a Ballygunge birthday, pair the cake with a tray of favourite sweets. A short balloon garland above the side table leaves space to serve both.",
+      "Can the sweets have their own labels?",
+      "Send the names with the tray count. Small folded cards are easy to move when the trays need refilling.",
+    ],
+    "anniversary-decoration": [
+      "An Alipore anniversary tea can begin with a stack of postcards from friends. Display a few on the mantel and save the rest for the couple to read.",
+      "Can we include handwritten Bengali notes?",
+      "Share clear scans of the handwriting. Print one sample at the intended size to check the lettering before making the set.",
+    ],
+    "baby-shower-decoration": [
+      "For a Gariahat shaad, let the family meal take centre stage. A fabric panel behind the main seat keeps the table open for serving dishes.",
+      "How can we photograph the traditional platter?",
+      "Choose a separate spot near a window for a few minutes before serving. Keep a matching cloth ready for the picture.",
+    ],
+    "car-decoration": [
+      "For an arrival in Howrah, decorate the family car after parking at home. A small sign with a childhood nickname makes the first picture personal.",
+      "Can we keep the boot free for bags?",
+      "Put the sign on a freestanding easel beside the parked car. Move it indoors before unloading the luggage.",
+    ],
+    "corporate-events": [
+      "In Salt Lake City, turn the office canteen into a farewell spot with a row of team photographs. Keep the serving counter open for the next break.",
+      "How do we include remote colleagues in the farewell?",
+      "Ask for a portrait and a short note from each person. Print them at the same size as the office photos.",
+    ],
+    "custom-theme-decoration": [
+      "A New Town book party can take its colours from a favourite cover. Guests can write recommendations on library cards at the entrance.",
+      "How can the host keep all the suggestions?",
+      "Use a small file box with dividers for each genre. Pack it with the guest book at the end of the evening.",
+    ],
+    "room-decoration": [
+      "For a Park Street hotel stay, ask whether staff can set aside a writing desk for the surprise. A folded photo book can open beside the welcome card.",
+      "Can the hotel staff add a personal letter?",
+      "Check the handover policy with reception and send a sealed envelope marked with the booking name.",
+    ],
+    "wedding-decoration": [
+      "At a Rajarhat reception, a flower frame around the couple can also suit formal family portraits. Check the view from both sides of the hall.",
+      "Will a raised stage hide the lower flowers?",
+      "Ask for a photo from the first row. Move a portion of the flowers to the side pillars if the front edge blocks the view.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

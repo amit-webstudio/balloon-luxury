@@ -746,9 +746,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "kolkata": {
     "slug": "kolkata",
     "name": "Kolkata",
-    "title": "Balloon Decoration in Kolkata | Home & Party Decor",
-    "description": "Celebrate birthdays, anniversaries and weddings in Kolkata with Event Wala Dost. Packages from Rs 1,999. Call or WhatsApp 9602060414.",
-    "h1": "Balloon Decoration in Kolkata for Birthdays, Anniversaries and Adda",
+    "title": "Balloon Decoration in Kolkata",
+    "description": "Explore balloon decoration in Kolkata from Rs 1,999. Plan a birthday at home, a family gathering over tea or an evening reception with room for photos.",
+    "h1": "Balloon Decoration in Kolkata",
     "introduction": [
       "In many homes, the real party begins after the cake is cut. The kids run off with their cousins, another plate of mishti comes out, and the elders settle in for a long adda. If that sounds like your house, do not shift your best chairs out of the way. Plan balloon decoration in Kolkata around the spots where people naturally sit and chat. Adding bright balloons above the main sofa puts everyone inside the birthday photos without pulling them away from a good conversation. Event Wala Dost serves homes, offices and halls across Kolkata. Tell us where your family sits and where the sweets are served. Even small details like that help pick the best cake corner."
     ],
@@ -766,6 +766,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Clear package options: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
+      {
+        "question": "Can we keep the sitting area open for a long adda?",
+        "answer": "Send a picture of the chairs as you normally arrange them. We can frame the wall behind the group and leave the centre free for tea and conversation."
+      },
       {
         "question": "Do we have to move our heavy wooden sofa for the decoration?",
         "answer": "Not at all. Send a photo of the wall behind it and tell us how many people normally sit there."
