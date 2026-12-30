@@ -97,9 +97,9 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
 
     return {
       ...related,
-      title: "Balloon Decoration Ideas by Budget: ₹2,500 to Luxury Event Setups",
+      title: "Balloon Decoration Ideas by Budget: ₹1,999 to Luxury Event Setups",
       excerpt:
-        "Explore balloon decoration ideas for different budgets, from simple home setups starting around ₹2,500 to premium themes and luxury venue decoration.",
+        "Explore balloon decoration ideas for different budgets, from simple home setups starting around ₹1,999 to premium themes and luxury venue decoration.",
     };
   });
   const canonicalUrl = new URL(`/blog/${post.slug}/`, siteUrl).toString();
