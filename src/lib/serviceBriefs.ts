@@ -1147,6 +1147,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Use a shared memory as the table heading instead of dividing people by role.",
     ],
   },
+  "jodhpur": {
+    "birthday-decoration": [
+      "In Paota, let the birthday child's favourite jacket set the colour for a bold number board.",
+      "What if the jacket has several bright colours?",
+      "Repeat the smallest stripe on the board and leave the main jacket colour for the child.",
+    ],
+    "anniversary-decoration": [
+      "A Ratanada anniversary portrait can pair a wedding dupatta with flowers in a softer shade.",
+      "How do we stop the fabric blending into the wall?",
+      "Hold a sample against the wall from a few steps back and choose a contrasting border.",
+    ],
+    "baby-shower-decoration": [
+      "For a Shastri Nagar shower, pick a chair fabric that lets embroidered sleeves stand out in close-ups.",
+      "Can I change outfits halfway through?",
+      "Share both colours so a plain seat cover can work with each without a reset.",
+    ],
+    "car-decoration": [
+      "For a parked wedding car, hold ribbon samples against the paint before matching them to the turban.",
+      "What if the ribbon disappears in pictures?",
+      "Use a wider bow with a thin contrasting edge and test it in daylight.",
+    ],
+    "corporate-events": [
+      "At a Basni trade event, a fabric sample wall can guide visitors through a product range.",
+      "How should the swatches be labelled?",
+      "Put a short reference code below every piece and keep a matching list at the enquiry desk.",
+    ],
+    "custom-theme-decoration": [
+      "Turn a bandhani pattern into a playful dot theme for a Sardarpura family celebration.",
+      "Can we use the pattern on every surface?",
+      "Save it for one panel and repeat a single dot colour across the rest of the room.",
+    ],
+    "room-decoration": [
+      "A room surprise with a bright bedspread needs only a small cluster by the mirror and a handwritten greeting.",
+      "Can the bedspread stay in the picture?",
+      "Use a plain card at the foot of the bed to separate the lettering from the print.",
+    ],
+    "wedding-decoration": [
+      "Before a group wedding portrait, line up the outfit colours of both families beside the proposed flower palette.",
+      "How do we handle clashing family colours?",
+      "Choose a quiet background and reserve brighter flowers for the outer edges.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

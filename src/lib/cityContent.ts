@@ -1624,9 +1624,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "jodhpur": {
     "slug": "jodhpur",
     "name": "Jodhpur",
-    "title": "Balloon Decoration in Jodhpur | Outfit-Matched Weddings",
-    "description": "Match your wedding, car or birthday balloons in Jodhpur to a favourite bandhani dupatta or outfit. Book Event Wala Dost from Rs 1,999.",
-    "h1": "Balloon Decoration in Jodhpur Matched to Wedding Outfits",
+    "title": "Balloon Decoration in Jodhpur",
+    "description": "Balloon Decoration in Jodhpur from Rs 1,999. Choose a wedding backdrop, family photo corner or room surprise using colours from your outfit.",
+    "areas": ["Paota", "Ratanada", "Shastri Nagar", "Sardarpura", "Basni"],
+    "h1": "Balloon Decoration in Jodhpur",
     "introduction": [
       "Lay a bandhani dupatta over a chair and step back to the far end of the room. Which colour catches your eye first? Up close you notice the tiny white dots, but from across the room it might be the bright yellow border that stands out most. That quick check makes colour choices easy when half the family wants red and the other half prefers pink. For balloon decoration in Jodhpur, Event Wala Dost can match colours using a clear daylight photo of your fabric along with a picture of your venue. We cover the entire city. You do not even need to show the full outfit if you want to keep your wedding look a surprise until the big day."
     ],
@@ -1644,6 +1645,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Separate colour ideas for daytime and evening outfits"
     ],
     "faqs": [
+      {
+        "question": "Should I send a studio photo of my outfit?",
+        "answer": "Add an unedited daylight picture beside plain paper so the colour can be checked without filters."
+      },
       {
         "question": "How should I click a photo of bandhani fabric for colour matching?",
         "answer": "Spread it flat in natural daylight and put a small corner of plain white paper beside it."
