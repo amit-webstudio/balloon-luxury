@@ -1777,6 +1777,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Agree on a clear performance zone and keep stands outside the rehearsal marks.",
     ],
   },
+  "siliguri": {
+    "birthday-decoration": [
+      "For a Sevoke Road birthday, pair small cakes with paper tea tags carrying the guest of honour's initials.",
+      "Can each tag include a short message?",
+      "Keep the greeting on one side and put the guest's name on the reverse.",
+    ],
+    "anniversary-decoration": [
+      "A Pradhan Nagar anniversary can use two familiar cups and a framed memory of the couple's first meeting.",
+      "What if the cups do not match?",
+      "Choose a shared tray that picks up a colour from each cup.",
+    ],
+    "baby-shower-decoration": [
+      "In Hakim Para, let shower guests add a small wish to a keepsake tin beside the tea tray.",
+      "Can the tin become a gift for the parents?",
+      "Add a dated label and give the sealed tin to them at the end of tea.",
+    ],
+    "car-decoration": [
+      "A family pickup can end with a tea hamper in the parked car and a note inviting everyone inside.",
+      "Should we include hot tea in the display?",
+      "Keep the cups empty for the reveal and serve the tea after everyone is seated.",
+    ],
+    "corporate-events": [
+      "For a Hill Cart Road business meet, use a standing welcome sign that guests can see over the refreshment counter.",
+      "How do we keep invitations separate from refreshments?",
+      "Give the check-in host a narrow side table with a covered tray for name cards.",
+    ],
+    "custom-theme-decoration": [
+      "A Matigara tea garden party can turn a series of green paper hills into a backdrop for the tasting table.",
+      "Can guests label their preferred blends?",
+      "Put numbered cards in holders and give everyone a matching tasting sheet.",
+    ],
+    "room-decoration": [
+      "Arrange a hotel room welcome with a local tea packet and a handwritten card near the kettle.",
+      "Where can we display the flowers without crowding the tray?",
+      "Put a small arrangement on the dresser and keep the kettle surface clear.",
+    ],
+    "wedding-decoration": [
+      "A wedding tea lounge can use a different table colour for each family gathering before the ceremony.",
+      "How will relatives recognise their meeting spot?",
+      "Repeat the table colour on a printed family card handed out at reception.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

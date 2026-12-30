@@ -2494,9 +2494,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "siliguri": {
     "slug": "siliguri",
     "name": "Siliguri",
-    "title": "Balloon Decoration in Siliguri | Chai Party Decor",
-    "description": "Host a cosy birthday tea or family welcome in Siliguri with Event Wala Dost. Simple home, wedding and anniversary balloon setups. Call 9602060414.",
-    "h1": "Balloon Decoration in Siliguri for Celebrations Over Chai",
+    "title": "Balloon Decoration in Siliguri",
+    "description": "Balloon Decoration in Siliguri from Rs 1,999. Compare designs for a tea gathering, a room surprise or a family party. Start with a colour from your own tableware.",
+    "areas": ["Sevoke Road", "Pradhan Nagar", "Matigara", "Hakim Para", "Hill Cart Road"],
+    "h1": "Balloon Decoration in Siliguri",
     "introduction": [
       "Ask six friends how they like their chai and you will somehow get seven different instructions. Agreeing on a birthday party theme can feel just as hard. Here is an easy shortcut: open your kitchen cabinet and pick up the teacup the birthday person reaches for every morning. Maybe it has a tiny green leaf printed on the side or a faded blue rim. Start right there. Event Wala Dost brings balloon decoration in Siliguri across the entire city, even for small, close-knit gatherings over tea and snacks. Send us a photo of that favourite cup and the table where you usually sit, and we can plan a clean colour mix over a quick call."
     ],
@@ -2514,6 +2515,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Relaxed setups suited to informal office meetups"
     ],
     "faqs": [
+      {
+        "question": "Can we match a design to a favourite teapot?",
+        "answer": "Photograph it beside a cup on the intended cloth so the pattern and scale are clear."
+      },
       {
         "question": "Can an old, chipped teacup still be used for colour ideas?",
         "answer": "Of course. Snap a clear photo of it for colours and serve tea in your regular cups."
