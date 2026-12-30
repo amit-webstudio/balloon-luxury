@@ -853,6 +853,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Agree on a sheltered spot for each freestanding arrangement before the guests arrive.",
     ],
   },
+  "dhanbad": {
+    "birthday-decoration": [
+      "For siblings in Saraidhela, give each child a name panel and connect them with a shared birthday garland.",
+      "Can the children choose different colours?",
+      "Repeat one neutral shade in both halves and give each child a separate accent.",
+    ],
+    "anniversary-decoration": [
+      "In Hirapur, celebrate two generations of anniversaries with a portrait of each couple and a common family tree.",
+      "How do we label two wedding dates?",
+      "Put each date directly below its portrait and leave the shared heading for the family name.",
+    ],
+    "baby-shower-decoration": [
+      "For a twin shower in Dhaiya, pair two little book covers with one basket of family wishes.",
+      "Can we keep the names private?",
+      "Use matching symbols on the covers and add the names at home after the celebration.",
+    ],
+    "car-decoration": [
+      "Two gift bags inside a parked car can hold separate clues to a shared day out.",
+      "How can both children find a gift at once?",
+      "Put one bag at each side of the opening with a different coloured handle.",
+    ],
+    "corporate-events": [
+      "For a Bank More office milestone, let the sales and support teams share a single wall of customer stories.",
+      "How should we credit several people per story?",
+      "Print the project name above a group caption and list everyone in the same type size.",
+    ],
+    "custom-theme-decoration": [
+      "Mix dinosaurs and outer space at a Bartand party by giving each child a planet to decorate.",
+      "Can guests visit both themes?",
+      "Put the activity tables at opposite ends and hand out a two-stop explorer card.",
+    ],
+    "room-decoration": [
+      "A shared bedroom surprise can give both beds their own pennant while keeping the middle desk free.",
+      "Can we separate the banners later?",
+      "Order individual strings with the same end loops so either can hang on its own.",
+    ],
+    "wedding-decoration": [
+      "For a double wedding welcome, split the seating guide into two panels under one greeting.",
+      "What if guests know only one of the couples?",
+      "Head each list with the couple's names and use the same table numbers as the hall.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

@@ -1218,9 +1218,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "dhanbad": {
     "slug": "dhanbad",
     "name": "Dhanbad",
-    "title": "Balloon Decoration in Dhanbad | Shared Sibling Birthdays",
-    "description": "Planning one party for two birthdays in Dhanbad? Give both kids their own colours and cake space with Event Wala Dost. Call 9602060414.",
-    "h1": "Balloon Decoration in Dhanbad for Siblings Sharing a Party",
+    "title": "Balloon Decoration in Dhanbad",
+    "description": "Balloon Decoration in Dhanbad from Rs 1,999. Plan a joint birthday, home gathering or team celebration with enough space for each person to have a moment.",
+    "areas": ["Saraidhela", "Hirapur", "Dhaiya", "Bank More", "Bartand"],
+    "h1": "Balloon Decoration in Dhanbad",
     "introduction": [
       "One kid wants dinosaurs. The other has been drawing rainbows all week. Their birthdays are just a few days apart, so you decided to throw one big party for both. The easiest way to keep everyone happy is to let each child own one clear choice. One can pick the cake shape while the other picks the main shades, or you can split the backdrop into two fun sides. Event Wala Dost plans balloon decoration in Dhanbad for families across the city. Send us both wish lists, even if they sound totally opposite. You would be surprised how well a green dinosaur side blends into a bright rainbow side right above the cake table."
     ],
@@ -1238,6 +1239,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Joint celebration setups for both homes and offices"
     ],
     "faqs": [
+      {
+        "question": "How do we agree on a design for two hosts?",
+        "answer": "Ask each for one favourite detail and give those two features equal space on the sketch."
+      },
       {
         "question": "How do we make sure a longer name does not look cramped?",
         "answer": "We can place it on two neat lines or give both names wider spacing so they look balanced."
