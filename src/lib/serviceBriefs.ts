@@ -1063,6 +1063,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Leave a spare tray with the coordinator and update the label away from the stage.",
     ],
   },
+  "indore": {
+    "birthday-decoration": [
+      "In Nipania, a breakfast birthday works well with a short garland over the tea trolley and a single name card.",
+      "When do we roll out the cake?",
+      "Bring it in after hot dishes have been served so the trolley has a clear path.",
+    ],
+    "anniversary-decoration": [
+      "For a Vijay Nagar anniversary, fill a breakfast tray with tiny envelopes marked by year.",
+      "What belongs in the last envelope?",
+      "A handwritten invitation for the next outing gives the morning a little surprise ending.",
+    ],
+    "baby-shower-decoration": [
+      "A Sudama Nagar shower can begin with a small family welcome before the larger lunch crowd arrives.",
+      "Can we take the parents' pictures first?",
+      "Set aside the first few minutes after the room is ready and let the photographer know.",
+    ],
+    "car-decoration": [
+      "A morning boot surprise in Saket can hold a picnic kit beneath a folded route card.",
+      "How can we reveal the destination slowly?",
+      "Use two envelopes with the first stop on one and the full route in the other.",
+    ],
+    "corporate-events": [
+      "For a Palasia office breakfast, put a photo panel beside the coffee queue where colleagues can step out for pictures.",
+      "Will the display slow down service?",
+      "Separate the coffee pickup point from the frame and keep the return path clear.",
+    ],
+    "custom-theme-decoration": [
+      "Build a sunrise party around peach, yellow and a curved paper horizon behind the birthday name.",
+      "How can I use a round table with this theme?",
+      "Repeat the horizon shape on the cake board and place the taller curve on the wall.",
+    ],
+    "room-decoration": [
+      "A surprise in a shared home can be arranged in the spare room while the guest is at breakfast.",
+      "Which pieces are quiet to install?",
+      "Choose prewritten cards, a folded cloth and a ready-made tabletop arrangement.",
+    ],
+    "wedding-decoration": [
+      "For a wedding brunch, match the welcome flowers to the daylight in the dining hall before choosing the linens.",
+      "Can we arrange the family tables the night before?",
+      "Check the hall handover and leave perishable details for the agreed morning slot.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

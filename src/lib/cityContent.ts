@@ -1508,9 +1508,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "indore": {
     "slug": "indore",
     "name": "Indore",
-    "title": "Balloon Decoration in Indore | Morning Birthday Surprises",
-    "description": "Plan a surprise birthday breakfast with poha and jalebi, or book wedding and office decor across Indore with Event Wala Dost from Rs 1,999.",
-    "h1": "Balloon Decoration in Indore for Morning Surprises & Family Days",
+    "title": "Balloon Decoration in Indore",
+    "description": "Balloon Decoration in Indore from Rs 1,999. Arrange a birthday breakfast, quiet room surprise or family lunch. Check venue access before choosing an arrival slot.",
+    "areas": ["Nipania", "Vijay Nagar", "Sudama Nagar", "Saket", "Palasia"],
+    "h1": "Balloon Decoration in Indore",
     "introduction": [
       "Nothing beats the look on Dad's face when he walks in for his morning poha and sees the whole family waiting with balloons. Pulling off a breakfast surprise takes a bit of quiet teamwork, especially when he is usually the first one awake. Think about who can open the dining room quietly and which door he uses after his morning walk. Sharing those small details helps Event Wala Dost plan balloon decoration in Indore without spoiling the secret. We cover the entire city. Start with his usual wake-up or return time, leave a couple of minutes for everyone to tuck away their shoes, and let us know the exact window when our team can decorate quietly."
     ],
@@ -1528,6 +1529,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Direct phone planning for smooth family surprises"
     ],
     "faqs": [
+      {
+        "question": "Can you prepare a morning surprise without ringing the bell?",
+        "answer": "Share a contact who can meet the team at the gate and agree on a quiet arrival message."
+      },
       {
         "question": "Can I ask for a setup before sunrise?",
         "answer": "Yes. Check availability with us for that exact early slot before inviting anyone over."
