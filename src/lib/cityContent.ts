@@ -928,9 +928,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "aurangabad": {
     "slug": "aurangabad",
     "name": "Aurangabad",
-    "title": "Balloon Decoration in Aurangabad | Photo & Video Setups",
-    "description": "Want clean party backdrops for family portraits and phone videos in Aurangabad? Plan birthday and wedding decor with Event Wala Dost from Rs 1,999.",
-    "h1": "Balloon Decoration in Aurangabad Built for Photos and Videos",
+    "title": "Balloon Decoration in Aurangabad",
+    "description": "Balloon Decoration in Aurangabad from Rs 1,999. Compare party backdrops for phone videos, family portraits and office events. Send a photo of the space to plan framing.",
+    "areas": ["Garkheda", "CIDCO", "Samarth Nagar", "Osmanpura", "Chikalthana"],
+    "h1": "Balloon Decoration in Aurangabad",
     "introduction": [
       "Hold your phone sideways and the whole family fits in the frame. Turn it upright for a quick video, and suddenly the first and last letters of the birthday name get cut off. Before picking a huge backdrop, click two quick test photos of your empty wall, one wide and one upright. That shows you the exact middle area that appears in every shot. Keeping the main message inside that centre zone saves you from awkward crops later. Event Wala Dost provides balloon decoration in Aurangabad across the whole city for families who want clear group photos and neat phone clips to share. Let us know where you plan to stand while recording, especially if a pillar or big dining table limits how far back you can step."
     ],
@@ -948,6 +949,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Balanced layouts for seated and standing guests"
     ],
     "faqs": [
+      {
+        "question": "Do I need two different backdrops for photos and reels?",
+        "answer": "Try both camera orientations from the same point. Keep faces and names inside the narrower view and extend the colours outwards."
+      },
       {
         "question": "How do I check which part of the wall shows in both phone views?",
         "answer": "Take one vertical and one horizontal photo of the wall, then note the items visible in both."

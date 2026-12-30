@@ -643,6 +643,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Share the distance from the arch to the opposite wall so the photographer has room to step back.",
     ],
   },
+  "aurangabad": {
+    "birthday-decoration": [
+      "For a Garkheda birthday reel, put the number above the cake and bring the balloons down just one side.",
+      "Will the cake topper hide the age?",
+      "Take a test photo with a bottle the height of the cake and topper before fixing the number.",
+    ],
+    "anniversary-decoration": [
+      "Two chairs on a diagonal can bring both faces into a close anniversary shot at a CIDCO dinner.",
+      "Where should we put a framed message?",
+      "Rest it on the far side of the flowers so the camera sees the lettering between the chairs.",
+    ],
+    "baby-shower-decoration": [
+      "A baby shower in Osmanpura can have a simple backdrop that works even when the guest of honour sits down.",
+      "Can we test the seated view?",
+      "Photograph someone sitting in the chosen chair and mark where the top of their head falls on screen.",
+    ],
+    "car-decoration": [
+      "Plan a boot reveal as one continuous video from the doorway to the gift. Keep the lettering inside the open lid.",
+      "How do we avoid a reflection in the glass?",
+      "Try a slight angle from the passenger side and check the screen before choosing a filming spot.",
+    ],
+    "corporate-events": [
+      "For a Chikalthana briefing, test your logo wall through the camera used for the live feed.",
+      "Why does the lettering look backwards?",
+      "Check the view on a second device before printing anything differently. A mirrored preview can be misleading.",
+    ],
+    "custom-theme-decoration": [
+      "Build a comic party around three tall panels in Samarth Nagar. Each panel can hold one part of the story.",
+      "Can guests pose inside the story?",
+      "Leave a blank speech bubble on a hand-held card and a clear space in front of the last panel.",
+    ],
+    "room-decoration": [
+      "A hotel room walk-through looks calmer with one lit message at the end of the camera path.",
+      "Should the main room lights stay on?",
+      "Record a short clip with each light setting and choose the one that keeps the lettering readable.",
+    ],
+    "wedding-decoration": [
+      "A wide wedding stage can still suit a vertical portrait when flowers frame the centre as well as the wings.",
+      "How do we allow for a long veil?",
+      "Mark the full length on the stage before placing floor arrangements so the fabric can spread freely.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
