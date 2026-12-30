@@ -1798,9 +1798,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "lucknow": {
     "slug": "lucknow",
     "name": "Lucknow",
-    "title": "Balloon Decoration in Lucknow | Family Story Decor",
-    "description": "Turn an old wedding photo into a warm anniversary setup in Lucknow. Book Event Wala Dost for couples, weddings and home parties from Rs 1,999.",
-    "h1": "Balloon Decoration in Lucknow Built Around Family Memories",
+    "title": "Balloon Decoration in Lucknow",
+    "description": "Balloon Decoration in Lucknow from Rs 1,999. Turn family memories into a photo display for a birthday, anniversary or wedding. Compare layouts for homes and halls.",
+    "areas": ["Indira Nagar", "Gomti Nagar", "Hazratganj", "Aliganj", "Vibhuti Khand"],
+    "h1": "Balloon Decoration in Lucknow",
     "introduction": [
       "Do you remember what your parents wore on their wedding day? Looking through old cupboards and albums to find out is half the joy. You might find a soft pink dupatta or an old snapshot of your dad proudly showing off his wedding watch. Pick one small detail they will spot right away. It could guide the balloon colour behind their seats or inspire the milestone year placed above them. Event Wala Dost plans balloon decoration in Lucknow for families all over the city. If you want to keep family photos private, just send a close-up shot of a fabric corner instead. We will help choose shades that still look true to the original under your evening room lights."
     ],
@@ -1818,6 +1819,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Fresh, tailored setups for both families and offices"
     ],
     "faqs": [
+      {
+        "question": "How do we choose photos from several family albums?",
+        "answer": "Ask each household for one shared moment and one portrait and shortlist the clearest prints together."
+      },
       {
         "question": "Our old wedding photo has faded, so which shade should we pick?",
         "answer": "Ask a relative who remembers the outfit, or match the gentle faded shade just as it looks today."

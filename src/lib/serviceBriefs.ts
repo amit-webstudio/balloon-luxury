@@ -1273,6 +1273,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "List the next transfer and ceremony with the coordinator's contact for schedule changes.",
     ],
   },
+  "lucknow": {
+    "birthday-decoration": [
+      "In Indira Nagar, tell a birthday story with three school pictures and one photograph from this year.",
+      "Can we use old class photographs?",
+      "Crop a copy around the birthday guest and keep the original page in its album.",
+    ],
+    "anniversary-decoration": [
+      "A Gomti Nagar anniversary can begin with the first letter the couple saved and end with a note from the grandchildren.",
+      "Can we show only part of a private letter?",
+      "Print the approved line alone and keep the rest of the letter in its envelope.",
+    ],
+    "baby-shower-decoration": [
+      "In Aliganj, give guests a small family tree to fill with a memory for the baby.",
+      "Where can we add a relative joining by phone?",
+      "Leave a leaf beside their name for the host to write down their message.",
+    ],
+    "car-decoration": [
+      "A parked car reveal can recreate a family road trip with a paper route and a favourite snack box.",
+      "How do I stop the route map curling?",
+      "Mount a copy on a thin board and slide it behind the hamper once the car is parked.",
+    ],
+    "corporate-events": [
+      "For a Vibhuti Khand office anniversary, pair the founder's first desk with a recent team illustration.",
+      "Can we tell the story without original furniture?",
+      "A captioned photograph and one familiar desk item can stand in for the full scene.",
+    ],
+    "custom-theme-decoration": [
+      "Plan a Hazratganj storytelling party with a chair for the reader and a row of illustrated chapter covers.",
+      "How can children choose the next story?",
+      "Give each a paper token to place in a pocket under their favourite cover.",
+    ],
+    "room-decoration": [
+      "A photo trail around a bedroom can lead to a handwritten ending tucked inside a book.",
+      "How should we number the photographs?",
+      "Place the first number nearest the door and follow the natural route around the furniture.",
+    ],
+    "wedding-decoration": [
+      "A wedding welcome can show how two family histories meet with a shared portrait at the centre.",
+      "How do we avoid a crowded family tree?",
+      "Show the immediate families on the board and put longer stories in an album below.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
