@@ -937,6 +937,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Confirm the widest entry with the organiser and mark the free span between the columns.",
     ],
   },
+  "ghaziabad": {
+    "birthday-decoration": [
+      "A Vaishali clubhouse birthday can use a game zone by the windows and a cake wall near the pantry.",
+      "Where should we put the return gifts in a shared hall?",
+      "Use a labelled table inside the booked room where the host can watch it.",
+    ],
+    "anniversary-decoration": [
+      "In Indirapuram, surprise your partner with a small anniversary supper in the community lounge.",
+      "Can we use a shared lounge privately?",
+      "Confirm the reservation rules first and select a tabletop design if other residents will be present.",
+    ],
+    "baby-shower-decoration": [
+      "For a Vasundhara shower, make a separate corner for relatives arriving with children and pushchairs.",
+      "Does the backdrop need to cover the full wall?",
+      "A narrower panel behind the main chair leaves a clear path to family seating.",
+    ],
+    "car-decoration": [
+      "In a basement bay, a birthday card inside the stationary car can point to a second surprise upstairs.",
+      "Can we reserve a bay for a visitor?",
+      "Check the society parking process and keep the reveal within the assigned space.",
+    ],
+    "corporate-events": [
+      "A Kaushambi staff event in a hired hall needs a welcome panel that the caretaker can identify at pickup.",
+      "How do we label hired stands?",
+      "Put the event name and pickup contact on the back of each base before installation.",
+    ],
+    "custom-theme-decoration": [
+      "For a Raj Nagar Extension treasure hunt, turn the clubhouse floor plan into a map of indoor clues.",
+      "Can we keep the game inside one room?",
+      "Use coloured table signs as landmarks and make the final clue lead to the cake.",
+    ],
+    "room-decoration": [
+      "A narrow flat entrance can open onto a surprise without any pieces in the common corridor.",
+      "How do I measure the space behind the door?",
+      "Open the door fully and photograph the remaining wall with a tape measure in view.",
+    ],
+    "wedding-decoration": [
+      "For a society wedding function, give out-of-town guests a sign with the tower and hall name.",
+      "Can we reuse it for the next function?",
+      "Print the room details on a separate card and replace it when the venue changes.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

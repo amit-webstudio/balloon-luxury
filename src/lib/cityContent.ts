@@ -1334,9 +1334,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "ghaziabad": {
     "slug": "ghaziabad",
     "name": "Ghaziabad",
-    "title": "Balloon Decoration in Ghaziabad | Society Clubhouse Decor",
-    "description": "Booked your apartment clubhouse in Ghaziabad? Plan kids' birthdays, family lunches and baby showers around society timings with Event Wala Dost.",
-    "h1": "Balloon Decoration in Ghaziabad for Society Clubhouses",
+    "title": "Balloon Decoration in Ghaziabad",
+    "description": "Balloon Decoration in Ghaziabad from Rs 1,999. Compare clubhouse and flat setups for your society. Share lift timings, hall access and the key return deadline.",
+    "areas": ["Vaishali", "Indirapuram", "Vasundhara", "Raj Nagar Extension", "Kaushambi"],
+    "h1": "Balloon Decoration in Ghaziabad",
     "introduction": [
       "You have forty chairs, two folding tables, and one society rule you almost missed when paying the booking deposit: everything must be cleared out by nine. Before deciding where the balloons go, work out how many actual party hours you have, leaving room for guests to leave and the caretaker to check the hall. When you call Event Wala Dost for balloon decoration in Ghaziabad, send us your society's hall rules along with a quick photo of the room. We work across the entire city. Let us know if the tables can be shifted and which door the kids will run through when coming back from the play park outside."
     ],
@@ -1354,6 +1355,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Entry and handover hours checked before booking"
     ],
     "faqs": [
+      {
+        "question": "Can the decorator finish before the society inspection?",
+        "answer": "Ask the caretaker for inspection time and include removal of stands in the booking discussion."
+      },
       {
         "question": "Does our hall booking slot include setup time?",
         "answer": "Check your society slip. Many clubhouses count decorating time inside your booked hours."
