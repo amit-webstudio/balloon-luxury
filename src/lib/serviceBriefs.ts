@@ -685,6 +685,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Mark the full length on the stage before placing floor arrangements so the fabric can spread freely.",
     ],
   },
+  "bhopal": {
+    "birthday-decoration": [
+      "On Kolar Road, a birthday picnic can start on the lawn and finish with cake under the porch.",
+      "Can the birthday sign travel between spots?",
+      "Ask for a light tabletop sign with its own base and reserve a dry surface at both ends.",
+    ],
+    "anniversary-decoration": [
+      "For an Arera Colony anniversary, start with a garden portrait and bring the flower posies indoors for dinner.",
+      "Will the same colours work under warm bulbs?",
+      "Test a fabric swatch under the dining light before settling on cream or white.",
+    ],
+    "baby-shower-decoration": [
+      "A Shahpura baby shower can use a shaded bench with a small cushion for each guest joining the portrait.",
+      "Which way should the bench face?",
+      "Check where the sun falls during the ceremony and turn the seat away from direct glare.",
+    ],
+    "car-decoration": [
+      "Plan the parked car reveal beside a covered entrance so the gift stays dry during a shower.",
+      "How do we protect paper messages?",
+      "Bring the cards in a sleeve and place them on the gift just before opening the boot.",
+    ],
+    "corporate-events": [
+      "For an MP Nagar team event, set the photo board where the lobby lights stay on after closing.",
+      "Who should check the evening lighting?",
+      "Ask the facilities lead to confirm which switches and sockets remain available throughout the event.",
+    ],
+    "custom-theme-decoration": [
+      "Turn the greens of a garden into a leaf-print party theme with pressed shapes on the place cards.",
+      "Can we use leaves collected by the children?",
+      "Trace their outlines onto card and let the children match each shape to a table.",
+    ],
+    "room-decoration": [
+      "A room near Hoshangabad Road can feel different after dark with a paper silhouette beside a warm lamp.",
+      "Will the silhouette show against patterned curtains?",
+      "Put a plain card panel behind it to separate the outline from the print.",
+    ],
+    "wedding-decoration": [
+      "For a wedding that crosses sunset, plan the aisle flowers in daylight and judge the stage colours under evening lights.",
+      "When should the stage test happen?",
+      "Request a lighting check at the rehearsal using the exact settings planned for portraits.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

@@ -986,9 +986,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "bhopal": {
     "slug": "bhopal",
     "name": "Bhopal",
-    "title": "Balloon Decoration in Bhopal | Garden & Home Parties",
-    "description": "Hosting a lawn birthday or evening party in Bhopal? Plan outdoor decor with an indoor backup. Explore Event Wala Dost packages from Rs 1,999.",
-    "h1": "Balloon Decoration in Bhopal for Lawns and Indoor Evenings",
+    "title": "Balloon Decoration in Bhopal",
+    "description": "Balloon Decoration in Bhopal from Rs 1,999. Pick a garden, terrace or indoor party design that works in afternoon shade and evening light.",
+    "areas": ["Kolar Road", "Arera Colony", "MP Nagar", "Shahpura", "Hoshangabad Road"],
+    "h1": "Balloon Decoration in Bhopal",
     "introduction": [
       "Take a quick walk through your garden about an hour before sunset. The sunny patch you liked in the morning might be completely dark by evening, while the covered porch still has enough light for clear family pictures. If your party continues after dark, turn on the outdoor lights once and check how the area looks. Planning balloon decoration in Bhopal becomes much simpler once we compare both the daytime and evening views. Event Wala Dost works across the entire city, including gatherings that start outdoors for tea and move inside for dinner. Decide which moment matters most to you. Cutting the cake in soft daylight needs a very different spot from a surprise reveal after the lights come on."
     ],
@@ -1006,6 +1007,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Seating and shade kept in mind for garden guests"
     ],
     "faqs": [
+      {
+        "question": "How do I compare two garden corners?",
+        "answer": "Send a picture of each at the time guests arrive and again when you plan to cut the cake."
+      },
       {
         "question": "Should I send daytime photos or evening photos of my garden?",
         "answer": "Send both if guests will be staying past sunset so we can plan for the light change."
