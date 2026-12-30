@@ -571,9 +571,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "noida": {
     "slug": "noida",
     "name": "Noida",
-    "title": "Balloon Decoration in Noida | Welcome Baby & Parties",
-    "description": "Plan a welcome baby setup, birthday or office party in Noida with Event Wala Dost. Packages from Rs 1,999. Call or WhatsApp 9602060414.",
-    "h1": "Balloon Decoration in Noida for New Arrivals and Home Milestones",
+    "title": "Balloon Decoration in Noida",
+    "description": "Book balloon decoration in Noida from Rs 1,999 for a homecoming, first birthday or team event. Check tower access and pick a layout for your space.",
+    "h1": "Balloon Decoration in Noida",
     "introduction": [
       "The older child has already coloured a welcome card. Grandparents have picked a sweet nickname. Meanwhile, everyone in the family WhatsApp group is waiting to hear what time the new parents leave the hospital. If you are handling balloon decoration in Noida for a baby's homecoming, start with those first two details while you wait on the timing. Pull colours straight from the sibling's drawing and check if the parents want the nickname on the wall. Keep the main doorway completely clear so nobody trips while carrying bags. At Event Wala Dost, we help Noida families celebrate every stage, from bringing a newborn home to the birthday when that same kid insists on picking every balloon colour themselves."
     ],
@@ -591,6 +591,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Upfront package rates: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
+      {
+        "question": "Can we arrange a welcome before we know the discharge time?",
+        "answer": "Choose a family member who can let the team in and confirm a window once you know more. Keep the welcome sign in the living room so the bedroom stays quiet."
+      },
       {
         "question": "What greeting should we put if the baby has not been named yet?",
         "answer": "Simple lines like \"Welcome, little one\" or \"Look who is home\" work nicely without needing a name."

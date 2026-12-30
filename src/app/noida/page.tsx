@@ -26,24 +26,19 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/noida",
-  keywords: [
-    "Balloon Decoration in Noida",
-    "Birthday Decoration Noida",
-    "Anniversary Decoration Noida",
-    "Baby Shower Decoration Noida",
-    "Room Decoration Noida",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/noida#localbusiness`,
+  "@id": `${siteUrl}/noida/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/noida`,
+  url: `${siteUrl}/noida/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: [{ "@type": "City", name: "Noida" }],
 };

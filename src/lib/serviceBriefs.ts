@@ -307,6 +307,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Set a small side table beside each row of seats so guests can reach their things without crossing the artists.",
     ],
   },
+  "noida": {
+    "birthday-decoration": [
+      "At a first birthday in Sector 75, twelve small prints can show a year of changes. Place the newest one beside the cake for the family portrait.",
+      "How do I order the milestone photos?",
+      "Number each file by month before sharing it. A landscape photo of the wall helps us choose one row or two.",
+    ],
+    "anniversary-decoration": [
+      "For a Sector 137 balcony dinner, place the flowers on the inside edge of the table. Keep the balcony doors free for carrying plates.",
+      "What if it gets windy during dinner?",
+      "Choose a tabletop arrangement you can carry indoors. Leave a second spot ready by the window.",
+    ],
+    "baby-shower-decoration": [
+      "For a Sector 150 shower, set up a wish station with cards for the parents. A basket of sealed envelopes can go home with them afterwards.",
+      "Can guests write notes before the ceremony?",
+      "Place pens and cards at each seat before guests arrive. Ask a relative to collect them as everyone moves for photos.",
+    ],
+    "car-decoration": [
+      "A car boot surprise near Sector 18 works best when the recipient approaches from behind. Pick a parked spot away from the crossing lane.",
+      "How can I include a large bunch of flowers?",
+      "Measure the stems against the boot depth. For a tall bouquet, arrange a handoff beside the car once the gift is revealed.",
+    ],
+    "corporate-events": [
+      "For a Sector 62 office anniversary, put team milestones along the corridor leading to the cake. Let each department pick a favourite moment.",
+      "Can we add last-minute award winners?",
+      "Leave a few slide-in holders empty. Print the final names at the office once the results are confirmed.",
+    ],
+    "custom-theme-decoration": [
+      "A Sector 93 storybook party can start at the door with a chapter title. A reading corner gives younger guests somewhere quieter to settle.",
+      "Can children take a part of the theme home?",
+      "Choose printed bookmarks with the party date. A stack beside the books doubles as a guest favour.",
+    ],
+    "room-decoration": [
+      "For a Sector 128 homecoming, decorate the first wall visible from the hall. Keep the bed and bedside table free for bags and essentials.",
+      "Can we change the greeting after the arrival?",
+      "Use individual cards in a frame so the welcome message can give way to a family photo.",
+    ],
+    "wedding-decoration": [
+      "At a venue along the Noida Expressway, a wide family stage needs a clear way on and off. Set floral pieces behind the line of chairs.",
+      "Can we plan for seated group portraits?",
+      "Count how many relatives will sit in the first row and share the chair width. Leave space behind them for a standing row.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
