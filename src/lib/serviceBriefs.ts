@@ -1987,6 +1987,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Mark both paths on the floor plan and leave the access route open between sets.",
     ],
   },
+  "varanasi": {
+    "birthday-decoration": [
+      "For a Lanka birthday, use one bright fabric runner behind the cake and a plain board for the birthday name.",
+      "Can the fabric come from a favourite outfit?",
+      "Use a separate length in a matching colour and keep the original garment ready to wear.",
+    ],
+    "anniversary-decoration": [
+      "An Assi anniversary can frame the couple's wedding picture with a narrow strip inspired by a silk border.",
+      "How can we keep the old photo visible?",
+      "Put a plain mount between the picture and the patterned strip to draw attention to the faces.",
+    ],
+    "baby-shower-decoration": [
+      "At a Sigra shower, choose a solid cushion colour that keeps embroidered gifts easy to see on the main seat.",
+      "Can we photograph the gifts before the ceremony?",
+      "Reserve a short window with the chair empty and move the gifts to a tray afterwards.",
+    ],
+    "car-decoration": [
+      "For a wedding morning departure, carry the fabric palette through to a removable bow beside the parked car.",
+      "Can we use the bow in family pictures first?",
+      "Place it on a stand by the gate and move it beside the vehicle for the final photograph.",
+    ],
+    "corporate-events": [
+      "In Cantonment, a textile exhibition can group samples by weave with a simple sign above each rail.",
+      "How can we photograph fine woven details?",
+      "Provide one plain tabletop near the display where a sample can be spread flat.",
+    ],
+    "custom-theme-decoration": [
+      "A Mahmoorganj craft party can begin with a paper border that guests complete one pattern at a time.",
+      "Can we turn the border into a keepsake?",
+      "Use numbered panels on a backing strip so they can be packed flat in order.",
+    ],
+    "room-decoration": [
+      "Arrange a bridal room around the dressing mirror and leave a long clean surface for the outfit.",
+      "Where should the welcome flowers sit during dressing?",
+      "Choose a separate shelf across the room and keep the dressing surface clear for jewellery.",
+    ],
+    "wedding-decoration": [
+      "For a wedding at home, mark the sitting area for rituals before adding a flower frame to the wall.",
+      "How can the family stand together in silk outfits?",
+      "Leave extra width in the standing row and keep floor pieces away from trailing fabric.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

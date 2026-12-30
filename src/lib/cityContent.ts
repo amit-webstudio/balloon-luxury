@@ -2785,9 +2785,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "varanasi": {
     "slug": "varanasi",
     "name": "Varanasi",
-    "title": "Balloon Decoration in Varanasi | Wedding Home Decor",
-    "description": "Prepare a warm wedding welcome at home in Varanasi with room for dholak, elders and photos. Contact Event Wala Dost on 9602060414 for home and car decor.",
-    "h1": "Balloon Decoration in Varanasi for a Wedding House Alive with Music",
+    "title": "Balloon Decoration in Varanasi",
+    "description": "Balloon Decoration in Varanasi from Rs 1,999. Plan wedding mornings and home gatherings with space for family rituals, silk outfits and clear portraits.",
+    "areas": ["Lanka", "Assi", "Mahmoorganj", "Sigra", "Cantonment"],
+    "h1": "Balloon Decoration in Varanasi",
     "introduction": [
       "You can recognise a wedding home in Varanasi from the street just by listening. Someone is tuning a dholak, cousins are calling down from the terrace, and elders are asking where the pressed outfits were kept. Amid all that happy noise, having one calm, ready corner for photographs makes life much easier. Whenever the bride or groom gets five free minutes, everyone knows exactly where to gather. Event Wala Dost provides balloon decoration in Varanasi across the city, including pre-wedding home gatherings before the family heads to the venue. Pick a spot where people can sit comfortably in heavy wedding attire, and tell us if the same room will host singing later that evening."
     ],
@@ -2805,6 +2806,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Family words and phrases handled thoughtfully"
     ],
     "faqs": [
+      {
+        "question": "How should we match the wall to a patterned outfit?",
+        "answer": "Send a close-up of the border and a full view of the outfit against the actual wall."
+      },
       {
         "question": "Can we arrange floor seating on mattresses for the singing group?",
         "answer": "Yes. Just check the backdrop height while seated on the floor so the balloons frame everyone properly."
