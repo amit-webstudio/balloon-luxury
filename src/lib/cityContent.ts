@@ -1972,9 +1972,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "meerut": {
     "slug": "meerut",
     "name": "Meerut",
-    "title": "Balloon Decoration in Meerut | Car and Home Parties",
-    "description": "Planning a surprise car gift or wedding send-off in Meerut? Reach Event Wala Dost on 9602060414 for car decoration, home parties and setup details.",
-    "h1": "Balloon Decoration in Meerut for a Four-Wheel Surprise",
+    "title": "Balloon Decoration in Meerut",
+    "description": "Balloon Decoration in Meerut from Rs 1,999. Compare car surprises and home backdrops with a plan for the first camera angle and the walk to the cake.",
+    "areas": ["Ganga Nagar", "Shastri Nagar", "Pallavpuram", "Saket", "Abu Lane"],
+    "h1": "Balloon Decoration in Meerut",
     "introduction": [
       "The car keys are tucked into a small gift box, and the vehicle is parked two houses down so nobody spots it early. The real trick is getting the birthday person outside with the whole family without spoiling the secret. One simple way is calling everyone to the front gate for a quick group picture so they are already facing the road when the car rolls up. When planning balloon decoration in Meerut around a vehicle, Event Wala Dost works out where the car will be decorated and what angle everyone will see first. We serve the whole city and also set up the indoor room where the key box is opened."
     ],
@@ -1992,6 +1993,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Car and home rooms planned together in one call"
     ],
     "faqs": [
+      {
+        "question": "Which two pictures should I send for a driveway party?",
+        "answer": "Send one from the front door and one beside the parked vehicle with the gate fully open."
+      },
       {
         "question": "Should I send a photo of the parking spot beforehand?",
         "answer": "Yes. Show the gate entrance and both sides of the space where the car will stand."

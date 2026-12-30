@@ -1399,6 +1399,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Keep a spare direction card with the usher and update it to point to the covered door.",
     ],
   },
+  "meerut": {
+    "birthday-decoration": [
+      "A Ganga Nagar birthday can open with a gift in the drive and finish with matching colours around the cake.",
+      "Can we use the same sign twice?",
+      "Choose a light board with its own stand and give one person the job of moving it inside.",
+    ],
+    "anniversary-decoration": [
+      "For a Shastri Nagar anniversary, hang a small collection of travel photos beside a framed invitation to the next outing.",
+      "Can the final destination stay secret?",
+      "Cover just the destination with a pull-out card and let the couple reveal it together.",
+    ],
+    "baby-shower-decoration": [
+      "A Pallavpuram shower can turn relatives' first photographs into a guessing game beside the welcome seat.",
+      "Should the answer cards be visible at first?",
+      "Put the names inside numbered envelopes and open them as each round ends.",
+    ],
+    "car-decoration": [
+      "For a parked car in Saket, choose the camera spot before placing the boot message. An offset angle can include both faces and gifts.",
+      "Where should the person filming stand?",
+      "Test the framing from a fixed spot inside the driveway outside the path of other vehicles.",
+    ],
+    "corporate-events": [
+      "At an Abu Lane store event, line up product samples under a clear launch message for close-up pictures.",
+      "How can we include a team shot too?",
+      "Set the samples on a movable table and reserve space behind it for one standing row.",
+    ],
+    "custom-theme-decoration": [
+      "A garage party can use a paper dashboard with the birthday age in the speedometer window.",
+      "Can guests add their own racing names?",
+      "Leave blank paper badges and a marker at the start of the activity table.",
+    ],
+    "room-decoration": [
+      "Make a home surprise unfold in stages with the first clue by the door and the last gift in the room.",
+      "Can someone else reset the clues after a rehearsal?",
+      "Number the backs and photograph the final positions for the person helping you.",
+    ],
+    "wedding-decoration": [
+      "At a wedding departure, coordinate the flower frame at the door with the parked car waiting beyond it.",
+      "Can the driver see when to move forward?",
+      "Agree on a single coordinator and finish the photographs before clearing all loose decor and people.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
