@@ -1021,6 +1021,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Keep a clear walking route outside and place the signed welcome point just inside.",
     ],
   },
+  "guwahati": {
+    "birthday-decoration": [
+      "At a Beltola birthday, put a woven runner below the cake and echo one stripe in the balloon colours.",
+      "Will a patterned cake look too busy?",
+      "Place it on a plain board wider than the cake so the patterns have some space between them.",
+    ],
+    "anniversary-decoration": [
+      "An Uzan Bazar anniversary can tell a story through gifts saved from earlier years.",
+      "Which gift belongs in the centre?",
+      "Choose the one both people recognise immediately and keep its caption short.",
+    ],
+    "baby-shower-decoration": [
+      "A family shower on Zoo Road can feature a folded gift cloth beside the blessing cards.",
+      "Can we keep the fabric unpinned?",
+      "Drape it over a smooth rail and ask a relative to collect it before the stand is packed.",
+    ],
+    "car-decoration": [
+      "For a welcome ride, let a ribbon around a gift box carry the family colours inside the parked car.",
+      "What if the box slides around?",
+      "Set it in place only after parking and pack it away before travel.",
+    ],
+    "corporate-events": [
+      "At a G.S. Road presentation, reserve a clean surface for ceremonial gifts near the lectern.",
+      "How should the gifts be ordered?",
+      "Label the back of each tray in the sequence guests will be called.",
+    ],
+    "custom-theme-decoration": [
+      "For a Six Mile craft party, use a simple weave as the starting point for paper table mats.",
+      "Can guests make their own mats?",
+      "Prepare paper strips in two colours and finish one sample before guests arrive.",
+    ],
+    "room-decoration": [
+      "Make the room welcome personal by framing a note in the same shade as a favourite shawl.",
+      "Can a dark wall work behind the shawl?",
+      "Use a lighter backing card that separates the edge of the fabric from the paint.",
+    ],
+    "wedding-decoration": [
+      "A wedding gift display looks easier to follow when each household has a named tray.",
+      "Can family members add gifts during the ceremony?",
+      "Leave a spare tray with the coordinator and update the label away from the stage.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

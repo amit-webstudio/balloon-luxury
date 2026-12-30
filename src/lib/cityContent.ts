@@ -1450,9 +1450,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "guwahati": {
     "slug": "guwahati",
     "name": "Guwahati",
-    "title": "Balloon Decoration in Guwahati | Gifts & Family Events",
-    "description": "Plan a birthday, wedding or office farewell in Guwahati around family gifts and handwoven textiles. Explore Event Wala Dost decor from Rs 1,999.",
-    "h1": "Balloon Decoration in Guwahati for Gifts and Family Functions",
+    "title": "Balloon Decoration in Guwahati",
+    "description": "Balloon Decoration in Guwahati from Rs 1,999. Match flowers and balloons to a family textile, welcome gift or traditional celebration. Choose colours from a daylight photo.",
+    "areas": ["Beltola", "Uzan Bazar", "Zoo Road", "Six Mile", "G.S. Road"],
+    "h1": "Balloon Decoration in Guwahati",
     "introduction": [
       "At a farewell or family felicitation, there is always that special moment when someone presents a gamosa and everyone lifts their phone to take a picture. Often, the photo shows smiling faces, but the red-and-white weave gets lost against a busy wall. A clean, plain background solves that right away and lets the gift stand out clearly. For balloon decoration in Guwahati at family gatherings or honouring ceremonies, Event Wala Dost picks colours that match or contrast well with the gifts you plan to present. We serve the entire city. Show us where the presenter and guest will stand, and tell us if other family members or colleagues will step in right after for a group shot."
     ],
@@ -1470,6 +1471,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Clean details that look sharp in close-up pictures"
     ],
     "faqs": [
+      {
+        "question": "How should I photograph a fabric sample?",
+        "answer": "Lay it beside plain white paper near a window and turn off any colour filters."
+      },
       {
         "question": "Which balloon colours look best behind a red-and-white gamosa?",
         "answer": "Soft green or deep blue creates a clean contrast so both red and white stay clear."
