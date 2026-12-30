@@ -30,9 +30,11 @@ function getServiceTitle(
 export default function Services({
   city = "",
   cityImages,
+  headingTag: Heading = "h2",
 }: {
   city?: string;
   cityImages?: ServiceCityImages;
+  headingTag?: "h1" | "h2";
 }) {
   const isHomepage = !city;
   const citySlug = getCitySlug(city);
@@ -74,9 +76,9 @@ export default function Services({
             Decoration Categories
           </p>
 
-          <h2 className="mt-3 text-2xl font-black sm:text-4xl md:text-5xl gradient-heading">
+          <Heading className="mt-3 text-2xl font-black sm:text-4xl md:text-5xl gradient-heading">
             {city ? `Decoration Services in ${city}` : "Our Decoration Services"}
-          </h2>
+          </Heading>
 
           <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-gray-600 sm:text-base">
             {city

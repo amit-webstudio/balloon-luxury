@@ -23555,7 +23555,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "anniversary-decoration-in-jaipur",
-    "title": "Anniversary Decoration in Jaipur",
+    "title": "Anniversary Ideas for Jaipur Homes, Hotels and Halls",
     "excerpt": "Plan anniversary decoration in Jaipur with balloon setups at home, a hotel or a venue. Check decoration ideas, package prices, setup time and booking details.",
     "category": "Jaipur Romantic Decoration",
     "featuredImage": "/images/blog/anniversary-balloon-decoration-jaipur.webp",
@@ -23564,8 +23564,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
-    "seoTitle": "Anniversary Decoration in Jaipur | Event Wala Dost",
-    "metaDescription": "Plan anniversary decoration in Jaipur with balloon setups at home, a hotel or a venue. Check decoration ideas, package prices, setup time and booking details.",
+    "seoTitle": "Jaipur Anniversary Decoration Guide | Event Wala Dost",
+    "metaDescription": "Compare anniversary backdrops for a Jaipur home, hotel room or hall. Check room access, setup time and package prices before booking.",
     "keywords": [
       "anniversary decoration in Jaipur",
       "anniversary balloon decoration Jaipur",
@@ -23701,7 +23701,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "baby-shower-decoration-in-jaipur",
-    "title": "Baby Shower Decoration in Jaipur",
+    "title": "How to Plan a Baby Shower Backdrop in Jaipur",
     "excerpt": "Explore baby shower decoration in Jaipur with balloon setups for home, hotel or venue celebrations. See ideas, package costs, setup time and booking details.",
     "category": "Jaipur Baby Celebrations",
     "featuredImage": "/images/blog/baby-shower-balloon-decoration-jaipur.webp",
@@ -23710,8 +23710,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
-    "seoTitle": "Baby Shower Decoration in Jaipur | Event Wala Dost",
-    "metaDescription": "Explore baby shower decoration in Jaipur with balloon setups for home, hotel or venue celebrations. See ideas, package costs, setup time and booking details.",
+    "seoTitle": "Jaipur Baby Shower Backdrop Ideas | Event Wala Dost",
+    "metaDescription": "Choose a baby shower backdrop for your Jaipur venue. See how to arrange seating, make room for family photos and compare package costs.",
     "keywords": [
       "baby shower decoration in Jaipur",
       "baby shower balloon decoration Jaipur",
@@ -23848,7 +23848,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "room-decoration-in-jaipur",
-    "title": "Room Decoration in Jaipur",
+    "title": "Room Decoration Ideas for a Surprise in Jaipur",
     "excerpt": "Need room decoration in Jaipur for a birthday, anniversary or special occasion? Explore balloon decoration ideas, package prices, setup time and booking details.",
     "category": "Jaipur Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-romantic-room-01.webp",
@@ -23857,8 +23857,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-18",
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
-    "seoTitle": "Room Decoration in Jaipur | Event Wala Dost",
-    "metaDescription": "Need room decoration in Jaipur for a birthday, anniversary or special occasion? Explore balloon decoration ideas, package prices, setup time and booking details.",
+    "seoTitle": "Jaipur Room Decoration Guide for Surprises | Event Wala Dost",
+    "metaDescription": "Plan a birthday or anniversary surprise in Jaipur. Compare room layouts, balloon colours and setup times for a home or hotel.",
     "keywords": [
       "room decoration in Jaipur",
       "room balloon decoration Jaipur",
@@ -39765,7 +39765,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "anniversary-decoration-in-pune",
-    "title": "Anniversary Decoration in Pune",
+    "title": "14 Ways to Frame a Milestone Anniversary in Pune",
     "excerpt": "Planning a milestone anniversary in Pune? Explore 14 balloon ideas for the seats for the couple, package prices, setup time and booking details.",
     "category": "Pune Romantic Decoration",
     "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
@@ -39774,8 +39774,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
-    "seoTitle": "Anniversary Decoration in Pune | A Family Milestone Party",
-    "metaDescription": "Planning a milestone anniversary in Pune? Explore 14 balloon ideas for the seats for the couple, package prices, setup time and booking details.",
+    "seoTitle": "Pune Milestone Anniversary Backdrops | Event Wala Dost",
+    "metaDescription": "Choose a backdrop for a milestone anniversary in Pune. Compare 14 layouts for the couple’s seats and the family photo area.",
     "keywords": [
       "anniversary decoration in pune",
       "anniversary decoration Pune",
@@ -40277,7 +40277,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "baby-shower-decoration-in-pune",
-    "title": "Baby Shower Decoration in Pune",
+    "title": "14 Backdrop Ideas for a Baby Shower Ceremony in Pune",
     "excerpt": "Planning a baby shower ceremony in Pune? Explore 14 balloon ideas for the parents’ seats, package prices, setup time and booking details.",
     "category": "Pune Baby Celebrations",
     "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
@@ -40286,8 +40286,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
-    "seoTitle": "Baby Shower Decoration in Pune | Plan Around the Ceremony",
-    "metaDescription": "Planning a baby shower ceremony in Pune? Explore 14 balloon ideas for the parents’ seats, package prices, setup time and booking details.",
+    "seoTitle": "Pune Baby Shower Ceremony Backdrops | Event Wala Dost",
+    "metaDescription": "Compare 14 Pune baby shower layouts built around the parents’ seats. Plan space for the ceremony, gifts and family photographs.",
     "keywords": [
       "baby shower decoration in pune",
       "baby shower decoration Pune",
@@ -42241,7 +42241,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "balloon-decoration-in-pune",
-    "title": "Balloon Decoration in Pune",
+    "title": "14 Balloon Layouts for Family Parties in Pune",
     "excerpt": "Planning a family celebration in Pune? Explore 14 balloon ideas for the main gathering spot, package prices, setup time and booking details.",
     "category": "Pune Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-home-03.webp",
@@ -42250,8 +42250,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Balloon Decoration in Pune | A Guide to Colour and Layout",
-    "metaDescription": "Planning a family celebration in Pune? Explore 14 balloon ideas for the main gathering spot, package prices, setup time and booking details.",
+    "seoTitle": "14 Balloon Decoration Ideas for Pune Homes | Event Wala Dost",
+    "metaDescription": "Choose a gathering spot for a Pune family party. Compare 14 balloon layouts, colour combinations, package prices and setup times.",
     "keywords": [
       "balloon decoration in pune",
       "balloon decoration in Pune",
@@ -43541,7 +43541,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "birthday-decoration-in-pune",
-    "title": "Birthday Decoration in Pune",
+    "title": "14 Birthday Cake Table Ideas for Pune Parties",
     "excerpt": "Planning a birthday in Pune? Explore 14 balloon ideas for the cake stand, package prices, setup time and booking details.",
     "category": "Pune Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-06.webp",
@@ -43550,8 +43550,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
-    "seoTitle": "Birthday Decoration in Pune | 14 Birthday Looks to Try",
-    "metaDescription": "Planning a birthday in Pune? Explore 14 balloon ideas for the cake stand, package prices, setup time and booking details.",
+    "seoTitle": "Pune Birthday Cake Table Ideas | Event Wala Dost",
+    "metaDescription": "Explore 14 ways to decorate a birthday cake stand in Pune. Compare balloon colours, backdrop sizes, prices and setup times.",
     "keywords": [
       "birthday decoration in pune",
       "birthday decoration Pune",
@@ -45461,7 +45461,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "room-decoration-in-pune",
-    "title": "Room Decoration in Pune",
+    "title": "14 Decoration Ideas for Rented Rooms in Pune",
     "excerpt": "Planning a small room celebration in Pune? Explore 14 balloon ideas for the wall beside the desk, package prices, setup time and booking details.",
     "category": "Pune Romantic Decoration",
     "featuredImage": "/images/blog/ewd-blog-romantic-room-04.webp",
@@ -45470,8 +45470,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
-    "seoTitle": "Room Decoration in Pune | Ideas for Rented Rooms",
-    "metaDescription": "Planning a small room celebration in Pune? Explore 14 balloon ideas for the wall beside the desk, package prices, setup time and booking details.",
+    "seoTitle": "Rented Room Decoration Ideas in Pune | Event Wala Dost",
+    "metaDescription": "Explore 14 balloon setups for a rented room in Pune, including ways to use the wall beside a desk. Compare prices and setup times.",
     "keywords": [
       "room decoration in pune",
       "room decoration Pune",
@@ -46441,7 +46441,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "anniversary-decoration-in-chandigarh",
-    "title": "Anniversary Decoration in Chandigarh",
+    "title": "14 Family Anniversary Ideas for Chandigarh",
     "excerpt": "Anniversary Decoration in Chandigarh with Event Wala Dost. Explore a family celebration, balloon colour combinations, prices and setup times.",
     "category": "Chandigarh Romantic Decoration",
     "featuredImage": "/images/services/home/anniversary-decoration-card.webp",
@@ -46450,8 +46450,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Anniversary Decoration in Chandigarh | A Family Celebration",
-    "metaDescription": "Anniversary Decoration in Chandigarh with Event Wala Dost. Explore a family celebration, balloon colour combinations, prices and setup times.",
+    "seoTitle": "Chandigarh Family Anniversary Ideas | Event Wala Dost",
+    "metaDescription": "Explore 14 anniversary designs for a Chandigarh family celebration, with colour pairings, setup times and prices for each budget.",
     "keywords": [
       "anniversary decoration in chandigarh",
       "anniversary decoration Chandigarh",
@@ -46883,7 +46883,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "baby-shower-decoration-in-chandigarh",
-    "title": "Baby Shower Decoration in Chandigarh",
+    "title": "13 Seating and Backdrop Ideas for a Chandigarh Baby Shower",
     "excerpt": "Baby Shower Decoration in Chandigarh with Event Wala Dost. Explore planning the main seat, balloon colour combinations, prices and setup times.",
     "category": "Chandigarh Baby Celebrations",
     "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
@@ -46892,8 +46892,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
-    "seoTitle": "Baby Shower Decoration in Chandigarh | Planning the Main Seat",
-    "metaDescription": "Baby Shower Decoration in Chandigarh with Event Wala Dost. Explore planning the main seat, balloon colour combinations, prices and setup times.",
+    "seoTitle": "Chandigarh Baby Shower Seating Ideas | Event Wala Dost",
+    "metaDescription": "Plan the main seat for a Chandigarh baby shower. Compare 13 balloon designs and decide where family members can join for photos.",
     "keywords": [
       "baby shower decoration in chandigarh",
       "baby shower decoration Chandigarh",
@@ -47671,7 +47671,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "balloon-decoration-in-chandigarh",
-    "title": "Balloon Decoration in Chandigarh",
+    "title": "How to Choose a Wall and Balloon Colours in Chandigarh",
     "excerpt": "Balloon Decoration in Chandigarh with Event Wala Dost. What if two walls look equally good? Get design ideas, package prices and booking details.",
     "category": "Chandigarh Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-08.webp",
@@ -47680,8 +47680,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
-    "seoTitle": "Balloon Decoration in Chandigarh | Choosing a Wall and Colours",
-    "metaDescription": "Balloon Decoration in Chandigarh with Event Wala Dost. What if two walls look equally good? Get design ideas, package prices and booking details.",
+    "seoTitle": "Balloon Colours and Backdrop Walls in Chandigarh | Event Wala Dost",
+    "metaDescription": "Compare 14 Chandigarh balloon designs and see how wall colour, daylight and the view from your seats affect the backdrop.",
     "keywords": [
       "balloon decoration in chandigarh",
       "balloon decoration in Chandigarh",
@@ -49255,7 +49255,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "birthday-decoration-in-chandigarh",
-    "title": "Birthday Decoration in Chandigarh",
+    "title": "13 Chandigarh Birthday Backdrops for Cake and Group Photos",
     "excerpt": "Birthday Decoration in Chandigarh with Event Wala Dost. Should the birthday colours match the cake? Get design ideas, package prices and booking details.",
     "category": "Chandigarh Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-02.webp",
@@ -49264,8 +49264,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
-    "seoTitle": "Birthday Decoration in Chandigarh | From Cake to Group Photos",
-    "metaDescription": "Birthday Decoration in Chandigarh with Event Wala Dost. Should the birthday colours match the cake? Get design ideas, package prices and booking details.",
+    "seoTitle": "Chandigarh Birthday Cake and Photo Backdrops | Event Wala Dost",
+    "metaDescription": "Compare 13 birthday designs in Chandigarh. Match balloon colours to the cake and leave space for group photos around the table.",
     "keywords": [
       "birthday decoration in chandigarh",
       "birthday decoration Chandigarh",
@@ -51247,7 +51247,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "room-decoration-in-chandigarh",
-    "title": "Room Decoration in Chandigarh",
+    "title": "Choosing a Focal Wall for Room Decor in Chandigarh",
     "excerpt": "Room Decoration in Chandigarh with Event Wala Dost. Can I use the wall beside a television? Get design ideas, package prices and booking details.",
     "category": "Chandigarh Romantic Decoration",
     "featuredImage": "/images/blog/ewd-blog-romantic-room-03.webp",
@@ -51256,8 +51256,8 @@ export const blogPosts: BlogPost[] = [
     "publishedDate": "2026-12-19",
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
-    "seoTitle": "Room Decoration in Chandigarh | Choosing a Focal Point",
-    "metaDescription": "Room Decoration in Chandigarh with Event Wala Dost. Can I use the wall beside a television? Get design ideas, package prices and booking details.",
+    "seoTitle": "Chandigarh Room Decor and Focal Walls | Event Wala Dost",
+    "metaDescription": "Compare 14 ways to frame a room in Chandigarh. See when a wall beside the television works and how to choose a focal point.",
     "keywords": [
       "room decoration in chandigarh",
       "room decoration Chandigarh",
