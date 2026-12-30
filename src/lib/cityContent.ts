@@ -1566,9 +1566,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "jamshedpur": {
     "slug": "jamshedpur",
     "name": "Jamshedpur",
-    "title": "Balloon Decoration in Jamshedpur | Farewells & Milestones",
-    "description": "Planning a retirement farewell, work celebration or family event in Jamshedpur? Book Event Wala Dost for neat decor packages starting at Rs 1,999.",
-    "h1": "Balloon Decoration in Jamshedpur for Farewells & New Chapters",
+    "title": "Balloon Decoration in Jamshedpur",
+    "description": "Balloon Decoration in Jamshedpur from Rs 1,999. Mark a retirement, new role or family milestone with team pictures, handwritten messages and a place for relatives.",
+    "areas": ["Sakchi", "Bistupur", "Kadma", "Sonari", "Telco"],
+    "h1": "Balloon Decoration in Jamshedpur",
     "introduction": [
       "On someone's last day before retirement, coworkers always remember a funny story that never makes it into the formal speech. Giving those memories a spot at the party makes the evening feel warm and real. A stack of note cards beside a photo from their first year at work gets even quiet colleagues writing. When planning balloon decoration in Jamshedpur for a farewell, think about when family members will reach and which coworkers can only drop in briefly between shifts. Event Wala Dost serves the entire city. We can plan a setup that looks complete for early drop-in guests and still feels cosy later in the evening when the guest of honour says a few words."
     ],
@@ -1586,6 +1587,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Clean layouts when celebrating two occasions together"
     ],
     "faqs": [
+      {
+        "question": "How do I collect memories from two different groups?",
+        "answer": "Give a colleague and a family member separate folders and agree on one photo size."
+      },
       {
         "question": "Can we host a farewell without putting the exact years of service on the wall?",
         "answer": "Yes. Use a warm thank-you message or a favourite line the person always says instead."

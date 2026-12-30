@@ -1105,6 +1105,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Check the hall handover and leave perishable details for the agreed morning slot.",
     ],
   },
+  "jamshedpur": {
+    "birthday-decoration": [
+      "For a Sakchi birthday, ask each generation for one funny story to print next to a picture.",
+      "Can the host read the stories aloud?",
+      "Keep a numbered copy at the microphone so guests can follow the display.",
+    ],
+    "anniversary-decoration": [
+      "At a Bistupur anniversary, celebrate the jobs and homes that brought the couple together with little illustrated signs.",
+      "How can we include a former workplace?",
+      "Use the name and year on a simple card alongside a personal memory.",
+    ],
+    "baby-shower-decoration": [
+      "In Kadma, turn congratulations from colleagues into a keepsake book for the new parents.",
+      "Should we display every message at the shower?",
+      "Feature a handful on the welcome table and bind the rest for reading at home.",
+    ],
+    "car-decoration": [
+      "Give a retiring relative a farewell beside the parked family car with a small model of their first vehicle.",
+      "Can the model sit on the bonnet?",
+      "Use a separate plinth beside the car to protect both the model and the finish.",
+    ],
+    "corporate-events": [
+      "A Telco retirement event can pair a first-day portrait with a current team photograph at the exit.",
+      "How can shift workers leave their wishes?",
+      "Put a card box at reception before the farewell and bring it to the stage for the handover.",
+    ],
+    "custom-theme-decoration": [
+      "Turn a career spanning several sites into a map party with a coloured pin for each posting.",
+      "How do we include years spent away?",
+      "Add a dotted route with the dates underneath and a small legend in the corner.",
+    ],
+    "room-decoration": [
+      "For a Sonari room welcome, lay out the keys, a note and a photograph of the family waiting at home.",
+      "Can we include a message from someone overseas?",
+      "Print a still from a video call with their permission and add the message underneath.",
+    ],
+    "wedding-decoration": [
+      "At a wedding with colleagues and relatives meeting for the first time, use table cards that explain each connection.",
+      "What if a guest belongs to both groups?",
+      "Use a shared memory as the table heading instead of dividing people by role.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
