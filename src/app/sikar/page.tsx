@@ -27,24 +27,19 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/sikar",
-  keywords: [
-    "Balloon Decoration in Sikar",
-    "Birthday Decoration Sikar",
-    "Anniversary Decoration Sikar",
-    "Baby Shower Decoration Sikar",
-    "Room Decoration Sikar",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/sikar#localbusiness`,
+  "@id": `${siteUrl}/sikar/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/sikar`,
+  url: `${siteUrl}/sikar/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: Array.from(new Set(["Sikar", ...sikarAreas])).map((area) => ({ "@type": "Place", name: area })),
 };

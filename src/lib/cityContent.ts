@@ -74,9 +74,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "sikar": {
     "slug": "sikar",
     "name": "Sikar",
-    "title": "Balloon Decoration in Sikar for Home & Family Events",
-    "description": "Planning a party in Sikar? Book birthday, baby shower, anniversary or wedding decor from Rs 1,999 with Event Wala Dost on 9602060414.",
-    "h1": "Balloon Decoration in Sikar for Your Next Family Celebration",
+    "title": "Balloon Decoration in Sikar",
+    "description": "Book balloon decoration in Sikar from Rs 1,999. Plan a family birthday, home welcome or wedding with designs sized for a courtyard, room or hall.",
+    "h1": "Balloon Decoration in Sikar",
     "introduction": [
       "Someone is picking up the cake, another relative is sorting out the food, and you are in charge of decorating the house. Not sure where to begin? Stand at your main door and take a photo of the room just as it is. You might notice a clean wall over the sofa or a bright spot by the window with nice afternoon light. Send that photo to Event Wala Dost when you ask about balloon decoration in Sikar. Tell us what the occasion is and what budget you have in mind. Even if you are arranging everything from another city, a few quick photos from someone at home are enough to get started. We cover events all across Sikar."
     ],
@@ -94,6 +94,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Direct support on one phone and WhatsApp number"
     ],
     "faqs": [
+      {
+        "question": "Can we keep the courtyard open for dinner after the photos?",
+        "answer": "Choose one wall for the display and mark the dining rows first. Leave a clear path from the kitchen to the tables so serving can start during photos."
+      },
       {
         "question": "Can a relative at home coordinate with your team if I am out of town?",
         "answer": "Yes. Share their contact number with their consent and tell us what calls they can take on the day."

@@ -517,6 +517,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Label each event with the venue, gathering point and departure time. Check the final wording with the transport coordinator.",
     ],
   },
+  "sikar": {
+    "birthday-decoration": [
+      "On Piprali Road, a birthday at home can begin with a photo of the whole family seated together. Place the age sign above the back row.",
+      "How can a small child reach the cake comfortably?",
+      "Choose a low stable table and try its height before the party. Arrange the photos around the child rather than moving the cake repeatedly.",
+    ],
+    "anniversary-decoration": [
+      "For a Nawalgarh Road anniversary, invite each household to bring one picture of the couple. A simple year tag can turn the collection into a timeline.",
+      "What if we do not know the year of a photograph?",
+      "Use a family memory as the caption instead. A place name or the occasion can be easier for everyone to recognise.",
+    ],
+    "baby-shower-decoration": [
+      "For a Devipura baby shower, place a decorated chair near the family circle. Small trays of flowers can move as different relatives come forward.",
+      "Can we make space for floor seating?",
+      "Share the size of the rug and the number of relatives sitting there. Keep the flower stands outside the rug edges.",
+    ],
+    "car-decoration": [
+      "At a Jaipur Road home, a car boot reveal can be the last stop after a family lunch. Tuck the gift behind a card signed by everyone.",
+      "Where should we keep the card until the reveal?",
+      "Leave it with the host while relatives sign it. A clip on the gift box makes it easy to add just before going outside.",
+    ],
+    "corporate-events": [
+      "For a shop opening on Bajaj Road, frame the nameboard with two short balloon columns. Keep the steps free for the first customers.",
+      "Can the shop stay open while the display goes up?",
+      "Discuss a quiet time with the manager and mark a clear customer route. Assemble the columns away from the entrance.",
+    ],
+    "custom-theme-decoration": [
+      "A Fatehpur Road family party can borrow the colours of a favourite bandhani dupatta. Repeat its dotted pattern on the welcome cards.",
+      "Can each family have a different card colour?",
+      "Pick a small set of colours and send the names by group. Use the same lettering throughout so the cards look related.",
+    ],
+    "room-decoration": [
+      "For guests arriving near Station Road, set out a framed greeting beside fresh towels and a small flower bowl. Keep the bed free for a rest.",
+      "Can we prepare the room before the train arrives?",
+      "Ask the person with the keys to confirm the access window. Choose a greeting that can stay in place if the train runs late.",
+    ],
+    "wedding-decoration": [
+      "For a Rani Sati Road wedding, mark where the procession will pause for greetings. A pair of side arrangements leaves the centre clear.",
+      "How can we use the entrance flowers again at dinner?",
+      "Ask for portable arrangements and agree on who will move them. Pick the second position before guests arrive.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
