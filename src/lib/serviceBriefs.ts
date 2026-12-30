@@ -1945,6 +1945,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Use a reversible card at the entry desk and have the dining coordinator turn it between groups.",
     ],
   },
+  "vadodara": {
+    "birthday-decoration": [
+      "At a Gotri birthday, invite guests to dance around an open floor before bringing in the cake.",
+      "Where should the cake wait during dancing?",
+      "Reserve a separate side table beyond the dancers' route and ask a host to bring it forward later.",
+    ],
+    "anniversary-decoration": [
+      "An Alkapuri anniversary can feature two decorated sticks beside an old dance photograph and a new family picture.",
+      "Can the couple use the sticks for a dance?",
+      "Rest them in a removable holder and leave a clear route from the portrait table to the floor.",
+    ],
+    "baby-shower-decoration": [
+      "For an Akota shower, echo colourful mirror work with paper shapes on a panel behind the seat.",
+      "How can we reduce glare on the panel?",
+      "Mix small reflective details with matte shapes and test a flash photograph from the front.",
+    ],
+    "car-decoration": [
+      "Plan a parked car surprise around a pair of dance passes and a bag for the evening.",
+      "Can we hide the passes inside a prop?",
+      "Put them inside a labelled envelope in the bag and let a ribbon point to the pocket.",
+    ],
+    "corporate-events": [
+      "At a Sayajigunj staff gathering, place the team photo wall along the perimeter so the dance circle stays intact.",
+      "How do we schedule photographs without stopping the music?",
+      "Invite one team at a time to the side wall during a planned break in the set.",
+    ],
+    "custom-theme-decoration": [
+      "A Manjalpur garba theme can use a different colour for each entrance and a matching wrist card for guests.",
+      "Can guests identify their group in low light?",
+      "Pair every colour with a large symbol and repeat it on the meeting sign.",
+    ],
+    "room-decoration": [
+      "A room prepared for the evening can include a mirror, a note and a tray for accessories beside the outfit.",
+      "Can we leave the full mirror uncovered?",
+      "Run the colour along the side wall and keep the reflection clear for dressing.",
+    ],
+    "wedding-decoration": [
+      "For a wedding dance night, position the musicians and family seats outside the largest planned circle.",
+      "How should we handle a second dance circle?",
+      "Mark both paths on the floor plan and leave the access route open between sets.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

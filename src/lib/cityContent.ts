@@ -2726,9 +2726,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "vadodara": {
     "slug": "vadodara",
     "name": "Vadodara",
-    "title": "Balloon Decoration in Vadodara | Garba & Party Decor",
-    "description": "Host a lively garba night, birthday or wedding in Vadodara with Event Wala Dost. Space-smart balloon decor from Rs 1,999. Call 9602060414.",
-    "h1": "Balloon Decoration in Vadodara for Music and Dance Celebrations",
+    "title": "Balloon Decoration in Vadodara",
+    "description": "Balloon Decoration in Vadodara from Rs 1,999. Compare garba night layouts and party backdrops that leave the middle of the floor open for dancing.",
+    "areas": ["Gotri", "Alkapuri", "Akota", "Manjalpur", "Sayajigunj"],
+    "h1": "Balloon Decoration in Vadodara",
     "introduction": [
       "Play the opening beat of a garba track and watch a quiet family dinner turn into a moving dance circle within minutes. When cousins are already practising their steps, you know right away that the centre of the room must stay completely clear. Good balloon decoration in Vadodara starts along the outer edge of the dance floor. Think of bold, festive colours framing the musicians and a cheerful side corner where dancers can catch their breath and snap photos. Event Wala Dost covers the whole city. Tell us how many friends are joining and where the speakers will stand—even a quick hand sketch of the hall helps us see how wide the circle will grow."
     ],
@@ -2747,6 +2748,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Single booking for home and hall party decor"
     ],
     "faqs": [
+      {
+        "question": "How do we estimate space for the circle?",
+        "answer": "Mark the outermost dancers' route in rehearsal and reserve the area beyond it for displays."
+      },
       {
         "question": "Where should we keep dandiya sticks between rounds?",
         "answer": "Place a sturdy basket beside the guest seats, safely away from both dancers and balloons."
