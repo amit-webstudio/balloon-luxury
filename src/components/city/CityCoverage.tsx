@@ -8,6 +8,7 @@ import MumbaiAreas from "../../app/mumbai/_components/MumbaiAreas";
 import DelhiAreas from "../../app/delhi-ncr/_components/DelhiAreas";
 import NoidaAreas from "../../app/noida/_components/NoidaAreas";
 import GurgaonAreas from "../../app/gurgaon/_components/GurgaonAreas";
+import ChennaiAreas from "../../app/chennai/_components/ChennaiAreas";
 import { businessConfig, packagePrices } from "../../lib/business";
 
 const coverage = {
@@ -20,6 +21,7 @@ const coverage = {
   "delhi-ncr": DelhiAreas,
   "noida": NoidaAreas,
   "gurgaon": GurgaonAreas,
+  "chennai": ChennaiAreas,
 };
 
 export default function CityCoverage({ slug, name }: { slug: string; name: string }) {

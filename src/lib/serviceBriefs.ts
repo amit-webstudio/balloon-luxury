@@ -391,6 +391,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Share both spellings of each name and approve a proof. Pick a board wide enough to give both scripts equal space.",
     ],
   },
+  "chennai": {
+    "birthday-decoration": [
+      "For a T Nagar birthday breakfast, set the cake near a shaded wall. A short row of bright balloons can frame a child seated in a high chair.",
+      "Should I decorate the high chair itself?",
+      "Keep the tray clear for food and hands. Put the birthday number on a separate board behind the chair.",
+    ],
+    "anniversary-decoration": [
+      "Bring a favourite song to an Adyar anniversary lunch. A printed line from your own wedding vows can sit beside a pair of framed portraits.",
+      "Can we include an audio greeting?",
+      "Record a short message and ask the host to play it just before dessert. Test the speaker from the far end of the table.",
+    ],
+    "baby-shower-decoration": [
+      "For a Mylapore valaikappu, leave room for bangle trays beside the main chair. Match a narrow flower border to the colours of the bangles.",
+      "Where can we set out the bangles by size?",
+      "Arrange labelled trays on a side table within reach of the family. Send the table length before choosing the border.",
+    ],
+    "car-decoration": [
+      "At a Velachery home, a decorated boot can hold a surprise breakfast hamper. Put the note where it will be visible as the lid opens.",
+      "When should I add the food hamper?",
+      "Keep food indoors until the reveal. Send the dimensions first so the hamper has a level place to sit.",
+    ],
+    "corporate-events": [
+      "For an Anna Salai conference, a compact sponsor board beside the badge counter gives delegates a place to take pictures between sessions.",
+      "How do we handle sponsor logo sizes?",
+      "Send the approved order and logo files together. Check a scaled proof with the event lead before anything goes to print.",
+    ],
+    "custom-theme-decoration": [
+      "For a Besant Nagar beach-themed party, use ripples of blue fabric and paper boats. A dry indoor table makes a good spot for folding boats.",
+      "Can we write guest names on the boats?",
+      "Use thicker paper and write the names before folding. Place one boat at each setting as a name card.",
+    ],
+    "room-decoration": [
+      "For a Nungambakkam room surprise, pick a corner with an existing lamp. A small photo accordion opens neatly across a narrow bedside table.",
+      "What if the table is fixed to the wall?",
+      "Share its width and the position of the lamp. A vertical card holder can fit where a long display would overhang.",
+    ],
+    "wedding-decoration": [
+      "At a Sholinganallur morning wedding, work back from the first ceremony. Leave a clear route from the dressing room to the stage.",
+      "Can the family check the stage before guests arrive?",
+      "Agree on a review time with the hall and nominate one relative to confirm the names, seating and flower placement.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

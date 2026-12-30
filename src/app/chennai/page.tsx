@@ -26,24 +26,19 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/chennai",
-  keywords: [
-    "Balloon Decoration in Chennai",
-    "Birthday Decoration Chennai",
-    "Anniversary Decoration Chennai",
-    "Baby Shower Decoration Chennai",
-    "Room Decoration Chennai",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/chennai#localbusiness`,
+  "@id": `${siteUrl}/chennai/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/chennai`,
+  url: `${siteUrl}/chennai/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: [{ "@type": "City", name: "Chennai" }],
 };

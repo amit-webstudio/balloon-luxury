@@ -689,9 +689,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "chennai": {
     "slug": "chennai",
     "name": "Chennai",
-    "title": "Balloon Decoration in Chennai | Morning & Evening",
-    "description": "Hosting an early function or party in Chennai? Plan home, wedding and office decor from Rs 1,999 with Event Wala Dost on 9602060414.",
-    "h1": "Balloon Decoration in Chennai for Morning Functions and Family Events",
+    "title": "Balloon Decoration in Chennai",
+    "description": "Plan balloon decoration in Chennai from Rs 1,999. Pick a flower and balloon display for a morning function, an evening birthday or a family meal.",
+    "h1": "Balloon Decoration in Chennai",
     "introduction": [
       "When breakfast is set for 8 am, close relatives usually start arriving by 7:30 am. Keep that earlier time in mind when booking balloon decoration in Chennai for a morning function. Count backwards from the first knock at the door, and save a few quiet minutes for family photos before the crowd builds. Most setups take 30-90 minutes. Before picking your design, confirm who holds the keys and how early the hall or house can open. Event Wala Dost covers events across Chennai. A quick chat about your morning timeline helps us choose colours that show up well in early light while keeping walkways clear for breakfast guests."
     ],
@@ -709,6 +709,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Easy payment split of 50% in advance and the rest after work is done"
     ],
     "faqs": [
+      {
+        "question": "Can I prepare for a morning function the previous evening?",
+        "answer": "Confirm overnight access and storage with the hall. Name boards and stands can be planned ahead, with fresh flowers scheduled closer to the function."
+      },
       {
         "question": "What if our hall only opens right when breakfast starts?",
         "answer": "Ask if early access is possible. If not, we can plan a separate corner that can be decorated once the room opens."
