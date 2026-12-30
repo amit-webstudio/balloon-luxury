@@ -26744,7 +26744,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Silver — ₹1,999: Half of this price is ₹999.50, paid in advance to hold the booking. The remaining ₹999.50 is due once the setup is complete.",
-          "Gold — ₹4,999: The 50% advance here comes to ₹1,999.50. You pay that amount to confirm and the other ₹1,999.50 after the work is finished.",
+          "Gold — ₹4,999: The 50% advance here comes to ₹2,499.50. You pay that amount to confirm and the other ₹2,499.50 after the work is finished.",
           "Luxury — ₹9,999+: At the starting price of ₹9,999, each half equals ₹4,999.50. If your agreed quote is higher than ₹9,999, work out the 50% advance from that final total."
         ]
       },
@@ -64533,7 +64533,7 @@ export const blogPosts: BlogPost[] = [
           "Luxury Rs 9,999+",
           "Price the street-facing outside view first. Then request the add-on cost for finishing the inside face neatly, including any second lettering set and post-Christmas removal.",
           "Confirm your final Hazratganj total before paying the 50% advance. Keep a 30-90 minute window clear for setup and check transport to Hazratganj when comparing estimates.",
-          "Half of the Gold package comes to Rs 1,999.50 before add-ons. If you add extra custom pieces for toy soldiers, verify your updated total and matching 50% advance before transferring payment."
+          "Half of the Gold package comes to Rs 2,499.50 before add-ons. If you add extra custom pieces for toy soldiers, verify your updated total and matching 50% advance before transferring payment."
         ]
       },
       {
