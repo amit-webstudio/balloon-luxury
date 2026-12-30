@@ -769,6 +769,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Ask a seated relative to check the sightline before adding flowers along the front.",
     ],
   },
+  "coimbatore": {
+    "birthday-decoration": [
+      "For a Peelamedu birthday, display a childhood hobby beside a photograph of the person enjoying it today.",
+      "Can we celebrate an age without number balloons?",
+      "Put their name above a favourite object and use the cake for the year if they prefer.",
+    ],
+    "anniversary-decoration": [
+      "In RS Puram, a row of home addresses can tell an anniversary story from the first flat to the family home.",
+      "What if we have no old house photos?",
+      "Use street names on little illustrated doors and add a memory inside each one.",
+    ],
+    "baby-shower-decoration": [
+      "A baby shower near Race Course can start a family time capsule with notes from each generation.",
+      "Can we seal the box during the party?",
+      "Put the lid and a ribbon beside the last card and invite the parents to close it together.",
+    ],
+    "car-decoration": [
+      "Turn a driving milestone into a parked car surprise with a road map and a key-shaped card.",
+      "Where does the map fit in a small boot?",
+      "Fold it to show the destination and hold it upright inside a shallow box.",
+    ],
+    "corporate-events": [
+      "For a Saravanampatti work anniversary, show the first prototype beside the current product.",
+      "Can we use a photo of a large machine?",
+      "Print a scaled picture on a stand and place the smaller original part in front.",
+    ],
+    "custom-theme-decoration": [
+      "A workshop theme can grow from a family collection of tools, with paper outlines marking each table.",
+      "Can children help make the outlines?",
+      "Give them printed shapes to colour and keep the real tools off the activity table.",
+    ],
+    "room-decoration": [
+      "For a Saibaba Colony room surprise, turn a bedside drawer into a box of small memories with one note on top.",
+      "Can I keep a fragile keepsake off the bed?",
+      "Put it in a padded box on a stable shelf and point to it with a card.",
+    ],
+    "wedding-decoration": [
+      "For a wedding welcome, display two short timelines that meet at the couple's first shared photograph.",
+      "How can both families contribute evenly?",
+      "Give each side the same number of frames and ask for captions of a similar length.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

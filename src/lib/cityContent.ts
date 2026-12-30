@@ -1102,9 +1102,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "coimbatore": {
     "slug": "coimbatore",
     "name": "Coimbatore",
-    "title": "Balloon Decoration in Coimbatore | Milestone Birthdays",
-    "description": "Celebrating a 60th birthday, anniversary or work milestone in Coimbatore? Event Wala Dost plans warm seating and photo decor from Rs 1,999.",
-    "h1": "Balloon Decoration in Coimbatore for 60th Birthdays & Milestones",
+    "title": "Balloon Decoration in Coimbatore",
+    "description": "Balloon Decoration in Coimbatore from Rs 1,999. Choose a milestone photo display or a family party backdrop. Plan the layout around the person you are celebrating.",
+    "areas": ["Peelamedu", "RS Puram", "Race Course", "Saibaba Colony", "Saravanampatti"],
+    "h1": "Balloon Decoration in Coimbatore",
     "introduction": [
       "Fitting sixty years of memories onto one wall is never easy. Instead of pinning up a hundred tiny photos that nobody can see from their chair, pick three things that make everyone smile. An old school report, a picture from a first job, or the handwritten recipe everyone still asks Amma for on Sundays can say so much more. When you plan balloon decoration in Coimbatore for a big birthday milestone, tell us a few of those personal stories. Event Wala Dost serves families across the city. We will help you decide what goes behind the cake and what can sit on a side table for guests to browse over coffee, leaving space for a recent photo with the grandkids too."
     ],
@@ -1122,6 +1123,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Dedicated table space for photos and keepsakes"
     ],
     "faqs": [
+      {
+        "question": "How many personal objects should I bring?",
+        "answer": "Choose one recognisable item per milestone and leave enough space to read its label."
+      },
       {
         "question": "What if Amma does not want a big fuss about her age?",
         "answer": "Skip the number and use her name along with colours from her favourite flowers instead."
