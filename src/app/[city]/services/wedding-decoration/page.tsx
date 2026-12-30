@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import WeddingDecorationPage from "../../../../components/services/WeddingDecorationPage";
+import CityServiceSchema from "../../../../components/services/CityServiceSchema";
 import {
   createPageMetadata,
   getSupportedCityName,
@@ -50,6 +51,17 @@ export default async function Page({
   params: Promise<{ city: string }>;
 }) {
   const { city } = await params;
+  const cityName = formatCityName(city);
 
-  return <WeddingDecorationPage cityName={formatCityName(city)} />;
+  return (
+    <>
+      <CityServiceSchema
+        citySlug={city}
+        cityName={cityName}
+        serviceSlug="wedding-decoration"
+        fallbackDescription={`Book wedding decoration in ${cityName} for haldi, mehendi, engagement and wedding celebrations with stage, entrance and backdrop styling.`}
+      />
+      <WeddingDecorationPage cityName={cityName} />
+    </>
+  );
 }

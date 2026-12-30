@@ -215,8 +215,8 @@ const featured = [
   "Sector 128",
   "Noida-Greater Noida Expressway"
 ];
-const areas = [...new Set([...featured, ...noidaAreaGroups.flatMap((group) => group.areas)])];
+export const noidaAreas = [...new Set([...featured, ...noidaAreaGroups.flatMap((group) => group.areas)])];
 
 export default function NoidaAreas() {
-  return <AreaList city="Noida" areas={areas} />;
+  return <AreaList city="Noida" areas={noidaAreas} />;
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BirthdayDecorationPage from "../../../../components/services/BirthdayDecorationPage";
+import CityServiceSchema from "../../../../components/services/CityServiceSchema";
 import {
   createPageMetadata,
   getSupportedCityName,
@@ -47,6 +48,17 @@ export default async function Page({
   params: Promise<{ city: string }>;
 }) {
   const { city } = await params;
+  const cityName = formatCityName(city);
 
-  return <BirthdayDecorationPage cityName={formatCityName(city)} />;
+  return (
+    <>
+      <CityServiceSchema
+        citySlug={city}
+        cityName={cityName}
+        serviceSlug="birthday-decoration"
+        fallbackDescription={`Book birthday decoration in ${cityName} for kids' parties, first birthdays, home celebrations and venue setups with balloons, backdrops and custom theme styling.`}
+      />
+      <BirthdayDecorationPage cityName={cityName} />
+    </>
+  );
 }

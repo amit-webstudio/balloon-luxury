@@ -66,8 +66,8 @@ const featured = [
   "Hauz Khas",
   "Mayur Vihar"
 ];
-const areas = [...new Set([...featured, ...delhiAreaGroups.flatMap((group) => group.areas)])];
+export const delhiNcrAreas = [...new Set([...featured, ...delhiAreaGroups.flatMap((group) => group.areas)])];
 
 export default function DelhiAreas() {
-  return <AreaList city="Delhi NCR" areas={areas} />;
+  return <AreaList city="Delhi NCR" areas={delhiNcrAreas} />;
 }

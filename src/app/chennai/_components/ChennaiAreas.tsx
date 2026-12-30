@@ -91,8 +91,8 @@ const featured = [
   "Anna Salai",
   "Besant Nagar"
 ];
-const areas = [...new Set([...featured, ...chennaiAreaGroups.flatMap((group) => group.areas)])];
+export const chennaiAreas = [...new Set([...featured, ...chennaiAreaGroups.flatMap((group) => group.areas)])];
 
 export default function ChennaiAreas() {
-  return <AreaList city="Chennai" areas={areas} />;
+  return <AreaList city="Chennai" areas={chennaiAreas} />;
 }

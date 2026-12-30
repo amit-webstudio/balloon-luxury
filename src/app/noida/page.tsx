@@ -12,6 +12,7 @@ import {
   siteName,
   siteUrl,
 } from "../../lib/seo";
+import { noidaAreas } from "./_components/NoidaAreas";
 
 const Services = dynamic(() => import("../../components/home/Services"));
 const Gallery = dynamic(() => import("../../components/home/Gallery"));
@@ -40,7 +41,12 @@ const localBusinessSchema = {
   priceRange: businessConfig.priceRange,
   openingHours: businessConfig.openingHours,
   description: content.description,
-  areaServed: [{ "@type": "City", name: "Noida" }],
+  areaServed: [
+    { "@type": "City", name: "Noida" },
+    ...noidaAreas
+      .filter((area) => area.toLowerCase() !== "noida")
+      .map((area) => ({ "@type": "Place", name: area })),
+  ],
 };
 
 export default function NoidaPage() {

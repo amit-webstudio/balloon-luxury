@@ -107,8 +107,8 @@ const featured = [
   "Lake Palace Road",
   "Shobhagpura"
 ];
-const areas = [...new Set([...featured, ...udaipurAreaGroups.flatMap((group) => group.areas)])];
+export const udaipurAreas = [...new Set([...featured, ...udaipurAreaGroups.flatMap((group) => group.areas)])];
 
 export default function UdaipurAreas() {
-  return <AreaList city="Udaipur" areas={areas} />;
+  return <AreaList city="Udaipur" areas={udaipurAreas} />;
 }

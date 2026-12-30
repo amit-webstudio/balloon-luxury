@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import CorporateEventsPage from "../../../../components/services/CorporateEventsPage";
+import CityServiceSchema from "../../../../components/services/CityServiceSchema";
 import {
   createPageMetadata,
   getSupportedCityName,
@@ -50,6 +51,17 @@ export default async function Page({
   params: Promise<{ city: string }>;
 }) {
   const { city } = await params;
+  const cityName = formatCityName(city);
 
-  return <CorporateEventsPage cityName={formatCityName(city)} />;
+  return (
+    <>
+      <CityServiceSchema
+        citySlug={city}
+        cityName={cityName}
+        serviceSlug="corporate-events"
+        fallbackDescription={`Book corporate event decoration in ${cityName} for office celebrations, brand events, conferences and product launches with elegant styling.`}
+      />
+      <CorporateEventsPage cityName={cityName} />
+    </>
+  );
 }

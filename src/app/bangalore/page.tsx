@@ -12,6 +12,7 @@ import {
   siteName,
   siteUrl,
 } from "../../lib/seo";
+import { bangaloreAreas } from "./_components/BangaloreAreas";
 
 const Services = dynamic(() => import("../../components/home/Services"));
 const Gallery = dynamic(() => import("../../components/home/Gallery"));
@@ -40,7 +41,12 @@ const localBusinessSchema = {
   priceRange: businessConfig.priceRange,
   openingHours: businessConfig.openingHours,
   description: content.description,
-  areaServed: [{ "@type": "City", name: "Bangalore" }],
+  areaServed: [
+    { "@type": "City", name: "Bangalore" },
+    ...bangaloreAreas
+      .filter((area) => area.toLowerCase() !== "bangalore")
+      .map((area) => ({ "@type": "Place", name: area })),
+  ],
 };
 
 export default function BangalorePage() {

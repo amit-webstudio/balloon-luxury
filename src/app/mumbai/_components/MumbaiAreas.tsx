@@ -147,8 +147,8 @@ const featured = [
   "Thane",
   "Navi Mumbai"
 ];
-const areas = [...new Set([...featured, ...mumbaiAreaGroups.flatMap((group) => group.areas)])];
+export const mumbaiAreas = [...new Set([...featured, ...mumbaiAreaGroups.flatMap((group) => group.areas)])];
 
 export default function MumbaiAreas() {
-  return <AreaList city="Mumbai" areas={areas} />;
+  return <AreaList city="Mumbai" areas={mumbaiAreas} />;
 }

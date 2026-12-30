@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import RoomDecorationPage from "../../../../components/services/RoomDecorationPage";
+import CityServiceSchema from "../../../../components/services/CityServiceSchema";
 import {
   createPageMetadata,
   getSupportedCityName,
@@ -50,6 +51,17 @@ export default async function Page({
   params: Promise<{ city: string }>;
 }) {
   const { city } = await params;
+  const cityName = formatCityName(city);
 
-  return <RoomDecorationPage cityName={formatCityName(city)} />;
+  return (
+    <>
+      <CityServiceSchema
+        citySlug={city}
+        cityName={cityName}
+        serviceSlug="room-decoration"
+        fallbackDescription={`Book room decoration in ${cityName} for birthdays, anniversaries, proposals and romantic surprises with balloon, flower and light styling.`}
+      />
+      <RoomDecorationPage cityName={cityName} />
+    </>
+  );
 }

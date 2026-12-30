@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import CustomThemeDecorationPage from "../../../../components/services/CustomThemeDecorationPage";
+import CityServiceSchema from "../../../../components/services/CityServiceSchema";
 import {
   createPageMetadata,
   getSupportedCityName,
@@ -50,6 +51,17 @@ export default async function Page({
   params: Promise<{ city: string }>;
 }) {
   const { city } = await params;
+  const cityName = formatCityName(city);
 
-  return <CustomThemeDecorationPage cityName={formatCityName(city)} />;
+  return (
+    <>
+      <CityServiceSchema
+        citySlug={city}
+        cityName={cityName}
+        serviceSlug="custom-theme-decoration"
+        fallbackDescription={`Book custom theme decoration in ${cityName} for weddings, birthdays and corporate events with personalised stages, backdrops and venue styling.`}
+      />
+      <CustomThemeDecorationPage cityName={cityName} />
+    </>
+  );
 }

@@ -12,6 +12,7 @@ import {
   siteName,
   siteUrl,
 } from "../../lib/seo";
+import { puneAreas } from "./_components/PuneAreas";
 
 const Services = dynamic(() => import("../../components/home/Services"));
 const Gallery = dynamic(() => import("../../components/home/Gallery"));
@@ -40,7 +41,12 @@ const localBusinessSchema = {
   priceRange: businessConfig.priceRange,
   openingHours: businessConfig.openingHours,
   description: content.description,
-  areaServed: [{ "@type": "City", name: "Pune" }],
+  areaServed: [
+    { "@type": "City", name: "Pune" },
+    ...puneAreas
+      .filter((area) => area.toLowerCase() !== "pune")
+      .map((area) => ({ "@type": "Place", name: area })),
+  ],
 };
 
 export default function PunePage() {

@@ -12,6 +12,7 @@ import {
   siteName,
   siteUrl,
 } from "../../lib/seo";
+import { gurgaonAreas } from "./_components/GurgaonAreas";
 
 const Services = dynamic(() => import("../../components/home/Services"));
 const Gallery = dynamic(() => import("../../components/home/Gallery"));
@@ -40,7 +41,12 @@ const localBusinessSchema = {
   priceRange: businessConfig.priceRange,
   openingHours: businessConfig.openingHours,
   description: content.description,
-  areaServed: [{ "@type": "City", name: "Gurgaon" }],
+  areaServed: [
+    { "@type": "City", name: "Gurgaon" },
+    ...gurgaonAreas
+      .filter((area) => area.toLowerCase() !== "gurgaon")
+      .map((area) => ({ "@type": "Place", name: area })),
+  ],
 };
 
 export default function GurgaonPage() {

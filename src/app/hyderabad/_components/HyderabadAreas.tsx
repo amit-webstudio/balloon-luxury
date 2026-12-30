@@ -165,8 +165,8 @@ const featured = [
   "Manikonda"
 ];
 const allAreas = hyderabadAreaGroups.flatMap((group) => group.areas);
-const areas = [...new Set([...featured, ...allAreas])];
+export const hyderabadAreas = [...new Set([...featured, ...allAreas])];
 
 export default function HyderabadAreas() {
-  return <AreaList city="Hyderabad" areas={areas} />;
+  return <AreaList city="Hyderabad" areas={hyderabadAreas} />;
 }

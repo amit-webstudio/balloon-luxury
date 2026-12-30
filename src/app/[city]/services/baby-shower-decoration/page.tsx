@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BabyShowerDecorationPage from "../../../../components/services/BabyShowerDecorationPage";
+import CityServiceSchema from "../../../../components/services/CityServiceSchema";
 import {
   createPageMetadata,
   getSupportedCityName,
@@ -49,6 +50,17 @@ export default async function Page({
   params: Promise<{ city: string }>;
 }) {
   const { city } = await params;
+  const cityName = formatCityName(city);
 
-  return <BabyShowerDecorationPage cityName={formatCityName(city)} />;
+  return (
+    <>
+      <CityServiceSchema
+        citySlug={city}
+        cityName={cityName}
+        serviceSlug="baby-shower-decoration"
+        fallbackDescription={`Book baby shower decoration in ${cityName} for welcome baby celebrations, naming ceremonies and soft pastel themes with customised balloon backdrops and decor.`}
+      />
+      <BabyShowerDecorationPage cityName={cityName} />
+    </>
+  );
 }

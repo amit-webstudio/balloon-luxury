@@ -110,8 +110,8 @@ const featured = [
   "Rajarhat",
   "Gariahat"
 ];
-const areas = [...new Set([...featured, ...kolkataAreaGroups.flatMap((group) => group.areas)])];
+export const kolkataAreas = [...new Set([...featured, ...kolkataAreaGroups.flatMap((group) => group.areas)])];
 
 export default function KolkataAreas() {
-  return <AreaList city="Kolkata" areas={areas} />;
+  return <AreaList city="Kolkata" areas={kolkataAreas} />;
 }

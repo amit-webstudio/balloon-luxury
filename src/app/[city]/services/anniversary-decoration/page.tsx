@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import AnniversaryDecorationPage from "../../../../components/services/AnniversaryDecorationPage";
+import CityServiceSchema from "../../../../components/services/CityServiceSchema";
 import {
   createPageMetadata,
   getSupportedCityName,
@@ -47,6 +48,17 @@ export default async function Page({
   params: Promise<{ city: string }>;
 }) {
   const { city } = await params;
+  const cityName = formatCityName(city);
 
-  return <AnniversaryDecorationPage cityName={formatCityName(city)} />;
+  return (
+    <>
+      <CityServiceSchema
+        citySlug={city}
+        cityName={cityName}
+        serviceSlug="anniversary-decoration"
+        fallbackDescription={`Book anniversary decoration in ${cityName} for romantic room setups, hotel surprises, proposals and couple celebrations with balloons, flowers, candles and light styling.`}
+      />
+      <AnniversaryDecorationPage cityName={cityName} />
+    </>
+  );
 }

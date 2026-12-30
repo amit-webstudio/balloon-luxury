@@ -168,8 +168,8 @@ const featured = [
   "Bellandur"
 ];
 const allAreas = bangaloreAreaGroups.flatMap((group) => group.areas);
-const areas = [...new Set([...featured, ...allAreas])];
+export const bangaloreAreas = [...new Set([...featured, ...allAreas])];
 
 export default function BangaloreAreas() {
-  return <AreaList city="Bangalore" areas={areas} />;
+  return <AreaList city="Bangalore" areas={bangaloreAreas} />;
 }

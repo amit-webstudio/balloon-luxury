@@ -154,8 +154,8 @@ const featured = [
   "Viman Nagar"
 ];
 const allAreas = puneAreaGroups.flatMap((group) => group.areas);
-const areas = [...new Set([...featured, ...allAreas])];
+export const puneAreas = [...new Set([...featured, ...allAreas])];
 
 export default function PuneAreas() {
-  return <AreaList city="Pune" areas={areas} />;
+  return <AreaList city="Pune" areas={puneAreas} />;
 }

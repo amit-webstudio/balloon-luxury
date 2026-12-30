@@ -177,8 +177,8 @@ const featured = [
   "Udyog Vihar",
   "Manesar"
 ];
-const areas = [...new Set([...featured, ...gurgaonAreaGroups.flatMap((group) => group.areas)])];
+export const gurgaonAreas = [...new Set([...featured, ...gurgaonAreaGroups.flatMap((group) => group.areas)])];
 
 export default function GurgaonAreas() {
-  return <AreaList city="Gurgaon" areas={areas} />;
+  return <AreaList city="Gurgaon" areas={gurgaonAreas} />;
 }
