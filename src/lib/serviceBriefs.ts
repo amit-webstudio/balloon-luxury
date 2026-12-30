@@ -475,6 +475,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Ask for a photo from the first row. Move a portion of the flowers to the side pillars if the front edge blocks the view.",
     ],
   },
+  "udaipur": {
+    "birthday-decoration": [
+      "For a Hiran Magri birthday, give visiting cousins a place to pin a picture from their journey. The board can grow as each family arrives.",
+      "How can we include children who arrive after cake time?",
+      "Leave labelled spaces on the board and keep a few blank cards beside it for late arrivals.",
+    ],
+    "anniversary-decoration": [
+      "On Lake Palace Road, a pair of chairs beside a window can make a lovely setting for an anniversary toast. Keep the flowers below eye level.",
+      "Can the hotel arrange the toast while we are out?",
+      "Confirm room entry and food service separately with the hotel. Share the return time so glasses arrive after the flowers.",
+    ],
+    "baby-shower-decoration": [
+      "In a Fatehpura courtyard, use the covered section for family blessings. A light fabric backdrop behind the seated parents softens the stone wall.",
+      "Where should we put the keepsake book?",
+      "Choose a desk in the shade beside the family seating. Leave space for a guest to sit while writing.",
+    ],
+    "car-decoration": [
+      "A welcome at a Sukher hotel can begin beside a parked car. Keep the flowers in a portable basket so they can travel up to the room.",
+      "Can the driver collect the display before our guests arrive?",
+      "Confirm the handover point and vehicle description with the driver. Allow time to position the basket after parking.",
+    ],
+    "corporate-events": [
+      "For a Bhuwana team retreat, a welcome board can show the day plan alongside the company name. Place it where delegates pick up their keys.",
+      "Can the schedule change on the second day?",
+      "Use a printed insert behind a clear cover. Leave the next sheet with the coordinator for the morning swap.",
+    ],
+    "custom-theme-decoration": [
+      "For a Saheli Nagar celebration, take a colour from a family textile and echo it on the table runners. One patterned panel can frame the portraits.",
+      "Can we use an heirloom fabric in the theme?",
+      "Share a close-up of the pattern. We can match a few colours while the original stays safely packed away.",
+    ],
+    "room-decoration": [
+      "At a Shobhagpura stay, a small collection of travel photos can lead from the writing desk to a surprise note by the bed.",
+      "What if we get a room upgrade on arrival?",
+      "Tell us which pieces of furniture are available after check-in. Loose frames can move from a desk to a console.",
+    ],
+    "wedding-decoration": [
+      "For a Pratap Nagar wedding with outstation guests, put the event order beside the welcome flowers. A second copy can travel with each family.",
+      "How do we handle two ceremonies at different venues?",
+      "Label each event with the venue, gathering point and departure time. Check the final wording with the transport coordinator.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

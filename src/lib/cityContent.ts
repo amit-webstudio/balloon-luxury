@@ -522,9 +522,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "udaipur": {
     "slug": "udaipur",
     "name": "Udaipur",
-    "title": "Balloon Decoration in Udaipur | Weddings & Rooms",
-    "description": "Travelling to Udaipur for an anniversary or planning a wedding? Book room, car and party decor with Event Wala Dost on 9602060414.",
-    "h1": "Balloon Decoration in Udaipur for Couples, Families and Visiting Guests",
+    "title": "Balloon Decoration in Udaipur",
+    "description": "Plan balloon decoration in Udaipur from Rs 1,999 for a hotel surprise, family party or wedding. Share your arrival time and venue access details.",
+    "h1": "Balloon Decoration in Udaipur",
     "introduction": [
       "You have booked a lovely room in Udaipur for your anniversary and kept dinner a total secret. Now there is just one puzzle left: how do you get the room decorated when both of you check in together? Start by asking the hotel staff who can let decorators in and what time the room will be open. Many couples find it easier to have the room set up while they are out at dinner. If you are planning balloon decoration in Udaipur from another city, share the hotel's rules with Event Wala Dost before picking your layout. We work across Udaipur for hotel stays as well as local family homes. Sorting out room entry early saves a lot of rushed phone calls on the big day."
     ],
@@ -542,6 +542,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Straightforward terms with 50% in advance and the rest after completion"
     ],
     "faqs": [
+      {
+        "question": "Can I coordinate a party from another city?",
+        "answer": "Ask the venue for a contact who can confirm the room layout. Send the date, guest arrival time and a short video so the plan can be agreed before you travel."
+      },
       {
         "question": "Can decorators set up a hotel room before check-in?",
         "answer": "That depends on the hotel. Check with the front desk and get their okay before planning around an empty room."

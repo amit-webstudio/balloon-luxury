@@ -26,24 +26,19 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/udaipur",
-  keywords: [
-    "Balloon Decoration in Udaipur",
-    "Birthday Decoration Udaipur",
-    "Anniversary Decoration Udaipur",
-    "Baby Shower Decoration Udaipur",
-    "Room Decoration Udaipur",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/udaipur#localbusiness`,
+  "@id": `${siteUrl}/udaipur/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/udaipur`,
+  url: `${siteUrl}/udaipur/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: [{ "@type": "City", name: "Udaipur" }],
 };
