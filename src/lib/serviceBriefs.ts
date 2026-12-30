@@ -895,6 +895,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Head each list with the couple's names and use the same table numbers as the hall.",
     ],
   },
+  "faridabad": {
+    "birthday-decoration": [
+      "In Greenfield Colony, put the birthday welcome just inside the gate so the child can greet friends on the porch.",
+      "Can we use the gate for a group picture?",
+      "Check that everyone fits on the property side before marking where to stand.",
+    ],
+    "anniversary-decoration": [
+      "An anniversary in Sector 15 can start with a replica of the couple's first doorstep sign.",
+      "What if the original plaque is gone?",
+      "Sketch the lettering from memory and share an old envelope for the spelling.",
+    ],
+    "baby-shower-decoration": [
+      "For a shower in Sector 86, make the welcome table a place to leave a wish and collect a small flower.",
+      "How do we keep the line moving?",
+      "Keep blank cards at the seats as well so guests can write during the meal.",
+    ],
+    "car-decoration": [
+      "At a showroom handover, position a removable bow for the first picture beside the parked vehicle.",
+      "Who removes the handover bow?",
+      "Nominate a showroom contact to clear every piece before the car moves.",
+    ],
+    "corporate-events": [
+      "For a Sector 81 opening, measure the clear strip below the shop name before choosing balloon sizes.",
+      "Can the shutter close after the event?",
+      "Fit the frame outside the shutter track and arrange collection before closing.",
+    ],
+    "custom-theme-decoration": [
+      "A miniature market in NIT Faridabad can give each snack station a hand-lettered shopfront.",
+      "Can a guest run a pretend stall?",
+      "Set up one empty counter with paper tokens and let children take turns with a host.",
+    ],
+    "room-decoration": [
+      "For a home surprise, put the greeting on the inside wall opposite the door where it appears as the door opens.",
+      "Can the greeting stay hidden from the hall?",
+      "Check the view through a partly open door before fixing the panel.",
+    ],
+    "wedding-decoration": [
+      "A wedding entrance can echo the couple's initials on separate side columns without narrowing the gate.",
+      "How do we allow for a wide procession?",
+      "Confirm the widest entry with the organiser and mark the free span between the columns.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

@@ -1276,9 +1276,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "faridabad": {
     "slug": "faridabad",
     "name": "Faridabad",
-    "title": "Balloon Decoration in Faridabad | Shop & Office Openings",
-    "description": "Launching a new shop or office in Faridabad? Plan entrance decor, opening photos and family celebrations with Event Wala Dost from Rs 1,999.",
-    "h1": "Balloon Decoration in Faridabad for New Openings & Launches",
+    "title": "Balloon Decoration in Faridabad",
+    "description": "Balloon Decoration in Faridabad from Rs 1,999. Plan a shop opening, office milestone or home party with clear entrances and signs visible in photographs.",
+    "areas": ["Greenfield Colony", "Sector 15", "NIT Faridabad", "Sector 86", "Sector 81"],
+    "h1": "Balloon Decoration in Faridabad",
     "introduction": [
       "Fresh paint is drying, the new signboard is still covered, and boxes of sweets are stacked neatly behind the counter. Opening day is almost here. Before the first customer walks through the door, you will want a clear photo with everyone who helped build the place. Step outside across the street and check if the signboard fits in the frame above the group standing at the entrance. That quick check is the best place to start when planning balloon decoration in Faridabad for a launch. Event Wala Dost serves workplaces and homes across the city. If your family is doing a short morning prayer before opening, tell us how much room they need at the door and when the shutters go up."
     ],
@@ -1296,6 +1297,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "One easy contact for both office and home events"
     ],
     "faqs": [
+      {
+        "question": "What should the first venue photo include?",
+        "answer": "Step back until the signboard, door frame and approach are in one picture."
+      },
       {
         "question": "Can we place balloons near a rolling shutter?",
         "answer": "Yes, just check the full path where the shutter rolls up and down so nothing gets caught."
