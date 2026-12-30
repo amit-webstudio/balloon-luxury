@@ -727,6 +727,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Request a lighting check at the rehearsal using the exact settings planned for portraits.",
     ],
   },
+  "bhubaneswar": {
+    "birthday-decoration": [
+      "In Patia, a birthday blessing can take place on a floor mat before the cake comes out.",
+      "Can the name be read from floor level?",
+      "Place it lower on a side panel and check from the seated position of the youngest guest.",
+    ],
+    "anniversary-decoration": [
+      "For a Saheed Nagar anniversary, place a family photograph above a small table of handwritten wishes.",
+      "How can grandparents read the notes easily?",
+      "Use dark writing on plain cards and leave a seat with good light beside the table.",
+    ],
+    "baby-shower-decoration": [
+      "A Nayapalli baby shower can keep ceremonial gifts within reach while leaving the main seat open for portraits.",
+      "Which gifts should go on display?",
+      "Ask the family which items are presented first and arrange only those on the front tray.",
+    ],
+    "car-decoration": [
+      "At a family send-off, frame the parked car with two flower baskets that can return indoors after the pictures.",
+      "Can we keep the doorstep clear?",
+      "Set both baskets on the driveway side and leave the full door swing free.",
+    ],
+    "corporate-events": [
+      "In Jaydev Vihar, a ribbon opening can follow a brief address from the founder. Leave space beside the sign for a microphone.",
+      "Can we change the order on the day?",
+      "Use a separate ribbon stand so the entrance can open before or after the speech.",
+    ],
+    "custom-theme-decoration": [
+      "A hand-painted invitation can guide a celebration in Chandrasekharpur. Repeat a narrow border on the photo frame.",
+      "Can the family artist supply the design?",
+      "Ask for a scan of the border with a ruler beside it so the printed scale feels familiar.",
+    ],
+    "room-decoration": [
+      "Make a guest bedroom ready for visiting relatives with a welcome card and small flowers on the dresser.",
+      "Where should personal gifts go?",
+      "Place a labelled basket inside the room so guests can open it after settling in.",
+    ],
+    "wedding-decoration": [
+      "Set the wedding seats and ritual table before marking the floral boundary. Leave an open side for family members to join.",
+      "Can we keep a clear view from the floor?",
+      "Ask a seated relative to check the sightline before adding flowers along the front.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

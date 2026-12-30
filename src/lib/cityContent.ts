@@ -1044,9 +1044,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "bhubaneswar": {
     "slug": "bhubaneswar",
     "name": "Bhubaneswar",
-    "title": "Balloon Decoration in Bhubaneswar | Family Ceremonies",
-    "description": "Planning a family ceremony, baby shower or birthday in Bhubaneswar? Event Wala Dost plans decor around seating and customs. Packages from Rs 1,999.",
-    "h1": "Balloon Decoration in Bhubaneswar for Family Traditions",
+    "title": "Balloon Decoration in Bhubaneswar",
+    "description": "Balloon Decoration in Bhubaneswar from Rs 1,999. Plan a home ceremony or reception around family seating, ritual items and the time your venue opens.",
+    "areas": ["Patia", "Saheed Nagar", "Chandrasekharpur", "Nayapalli", "Jaydev Vihar"],
+    "h1": "Balloon Decoration in Bhubaneswar",
     "introduction": [
       "When elders in the house ask which way the chairs will face, listen to them before picking balloon colours. They may be keeping space clear for a blessing ritual or planning where the family will place gifts and trays. For balloon decoration in Bhubaneswar during traditional functions, we always start with those practical details first. Colours are easy to choose once we know who sits where and what needs to move during the event. Event Wala Dost serves homes and venues all over the city. If the same room is hosting a formal morning ceremony and a casual family lunch later, tell us how the setup changes in between. Often shifting just one row of chairs is enough."
     ],
@@ -1064,6 +1065,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Morning ceremonies and lunch setups planned together"
     ],
     "faqs": [
+      {
+        "question": "What details should we settle with the family first?",
+        "answer": "Mark the place for the ceremony and who needs to sit nearby before choosing where the frame goes."
+      },
       {
         "question": "Can we keep the centre of the floor completely open for rituals?",
         "answer": "Yes. We can plan the balloons along the side walls or behind the main seats instead."
