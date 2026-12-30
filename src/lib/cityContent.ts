@@ -2552,9 +2552,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "solapur": {
     "slug": "solapur",
     "name": "Solapur",
-    "title": "Balloon Decoration in Solapur | Living Room Decor",
-    "description": "Plan a warm home party in Solapur using colours from your favourite woven cover. Contact Event Wala Dost on 9602060414 for birthday and family decor.",
-    "h1": "Balloon Decoration in Solapur for a Cosy Living Room Celebration",
+    "title": "Balloon Decoration in Solapur",
+    "description": "Balloon Decoration in Solapur from Rs 1,999. Use the colours of your curtains, cushions or favourite fabric to plan a living room party with space for guests.",
+    "areas": ["Hotgi Road", "Jule Solapur", "Vijapur Road", "Saat Rasta", "Railway Lines"],
+    "h1": "Balloon Decoration in Solapur",
     "introduction": [
       "Before folding away the bright Solapur chaddar spread over your divan, try turning it so the woven border shows cleanly. Add a couple of neat cushions, pull a small cake table beside it, and your living room is already halfway ready for a celebration. Often, a single lively balloon arrangement above the divan is all it takes to pull the whole space together. For balloon decoration in Solapur at home, Event Wala Dost works with the furniture you already own and the number of relatives you plan to fit into the family photo. We cover the entire city. Send us a photo of your room on a regular day, along with any extra folding chairs you bring out for guests."
     ],
@@ -2572,6 +2573,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Straightforward package options explained upfront"
     ],
     "faqs": [
+      {
+        "question": "Can the sofa stay against the feature wall?",
+        "answer": "Measure the clear space above the sofa back and send a photo with someone seated there."
+      },
       {
         "question": "What if our room has two different patterned covers?",
         "answer": "Pick one shade that appears in both fabrics and use that as the main balloon colour."

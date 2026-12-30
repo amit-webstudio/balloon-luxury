@@ -1819,6 +1819,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Repeat the table colour on a printed family card handed out at reception.",
     ],
   },
+  "solapur": {
+    "birthday-decoration": [
+      "At a Hotgi Road birthday, repeat the cushion colours in a row of flags over the main sofa.",
+      "Can we hang a long birthday name above the sofa?",
+      "Divide the name and greeting into two lines so both can be read from the door.",
+    ],
+    "anniversary-decoration": [
+      "For a Jule Solapur anniversary, let a favourite bedspread inspire a small fabric frame around the wedding portrait.",
+      "Will two patterns compete in the photograph?",
+      "Put a solid mat between the portrait and patterned edge to give the faces space.",
+    ],
+    "baby-shower-decoration": [
+      "A Vijapur Road shower can use soft cushions on a wooden bench and a basket of cloth flowers beside the seat.",
+      "Can relatives bring handmade cushions?",
+      "Share the sizes and put them on the bench together before choosing the remaining fabric.",
+    ],
+    "car-decoration": [
+      "A folded quilt in the parked boot can carry a collection of gifts for a family visit.",
+      "How can I show the quilt pattern behind the gifts?",
+      "Fold one edge over a firm backing panel and keep the boxes below the border.",
+    ],
+    "corporate-events": [
+      "A Railway Lines showroom can introduce a new collection through numbered fabric panels paired with product cards.",
+      "How do we keep a swatch available for customers?",
+      "Hang a separate sample ring beside the panel so the main display stays in order.",
+    ],
+    "custom-theme-decoration": [
+      "For a Saat Rasta craft theme, use scraps of favourite colours for a family patchwork board.",
+      "Can guests attach squares as they arrive?",
+      "Prepare a marked grid with reusable tabs and a tray for each fabric colour.",
+    ],
+    "room-decoration": [
+      "A bedroom surprise can repeat the colour of a blanket in a short run of photographs above the reading chair.",
+      "Can we use the window recess for the pictures?",
+      "Check the depth with the curtains open and choose frames that stand securely inside it.",
+    ],
+    "wedding-decoration": [
+      "Use the border of a family sari as inspiration for the wedding welcome panels and chair ties.",
+      "How do we choose the right border width?",
+      "Hold two paper strips against the chair back and compare them from the aisle.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
