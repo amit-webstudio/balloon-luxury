@@ -979,6 +979,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Print the room details on a separate card and replace it when the venue changes.",
     ],
   },
+  "goa": {
+    "birthday-decoration": [
+      "A Candolim holiday birthday can start with a breakfast tray and a garland over the dining nook.",
+      "How can we time it around a boat trip?",
+      "Confirm the pickup hour and leave breakfast clear of the departure window.",
+    ],
+    "anniversary-decoration": [
+      "For a Panjim anniversary, turn a holiday itinerary into place cards for two at dinner.",
+      "Can each card carry a different memory?",
+      "Send a line about each trip and choose one picture for the shared centre frame.",
+    ],
+    "baby-shower-decoration": [
+      "A family shower in Margao can include guests flying home with only hand luggage.",
+      "Which favours pack flat?",
+      "Choose printed wishes or small photo sleeves and send bulky gifts directly to the parents.",
+    ],
+    "car-decoration": [
+      "For a hire car surprise in Calangute, use a removable gift crate and leave the vehicle finish untouched.",
+      "Do I need the owner's consent?",
+      "Confirm what is allowed before adding anything and keep the crate separate from the vehicle.",
+    ],
+    "corporate-events": [
+      "At a Mapusa offsite, use a portable welcome frame that moves from check-in to the final team picture.",
+      "How can we include the retreat schedule?",
+      "Put a printed agenda in a clip frame beside registration and remove it for photos.",
+    ],
+    "custom-theme-decoration": [
+      "A postcard party can pair each guest with a beach memory drawn in their own handwriting.",
+      "Can the postcards double as a guest book?",
+      "Number the backs and collect them in an album before everyone leaves.",
+    ],
+    "room-decoration": [
+      "For a rented room, set a freestanding photo ladder beside the luggage bench and leave painted walls clear.",
+      "What if the host forbids balloons?",
+      "Ask about a paper and flower arrangement before finalising the materials.",
+    ],
+    "wedding-decoration": [
+      "Plan the wedding welcome indoors if the sea breeze reaches the guest tables. Use the outdoor view for portraits.",
+      "Can the couple still have an outdoor entrance?",
+      "Keep a clear walking route outside and place the signed welcome point just inside.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

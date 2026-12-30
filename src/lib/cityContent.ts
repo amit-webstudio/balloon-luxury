@@ -1392,9 +1392,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "goa": {
     "slug": "goa",
     "name": "Goa",
-    "title": "Balloon Decoration in Goa | Villa & Holiday Surprises",
-    "description": "Celebrating a birthday or anniversary on holiday in Goa? Arrange villa or stay decor with Event Wala Dost. Check host rules and book from Rs 1,999.",
-    "h1": "Balloon Decoration in Goa for Holiday Trips with Friends",
+    "title": "Balloon Decoration in Goa",
+    "description": "Balloon Decoration in Goa from Rs 1,999. Check villa access, quiet hours and indoor options for a holiday birthday, engagement or dinner surprise.",
+    "areas": ["Candolim", "Panjim", "Calangute", "Margao", "Mapusa"],
+    "h1": "Balloon Decoration in Goa",
     "introduction": [
       "Getting eight friends to agree on the same travel dates is usually the hardest part. Next comes keeping the birthday friend away from the villa for an hour without making them suspicious. Send them out for a relaxed lunch with the friend who is best at keeping a secret, while one person stays back to open the door for our team. For balloon decoration in Goa at a rented villa or hotel stay, Event Wala Dost first checks what the property host allows and when we can enter. We take bookings across Goa. Also check which spaces are shared, especially if other guests walk through the lounge or use the pool area."
     ],
@@ -1412,6 +1413,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Neat layouts for both private rooms and shared lounges"
     ],
     "faqs": [
+      {
+        "question": "How can I plan before seeing our villa?",
+        "answer": "Ask the host for current pictures of the living space and a list of decoration restrictions."
+      },
       {
         "question": "Can we decorate a rented holiday villa?",
         "answer": "Yes, as long as you get clear permission from the villa owner or caretaker for that room first."
