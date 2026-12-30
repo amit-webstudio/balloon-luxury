@@ -26,24 +26,19 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/delhi-ncr",
-  keywords: [
-    "Balloon Decoration in Delhi NCR",
-    "Birthday Decoration Delhi NCR",
-    "Anniversary Decoration Delhi NCR",
-    "Baby Shower Decoration Delhi NCR",
-    "Room Decoration Delhi NCR",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/delhi-ncr#localbusiness`,
+  "@id": `${siteUrl}/delhi-ncr/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/delhi-ncr`,
+  url: `${siteUrl}/delhi-ncr/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: [{ "@type": "City", name: "Delhi NCR" }],
 };

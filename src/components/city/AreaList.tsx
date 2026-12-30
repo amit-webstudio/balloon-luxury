@@ -9,7 +9,7 @@ export default function AreaList({ city, areas, guide }: {
   guide?: string;
 }) {
   const [expanded, setExpanded] = useState(false);
-  const id = city.toLowerCase() + "-areas";
+  const id = city.toLowerCase().replaceAll(" ", "-") + "-areas";
   return (
     <section className="bg-white px-5 py-12 text-center text-gray-800">
       <h2 className="gradient-heading text-3xl font-bold">Service areas in {city}</h2>

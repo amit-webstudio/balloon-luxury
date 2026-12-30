@@ -265,6 +265,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Choose a point before the hall doors where guests can step aside to check their table without blocking arrivals.",
     ],
   },
+  "delhi-ncr": {
+    "birthday-decoration": [
+      "A Dwarka birthday often starts with games and ends with a crowd around the cake. Put the party games on the opposite side of the hall.",
+      "Where should the magician perform?",
+      "Leave a clear space facing the children. Move the cake into position once the last trick is over.",
+    ],
+    "anniversary-decoration": [
+      "For a Saket anniversary dinner, mark the places where you met, married and settled down on a small map beside the flowers.",
+      "Can the map include places outside Delhi?",
+      "Send the place names in order with a date for each. A simple line between them makes the story easy to follow.",
+    ],
+    "baby-shower-decoration": [
+      "At a Rohini godh bharai, reserve a low table for the ceremony. A garland behind the chair leaves the front open for blessings.",
+      "Can we use our own ceremonial cloth?",
+      "Measure the table with the cloth draped over it. Choose flowers that pick up one colour from the border.",
+    ],
+    "car-decoration": [
+      "Outside a Janakpuri family home, a parked car can hold the last clue in a treasure hunt. Hide the gift under a sheet of coloured paper.",
+      "Can the last clue be a photograph?",
+      "A print of a familiar landmark works well. Write the final instruction on the back and tuck it into the boot.",
+    ],
+    "corporate-events": [
+      "For a Connaught Place event, check the unloading entrance before deciding on the size of the exhibition panel.",
+      "What if the venue only accepts early deliveries?",
+      "Request a secure holding space and a named contact. Label each piece with the hall name and installation time.",
+    ],
+    "custom-theme-decoration": [
+      "At a Hauz Khas art party, let guests finish a shared canvas. A plain backdrop in two paint colours gives the finished piece a place to shine.",
+      "How can we display wet paintings?",
+      "Reserve a drying table with labelled spaces. Photograph the pictures flat before anyone packs them away.",
+    ],
+    "room-decoration": [
+      "A Mayur Vihar study can become a surprise corner between work and dinner. Clear a single shelf for flowers and a handwritten card.",
+      "Can we leave the desk equipment in place?",
+      "Keep a clear zone around the screen and cables. Put the display on the shelf or a separate stool beside the desk.",
+    ],
+    "wedding-decoration": [
+      "For a Greater Kailash mehendi, place the decorated seats near a source of daylight and plan a clear path back to the dining area.",
+      "Where should guests keep their bags during mehendi?",
+      "Set a small side table beside each row of seats so guests can reach their things without crossing the artists.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
@@ -272,6 +314,6 @@ export function serviceBrief(city: string, slug: string) {
   const brief = briefs[city]?.[service];
   if (!Array.isArray(brief)) return;
   const [intro, question, answer] = brief;
-  const name = city[0].toUpperCase() + city.slice(1);
+  const name = city === "delhi-ncr" ? "Delhi NCR" : city[0].toUpperCase() + city.slice(1);
   return { title: `${services[service]} in ${name}`, intro, question, answer };
 }

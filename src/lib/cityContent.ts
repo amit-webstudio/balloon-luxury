@@ -127,9 +127,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "delhi-ncr": {
     "slug": "delhi-ncr",
     "name": "Delhi NCR",
-    "title": "Balloon Decoration in Delhi NCR for Homes & Halls",
-    "description": "Need party decor in Delhi NCR? Event Wala Dost plans home, hall and office balloon setups from Rs 1,999. Book early on 9602060414.",
-    "h1": "Balloon Decoration in Delhi NCR Planned Around Your Venue Time",
+    "title": "Balloon Decoration in Delhi NCR",
+    "description": "Plan balloon decoration in Delhi NCR from Rs 1,999. Match the design to your venue slot, from a family lunch at home to a banquet hall celebration.",
+    "h1": "Balloon Decoration in Delhi NCR",
     "introduction": [
       "The invite says 7 pm, and the hall hands over the keys at 6 pm. In that one hour, the staff have to lay out tables, the cake has to reach, and you want a few clean photos before guests start walking in. If that sounds like your plan, start your search for balloon decoration in Delhi NCR by calling the venue first. Ask two clear questions: when can decorators enter, and what is allowed on the walls? Share those answers with Event Wala Dost. Sometimes a side wall is free and ready long before the dinner tables are set. We serve all of Delhi NCR for home parties, banquet halls and office gatherings."
     ],
@@ -147,6 +147,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Fixed package tiers: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
+      {
+        "question": "What if another event ends just before ours?",
+        "answer": "Ask the hall manager for the actual handover time. A preassembled welcome board can greet guests while the team finishes the stage."
+      },
       {
         "question": "Is a one-hour venue window enough for balloon decoration in Delhi NCR?",
         "answer": "Most setups take 30-90 minutes. Tell us your exact time slot so we can suggest a design that finishes well within an hour."
