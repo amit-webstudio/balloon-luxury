@@ -125,8 +125,6 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
     dateModified: post.updatedDate,
     mainEntityOfPage: canonicalUrl,
   };
-  // Keep Ahmedabad article breadcrumbs unchanged during the city review.
-  const breadcrumbSlash = post.slug.includes("ahmedabad") ? "" : "/";
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -135,13 +133,13 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: `${siteUrl}${breadcrumbSlash}`,
+        item: `${siteUrl}/`,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Blog",
-        item: `${siteUrl}/blog${breadcrumbSlash}`,
+        item: `${siteUrl}/blog/`,
       },
       {
         "@type": "ListItem",

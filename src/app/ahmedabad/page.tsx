@@ -38,9 +38,9 @@ export const metadata: Metadata = createPageMetadata({
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/ahmedabad#localbusiness`,
+  "@id": `${siteUrl}/ahmedabad/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/ahmedabad`,
+  url: `${siteUrl}/ahmedabad/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,

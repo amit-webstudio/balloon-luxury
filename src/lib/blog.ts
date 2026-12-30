@@ -11661,7 +11661,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Balloon decoration prices in Ahmedabad: quick overview",
         level: 2,
         paragraphs: [
-          "Simple home balloon decoration - ₹2,499 onwards. Premium themed decoration - ₹4,999 onwards. Luxury customised setup - ₹9,999 onwards. Wedding, corporate or banquet decoration - custom quote.",
+          "Simple home balloon decoration - ₹1,999 onwards. Premium themed decoration - ₹4,999 onwards. Luxury customised setup - ₹9,999 onwards. Wedding, corporate or banquet decoration - custom quote.",
           "These are indicative starting ranges, not guaranteed prices. The final balloon decoration cost in Ahmedabad may change according to event date, Ahmedabad location, venue size, setup time, theme, materials, travel, access and customisation.",
         ],
       },
@@ -11818,7 +11818,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What is the starting price for balloon decoration in Ahmedabad?",
         answer:
-          "Simple home balloon decoration may start from ₹2,499 onwards, while premium and luxury setups cost more. These are indicative starting ranges, and the final quote depends on design, venue, date, access and customisation.",
+          "Simple home balloon decoration may start from ₹1,999 onwards, while premium and luxury setups cost more. These are indicative starting ranges, and the final quote depends on design, venue, date, access and customisation.",
       },
       {
         question: "Does decoration price change by Ahmedabad area?",
@@ -27892,7 +27892,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Keep these three Event Wala Dost package rates handy when shortlisting ideas. The thirteen designs here are inspiration suggestions, not a fixed list of package inclusions. Ask clearly which parts of your chosen picture fit inside your budget and confirm the total before booking.",
@@ -28010,7 +28010,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "These are the three standard package rates from Event Wala Dost. Keep in mind that the thirteen ideas above are only suggestions, not a fixed package list. Ask which parts of your chosen layout fit inside your budget and confirm the total before booking.",
@@ -28128,7 +28128,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three starting packages for Ahmedabad. If you already saved an online photo, mark the single part you like best. Ask what the tier actually includes and get the final price confirmed for your exact setup.",
@@ -28246,7 +28246,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost offers these three standard options across Ahmedabad. Before picking a package, agree clearly on the colours, wall shape, and roughly how far the balloons will extend, and confirm the total amount for that design.",
@@ -28364,7 +28364,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "These are the three starting package prices from Event Wala Dost. If you're working off a saved picture, point out the exact part you care about most and confirm what the quoted package covers plus your final total before confirming.",
@@ -28482,7 +28482,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these Event Wala Dost prices as your starting budget guide. Share the shape you like and ask plainly what fits inside that amount—the thirteen ideas here are design inspiration, not a bundled package list.",
@@ -28600,7 +28600,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost keeps these three standard package rates across Ahmedabad. Share your shortlisted shape and confirm plainly what your quote includes—remember the thirteen layouts above are design ideas, not fixed package bundles.",
@@ -28666,7 +28666,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "baby-shower-decoration-price-in-ahmedabad",
     "title": "Baby Shower Decoration Price in Ahmedabad",
-    "excerpt": "Compare baby shower decoration prices in Ahmedabad from Rs 2,499. See 13 ways to frame a single seat or a wider family gathering.",
+    "excerpt": "Compare baby shower decoration prices in Ahmedabad from Rs 1,999. See 13 ways to frame a single seat or a wider family gathering.",
     "category": "Ahmedabad Baby Celebrations",
     "featuredImage": "/images/services/home/baby-shower-decoration-card.webp",
     "imageAlt": "Baby shower balloon decoration in Ahmedabad",
@@ -28675,7 +28675,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Baby Shower Decoration Price in Ahmedabad",
-    "metaDescription": "Compare baby shower decoration prices in Ahmedabad from Rs 2,499. See 13 ways to frame a single seat or a wider family gathering.",
+    "metaDescription": "Compare baby shower decoration prices in Ahmedabad from Rs 1,999. See 13 ways to frame a single seat or a wider family gathering.",
     "keywords": [
       "baby shower decoration price in ahmedabad",
       "baby shower decoration Ahmedabad",
@@ -28698,7 +28698,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three starting prices for Ahmedabad. Show the team your preferred shape and ask clearly what is covered in the quote—these thirteen designs are inspiration ideas, not fixed package inclusions.",
@@ -28836,7 +28836,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost follows these three starting rates in Ahmedabad. Show the team your preferred shape and ask plainly what fits your quoted tier—these thirteen arch ideas are suggestions, not a fixed list of package inclusions.",
@@ -28954,7 +28954,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these three Event Wala Dost figures as your starting point for budgeting. Before locking a package, agree plainly on the colours, wall shape, and overall width, and confirm the final quoted price for your chosen layout.",
@@ -29076,7 +29076,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Keep these three Event Wala Dost figures as your starting guide. The thirteen layouts here are suggestions—not bundled package inclusions—so point out which details fit your vision and confirm the exact total before booking.",
@@ -29194,7 +29194,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three starting rates for Ahmedabad. Show the team your chosen shape and confirm clearly what the package covers—the thirteen designs here are suggestions, not fixed inclusions.",
@@ -29316,7 +29316,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost uses these three standard starting rates across Ahmedabad. Agree plainly on the colours, shape, and wall width before picking a package, and get the final total confirmed for your exact setup.",
@@ -29438,7 +29438,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these three Event Wala Dost figures as your starting guide. Before booking a tier, agree plainly on the colours, wall shape, and width, and confirm the final quoted total for your exact plan.",
@@ -29560,7 +29560,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start with these three Event Wala Dost package prices when comparing options. Every layout above is a design suggestion, not a fixed package inclusion list—ask which parts fit your budget and confirm the total upfront.",
@@ -29682,7 +29682,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three standard starting rates for Ahmedabad. Show the team your chosen shape and confirm clearly what the quoted tier covers—remember these thirteen layouts are inspiration ideas, not fixed package inclusions.",
@@ -29804,7 +29804,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start with these three Event Wala Dost package prices when shortlisting options. If you saved a photo online, point straight to the piece you care about most and confirm what the package actually covers plus your final quoted total.",
@@ -29926,7 +29926,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost keeps these three options for Ahmedabad. Show the team your preferred shape and check what the quoted amount covers. These ideas are inspiration, not a list of package inclusions.",
@@ -30048,7 +30048,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost offers these three tiers in Ahmedabad. The designs above are suggestions rather than guaranteed inclusions. Confirm which parts of your chosen reference fit your package and check the final total before booking.",
@@ -30170,7 +30170,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three tiers for Ahmedabad. These 13 layouts are ideas to guide your choice, not guaranteed inclusions. Confirm which parts of your saved picture fit the quoted amount before confirming.",
@@ -30292,7 +30292,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Use these Event Wala Dost prices as a starting guide. Show the team your favourite shape and confirm what your quote actually covers, since these ideas are suggestions rather than fixed package items.",
@@ -30414,7 +30414,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these Event Wala Dost tiers as a starting point when planning your budget. Share your preferred shape with the team and check honestly what the quote covers—the 13 layouts above are design ideas, not fixed package items.",
@@ -30536,7 +30536,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three pricing tiers across Ahmedabad. Share your preferred shape with the team and ask clearly what fits the quoted amount, since these ideas are design suggestions rather than fixed package inclusions.",
@@ -30658,7 +30658,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost uses these three packages across Ahmedabad. Always show your chosen layout to the team and confirm what fits your quoted figure—these 13 designs are ideas rather than fixed package inclusions.",
@@ -30728,7 +30728,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "balloon-decoration-price-in-ahmedabad",
     "title": "Balloon Decoration Price in Ahmedabad",
-    "excerpt": "Check balloon decoration prices in Ahmedabad, from Silver at Rs 2,499 to Luxury at Rs 9,999+. Compare 13 designs and learn what to ask before booking.",
+    "excerpt": "Check balloon decoration prices in Ahmedabad, from Silver at Rs 1,999 to Luxury at Rs 9,999+. Compare 13 designs and learn what to ask before booking.",
     "category": "Ahmedabad Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-08.webp",
     "imageAlt": "Balloon decoration packages and setups in Ahmedabad",
@@ -30737,7 +30737,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration Price in Ahmedabad",
-    "metaDescription": "Check balloon decoration prices in Ahmedabad, from Silver at Rs 2,499 to Luxury at Rs 9,999+. Compare 13 designs and learn what to ask before booking.",
+    "metaDescription": "Check balloon decoration prices in Ahmedabad, from Silver at Rs 1,999 to Luxury at Rs 9,999+. Compare 13 designs and learn what to ask before booking.",
     "keywords": [
       "balloon decoration price in ahmedabad",
       "balloon decoration in Ahmedabad",
@@ -30760,7 +30760,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three package figures as a starting guide for Ahmedabad. Always share your preferred photo and ask directly what the quoted price covers—these ideas are suggestions, not a checklist of guaranteed inclusions.",
@@ -30902,7 +30902,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three pricing tiers across Ahmedabad. Always show your chosen ring reference to the team and confirm what the quote covers—these 13 designs are ideas, not fixed package inclusions.",
@@ -30968,7 +30968,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "best-balloon-decoration-in-ahmedabad",
     "title": "Best Balloon Decoration in Ahmedabad",
-    "excerpt": "Find the best balloon decoration for your Ahmedabad venue. Compare 13 ideas by size, light and photo space, with prices from Rs 2,499.",
+    "excerpt": "Find the best balloon decoration for your Ahmedabad venue. Compare 13 ideas by size, light and photo space, with prices from Rs 1,999.",
     "category": "Ahmedabad Decoration Guides",
     "featuredImage": "/images/blog/ewd-blog-backdrop-01.webp",
     "imageAlt": "Balloon decoration in Ahmedabad",
@@ -30977,7 +30977,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Best Balloon Decoration in Ahmedabad",
-    "metaDescription": "Find the best balloon decoration for your Ahmedabad venue. Compare 13 ideas by size, light and photo space, with prices from Rs 2,499.",
+    "metaDescription": "Find the best balloon decoration for your Ahmedabad venue. Compare 13 ideas by size, light and photo space, with prices from Rs 1,999.",
     "keywords": [
       "best balloon decoration in ahmedabad",
       "balloon decoration in Ahmedabad",
@@ -31020,7 +31020,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start with these three tiers when comparing options with Event Wala Dost in Ahmedabad. Show the team your preferred layout and confirm what the quoted amount covers—the designs here are ideas, not fixed inclusions.",
@@ -31142,7 +31142,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost offers these three packages across Ahmedabad. If you are working from an online reference photo, highlight your favourite piece and confirm both inclusions and the final price before booking.",
@@ -31260,7 +31260,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these Event Wala Dost figures as your honest starting point in Ahmedabad. Before locking a package, agree clearly on colours, layout shape, and width covered, then confirm the final quote.",
@@ -31378,7 +31378,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these three Event Wala Dost rates as your starting point in Ahmedabad. The 13 designs above are suggestions rather than fixed package inclusions. Ask which parts of your chosen picture fit the quoted amount and confirm the final total before booking.",
@@ -31476,7 +31476,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three starting rates for Ahmedabad. Always show the team your preferred shape and ask plainly what the quoted amount covers. Remember that these 13 layouts are design ideas to guide your conversation, not a fixed list of package inclusions.",
@@ -31526,8 +31526,8 @@ export const blogPosts: BlogPost[] = [
         "answer": "No—a single photo never shows real wall width, ceiling height, or balloon count clearly. Always ask directly which pieces of that design fit inside your target budget before booking."
       },
       {
-        "question": "Is Rs 2,499 the full price of every birthday setup?",
-        "answer": "Rs 2,499 is the Silver package price. Ask the team honestly whether your chosen birthday layout fits inside Silver and confirm the exact final figure before transferring any advance payment."
+        "question": "Is Rs 1,999 the full price of every birthday setup?",
+        "answer": "Rs 1,999 is the Silver package price. Ask the team honestly whether your chosen birthday layout fits inside Silver and confirm the exact final figure before transferring any advance payment."
       },
       {
         "question": "How much time should I leave before the first picture?",
@@ -31562,7 +31562,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "birthday-decoration-in-ahmedabad",
     "title": "Birthday Decoration in Ahmedabad",
-    "excerpt": "Plan birthday decoration in Ahmedabad around your cake table. See 13 balloon ideas, prices from Rs 2,499 and tips for group pictures.",
+    "excerpt": "Plan birthday decoration in Ahmedabad around your cake table. See 13 balloon ideas, prices from Rs 1,999 and tips for group pictures.",
     "category": "Ahmedabad Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-01.webp",
     "imageAlt": "Birthday balloon decoration in Ahmedabad",
@@ -31571,7 +31571,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Decoration in Ahmedabad",
-    "metaDescription": "Plan birthday decoration in Ahmedabad around your cake table. See 13 balloon ideas, prices from Rs 2,499 and tips for group pictures.",
+    "metaDescription": "Plan birthday decoration in Ahmedabad around your cake table. See 13 balloon ideas, prices from Rs 1,999 and tips for group pictures.",
     "keywords": [
       "birthday decoration in ahmedabad",
       "birthday decoration Ahmedabad",
@@ -31614,7 +31614,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start with these three Event Wala Dost rates when comparing designs in Ahmedabad. Show the team your preferred shape and check plainly what the quoted amount covers—these 13 designs are ideas rather than fixed package inclusions.",
@@ -31732,7 +31732,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three starting packages for Ahmedabad. Before picking a tier, agree clearly on the colours, exact shape, and wall width covered, then confirm the final quoted amount for your choice.",
@@ -31850,7 +31850,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost offers these three tiers across Ahmedabad. Before choosing a package, confirm colours, agreed shape, and wall width covered, then check the final quoted amount for your specific layout.",
@@ -31968,7 +31968,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three package options for Ahmedabad. The thirteen designs here are inspiration suggestions, not a fixed list of package inclusions. Ask clearly which parts of your chosen picture fit inside your budget and confirm the total before booking.",
@@ -32086,7 +32086,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these Event Wala Dost prices as a starting guide for your budget. Reference photos online often mix several items together. Ask what fits inside the balloon decoration quote and verify the final total before deciding.",
@@ -32204,7 +32204,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three package options for Ahmedabad. Show the team your preferred shape and check what the quoted amount covers. These ideas are design suggestions, not a fixed list of package inclusions.",
@@ -32322,7 +32322,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Keep these three Event Wala Dost figures handy when planning your budget. Show the team your preferred shape and check what the quoted amount covers. These ideas are design suggestions, not a fixed list of package inclusions.",
@@ -32440,7 +32440,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Keep these three Event Wala Dost figures handy as a starting point. If you are working from a saved photo, point out the part you like most. Confirm what the package includes and the final total before booking.",
@@ -32558,7 +32558,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "These are the three package prices from Event Wala Dost for Ahmedabad. The ideas above are suggestions, not a fixed list of package inclusions. Ask which parts of your chosen picture fit inside the package and confirm the total before booking.",
@@ -32676,7 +32676,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these Event Wala Dost figures as a starting guide for your budget. Reference pictures online often combine several items together. Ask what is covered inside the balloon quote and confirm the final total before booking.",
@@ -32794,7 +32794,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost lists these three figures as a starting point for your budget. The designs above are inspiration suggestions, not fixed package inclusions. Ask which parts of your chosen picture fit inside the package and confirm the total before booking.",
@@ -32912,7 +32912,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these Event Wala Dost prices as a starting guide for your budget. If you are working from a saved photo, point out the part you like most. Confirm what the package includes and the total price before booking.",
@@ -33030,7 +33030,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Event Wala Dost package prices",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost keeps these three package options for Ahmedabad. Show the team your preferred shape and ask what the quoted total covers. The ideas above are suggestions, not a fixed list of package inclusions.",
@@ -33148,7 +33148,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start with these three Event Wala Dost figures when comparing designs. Before choosing a package, agree on colours, shape and how far the balloons extend. Confirm the final amount for your chosen layout before paying.",
@@ -33266,7 +33266,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What does it cost in Ahmedabad?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "These are the three package prices from Event Wala Dost for Ahmedabad. Show the team your preferred shape and check what the quoted total covers. The ideas above are suggestions, not a fixed list of package inclusions.",
@@ -33384,7 +33384,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost keeps these three package options for Ahmedabad. The ideas above are suggestions, not a fixed list of package inclusions. Ask clearly which parts of your chosen picture fit inside your budget and confirm the total before booking.",
@@ -33506,7 +33506,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start with these three Event Wala Dost figures when comparing designs. Before choosing a package, agree on colours, shape and how far balloons extend. Confirm the final amount for that particular layout before booking your date.",
@@ -33628,7 +33628,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How much should you budget?",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Treat these Event Wala Dost figures as a starting guide for your budget. If you are working from a saved photo, point out the part you like most. Confirm what the package includes and the final total before booking.",
@@ -33746,7 +33746,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Start with these three Event Wala Dost figures when comparing designs for your home. Before choosing a package, agree on colours, shape and how far balloons extend. Confirm the final amount for that particular layout before booking.",
@@ -33864,7 +33864,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Decoration cost and payment terms",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Event Wala Dost keeps these three package options for Ahmedabad. The ideas above are suggestions, not a fixed list of package inclusions. Ask clearly which parts of your chosen picture fit inside your budget and confirm the total before booking.",
@@ -51968,7 +51968,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps pricing clear with three straightforward packages.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Place a ruler next to your paper model, take a photo, and share the wall size you want. Confirm which folded details translate well into balloons and check the exact design covered in your quote.",
@@ -56949,7 +56949,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost lists three straightforward packages.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Before the society committee finalises its spend, share a wide photo of the hall along with your chosen idea. Confirm the exact wall size, colour mix and inclusions in writing, since a full village skyline and a single flat wreath are very different jobs.",
@@ -61985,7 +61985,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Christmas package price list for Ahmedabad",
         "level": 2,
         "paragraphs": [
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "These are the standard Event Wala Dost starting rates. Always confirm the exact final figure against your selected sketch before dividing the bill. Because the Luxury package starts at Rs 9,999+ and varies with custom size and detail, wait for final written confirmation before telling families their share.",
@@ -66993,7 +66993,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost offers three clear packages for home balloon setups.",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Decide early whether you want one hero design above the tasting table or two smaller displays for tasting and packing, then check what fits neatly inside your chosen package. Your group handles the baking, handwritten recipe cards, and empty takeaway boxes.",
@@ -71971,7 +71971,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Event Wala Dost keeps office Christmas package pricing straightforward in Ahmedabad:",
-          "Silver Rs 2,499",
+          "Silver Rs 1,999",
           "Gold Rs 4,999",
           "Luxury Rs 9,999+",
           "Share a quick marked sketch highlighting the exact tiny swaps or counts needed for your game, and confirm upfront which patterns fit your selected budget. Your office team handles printing quiz sheets, clues and answer keys.",
@@ -76836,7 +76836,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "When decorating near a mirror, one photo rarely tells you everything covered in a package. Pick one favourite design and a simpler second option, then go over the inclusions with Event Wala Dost before confirming.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Pay a 50% advance to confirm your booking and settle the balance after work. Event Wala Dost handles balloon decoration across Ahmedabad. Send a photo showing the mirror edge when planning your layout."
         ]
       },
@@ -77416,7 +77416,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Treat these package figures as a practical baseline while mapping out your long hallway view. Review the full design with Event Wala Dost—especially if you plan to add handmade paper details—and confirm exact inclusions and final cost upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirming your arch takes a 50% advance upfront, and you clear the balance once installation finishes. Event Wala Dost serves homes and venues across Ahmedabad. Send a straight-on photograph taken down the passage while planning your curve."
         ]
       },
@@ -77996,7 +77996,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "When planning a fabric-inspired balloon wall, pick your top choice plus one simpler backup, then review every inclusion with Event Wala Dost. One reference snapshot never shows the full package breakdown.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirm your slot with a 50% advance and pay the rest after work. Event Wala Dost sets up home and party decorations throughout Ahmedabad. Share a close-up of your favourite cushion or textile detail while planning."
         ]
       },
@@ -79593,7 +79593,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before settling on a tier for your cards and board-game party, tell Event Wala Dost which pieces matter most for your room. Treat these twelve designs as flexible inspiration and verify exact inclusions and final cost upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirming your date takes a 50% advance, with the rest paid after work. Bookings are available across Ahmedabad. Mention which wall you are reserving for team scores while planning the design."
         ]
       },
@@ -80173,7 +80173,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "While designing a portrait nook next to your swing, tell the team which props or frames you already have at home. Confirm exact package inclusions and the final figure with Event Wala Dost before transferring payment.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Confirming a booking requires a 50% advance, and the remaining balance is due after work wraps up. The team serves venues across Ahmedabad—remember to point out the exact fixed wall near your swing during layout talks."
         ]
       },
@@ -81770,7 +81770,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Use these package figures as a practical baseline when building around pieces you already own. Talk through the layout with Event Wala Dost first—listing whatever you intend to set up yourself—and confirm exact inclusions and total pricing together.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Booking takes a 50% advance, with the rest settled after work completes. Event Wala Dost serves venues across Ahmedabad, so remember to share photos of your existing home pieces while discussing the layout."
         ]
       },
@@ -83367,7 +83367,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "While planning a pre-midnight prediction setup, let the team know what boards, frames, or props you already have at home. Confirm exact package inclusions and total pricing with Event Wala Dost before paying.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Holding your slot takes a 50% advance when booking, while the remaining sum is paid after work wraps up. The team works across Ahmedabad—remember to point out the wall reserved for prediction cards when planning your layout."
         ]
       },
@@ -83950,7 +83950,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Jot down a brief list for your floor-level dinner party and underline the single visual piece you care about most. Share it with Event Wala Dost to confirm exact inclusions and total pricing before booking.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Set aside a 50% advance to book and pay the remaining balance after work is done. Service is available across Ahmedabad. Share a floor-level room photo when discussing the layout."
         ]
       },
@@ -85552,7 +85552,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Before settling on a package for a boardroom team lunch, show Event Wala Dost which part of the setup matters most to your office. Treat these twelve ideas as flexible starting points and confirm exact items and total cost for your room upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Booking requires a 50% advance, with the remaining balance payable after work is done. You can book across Ahmedabad. Let the team know exactly when the boardroom is free while discussing the layout."
         ]
       },
@@ -87154,7 +87154,7 @@ export const blogPosts: BlogPost[] = [
         "level": 2,
         "paragraphs": [
           "Write down a brief wish list for your terrace welcome and underline the single visual highlight that matters most. Review that list with Event Wala Dost to confirm exact inclusions and total cost upfront.",
-          "Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+",
+          "Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+",
           "Set aside a 50% advance for booking and pay the rest after work is complete. Service covers homes across Ahmedabad. Share your plan for moving between both floors when discussing the layout."
         ]
       },

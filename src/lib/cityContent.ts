@@ -304,7 +304,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "ahmedabad",
     "name": "Ahmedabad",
     "title": "Balloon Decoration in Ahmedabad for Family Events",
-    "description": "Plan birthday, baby shower, wedding or office decor in Ahmedabad with Event Wala Dost. Packages from Rs 2,499. Call 9602060414.",
+    "description": "Plan birthday, baby shower, wedding or office decor in Ahmedabad with Event Wala Dost. Packages from Rs 1,999. Call 9602060414.",
     "h1": "Balloon Decoration in Ahmedabad Built for a Full House",
     "introduction": [
       "What is the best part of a family gathering? For many homes, it is that moment before dinner when the music turns up and everyone gets pulled in for garba. If your evening is heading that way, keep the centre of the room clear for dancing. A bright balloon setup along one main wall is plenty to set a festive mood. When you reach out to Event Wala Dost for balloon decoration in Ahmedabad, tell us how your day or evening is planned. Maybe a small ritual comes first, then evening tea, and later a big dinner crowd. Knowing that order helps us suggest a layout that works from start to finish. We cover homes, offices and halls across Ahmedabad."
@@ -320,7 +320,7 @@ export const cityContent: Record<string, CityPageContent> = {
       "Colour palettes inspired by your card or outfit",
       "Layouts that keep floor space free for garba and games",
       "Seating planned neatly around family rituals",
-      "Clear pricing: Silver Rs 2,499 / Gold Rs 4,999 / Luxury Rs 9,999+"
+      "Clear pricing: Silver Rs 1,999 / Gold Rs 4,999 / Luxury Rs 9,999+"
     ],
     "faqs": [
       {
