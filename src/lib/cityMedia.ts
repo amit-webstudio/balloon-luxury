@@ -39,8 +39,9 @@ export type CityMediaConfig = {
   serviceGalleries?: readonly ServiceGalleryOverride[];
 };
 
-const HOME_HERO_IMAGE = "/images/placeholder.svg";
-const HOME_HERO_MOBILE_IMAGE = HOME_HERO_IMAGE;
+const PLACEHOLDER_IMAGE = "/images/placeholder.svg";
+const HOME_HERO_IMAGE = "/images/hero/home-hero-premium-balloon-decoration-desktop.webp";
+const HOME_HERO_MOBILE_IMAGE = "/images/hero/home-hero-premium-balloon-decoration-mobile.webp";
 
 const configuredCityImages: Partial<Record<CitySlug, string>> = {
   jaipur: "/images/cities/jaipur-balloon-decoration.webp",
@@ -124,12 +125,12 @@ const reusedImages = new Set(Object.values(serviceCardImages));
 
 function visibleMedia(citySlug: string | undefined, image: MediaImage): MediaImage {
   return citySlug === "ahmedabad" && reusedImages.has(image.src)
-    ? { src: HOME_HERO_IMAGE, alt: "" }
+    ? { src: PLACEHOLDER_IMAGE, alt: "" }
     : image;
 }
 
 const birthdayServiceFallback =
-  serviceCardImages["birthday-decoration"] ?? HOME_HERO_IMAGE;
+  serviceCardImages["birthday-decoration"] ?? PLACEHOLDER_IMAGE;
 
 function getServiceImagePath(serviceSlug: string) {
   return serviceCardImages[serviceSlug] ?? birthdayServiceFallback;
@@ -216,13 +217,13 @@ const homeGallery = [
     alt: service.alt,
   })),
   ...Object.entries(cityCardImages).map(([citySlug, src]) => ({
-    src: src ?? HOME_HERO_IMAGE,
+    src: src ?? PLACEHOLDER_IMAGE,
     alt: `Balloon decoration services in ${citySlug
       .replace(/-/g, " ")
       .replace(/\b\w/g, (letter) => letter.toUpperCase())}`,
   })),
   {
-    src: HOME_HERO_IMAGE,
+    src: PLACEHOLDER_IMAGE,
     alt: "Luxury balloon decoration for birthday and anniversary events by Event Wala Dost",
   },
 ] as const satisfies readonly GalleryMediaItem[];
@@ -1477,7 +1478,7 @@ export function getCityHero(citySlug?: string): MediaImage {
 }
 
 export function getCityCardImage(citySlug: string): string {
-  return cityCardImages[citySlug as CitySlug] ?? HOME_HERO_IMAGE;
+  return cityCardImages[citySlug as CitySlug] ?? PLACEHOLDER_IMAGE;
 }
 
 export function getServiceMedia(citySlug?: string): ServiceMediaItem[] {
@@ -1485,7 +1486,7 @@ export function getServiceMedia(citySlug?: string): ServiceMediaItem[] {
 
   if (citySlug === "ahmedabad") {
     return defaultMedia.serviceCards.map((service) =>
-      reusedImages.has(service.image) ? { ...service, image: HOME_HERO_IMAGE, alt: "" } : service,
+      reusedImages.has(service.image) ? { ...service, image: PLACEHOLDER_IMAGE, alt: "" } : service,
     );
   }
   if (!overrides?.length) return [...defaultMedia.serviceCards];

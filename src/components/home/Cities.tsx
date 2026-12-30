@@ -68,11 +68,13 @@ export default function Cities() {
         {/* SLIDER */}
         <div className="relative">
 
-          <div className="flex w-max animate-slider gap-3 px-3 sm:gap-4">
+          <div className="flex w-max animate-slider gap-3 pr-3 sm:gap-4 sm:pr-4">
 
             {[...homepageCities, ...homepageCities].map((city, index) => (
               <a
                 key={index}
+                aria-hidden={index >= homepageCities.length || undefined}
+                tabIndex={index >= homepageCities.length ? -1 : undefined}
                 href={`/${city.slug}/`}
                 className="group relative aspect-[4/3] w-44 flex-shrink-0 overflow-hidden rounded-[22px] sm:w-52 md:w-60"
               >

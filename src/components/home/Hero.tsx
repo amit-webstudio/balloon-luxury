@@ -39,48 +39,24 @@ export default function Hero({
 
   return (
     <section className="relative isolate overflow-hidden bg-[#130d08] text-white">
-      <div className="absolute inset-0">
-        {isHomepageHero ? (
-          <>
-            <Image
-              src={mobileHeroImage}
-              alt={heroAlt}
-              fill
-              sizes="100vw"
-              fetchPriority="high"
-              className="block scale-[1.02] object-cover object-[center_30%] blur-[0.25px] brightness-[0.76] saturate-[1.02] transform-gpu sm:hidden"
-            />
-            <Image
-              src={heroImage}
-              alt={heroAlt}
-              fill
-              sizes="100vw"
-              fetchPriority="high"
-              className="hidden scale-[1.02] object-cover object-[center_42%] blur-[0.25px] brightness-[0.74] saturate-[1.02] transform-gpu sm:block"
-            />
-          </>
-        ) : (
-          <>
-            <Image
-              src={mobileHeroImage}
-              alt={heroAlt}
-              fill
-              sizes="100vw"
-              className="block scale-[1.03] object-cover object-[center_34%] blur-[0.5px] brightness-[0.84] saturate-[1.02] transform-gpu sm:hidden"
-            />
-            <Image
-              src={heroImage}
-              alt={heroAlt}
-              fill
-              sizes="100vw"
-              className="hidden scale-[1.03] object-cover object-[center_34%] blur-[0.5px] brightness-[0.84] saturate-[1.02] transform-gpu sm:block sm:scale-[1.02] sm:object-center sm:blur-[0.75px] sm:brightness-[0.82]"
-            />
-          </>
-        )}
-      </div>
+      <picture className="absolute inset-0">
+        <source media="(max-width: 639px)" srcSet={mobileHeroImage} />
+        <Image
+          src={heroImage}
+          alt={heroAlt}
+          fill
+          sizes="100vw"
+          loading="eager"
+          fetchPriority="high"
+          className={
+            isHomepageHero
+              ? "object-cover object-[center_30%] brightness-90 sm:object-[center_42%]"
+              : "object-cover object-[center_34%] brightness-90 sm:object-center"
+          }
+        />
+      </picture>
 
-      <div className="absolute inset-0 bg-black/22"></div>
-      <div className="absolute inset-0 bg-gradient-to-b from-black/52 via-black/14 to-black/46"></div>
+      <div className="absolute inset-0 bg-gradient-to-b from-black/52 via-black/35 to-black/46"></div>
       <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-black/46 via-black/18 to-transparent sm:h-56"></div>
       <div className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-black/52 via-black/16 to-transparent sm:h-72"></div>
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.1)_48%,rgba(0,0,0,0.3)_100%)]"></div>
