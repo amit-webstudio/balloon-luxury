@@ -1189,6 +1189,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Choose a quiet background and reserve brighter flowers for the outer edges.",
     ],
   },
+  "kanpur": {
+    "birthday-decoration": [
+      "At a Kidwai Nagar birthday, turn a favourite pastime into three clues for guests to guess the next activity.",
+      "Can we keep the answer hidden behind the cake?",
+      "Put it inside a folded panel and open it once the candles are out.",
+    ],
+    "anniversary-decoration": [
+      "For a Swaroop Nagar anniversary, pair a photograph of the first home with a sketch of the current one.",
+      "How can the children contribute to the sketch?",
+      "Ask each to draw a room they remember and join the drawings on one board.",
+    ],
+    "baby-shower-decoration": [
+      "A family shower in Kakadeo can include a wish from every aunt and uncle on a paper tree.",
+      "How many branches should the tree have?",
+      "Count households and save one branch for cards from relatives who join later.",
+    ],
+    "car-decoration": [
+      "At a parked car handover, tuck a thank-you letter inside a small model key for the person who taught you to drive.",
+      "Can two people share the handover?",
+      "Use a pair of note pockets on the same key and label each one.",
+    ],
+    "corporate-events": [
+      "For a Fazalganj factory milestone, put the first order and the latest team portrait at the same eye level.",
+      "Can we show an order without customer details?",
+      "Make a display copy showing only the year and product with the business owner's approval.",
+    ],
+    "custom-theme-decoration": [
+      "A Civil Lines quiz party can follow the life of the guest of honour in four rounds.",
+      "How do the decorations help run the quiz?",
+      "Put one numbered envelope on each theme board and let the host reveal the rounds.",
+    ],
+    "room-decoration": [
+      "A room arranged for a new graduate can feature a family note beside a framed copy of the course programme.",
+      "Where should we hang the graduation gown?",
+      "Use a hanger on a clear rail beside the display and keep space for a full-length photo.",
+    ],
+    "wedding-decoration": [
+      "For a wedding lunch, dedicate a small corner to the people who introduced the couple.",
+      "How can we acknowledge a long list of helpers?",
+      "Collect messages in a book with a single thank-you on the cover and place it by the entrance.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

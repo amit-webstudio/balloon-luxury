@@ -1682,9 +1682,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "kanpur": {
     "slug": "kanpur",
     "name": "Kanpur",
-    "title": "Balloon Decoration in Kanpur | Office & Family Milestones",
-    "description": "Celebrating a company anniversary, team win or family party in Kanpur? Compare decor packages from Rs 1,999 with Event Wala Dost.",
-    "h1": "Balloon Decoration in Kanpur for Work Teams and Families",
+    "title": "Balloon Decoration in Kanpur",
+    "description": "Balloon Decoration in Kanpur from Rs 1,999. Plan a work anniversary or a family celebration around the people who helped make it happen.",
+    "areas": ["Kidwai Nagar", "Swaroop Nagar", "Civil Lines", "Kakadeo", "Fazalganj"],
+    "h1": "Balloon Decoration in Kanpur",
     "introduction": [
       "The people who started your company still remember working from a single desk. Now the team can fill a whole hall, and you want the anniversary event to feel meaningful for the newest employee too. Find one old photo of that first desk and place it next to a photo of today's team. It immediately gives everyone something fun to talk about before speeches begin. Event Wala Dost provides balloon decoration in Kanpur across the entire city for offices, family-run businesses, and home parties. Tell us what you want guests to notice first when they walk in so we can frame your company story cleanly while keeping a cheerful party mood."
     ],
@@ -1702,6 +1703,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Clear package pricing ready for quick office approval"
     ],
     "faqs": [
+      {
+        "question": "Can we recognise several people on one display?",
+        "answer": "Group short notes around a single picture and agree on the spelling of every name before printing."
+      },
       {
         "question": "Where is the best place to put a company photo timeline?",
         "answer": "A long side wall lets guests walk past and read at their own pace without crowding the doorway."
