@@ -1483,6 +1483,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Choose a simple wall behind them and keep the serving trolley to the side.",
     ],
   },
+  "nagpur": {
+    "birthday-decoration": [
+      "In Manish Nagar, turn the birthday child's favourite crayon into an oversized sign with their name on the wrapper.",
+      "Can we match a very specific crayon shade?",
+      "Share a daylight picture beside white paper and ask about available balloon colours before booking.",
+    ],
+    "anniversary-decoration": [
+      "For a Dharampeth anniversary, use two shades from the wedding album and a single fresh flower in each place setting.",
+      "What if the photographs have faded?",
+      "Ask a relative which shade they remember best and test it against the original fabric if available.",
+    ],
+    "baby-shower-decoration": [
+      "A Pratap Nagar baby shower can have bright cushions and a calm ivory frame for photographs.",
+      "Can we avoid choosing a gender colour?",
+      "Start with a fruit or flower the parents like and carry its colour through the table.",
+    ],
+    "car-decoration": [
+      "A bold gift box can stand out inside a dark boot when the car is parked in a covered space.",
+      "How can we test contrast in the parking bay?",
+      "Put a sheet of the chosen colour inside and photograph it without flash.",
+    ],
+    "corporate-events": [
+      "For a Sadar awards night, use the company colours on the stage edges and a plain panel behind each trophy.",
+      "Will the gold awards reflect the backdrop?",
+      "Try a sample trophy in the stage light and adjust the angle before guests arrive.",
+    ],
+    "custom-theme-decoration": [
+      "A Wardha Road rainbow party can give each game a colour and each child a matching activity card.",
+      "How do we guide children who prefer symbols?",
+      "Add a star, circle or other shape beside each colour on the cards and game signs.",
+    ],
+    "room-decoration": [
+      "For a surprise in a room with a bright feature wall, match the display to one small detail in the curtains.",
+      "Should the message be another strong colour?",
+      "Hold up a dark and a light version and pick the one that reads clearly from the doorway.",
+    ],
+    "wedding-decoration": [
+      "A colourful wedding stage needs a quieter area for group photos in different outfits.",
+      "How can we preview the family palette?",
+      "Arrange small fabric samples side by side and take a single photograph under the hall lights.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

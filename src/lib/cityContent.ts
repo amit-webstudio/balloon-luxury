@@ -2088,9 +2088,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "nagpur": {
     "slug": "nagpur",
     "name": "Nagpur",
-    "title": "Balloon Decoration in Nagpur | Bright Birthday Themes",
-    "description": "Choosing party colours in Nagpur? Plan cheerful kids, couple and office balloon setups with Event Wala Dost. Check your date on 9602060414.",
-    "h1": "Balloon Decoration in Nagpur for Kids Who Pick Their Own Colour",
+    "title": "Balloon Decoration in Nagpur",
+    "description": "Balloon Decoration in Nagpur from Rs 1,999. Plan a bright birthday or a family event using a favourite colour. See how the design will look against your walls.",
+    "areas": ["Manish Nagar", "Dharampeth", "Wardha Road", "Pratap Nagar", "Sadar"],
+    "h1": "Balloon Decoration in Nagpur",
     "introduction": [
       "\"Orange.\" Sometimes a five-year-old gives you a one-word brief and expects a full party around it. That single colour could turn into a citrus fruit theme with hints of green, or bold black stripes inspired by a tiger. Before buying cups and party hats, show your child two simple reference pictures and let them choose. When you reach out to Event Wala Dost for balloon decoration in Nagpur, one colour is all we need to start planning. We serve the entire city. Share your wall colour and tell us if the birthday child will sit or stand while cutting the cake, so the setup looks great at their eye level too."
     ],
@@ -2108,6 +2109,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Three clear packages to suit your budget"
     ],
     "faqs": [
+      {
+        "question": "What if my child wants only one colour?",
+        "answer": "Pick three shades of that colour and try them against the wall before deciding on a border."
+      },
       {
         "question": "Will an orange birthday cake blend into orange balloons?",
         "answer": "Place cream or white balloons right behind the cake table so the cake stands out clearly."
