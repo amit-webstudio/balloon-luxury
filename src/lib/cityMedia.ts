@@ -99,6 +99,15 @@ const configuredCityImages: Partial<Record<CitySlug, string>> = {
 
 // Keep city mappings intact while publishing only available city cards.
 const availableCityCards = new Set(["jaipur", "mumbai", "chennai", "kolkata", "udaipur"]);
+const availableSliderCityCards = new Set([
+  ...availableCityCards,
+  "delhi-ncr",
+  "gurgaon",
+  "ahmedabad",
+  "chandigarh",
+  "bangalore",
+  "hyderabad",
+]);
 const cityCardImages = Object.fromEntries(
   Object.entries(configuredCityImages).filter(([slug, path]) =>
     !path.startsWith("/images/cities/") || availableCityCards.has(slug),
@@ -1478,6 +1487,10 @@ export function getCityHero(citySlug?: string): MediaImage {
 }
 
 export function getCityCardImage(citySlug: string): string {
+  const configuredImage = configuredCityImages[citySlug as CitySlug];
+  if (configuredImage && availableSliderCityCards.has(citySlug)) {
+    return configuredImage;
+  }
   return cityCardImages[citySlug as CitySlug] ?? PLACEHOLDER_IMAGE;
 }
 

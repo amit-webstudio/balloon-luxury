@@ -44,6 +44,7 @@ const localBusinessSchema = {
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: [{ "@type": "City", name: "Ahmedabad" }],
 };

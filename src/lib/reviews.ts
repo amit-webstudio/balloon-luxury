@@ -2622,7 +2622,16 @@ export function getHomepageReviews() {
 }
 
 export function getCityReviews(citySlug: SupportedCitySlug) {
-  return uniqueReviews((cityReviews[citySlug] ?? []).filter(isPublicVerifiedReview));
+  const verifiedCityReviews = uniqueReviews(
+    (cityReviews[citySlug] ?? []).filter(isPublicVerifiedReview),
+  );
+  if (verifiedCityReviews.length > 0) return verifiedCityReviews;
+
+  return uniqueReviews(
+    homepageReviews.filter(
+      (review) => review.citySlug === citySlug && isPublicVerifiedReview(review),
+    ),
+  );
 }
 
 export function getReviewSummary(reviews: ReviewEntry[]) {

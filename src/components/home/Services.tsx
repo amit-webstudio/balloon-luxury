@@ -55,7 +55,9 @@ export default function Services({
             city ? ` in ${city}` : ""
           }`
         : city
-          ? service.alt.replace(/\.$/, "") + ` in ${city}`
+          ? service.alt.trim()
+            ? service.alt.replace(/\.$/, "") + ` in ${city}`
+            : ""
           : service.alt,
     };
   });

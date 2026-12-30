@@ -250,7 +250,9 @@ export default function Reviews({
               </div>
 
               <p className={`${useCompactSizing ? "mt-2" : "mt-3"} text-sm font-semibold leading-relaxed`}>
-                Based on 10+ verified customer reviews
+                {summary.count >= 10
+                  ? "Based on 10+ verified customer reviews"
+                  : `Based on ${summary.count} verified customer review${summary.count === 1 ? "" : "s"}`}
               </p>
 
               <div className={`${useCompactSizing ? "mt-3" : "mt-4"} space-y-2`}>
@@ -296,54 +298,60 @@ export default function Reviews({
           </div>
 
           {hasReviews ? (
-            <div
-              data-review-viewport="true"
-              aria-label="Customer review cards"
-              className="reviews-marquee-viewport relative"
-              onPointerDown={handlePointerDown}
-              onPointerUp={resumeTouchAutoplay}
-              onPointerCancel={resumeTouchAutoplay}
-              onTouchStart={pauseTouchAutoplay}
-              onTouchEnd={resumeTouchAutoplay}
-              onTouchCancel={resumeTouchAutoplay}
-            >
+            reviews.length === 1 ? (
+              <div className="flex flex-wrap gap-5">
+                <ReviewCardFrame review={reviews[0]} compact={useCompactSizing} />
+              </div>
+            ) : (
               <div
-                data-review-track="true"
-                className={`reviews-marquee-track ${
-                  isTouchPaused ? "is-touch-paused" : ""
-                }`}
+                data-review-viewport="true"
+                aria-label="Customer review cards"
+                className="reviews-marquee-viewport relative"
+                onPointerDown={handlePointerDown}
+                onPointerUp={resumeTouchAutoplay}
+                onPointerCancel={resumeTouchAutoplay}
+                onTouchStart={pauseTouchAutoplay}
+                onTouchEnd={resumeTouchAutoplay}
+                onTouchCancel={resumeTouchAutoplay}
               >
                 <div
-                  className="reviewsGroup flex shrink-0 flex-row flex-nowrap"
-                  style={{
-                    gap: `${CARD_GAP_PX}px`,
-                    paddingRight: `${CARD_GAP_PX}px`,
-                  }}
+                  data-review-track="true"
+                  className={`reviews-marquee-track ${
+                    isTouchPaused ? "is-touch-paused" : ""
+                  }`}
                 >
-                  {reviews.map((review) => (
-                    <ReviewCardFrame key={review.id} review={review} compact={useCompactSizing} />
-                  ))}
-                </div>
+                  <div
+                    className="reviewsGroup flex shrink-0 flex-row flex-nowrap"
+                    style={{
+                      gap: `${CARD_GAP_PX}px`,
+                      paddingRight: `${CARD_GAP_PX}px`,
+                    }}
+                  >
+                    {reviews.map((review) => (
+                      <ReviewCardFrame key={review.id} review={review} compact={useCompactSizing} />
+                    ))}
+                  </div>
 
-                <div
-                  className="reviewsGroup flex shrink-0 flex-row flex-nowrap"
-                  style={{
-                    gap: `${CARD_GAP_PX}px`,
-                    paddingRight: `${CARD_GAP_PX}px`,
-                  }}
-                  aria-hidden="true"
-                >
-                  {reviews.map((review) => (
-                    <ReviewCardFrame
-                      key={`${review.id}-duplicate`}
-                      review={review}
-                      hiddenFromAccessibility
-                      compact={useCompactSizing}
-                    />
-                  ))}
+                  <div
+                    className="reviewsGroup flex shrink-0 flex-row flex-nowrap"
+                    style={{
+                      gap: `${CARD_GAP_PX}px`,
+                      paddingRight: `${CARD_GAP_PX}px`,
+                    }}
+                    aria-hidden="true"
+                  >
+                    {reviews.map((review) => (
+                      <ReviewCardFrame
+                        key={`${review.id}-duplicate`}
+                        review={review}
+                        hiddenFromAccessibility
+                        compact={useCompactSizing}
+                      />
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
+            )
           ) : null}
         </div>
       </div>
