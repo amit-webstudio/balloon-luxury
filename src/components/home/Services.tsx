@@ -79,7 +79,9 @@ export default function Services({
           </p>
 
           <Heading className="mt-3 text-2xl font-black sm:text-4xl md:text-5xl gradient-heading">
-            {city ? `Decoration Services in ${city}` : "Our Decoration Services"}
+            {Heading === "h1"
+              ? "Balloon Decoration Services Across India"
+              : city ? `Decoration Services in ${city}` : "Our Decoration Services"}
           </Heading>
 
           <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-gray-600 sm:text-base">

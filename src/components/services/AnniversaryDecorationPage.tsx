@@ -184,7 +184,7 @@ export default function AnniversaryDecorationPage({
           <h1 className={heroHeadingClassName}>
             {brief ? brief.title : <>Anniversary & Romantic Decoration{location}</>}
           </h1>
-          <ServiceHeroTrustStats />
+          <ServiceHeroTrustStats city={cityName} />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             {brief ? brief.intro : <>Elegant balloon, flower, candle and fairy-light decoration for
             anniversaries, proposals, romantic surprises and couple

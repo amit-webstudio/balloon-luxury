@@ -1,17 +1,13 @@
-const serviceHeroStats = [
-  { icon: "\u2b50", label: "4.7 Rating" },
-  { icon: "\ud83d\udc65", label: "2 Lakh+ Happy Customers" },
-  { icon: "\u26a1", label: "Same Day Setup" },
-];
+import { getHeroStats } from "../../lib/business";
 
 type ServiceHeroBenefitChipsProps = {
   items: string[];
 };
 
-export function ServiceHeroTrustStats() {
+export function ServiceHeroTrustStats({ city }: { city?: string }) {
   return (
     <div className="mt-4 flex w-full max-w-3xl flex-wrap gap-1.5 text-left sm:gap-2">
-      {serviceHeroStats.map((stat) => (
+      {getHeroStats(city).map((stat) => (
         <div
           key={stat.label}
           className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-yellow-500/30 bg-black/20 px-2 py-1.5 text-[0.62rem] font-bold leading-none text-white shadow-[0_8px_24px_rgba(0,0,0,0.22)] backdrop-blur-md min-[430px]:text-[0.64rem] sm:px-3 sm:py-2 sm:text-xs md:text-sm"

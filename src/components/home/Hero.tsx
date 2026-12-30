@@ -1,15 +1,10 @@
 "use client";
 
+import { getHeroStats } from "../../lib/business";
 import Image from "next/image";
 import { getCityHero, getCitySlug, getHomeHero } from "../../lib/cityMedia";
 import { trackBookingClick, trackWhatsAppClick } from "../../lib/tracking";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp";
-
-const homeHeroStats = [
-  { icon: "⭐", label: "4.7 Rating" },
-  { icon: "👥", label: "2 Lakh+ Happy Customers" },
-  { icon: "⚡", label: "Same Day Setup" },
-];
 
 const homeBenefitChips = [
   "Professional Decorators",
@@ -100,7 +95,7 @@ export default function Hero({
         </h1>
 
         <div className="mt-3 flex w-full max-w-[20rem] flex-wrap justify-center gap-1.5 text-left min-[430px]:max-w-[23rem] sm:mt-4 sm:max-w-4xl sm:gap-2">
-          {homeHeroStats.map((stat) => (
+          {getHeroStats(city).map((stat) => (
             <div
               key={stat.label}
               className={

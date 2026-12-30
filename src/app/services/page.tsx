@@ -1,3 +1,4 @@
+import ServiceDirectory from "./ServiceDirectory";
 import type { Metadata } from "next";
 import Services from "../../components/home/Services";
 import { createPageMetadata } from "../../lib/seo";
@@ -14,6 +15,7 @@ export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-white via-gray-50 to-white text-black">
       <Services headingTag="h1" />
+      <ServiceDirectory />
     </main>
   );
 }

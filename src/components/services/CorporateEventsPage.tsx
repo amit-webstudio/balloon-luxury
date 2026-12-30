@@ -219,7 +219,7 @@ export default function CorporateEventsPage({
               "Corporate & Office Event Decoration",
             )}</>}
           </h1>
-          <ServiceHeroTrustStats />
+          <ServiceHeroTrustStats city={cityName} />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             {brief ? brief.intro : <>Professional decoration for office celebrations, corporate
             meetings, conferences, product launches, annual events and banquet

@@ -142,7 +142,7 @@ export default function BirthdayDecorationPage({
           <h1 className={heroHeadingClassName}>
             {brief ? brief.title : <>Birthday Decoration{location}</>}
           </h1>
-          <ServiceHeroTrustStats />
+          <ServiceHeroTrustStats city={cityName} />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             {brief ? brief.intro : <>Premium birthday balloon decoration for kids birthdays, first
             birthdays, surprise parties, home celebrations and venue setups.</>}

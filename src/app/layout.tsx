@@ -5,7 +5,7 @@ import "./globals.css";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
 import ClientEnhancements from "../components/layout/ClientEnhancements";
-import { createPageMetadata, localBusinessSchema, siteUrl } from "../lib/seo";
+import { createPageMetadata, siteUrl } from "../lib/seo";
 
 const GTM_ID = "GTM-W5VX8C6D";
 
@@ -73,13 +73,6 @@ export default function RootLayout({
         {children}
 
         <Footer />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessSchema),
-          }}
-        />
 
         <ClientEnhancements />
       </body>

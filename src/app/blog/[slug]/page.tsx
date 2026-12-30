@@ -5,6 +5,7 @@ import FallbackImage from "../../../components/home/FallbackImage";
 import { TrackedWhatsAppLink } from "../../../components/shared/TrackedActions";
 import {
   blogPosts,
+  canonicalBlogSlug,
   getBlogPostBySlug,
   getRelatedBlogPosts,
 } from "../../../lib/blog";
@@ -38,7 +39,7 @@ export async function generateMetadata({
 
   const showImage = canShowBlogImage(post.featuredImage);
   const title = post.seoTitle.includes("Event Wala Dost") ? post.seoTitle : `${post.seoTitle} | Event Wala Dost`;
-  const canonicalPath = `/blog/${post.slug}/`;
+  const canonicalPath = `/blog/${canonicalBlogSlug(post.slug)}/`;
   const url = new URL(canonicalPath, siteUrl).toString();
 
   return {
@@ -102,7 +103,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
         "Explore balloon decoration ideas for different budgets, from simple home setups starting around ₹1,999 to premium themes and luxury venue decoration.",
     };
   });
-  const canonicalUrl = new URL(`/blog/${post.slug}/`, siteUrl).toString();
+  const canonicalUrl = new URL(`/blog/${canonicalBlogSlug(post.slug)}/`, siteUrl).toString();
   const showImage = canShowBlogImage(post.featuredImage);
   const tocItems = post.contentSections.filter(
     (section) => section.level === 2,

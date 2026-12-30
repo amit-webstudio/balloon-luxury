@@ -216,7 +216,7 @@ export default function CarDecorationPage({ cityName }: CarDecorationPageProps) 
               "Car Boot & Car Decoration",
             )}</>}
           </h1>
-          <ServiceHeroTrustStats />
+          <ServiceHeroTrustStats city={cityName} />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             {brief ? brief.intro : <>Creative car boot surprise and car decoration for birthdays,
             anniversaries, proposals, romantic surprises and special

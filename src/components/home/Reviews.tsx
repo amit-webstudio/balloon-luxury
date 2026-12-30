@@ -1,5 +1,6 @@
 "use client";
 
+import { businessConfig } from "../../lib/business";
 import Image from "next/image";
 import {
   useMemo,
@@ -194,6 +195,7 @@ export default function Reviews({
   const summary = useMemo(() => getReviewSummary(reviews), [reviews]);
   const hasReviews = reviews.length > 0;
   const isHomepage = !city || city === "India";
+  const rating = isHomepage ? businessConfig.rating : summary.averageRating;
   const sectionLabel = city === "India" ? "Across Cities" : city;
   const useCompactSizing = true;
   const [isTouchPaused, setIsTouchPaused] = useState(false);
@@ -234,23 +236,23 @@ export default function Reviews({
             <span>across India</span>
           </h2>
 
-          {hasReviews && summary.averageRating !== null ? (
+          {hasReviews && rating !== null ? (
             <>
               <div className={`${useCompactSizing ? "mt-4" : "mt-7"} flex items-end gap-3`}>
                 <h3 className={`${useCompactSizing ? "text-5xl" : "text-6xl"} font-black`}>
-                  {summary.averageRating.toFixed(1)}
+                  {rating.toFixed(1)}
                 </h3>
 
                 <div className="pb-2">
                   <RatingStars
-                    rating={summary.averageRating}
+                    rating={rating}
                     variant="summary"
                   />
                 </div>
               </div>
 
               <p className={`${useCompactSizing ? "mt-2" : "mt-3"} text-sm font-semibold leading-relaxed`}>
-                {summary.count >= 10
+                {isHomepage ? "Overall customer rating" : summary.count >= 10
                   ? "Based on 10+ verified customer reviews"
                   : `Based on ${summary.count} verified customer review${summary.count === 1 ? "" : "s"}`}
               </p>
@@ -261,7 +263,7 @@ export default function Reviews({
                     2 Lakh+ happy customers
                   </p>
                   <p className="mt-1 text-xs font-semibold leading-snug opacity-80">
-                    Across 14 cities
+                    {city === "Ahmedabad" ? "Across 14 cities" : "Serving 51 cities"}
                   </p>
                 </div>
                 <div className="rounded-2xl border border-white/25 bg-white/20 px-4 py-2.5 backdrop-blur-sm">

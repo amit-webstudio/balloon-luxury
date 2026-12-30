@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { blogPosts } from "../lib/blog";
+import { blogPosts, canonicalBlogSlug } from "../lib/blog";
 import { getServiceMedia } from "../lib/cityMedia";
 import { supportedCities } from "../lib/seo";
 
@@ -36,7 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.75,
       }))
     ),
-    ...blogPosts.map((post) => ({
+    ...blogPosts.filter(({ slug }) => canonicalBlogSlug(slug) === slug).map((post) => ({
       path: `/blog/${post.slug}`,
       priority: 0.7,
     })),

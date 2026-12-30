@@ -240,7 +240,7 @@ export default function CustomThemeDecorationPage({
               "Custom Theme Decoration",
             )}</>}
           </h1>
-          <ServiceHeroTrustStats />
+          <ServiceHeroTrustStats city={cityName} />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             {brief ? brief.intro : <>Bespoke decoration for banquet halls, hotels, farmhouses, homes and
             event venues, designed from your idea, reference photo, colour

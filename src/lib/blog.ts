@@ -87693,6 +87693,13 @@ export const blogPosts: BlogPost[] = [
   }
 ];
 
+// Keep both published URLs accessible while indexing the more linked guide.
+export function canonicalBlogSlug(slug: string) {
+  return slug === "anniversary-room-decoration-ideas-ahmedabad"
+    ? "anniversary-room-decoration-ideas-in-ahmedabad"
+    : slug;
+}
+
 export function getAllBlogPosts() {
   return [...blogPosts].sort(
     (a, b) =>

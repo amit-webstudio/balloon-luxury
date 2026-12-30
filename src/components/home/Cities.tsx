@@ -31,7 +31,14 @@ const homepageCitySlugs = new Set([
   "hyderabad",
   "chennai",
   "kolkata",
+  "noida",
+  "pune",
 ]);
+
+const sliderPhotos: Partial<Record<(typeof cities)[number]["slug"], string>> = {
+  pune: "/images/blog/ewd-blog-birthday-02.webp",
+  noida: "/images/blog/ewd-blog-anniversary-02.webp",
+};
 
 const homepageCities = cities.filter((city) => homepageCitySlugs.has(city.slug));
 
@@ -80,7 +87,7 @@ export default function Cities() {
               >
 
                 <Image
-                  src={getCityCardImage(city.slug)}
+                  src={sliderPhotos[city.slug] ?? getCityCardImage(city.slug)}
                   alt={cityImageAlts[city.slug] ?? `Balloon decoration services in ${city.name}`}
                   width={1200}
                   height={900}

@@ -21,6 +21,7 @@ const whatsappNumber = withFallback(
 ).replace(/\D/g, "");
 
 export const businessConfig = {
+  rating: 4.8,
   siteName: withFallback(process.env.NEXT_PUBLIC_SITE_NAME, "Event Wala Dost"),
   siteUrl,
   phoneNumber,
@@ -42,3 +43,13 @@ export const businessConfig = {
 } as const;
 
 export const packagePrices = { silver: "1,999", gold: "4,999", luxury: "9,999+" } as const;
+
+export function getHeroStats(city?: string) {
+  // Preserve the published trust badges on the frozen Ahmedabad pages.
+  const rating = city === "Ahmedabad" ? 4.7 : businessConfig.rating;
+  return [
+    { icon: "⭐", label: `${rating} Rating` },
+    { icon: "👥", label: "2 Lakh+ Happy Customers" },
+    { icon: "⚡", label: "Same Day Setup" },
+  ];
+}

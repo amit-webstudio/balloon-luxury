@@ -1,3 +1,4 @@
+import ServiceDirectory from "../ServiceDirectory";
 import type { Metadata } from "next";
 import AnniversaryDecorationPage from "../../../components/services/AnniversaryDecorationPage";
 import { createPageMetadata } from "../../../lib/seo";
@@ -18,5 +19,10 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function Page() {
-  return <AnniversaryDecorationPage />;
+  return (
+    <>
+      <AnniversaryDecorationPage />
+      <ServiceDirectory service="anniversary-decoration" />
+    </>
+  );
 }

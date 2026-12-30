@@ -1,3 +1,4 @@
+import ServiceDirectory from "../ServiceDirectory";
 import type { Metadata } from "next";
 import CustomThemeDecorationPage from "../../../components/services/CustomThemeDecorationPage";
 import { createPageMetadata } from "../../../lib/seo";
@@ -20,5 +21,10 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function Page() {
-  return <CustomThemeDecorationPage />;
+  return (
+    <>
+      <CustomThemeDecorationPage />
+      <ServiceDirectory service="custom-theme-decoration" />
+    </>
+  );
 }

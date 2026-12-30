@@ -218,7 +218,7 @@ export default function WeddingDecorationPage({
               "Wedding & Engagement Decoration",
             )}</>}
           </h1>
-          <ServiceHeroTrustStats />
+          <ServiceHeroTrustStats city={cityName} />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             {brief ? brief.intro : <>Elegant stage, backdrop, entrance and balloon-floral decoration for
             engagements, ring ceremonies, weddings, haldi, mehndi and sangeet

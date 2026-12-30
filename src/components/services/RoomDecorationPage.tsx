@@ -217,7 +217,7 @@ export default function RoomDecorationPage({
               "Room & Hotel Decoration",
             )}</>}
           </h1>
-          <ServiceHeroTrustStats />
+          <ServiceHeroTrustStats city={cityName} />
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             {brief ? brief.intro : <>Elegant balloon, flower, candle and fairy-light decoration for
             birthdays, anniversaries, proposals, honeymoon stays and romantic

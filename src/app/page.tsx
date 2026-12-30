@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Hero from "../components/home/Hero";
-import { createPageMetadata } from "../lib/seo";
+import { createPageMetadata, localBusinessSchema } from "../lib/seo";
 
 const Cities = dynamic(() => import("../components/home/Cities"));
 const Services = dynamic(() => import("../components/home/Services"));
@@ -32,6 +32,12 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-white via-gray-50 to-white text-black">
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema),
+        }}
+      />
       <Hero />
       
       <Cities />
