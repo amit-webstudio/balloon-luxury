@@ -184,9 +184,9 @@ export const cityContent: Record<string, CityPageContent> = {
   "gurgaon": {
     "slug": "gurgaon",
     "name": "Gurgaon",
-    "title": "Balloon Decoration in Gurgaon | Office & Home Decor",
-    "description": "Plan office parties and home celebrations across Gurgaon with Event Wala Dost. Packages start at Rs 1,999. Call or WhatsApp 9602060414.",
-    "h1": "Balloon Decoration in Gurgaon for Office Milestones and Home Parties",
+    "title": "Balloon Decoration in Gurgaon",
+    "description": "Choose balloon decoration in Gurgaon from Rs 1,999 for a team milestone, home party or wedding. Compare designs for office lobbies and residential clubs.",
+    "h1": "Balloon Decoration in Gurgaon",
     "introduction": [
       "At 5 pm on a Friday, the conference room still looks like a normal workday. By 6 pm, you want it ready for a colleague's farewell without giving away the surprise. In an office, good timing matters just as much as good colours. Before booking balloon decoration in Gurgaon for work, check the meeting room calendar first. Blocking a quiet slot in the afternoon gives us room to set up and gives your team time to test the mic or slides. And if you are hosting a family birthday at home that weekend, you can keep things much more relaxed. Event Wala Dost handles both office and home events across Gurgaon. Tell us who is coming, what you are marking and what space is free."
     ],
@@ -204,6 +204,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Simple pricing that is easy to send for office approval"
     ],
     "faqs": [
+      {
+        "question": "Can you plan a celebration between two office shifts?",
+        "answer": "Share the overlap between shifts and the time the room becomes available. A ready-made sign and table display can go in first for the team photo."
+      },
       {
         "question": "Can we still use the meeting room projector with balloon decor?",
         "answer": "Yes. Show us where the projected screen falls on the wall so we keep the balloons clear of it."

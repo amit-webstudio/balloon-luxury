@@ -349,6 +349,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Count how many relatives will sit in the first row and share the chair width. Leave space behind them for a standing row.",
     ],
   },
+  "gurgaon": {
+    "birthday-decoration": [
+      "For a Sector 56 birthday with guests drifting in after school, keep a small craft table near the entrance so early arrivals can get started.",
+      "Where can we show the finished crafts?",
+      "Clip them to a freestanding display near the cake. Give each child a name label so they can find their work at pickup.",
+    ],
+    "anniversary-decoration": [
+      "For a DLF Phase 1 anniversary, arrange a familiar dinner menu beside an old restaurant bill or a copy of your first invitation.",
+      "Can we recreate the look of our first date?",
+      "Send a photo of the place and one detail you both remember. A checked cloth or a menu card might be all it takes.",
+    ],
+    "baby-shower-decoration": [
+      "At a Sohna Road clubhouse, give the guest of honour a seat facing the door. A soft arch behind it works for both hellos and photographs.",
+      "How do we include relatives joining by video?",
+      "Reserve a side table for a phone stand and check the camera view from the chair before the call.",
+    ],
+    "car-decoration": [
+      "For a Manesar weekend getaway, reveal a travel bag in the boot with a printed itinerary on top. Keep packing space clear under the display.",
+      "Can I fit luggage in the boot afterwards?",
+      "Choose a removable tray for the decorations. Take it out after the reveal and check that all loose items have been cleared.",
+    ],
+    "corporate-events": [
+      "In a Cyber City lobby, make the anniversary number readable from the lift. Move detailed team stories to a board where people can stop.",
+      "How do we include teams from different floors?",
+      "Give each floor one photo and a short caption. Confirm the order with an office coordinator before printing.",
+    ],
+    "custom-theme-decoration": [
+      "For a golf party on Golf Course Road, turn the table plan into a scorecard. Each guest can find their seat by looking up a hole number.",
+      "Can guests keep their scorecards?",
+      "Ask for individual printed copies and leave a blank line for a personal message from the host.",
+    ],
+    "room-decoration": [
+      "A guest room near Dwarka Expressway can feel welcoming with a framed greeting and a trail of family pictures along one shelf.",
+      "How can I leave space for a suitcase?",
+      "Show us where the luggage rack opens. Keep that wall free and position the photos near the reading chair.",
+    ],
+    "wedding-decoration": [
+      "At a wedding in Udyog Vihar, plan the guest entrance and supplier access separately. Place the welcome display along the route from drop-off.",
+      "Can we use bilingual welcome signs?",
+      "Share both spellings of each name and approve a proof. Pick a board wide enough to give both scripts equal space.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {

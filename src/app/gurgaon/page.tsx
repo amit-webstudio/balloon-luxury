@@ -26,24 +26,19 @@ export const metadata: Metadata = createPageMetadata({
   title: content.title,
   description: content.description,
   path: "/gurgaon",
-  keywords: [
-    "Balloon Decoration in Gurgaon",
-    "Birthday Decoration Gurgaon",
-    "Anniversary Decoration Gurgaon",
-    "Baby Shower Decoration Gurgaon",
-    "Room Decoration Gurgaon",
-  ],
+  keywords: [content.h1],
 });
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${siteUrl}/gurgaon#localbusiness`,
+  "@id": `${siteUrl}/gurgaon/#localbusiness`,
   name: siteName,
-  url: `${siteUrl}/gurgaon`,
+  url: `${siteUrl}/gurgaon/`,
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: [{ "@type": "City", name: "Gurgaon" }],
 };
