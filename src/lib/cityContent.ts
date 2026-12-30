@@ -2204,9 +2204,10 @@ export const cityContent: Record<string, CityPageContent> = {
   "patna": {
     "slug": "patna",
     "name": "Patna",
-    "title": "Balloon Decoration in Patna | Welcome Baby Setups",
-    "description": "Plan a warm welcome baby celebration in Patna with room for grandparents and siblings. Contact Event Wala Dost on 9602060414 for home party decor.",
-    "h1": "Balloon Decoration in Patna for Bringing the Baby Home",
+    "title": "Balloon Decoration in Patna",
+    "description": "Balloon Decoration in Patna from Rs 1,999. Make room for family cards and drawings in a welcome display. Compare home, hall and office party options.",
+    "areas": ["Kankarbagh", "Boring Road", "Patliputra Colony", "Bailey Road", "Fraser Road"],
+    "h1": "Balloon Decoration in Patna",
     "introduction": [
       "An older sibling has spent hours drawing a welcome card for the new baby, complete with bright suns, a family pet and their name squeezed at the bottom. Finding a proud spot for that drawing makes the whole home feel warmer when the new parents walk through the door. A neat balloon border above a living room shelf turns that handmade card into the heart of the room. For families booking balloon decoration in Patna, personal touches like this set the tone better than any store-bought banner. Event Wala Dost serves homes across Patna. We coordinate easily with whichever relative is at home, checking where bags will be dropped and which chair the new mother will use first."
     ],
@@ -2224,6 +2225,10 @@ export const cityContent: Record<string, CityPageContent> = {
       "Simple two-part payment with clear pricing"
     ],
     "faqs": [
+      {
+        "question": "How should I send the children's drawings?",
+        "answer": "Photograph each sheet flat and include the paper size if the original will go on display."
+      },
       {
         "question": "Can we leave the baby's nickname off the banner?",
         "answer": "Yes. A warm welcome greeting works nicely even without adding a name."

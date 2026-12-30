@@ -1567,6 +1567,48 @@ const briefs: Record<string, Record<Service, Brief>> = {
       "Fix the colour to the table ends facing the guests and keep the service side bare.",
     ],
   },
+  "patna": {
+    "birthday-decoration": [
+      "For a Kankarbagh birthday, hang a row of drawings showing what the birthday child wants to be when they grow up.",
+      "Can we include an oversized painting?",
+      "Give it an easel of its own and arrange the smaller sheets on the wall beside it.",
+    ],
+    "anniversary-decoration": [
+      "A Boring Road anniversary can pair handwritten recipes from the family with a favourite dinner photograph.",
+      "Can the originals stay in the kitchen?",
+      "Display scanned copies on thick card and keep the recipe book at home.",
+    ],
+    "baby-shower-decoration": [
+      "In Patliputra Colony, save a low section of the shower board for messages from the baby's older siblings.",
+      "How do we include a child too young to write?",
+      "Leave a large blank card for a drawing and have an adult add the date.",
+    ],
+    "car-decoration": [
+      "For a Bailey Road welcome, a handmade banner can appear inside the parked car before it moves to the house.",
+      "How do we stop the paper tearing during the move?",
+      "Clip it to a light backing board and carry the full board by the edges.",
+    ],
+    "corporate-events": [
+      "A Fraser Road employee celebration can feature thank-you cards written by clients and colleagues.",
+      "How do we handle confidential notes?",
+      "Ask permission for selected lines and leave names or account details off the display.",
+    ],
+    "custom-theme-decoration": [
+      "Build a neighbourhood art party around a small gallery of family drawings with blank labels for the artists.",
+      "Can guests vote for a favourite detail?",
+      "Give them paper stars to place on the labels without touching the artwork.",
+    ],
+    "room-decoration": [
+      "A welcome room can feature one family greeting at the entrance and a clear resting space beyond it.",
+      "Can the decorations stay outside the bedroom?",
+      "Use the hall wall for the full greeting and leave only a framed note inside.",
+    ],
+    "wedding-decoration": [
+      "A wedding gallery can show drawings of the couple made by younger relatives beside the formal portraits.",
+      "How can we keep the pictures after the function?",
+      "Number the backs and bring a portfolio large enough to lay the drawings flat.",
+    ],
+  },
 };
 
 export function serviceBrief(city: string, slug: string) {
