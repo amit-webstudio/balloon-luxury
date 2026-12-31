@@ -40,7 +40,15 @@ const sliderPhotos: Partial<Record<(typeof cities)[number]["slug"], string>> = {
   noida: "/images/blog/ewd-blog-anniversary-02.webp",
 };
 
-const homepageCities = cities.filter((city) => homepageCitySlugs.has(city.slug));
+// The slider's 4:3 crop is controlled by CSS, independently of the source size.
+const homepageCities = cities
+  .filter((city) => homepageCitySlugs.has(city.slug))
+  .map((city) => {
+    const src = sliderPhotos[city.slug] ?? getCityCardImage(city.slug);
+    if (city.slug === "ahmedabad") return { ...city, src, width: 1200, height: 900 };
+    if (city.slug === "delhi-ncr") return { ...city, src, width: 4949, height: 3299 };
+    return { ...city, src, width: 1200, height: 800 };
+  });
 
 export default function Cities() {
   return (
@@ -87,10 +95,10 @@ export default function Cities() {
               >
 
                 <Image
-                  src={sliderPhotos[city.slug] ?? getCityCardImage(city.slug)}
+                  src={city.src}
                   alt={cityImageAlts[city.slug] ?? `Balloon decoration services in ${city.name}`}
-                  width={1200}
-                  height={900}
+                  width={city.width}
+                  height={city.height}
                   sizes="(max-width: 640px) 78vw, (max-width: 1024px) 40vw, 25vw"
                   loading="lazy"
                   className="h-full w-full object-cover object-center transition duration-700 group-hover:scale-110"

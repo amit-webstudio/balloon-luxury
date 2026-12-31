@@ -6,6 +6,26 @@ import { getCitySlug, getServiceMedia } from "../../lib/cityMedia";
 import { trackServiceCardClick } from "../../lib/tracking";
 import FallbackImage from "./FallbackImage";
 
+// Intrinsic dimensions for card photos that differ from the standard 1200 × 800.
+const cardSizes: Partial<Record<string, [number, number]>> = {
+  "/images/blog/ewd-blog-anniversary-06.webp": [736, 980],
+  "/images/blog/ewd-blog-anniversary-07.webp": [735, 894],
+  "/images/blog/ewd-blog-backdrop-05.webp": [736, 981],
+  "/images/blog/ewd-blog-backdrop-06.webp": [735, 801],
+  "/images/blog/ewd-blog-backdrop-07.webp": [736, 1104],
+  "/images/blog/ewd-blog-birthday-06.webp": [556, 552],
+  "/images/blog/ewd-blog-birthday-07.webp": [964, 864],
+  "/images/blog/ewd-blog-car-06.webp": [720, 1280],
+  "/images/blog/ewd-blog-car-07.webp": [735, 842],
+  "/images/blog/ewd-blog-car-08.webp": [736, 981],
+  "/images/blog/ewd-blog-home-02.webp": [1200, 900],
+  "/images/blog/ewd-blog-romantic-room-01.webp": [1200, 1208],
+  "/images/blog/ewd-blog-romantic-room-03.webp": [736, 981],
+  "/images/blog/ewd-blog-romantic-room-04.webp": [736, 589],
+  "/images/blog/ewd-blog-romantic-room-06.webp": [564, 846],
+  "/images/blog/ewd-blog-romantic-room-08.webp": [736, 860],
+};
+
 export type ServiceImageKey = `/services/${string}`;
 export type ServiceCityImages =
   | Partial<Record<ServiceImageKey, string>>
@@ -45,11 +65,16 @@ export default function Services({
       ? cityImages[index]
       : cityImages?.[defaultHref];
 
+    const image = legacyImage || service.image;
+    const [width, height] = cardSizes[image] ?? [1200, 800];
+
     return {
       title: getServiceTitle(service, city),
       description: service.description,
       href,
-      image: legacyImage || service.image,
+      image,
+      width,
+      height,
       alt: legacyImage
         ? `${getServiceTitle(service, city)} by Event Wala Dost${
             city ? ` in ${city}` : ""
@@ -124,8 +149,8 @@ export default function Services({
                   <FallbackImage
                     src={service.image}
                     alt={service.alt}
-                    width={1200}
-                    height={800}
+                    width={service.width}
+                    height={service.height}
                     sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
                   />
