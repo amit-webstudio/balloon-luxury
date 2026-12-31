@@ -9,10 +9,10 @@ const baseUrl = "https://eventwaladost.com";
 const serviceSlugs = getServiceMedia().map((service) => service.slug);
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
   const routes: Array<{
     path: string;
     priority: number;
+    lastModified?: string;
   }> = [
     { path: "/", priority: 1 },
     { path: "/services", priority: 0.85 },
@@ -39,12 +39,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...blogPosts.filter(({ slug }) => canonicalBlogSlug(slug) === slug).map((post) => ({
       path: `/blog/${post.slug}`,
       priority: 0.7,
+      lastModified: post.updatedDate,
     })),
   ];
 
   return routes.map((route) => ({
     url: new URL(route.path.replace(/\/?$/, "/"), baseUrl).toString(),
-    lastModified,
+    ...(route.lastModified ? { lastModified: route.lastModified } : {}),
     changeFrequency: "weekly",
     priority: route.priority,
   }));

@@ -57,6 +57,7 @@ export default function Services({
   headingTag?: "h1" | "h2";
 }) {
   const isHomepage = !city;
+  const CardHeading = Heading === "h1" ? "h2" : "h3";
   const citySlug = getCitySlug(city);
   const services = getServiceMedia(citySlug).map((service, index) => {
     const defaultHref = `/services/${service.slug}` as ServiceImageKey;
@@ -161,9 +162,9 @@ export default function Services({
 
                 <div className={`flex flex-1 flex-col ${isHomepage ? "p-4 sm:p-5" : "p-5 sm:p-6"}`}>
                   <div className="flex items-start justify-between gap-3">
-                    <h3 className={`${isHomepage ? "text-base sm:text-lg" : "text-lg sm:text-xl"} font-bold leading-snug text-gray-900`}>
+                    <CardHeading className={`${isHomepage ? "text-base sm:text-lg" : "text-lg sm:text-xl"} font-bold leading-snug text-gray-900`}>
                       {service.title}
-                    </h3>
+                    </CardHeading>
 
                     <span
                       aria-hidden="true"

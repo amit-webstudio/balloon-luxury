@@ -121,8 +121,8 @@ export function createPageMetadata({
       images: [
         {
           url: ogImage,
-          width: 1200,
-          height: 630,
+          width: 1672,
+          height: 941,
           alt: `${siteName} luxury balloon decoration setup`,
         },
       ],
