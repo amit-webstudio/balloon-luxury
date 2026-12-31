@@ -2651,3 +2651,24 @@ export function getReviewSummary(reviews: ReviewEntry[]) {
     averageRating: total / count,
   };
 }
+
+export function getCityReviewSchema(citySlug: SupportedCitySlug) {
+  const reviews = getCityReviews(citySlug);
+  const { count, averageRating } = getReviewSummary(reviews);
+  if (averageRating === null) return {};
+
+  return {
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: Number(averageRating.toFixed(1)),
+      reviewCount: count,
+      bestRating: 5,
+    },
+    review: reviews.map(({ customerName, reviewText, rating }) => ({
+      "@type": "Review",
+      author: { "@type": "Person", name: customerName },
+      reviewBody: reviewText,
+      reviewRating: { "@type": "Rating", ratingValue: rating, bestRating: 5 },
+    })),
+  };
+}

@@ -252,9 +252,7 @@ export default function Reviews({
               </div>
 
               <p className={`${useCompactSizing ? "mt-2" : "mt-3"} text-sm font-semibold leading-relaxed`}>
-                {isHomepage ? "Overall customer rating" : summary.count >= 10
-                  ? "Based on 10+ verified customer reviews"
-                  : `Based on ${summary.count} verified customer review${summary.count === 1 ? "" : "s"}`}
+                Overall customer rating
               </p>
 
               <div className={`${useCompactSizing ? "mt-3" : "mt-4"} space-y-2`}>

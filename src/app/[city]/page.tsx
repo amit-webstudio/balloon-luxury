@@ -8,6 +8,7 @@ import CityContentSection from "../../components/city/CityContentSection";
 import { businessConfig } from "../../lib/business";
 import { getCityContent } from "../../lib/cityContent";
 import {
+  brandOrganization,
   createPageMetadata,
   newCities,
   ogImage,
@@ -58,7 +59,15 @@ export default async function NewCityPage({
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${siteUrl}/${content.slug}/#localbusiness`,
-    name: siteName,
+    name: `${siteName} - Balloon Decoration ${content.name}`,
+    parentOrganization: {
+      ...brandOrganization,
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: businessConfig.rating,
+        bestRating: 5,
+      },
+    },
     url: `${siteUrl}/${content.slug}/`,
     image: new URL(ogImage, siteUrl).toString(),
     telephone: phoneNumber,
@@ -70,6 +79,7 @@ export default async function NewCityPage({
         "@type": "City",
         name: content.name,
       },
+      { "@type": "Country", name: "India" },
       ...(content.areas ?? []).map((name) => ({ "@type": "Place", name })),
     ],
   };
@@ -86,7 +96,7 @@ export default async function NewCityPage({
       <Hero city={content.name} heading={content.h1} />
       <Services city={content.name} />
       <Gallery city={content.name} />
-      <Reviews city={content.name} />
+      <Reviews />
       {content.areas && <AreaList city={content.name} areas={content.areas} />}
       <FAQ city={content.name} faqs={content.faqs} />
       <CityContentSection slug={content.slug} />

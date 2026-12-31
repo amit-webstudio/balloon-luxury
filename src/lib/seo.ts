@@ -153,7 +153,15 @@ export function createCityMetadata(city: string, slug: string): Metadata {
   });
 }
 
+export const brandOrganization = {
+  "@type": "Organization",
+  "@id": `${siteUrl}/#organization`,
+  name: siteName,
+  url: `${siteUrl}/`,
+};
+
 export const localBusinessSchema = {
+  parentOrganization: brandOrganization,
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: siteName,

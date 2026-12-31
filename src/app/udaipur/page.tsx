@@ -1,3 +1,4 @@
+import { getCityReviewSchema } from "../../lib/reviews";
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
@@ -31,6 +32,7 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 const localBusinessSchema = {
+  ...getCityReviewSchema("udaipur"),
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "@id": `${siteUrl}/udaipur/#localbusiness`,
