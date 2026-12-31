@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Hero from "../components/home/Hero";
-import { createPageMetadata, localBusinessSchema } from "../lib/seo";
+import { localBusinessSchema } from "../lib/businessSchema";
+import { createPageMetadata } from "../lib/seo";
 
 const Cities = dynamic(() => import("../components/home/Cities"));
 const Services = dynamic(() => import("../components/home/Services"));
