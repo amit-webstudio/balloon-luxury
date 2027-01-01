@@ -89,6 +89,19 @@ type PageMetadataInput = {
   keywords?: string[];
 };
 
+const shortServiceTitles: Partial<Record<string, string>> = {
+  "/thiruvananthapuram/services/corporate-events":
+    "Corporate Events in Thiruvananthapuram",
+  "/thiruvananthapuram/services/custom-theme-decoration":
+    "Custom Theme Decor in Thiruvananthapuram",
+  "/thiruvananthapuram/services/anniversary-decoration":
+    "Anniversary Decor in Thiruvananthapuram",
+  "/thiruvananthapuram/services/baby-shower-decoration":
+    "Baby Shower Decor in Thiruvananthapuram",
+  "/visakhapatnam/services/corporate-events":
+    "Corporate Events in Visakhapatnam",
+};
+
 export function createPageMetadata({
   title: inputTitle,
   description,
@@ -102,6 +115,8 @@ export function createPageMetadata({
     description = `${brief.title} from Rs ${packagePrices.silver}. ${brief.question} Compare three packages.`;
     keywords = [brief.title];
   }
+  const normalizedKey = path === "/" ? "/" : `/${path.replace(/^\/|\/$/g, "")}`;
+  inputTitle = shortServiceTitles[normalizedKey] ?? inputTitle;
   const title = inputTitle.includes("Event Wala Dost") ? inputTitle : `${inputTitle} | Event Wala Dost`;
   const canonicalPath = path === "/" ? "/" : `/${path.replace(/^\/|\/$/g, "")}/`;
   const url = new URL(canonicalPath, siteUrl).toString();

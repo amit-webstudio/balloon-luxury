@@ -4,7 +4,7 @@ import BirthdayDecorationPage from "../../../components/services/BirthdayDecorat
 import { createPageMetadata } from "../../../lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Birthday Decoration | Premium Balloon Decoration Services",
+  title: "Birthday Decoration | Balloon Setups",
   description:
     "Book premium birthday decoration for kids birthdays, first birthdays, surprise birthdays and home celebrations with balloon decoration, theme backdrops and lights.",
   path: "/services/birthday-decoration",

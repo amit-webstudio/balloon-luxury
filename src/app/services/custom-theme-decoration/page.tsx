@@ -4,7 +4,7 @@ import CustomThemeDecorationPage from "../../../components/services/CustomThemeD
 import { createPageMetadata } from "../../../lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Custom Theme Decoration | Banquet Hall & Event Decor",
+  title: "Custom Theme & Banquet Hall Decor",
   description:
     "Book customised event and banquet hall decoration with premium stages, backdrops, entrances, lighting, floral styling and personalised themes.",
   path: "/services/custom-theme-decoration",
