@@ -48,7 +48,12 @@ const localBusinessSchema = {
   },
   openingHours: businessConfig.openingHours,
   description: content.description,
-  areaServed: Array.from(new Set(["Chandigarh", "Mohali", "Panchkula", ...chandigarhAreas])).map((area) => ({ "@type": "Place", name: area })),
+  areaServed: [
+    { "@type": "City", name: "Chandigarh" },
+    ...Array.from(new Set(["Mohali", "Panchkula", ...chandigarhAreas]))
+      .filter((area) => area.toLowerCase() !== "chandigarh")
+      .map((area) => ({ "@type": "Place", name: area })),
+  ],
 };
 
 export default function ChandigarhPage() {

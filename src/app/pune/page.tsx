@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 
 import Hero from "../../components/home/Hero";
 import CityContentSection from "../../components/city/CityContentSection";
+import CityLocalShowcase from "../../components/city/CityLocalShowcase";
 import { businessConfig } from "../../lib/business";
 import { cityContent } from "../../lib/cityContent";
 import {
@@ -69,6 +70,7 @@ export default function PunePage() {
       <Hero city="Pune" heading={content.h1} />
       <Services city="Pune" />
       <Gallery city="Pune" />
+      <CityLocalShowcase slug="pune" />
       <Reviews city="Pune" />
       <PuneAreas />
       <FAQ city="Pune" faqs={content.faqs} />

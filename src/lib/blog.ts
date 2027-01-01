@@ -206,8 +206,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-25",
     readingTime: "13 min read",
     seoTitle: "Kids Birthday Decoration Ideas",
-    metaDescription:
-      "Discover kids birthday decoration ideas with balloon themes, personalised backdrops, cake tables, photo areas and celebration setups for different age groups.",
+    metaDescription: "Explore kids birthday decoration ideas with balloon themes, custom backdrops, cake tables, photo zones & age-specific birthday party setups.",
     keywords: [
       "kids birthday decoration ideas",
       "kids birthday balloon decoration",
@@ -2078,8 +2077,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-25",
     readingTime: "12 min read",
     seoTitle: "Baby Shower Balloon Themes",
-    metaDescription:
-      "Discover baby shower balloon themes with pastel colours, teddy bears, moon-and-star backdrops, floral accents, personalised names and beautiful photo zones.",
+    metaDescription: "Explore baby shower balloon themes with pastel colours, teddy bears, moon-and-star backdrops, floral accents, custom names & photo zones.",
     keywords: [
       "baby shower balloon themes",
       "baby shower decoration ideas",
@@ -2718,8 +2716,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-25",
     readingTime: "12 min read",
     seoTitle: "Indoor Birthday Decoration Ideas",
-    metaDescription:
-      "Discover indoor birthday decoration ideas for homes, hotels, cafes and banquet venues with balloons, backdrops, cake tables, lights and personalised themes.",
+    metaDescription: "Explore indoor birthday decoration ideas for homes, hotels, cafes & banquet halls with balloons, backdrops, cake tables & custom themes.",
     keywords: [
       "indoor birthday decoration ideas",
       "birthday decoration at home",
@@ -3362,8 +3359,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-25",
     readingTime: "12 min read",
     seoTitle: "Luxury Anniversary Decoration Ideas",
-    metaDescription:
-      "Discover luxury anniversary decoration ideas with premium balloon backdrops, flowers, photographs, personalised signs, lighting and romantic celebration setups.",
+    metaDescription: "Explore luxury anniversary decoration ideas with balloon backdrops, flowers, photos, custom signs, warm lighting & romantic home setups.",
     keywords: [
       "luxury anniversary decoration",
       "anniversary decoration ideas",
@@ -4843,8 +4839,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-25",
     readingTime: "12 min read",
     seoTitle: "Surprise Anniversary Decoration Ideas",
-    metaDescription:
-      "Discover surprise anniversary decoration ideas with balloons, flowers, photographs, fairy lights, personalised messages, cake tables and romantic room setups.",
+    metaDescription: "Explore surprise anniversary decoration ideas with balloons, flowers, photos, fairy lights, custom messages, cake tables & cozy room setups.",
     keywords: [
       "surprise anniversary decoration",
       "anniversary surprise ideas",
@@ -6875,8 +6870,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-26",
     readingTime: "12 min read",
     seoTitle: "Baby Boy Shower Decoration Ideas",
-    metaDescription:
-      "Explore baby boy shower decoration ideas with blue, white, silver, teddy-bear, cloud, space, jungle and neutral balloon themes.",
+    metaDescription: "Explore baby boy shower decoration ideas with blue, white, silver, teddy-bear, cloud, space, jungle & pastel themes starting from Rs 1,999.",
     keywords: [
       "baby boy shower decoration",
       "baby boy shower decoration ideas",
@@ -7170,8 +7164,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-26",
     readingTime: "12 min read",
     seoTitle: "Baby Girl Shower Decoration Ideas",
-    metaDescription:
-      "Explore baby girl shower decoration ideas with blush pink, lavender, floral, rainbow, teddy-bear and neutral balloon themes.",
+    metaDescription: "Explore baby girl shower decoration ideas with blush pink, lavender, floral, rainbow, teddy-bear & pastel themes starting from Rs 1,999.",
     keywords: [
       "baby girl shower decoration",
       "baby girl shower decoration ideas",
@@ -9183,8 +9176,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-26",
     readingTime: "12 min read",
     seoTitle: "Small Room Birthday Decoration Ideas",
-    metaDescription:
-      "Discover simple birthday decoration ideas for small rooms and apartments with balloons, compact backdrops, fairy lights, cake tables and personalised themes.",
+    metaDescription: "Explore birthday decoration ideas for small rooms & flats with balloons, compact backdrops, fairy lights, cake tables & custom party themes.",
     keywords: [
       "small room birthday decoration",
       "small room birthday decoration ideas",
@@ -12109,8 +12101,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-24",
     readingTime: "10 min read",
     seoTitle: "Same-Day Balloon Decoration in Jaipur",
-    metaDescription:
-      "Looking for same-day balloon decoration in Jaipur? Check possible last-minute birthday, anniversary, room and surprise setups, booking requirements and availability.",
+    metaDescription: "Need same-day balloon decoration in Jaipur? Check last-minute birthday, anniversary, room & surprise setups, timings & booking details.",
     keywords: [
       "same-day balloon decoration in Jaipur",
       "urgent balloon decoration Jaipur",
@@ -12331,8 +12322,7 @@ export const blogPosts: BlogPost[] = [
     readingTime: "11 min read",
     seoTitle:
       "Large Venue Custom Theme Decor in Jaipur",
-    metaDescription:
-      "Book custom theme decoration in Jaipur for banquet halls, farmhouses, hotels, weddings, birthdays and corporate events with personalised stages and backdrops.",
+    metaDescription: "Book custom theme decoration in Jaipur for banquet halls, farmhouses, hotels, weddings, birthdays & corporate events with custom backdrops.",
     keywords: [
       "custom theme decoration in Jaipur",
       "large venue decoration Jaipur",
@@ -14234,8 +14224,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-24",
     readingTime: "10 min read",
     seoTitle: "Banquet Hall Decoration Ideas in Jaipur",
-    metaDescription:
-      "Discover banquet hall decoration ideas in Jaipur for weddings, birthdays, engagements and corporate events with custom stages, backdrops, entrances and lighting.",
+    metaDescription: "Explore banquet hall decoration ideas in Jaipur for weddings, birthdays, engagements & corporate events with custom stages, arches & lights.",
     keywords: [
       "banquet hall decoration in Jaipur",
       "banquet hall decoration ideas Jaipur",
@@ -14469,8 +14458,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-24",
     readingTime: "10 min read",
     seoTitle: "Balloon Decoration Price in Jaipur",
-    metaDescription:
-      "Check balloon decoration prices in Jaipur for birthdays, anniversaries, room surprises, baby showers and banquet events. Compare starting packages and cost factors.",
+    metaDescription: "Check balloon decoration prices in Jaipur for birthdays, anniversaries, rooms, baby showers & banquets. Compare starting Silver to Luxury.",
     keywords: [
       "balloon decoration price in Jaipur",
       "balloon decoration cost in Jaipur",
@@ -15613,8 +15601,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-24",
     readingTime: "9 min read",
     seoTitle: "First Birthday Decoration Themes",
-    metaDescription:
-      "Discover first birthday decoration themes for baby boys and girls, including pastel, teddy bear, jungle, princess, moon, star and customised balloon setups.",
+    metaDescription: "Explore first birthday decoration themes for boys & girls: pastel, teddy bear, jungle, princess, moon, star & custom balloon backdrops.",
     keywords: [
       "first birthday decoration",
       "first birthday decoration ideas",
@@ -15971,8 +15958,7 @@ export const blogPosts: BlogPost[] = [
     readingTime: "9 min read",
     seoTitle:
       "Banquet Hall Decoration Ideas",
-    metaDescription:
-      "Discover banquet hall decoration ideas for weddings, birthdays, engagements, baby showers and corporate events with custom stages, backdrops, entrances and lighting.",
+    metaDescription: "Explore banquet hall decoration ideas for weddings, birthdays, engagements, baby showers & office events with custom stages & lighting.",
     keywords: [
       "banquet hall decoration",
       "banquet hall decoration ideas",
@@ -16778,8 +16764,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-24",
     readingTime: "12 min read",
     seoTitle: "Anniversary Room Decoration in Chandigarh",
-    metaDescription:
-      "Book anniversary and romantic room decoration in Chandigarh for hotel surprises, proposals, balloons, flowers, fairy lights, photos and candle-style setups.",
+    metaDescription: "Book anniversary & romantic room decoration in Chandigarh for hotel surprises, proposals, balloons, flowers, fairy lights & photo setups.",
     keywords: [
       "anniversary decoration in Chandigarh",
       "anniversary room decoration Chandigarh",
@@ -19523,8 +19508,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-26",
     readingTime: "10 min read",
     seoTitle: "Proposal Decoration in Jaipur",
-    metaDescription:
-      "Plan romantic proposal decoration in Jaipur with room, rooftop and private venue setups using balloons, flowers, lights, photographs and personalised signs.",
+    metaDescription: "Plan romantic proposal decoration in Jaipur for rooms, rooftops & private venues with balloons, flowers, lights, photos & custom signs.",
     keywords: [
       "proposal decoration Jaipur",
       "romantic proposal decoration in Jaipur",
@@ -19774,8 +19758,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-26",
     readingTime: "10 min read",
     seoTitle: "Balloon Decoration Price in Sikar",
-    metaDescription:
-      "Check balloon decoration prices in Sikar for birthdays, anniversaries, room surprises, baby showers and customised event setups.",
+    metaDescription: "Check balloon decoration prices in Sikar for birthdays, anniversaries, room surprises, baby showers & custom party setups from Rs 1,999.",
     keywords: [
       "balloon decoration price in Sikar",
       "balloon decoration cost in Sikar",
@@ -19913,8 +19896,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-26",
     readingTime: "9 min read",
     seoTitle: "Same-Day Balloon Decoration in Sikar",
-    metaDescription:
-      "Looking for same-day balloon decoration in Sikar? Check possible last-minute birthday, anniversary, room and surprise setups, booking requirements and availability.",
+    metaDescription: "Need same-day balloon decoration in Sikar? Check last-minute birthday, anniversary, room & surprise setups, timings & quick booking info.",
     keywords: [
       "same-day balloon decoration in Sikar",
       "urgent balloon decoration Sikar",
@@ -20052,8 +20034,7 @@ export const blogPosts: BlogPost[] = [
     updatedDate: "2026-06-26",
     readingTime: "8 min read",
     seoTitle: "How to Choose a Balloon Decorator in Sikar",
-    metaDescription:
-      "Find the right balloon decorator in Sikar by comparing portfolio quality, package inclusions, venue planning and booking terms.",
+    metaDescription: "Find the right balloon decorator in Sikar by comparing portfolio quality, package inclusions, venue planning, timings and booking terms.",
     keywords: [
       "balloon decorator in Sikar",
       "best balloon decorator in Sikar",
@@ -24183,7 +24164,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Malviya Nagar Jaipur | Event Wala Dost",
-    "metaDescription": "Malviya Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby ke liye balloon decoration. Silver ₹1,999 se. Call ya WhatsApp se book karein.",
+    "metaDescription": "Malviya Nagar, Jaipur mein birthday, anniversary, baby shower aur welcome baby balloon decoration. Silver Rs 1,999 se. Call 9602060414.",
     "keywords": [
       "balloon decoration in Malviya Nagar Jaipur",
       "birthday decoration Malviya Nagar Jaipur",
@@ -25273,7 +25254,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration at Home in Jaipur | Event Wala Dost",
-    "metaDescription": "Jaipur mein ghar par balloon decoration: 13 design, kitni jagah chahiye, setup kaise hota hai. Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "metaDescription": "Jaipur mein ghar par balloon decoration: 13 designs, space guide aur setup details. Silver Rs 1,999 se Luxury Rs 9,999+. Call 9602060414.",
     "keywords": [
       "balloon decoration at home in Jaipur",
       "home balloon decoration Jaipur",
@@ -63965,7 +63946,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Guwahati",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Guwahati, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 Christmas decoration cost ideas in Guwahati with the market theme. Compare packages from Rs 1,999 and check local setup timings.",
     "keywords": [
       "christmas decoration price in guwahati",
       "Christmas decoration cost Guwahati",
@@ -65094,7 +65075,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Mangalore",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Mangalore, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 Christmas decoration cost ideas in Mangalore with the pudding theme. Compare packages from Rs 1,999 and check setup timings.",
     "keywords": [
       "christmas decoration price in mangalore",
       "Christmas decoration cost Mangalore",
@@ -67619,7 +67600,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Aurangabad",
-    "metaDescription": "Get ideas for a Christmas party at home in Aurangabad with 12 designs, including the Christmas market theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get 12 Christmas party at home ideas in Aurangabad with the market theme. Compare package rates, setup timings and six practical answers.",
     "keywords": [
       "christmas party decoration at home in aurangabad",
       "Christmas home decoration Aurangabad",
@@ -71021,7 +71002,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Christmas Party Decoration at Home in Prayagraj",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Prayagraj, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 Christmas party at home ideas in Prayagraj with the market theme. Compare packages from Rs 1,999 and check local setup times.",
     "keywords": [
       "christmas party decoration at home in prayagraj",
       "Christmas home decoration Prayagraj",
@@ -71821,7 +71802,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Thiruvananthapuram",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Thiruvananthapuram, including the Winter sky theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 Christmas party at home ideas in Thiruvananthapuram with the winter sky theme. Compare packages from Rs 1,999 & setup times.",
     "keywords": [
       "christmas party decoration at home in thiruvananthapuram",
       "Christmas home decoration Thiruvananthapuram",
@@ -72226,7 +72207,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Vijayawada",
-    "metaDescription": "Get ideas for a Christmas party at home in Vijayawada with 12 designs, including the Christmas books theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get 12 Christmas party at home ideas in Vijayawada with the books theme. Compare package rates, setup timings and six practical answers.",
     "keywords": [
       "christmas party decoration at home in vijayawada",
       "Christmas home decoration Vijayawada",
@@ -72322,7 +72303,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Visakhapatnam",
-    "metaDescription": "Get ideas for a Christmas party at home in Visakhapatnam with 12 designs, including the Village chapel theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get 12 Christmas party at home ideas in Visakhapatnam with the village chapel theme. Compare package rates, setup times & quick answers.",
     "keywords": [
       "christmas party decoration at home in visakhapatnam",
       "Christmas home decoration Visakhapatnam",
@@ -75341,7 +75322,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Mangalore",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Mangalore, including the North Pole express theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 office Christmas decor ideas in Mangalore with the North Pole express theme. Compare packages from Rs 1,999 & setup timings.",
     "keywords": [
       "office christmas decoration in mangalore",
       "office Christmas decoration Mangalore",

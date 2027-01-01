@@ -48,7 +48,12 @@ const localBusinessSchema = {
   },
   openingHours: businessConfig.openingHours,
   description: content.description,
-  areaServed: Array.from(new Set(["Sikar", ...sikarAreas])).map((area) => ({ "@type": "Place", name: area })),
+  areaServed: [
+    { "@type": "City", name: "Sikar" },
+    ...Array.from(new Set(sikarAreas))
+      .filter((area) => area.toLowerCase() !== "sikar")
+      .map((area) => ({ "@type": "Place", name: area })),
+  ],
 };
 
 export default function SikarPage() {

@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 
 import Hero from "../../components/home/Hero";
 import CityContentSection from "../../components/city/CityContentSection";
+import CityLocalShowcase from "../../components/city/CityLocalShowcase";
 import { businessConfig } from "../../lib/business";
 import { cityContent } from "../../lib/cityContent";
 import {
@@ -48,7 +49,12 @@ const localBusinessSchema = {
     addressCountry: "IN",
   },
   description: content.description,
-  areaServed: ["Jaipur", ...new Set(jaipurAreas)].map((area) => ({ "@type": "Place", name: area })),
+  areaServed: [
+    { "@type": "City", name: "Jaipur" },
+    ...Array.from(new Set(jaipurAreas))
+      .filter((area) => area.toLowerCase() !== "jaipur")
+      .map((area) => ({ "@type": "Place", name: area })),
+  ],
 };
 
 export default function JaipurPage() {
@@ -64,6 +70,7 @@ export default function JaipurPage() {
       <Hero city="Jaipur" heading={content.h1} />
       <Services city="Jaipur" />
       <Gallery city="Jaipur" />
+      <CityLocalShowcase slug="jaipur" />
       <Reviews city="Jaipur" />
       <JaipurAreas />
       <FAQ city="Jaipur" faqs={content.faqs} />
