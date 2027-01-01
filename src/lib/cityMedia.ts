@@ -583,6 +583,13 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
           alt: "Office corporate celebration balloon decoration in Ahmedabad",
         },
       },
+      {
+        slug: "custom-theme-decoration",
+        image: {
+          src: "/images/blog/ewd-blog-backdrop-06.webp",
+          alt: "Custom theme balloon arch decoration in Ahmedabad",
+        },
+      },
     ],
     gallery: [
       {
@@ -611,7 +618,13 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       },
     ],
     serviceHeroes: [
-      { slug: "birthday-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      {
+        slug: "birthday-decoration",
+        image: {
+          src: "/images/blog/ewd-blog-birthday-05.webp",
+          alt: "Kids birthday balloon decoration setup in Ahmedabad",
+        },
+      },
       {
         slug: "anniversary-decoration",
         image: {
@@ -648,7 +661,13 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
         },
       },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      {
+        slug: "custom-theme-decoration",
+        image: {
+          src: "/images/blog/ewd-blog-backdrop-04.webp",
+          alt: "Custom theme balloon and floral backdrop decoration in Ahmedabad",
+        },
+      },
     ],
     serviceGalleries: [
       {
