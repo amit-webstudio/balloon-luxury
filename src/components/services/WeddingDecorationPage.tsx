@@ -464,6 +464,14 @@ export default function WeddingDecorationPage({
             <h2 className="mt-3 text-3xl font-black gradient-heading sm:text-5xl">
               More celebration ideas
             </h2>
+            {citySlug && citySlug !== "ahmedabad" && (
+              <p className="mt-4 text-gray-700">
+                Coordinating venue arrivals or business gatherings in {cityName}? Browse{" "}
+                <Link className="underline" href={`/${citySlug}/services/car-decoration/`}>car decoration</Link>
+                {" "}and{" "}
+                <Link className="underline" href={`/${citySlug}/services/corporate-events/`}>corporate events</Link>.
+              </p>
+            )}
           </div>
 
           <div className="grid gap-5 md:grid-cols-3">
