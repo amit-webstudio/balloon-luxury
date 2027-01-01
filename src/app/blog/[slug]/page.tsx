@@ -9,8 +9,8 @@ import {
   getBlogPostBySlug,
   getRelatedBlogPosts,
 } from "../../../lib/blog";
-import { canShowBlogImage } from "../../../lib/blogImages.mjs";
-import { siteName, siteUrl } from "../../../lib/seo";
+import { canShowBlogImage, getBlogImageDimensions } from "../../../lib/blogImages.mjs";
+import { ogImage, siteName, siteUrl } from "../../../lib/seo";
 import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../../lib/whatsapp";
 
 type BlogDetailPageProps = {
@@ -38,6 +38,12 @@ export async function generateMetadata({
   }
 
   const showImage = canShowBlogImage(post.featuredImage);
+  const socialImage = showImage ? post.featuredImage : ogImage;
+  const socialImageAlt = showImage
+    ? post.imageAlt
+    : `${siteName} luxury balloon decoration setup`;
+  const [socialImageWidth, socialImageHeight] =
+    getBlogImageDimensions(socialImage);
   const title = post.seoTitle.includes("Event Wala Dost") ? post.seoTitle : `${post.seoTitle} | Event Wala Dost`;
   const canonicalPath = `/blog/${canonicalBlogSlug(post.slug)}/`;
   const url = new URL(canonicalPath, siteUrl).toString();
@@ -54,14 +60,14 @@ export async function generateMetadata({
       description: post.metaDescription,
       url,
       siteName,
-      images: showImage ? [
+      images: [
         {
-          url: post.featuredImage,
-          width: 1200,
-          height: 630,
-          alt: post.imageAlt,
+          url: socialImage,
+          width: socialImageWidth,
+          height: socialImageHeight,
+          alt: socialImageAlt,
         },
-      ] : [],
+      ],
       locale: "en_IN",
       type: "article",
       publishedTime: post.publishedDate,
@@ -69,10 +75,10 @@ export async function generateMetadata({
       authors: [post.author],
     },
     twitter: {
-      card: showImage ? "summary_large_image" : "summary",
+      card: "summary_large_image",
       title,
       description: post.metaDescription,
-      images: showImage ? [post.featuredImage] : [],
+      images: [socialImage],
     },
   };
 }
@@ -91,7 +97,9 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
 
   if (!post) notFound();
 
-  const relatedBlogs = getRelatedBlogPosts(post.relatedBlogSlugs).map((related) => {
+  const relatedBlogs = getRelatedBlogPosts(post.relatedBlogSlugs)
+    .filter((related) => related.slug !== post.slug)
+    .map((related) => {
     // Preserve the published teaser on the frozen Ahmedabad pricing article.
     if (post.slug !== "balloon-decoration-price-ahmedabad" ||
         related.slug !== "balloon-decoration-ideas-by-budget") return related;

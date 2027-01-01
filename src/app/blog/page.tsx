@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import FallbackImage from "../../components/home/FallbackImage";
 import { canShowBlogImage } from "../../lib/blogImages.mjs";
-import { getAllBlogPosts, getFeaturedBlogPost } from "../../lib/blog";
+import { canonicalBlogSlug, getAllBlogPosts } from "../../lib/blog";
 import { createPageMetadata } from "../../lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
@@ -75,8 +75,10 @@ function BlogCard({
 }
 
 export default function BlogPage() {
-  const posts = getAllBlogPosts();
-  const featuredPost = getFeaturedBlogPost();
+  const posts = getAllBlogPosts().filter(
+    ({ slug }) => canonicalBlogSlug(slug) === slug,
+  );
+  const featuredPost = posts[0] ?? null;
   const remainingPosts = featuredPost
     ? posts.filter((post) => post.slug !== featuredPost.slug)
     : posts;

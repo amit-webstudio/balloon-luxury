@@ -87693,11 +87693,24 @@ export const blogPosts: BlogPost[] = [
   }
 ];
 
-// Keep both published URLs accessible while indexing the more linked guide.
+// Keep all published URLs accessible while indexing the strongest guide in each overlapping pair.
+const canonicalBlogAliases: Record<string, string> = {
+  "anniversary-room-decoration-ideas-ahmedabad":
+    "anniversary-room-decoration-ideas-in-ahmedabad",
+  "anniversary-room-decoration-ideas-jaipur":
+    "anniversary-room-decoration-ideas-in-jaipur",
+  "balloon-decoration-price-in-ahmedabad":
+    "balloon-decoration-price-ahmedabad",
+  "balloon-decoration-price-in-chandigarh":
+    "balloon-decoration-price-chandigarh",
+  "balloon-decoration-price-in-jaipur":
+    "balloon-decoration-price-jaipur",
+  "proposal-decoration-in-jaipur":
+    "proposal-decoration-jaipur",
+};
+
 export function canonicalBlogSlug(slug: string) {
-  return slug === "anniversary-room-decoration-ideas-ahmedabad"
-    ? "anniversary-room-decoration-ideas-in-ahmedabad"
-    : slug;
+  return canonicalBlogAliases[slug] ?? slug;
 }
 
 export function getAllBlogPosts() {
@@ -87717,7 +87730,14 @@ export function getBlogPostBySlug(slug: string) {
 }
 
 export function getRelatedBlogPosts(slugs: string[]) {
+  const seen = new Set<string>();
   return slugs
+    .map((slug) => canonicalBlogSlug(slug))
+    .filter((slug) => {
+      if (seen.has(slug)) return false;
+      seen.add(slug);
+      return true;
+    })
     .map((slug) => getBlogPostBySlug(slug))
     .filter((post): post is BlogPost => Boolean(post));
 }
