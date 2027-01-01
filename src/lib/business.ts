@@ -44,11 +44,9 @@ export const businessConfig = {
 
 export const packagePrices = { silver: "1,999", gold: "4,999", luxury: "9,999+" } as const;
 
-export function getHeroStats(city?: string) {
-  // Preserve the published trust badges on the frozen Ahmedabad pages.
-  const rating = city === "Ahmedabad" ? 4.7 : businessConfig.rating;
+export function getHeroStats() {
   return [
-    { icon: "⭐", label: `${rating} Rating` },
+    { icon: "⭐", label: `${businessConfig.rating} Rating` },
     { icon: "👥", label: "2 Lakh+ Happy Customers" },
     { icon: "⚡", label: "Same Day Setup" },
   ];

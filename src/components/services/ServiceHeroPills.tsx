@@ -5,9 +5,10 @@ type ServiceHeroBenefitChipsProps = {
 };
 
 export function ServiceHeroTrustStats({ city }: { city?: string }) {
+  void city;
   return (
     <div className="mt-4 flex w-full max-w-3xl flex-wrap gap-1.5 text-left sm:gap-2">
-      {getHeroStats(city).map((stat) => (
+      {getHeroStats().map((stat) => (
         <div
           key={stat.label}
           className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-yellow-500/30 bg-black/20 px-2 py-1.5 text-[0.62rem] font-bold leading-none text-white shadow-[0_8px_24px_rgba(0,0,0,0.22)] backdrop-blur-md min-[430px]:text-[0.64rem] sm:px-3 sm:py-2 sm:text-xs md:text-sm"

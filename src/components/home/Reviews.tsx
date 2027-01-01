@@ -261,7 +261,7 @@ export default function Reviews({
                     2 Lakh+ happy customers
                   </p>
                   <p className="mt-1 text-xs font-semibold leading-snug opacity-80">
-                    {city === "Ahmedabad" ? "Across 14 cities" : "Serving 51 cities"}
+                    Serving 51 cities
                   </p>
                 </div>
                 <div className="rounded-2xl border border-white/25 bg-white/20 px-4 py-2.5 backdrop-blur-sm">
