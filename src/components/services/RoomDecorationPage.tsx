@@ -539,7 +539,7 @@ export default function RoomDecorationPage({
           </div>
         </div>
       </section>
-      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} serviceSlug={serviceSlug} />}
       {children}
     </main>
   );

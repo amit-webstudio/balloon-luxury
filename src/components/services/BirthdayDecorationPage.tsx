@@ -395,7 +395,7 @@ export default function BirthdayDecorationPage({
           </div>
         </div>
       </section>
-      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
+      {brief && cityName && <CityCoverage slug={citySlug} name={cityName} serviceSlug={serviceSlug} />}
       {children}
     </main>
   );
