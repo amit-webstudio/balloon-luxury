@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import AreaList from "../../components/city/AreaList";
 import Hero from "../../components/home/Hero";
 import CityContentSection from "../../components/city/CityContentSection";
-import { brandOrganization } from "../../lib/businessSchema";
+import { brandOrganizationBase } from "../../lib/businessSchema";
 import { businessConfig } from "../../lib/business";
 import { getCityContent } from "../../lib/cityContent";
 import {
@@ -60,7 +60,7 @@ export default async function NewCityPage({
     "@type": "LocalBusiness",
     "@id": `${siteUrl}/${content.slug}/#localbusiness`,
     name: `${siteName} - Balloon Decoration ${content.name}`,
-    parentOrganization: brandOrganization,
+    parentOrganization: brandOrganizationBase,
     url: `${siteUrl}/${content.slug}/`,
     image: new URL(ogImage, siteUrl).toString(),
     telephone: phoneNumber,

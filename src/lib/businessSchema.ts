@@ -9,17 +9,21 @@ import {
   supportedCities,
 } from "./seo";
 
-export const brandOrganization = {
+export const brandOrganizationBase = {
   "@type": "Organization",
+  "@id": `${siteUrl}/#organization`,
+  name: siteName,
+  url: `${siteUrl}/`,
+};
+
+export const brandOrganization = {
+  ...brandOrganizationBase,
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: businessConfig.rating,
     reviewCount: getHomepageReviews().length,
     bestRating: 5,
   },
-  "@id": `${siteUrl}/#organization`,
-  name: siteName,
-  url: `${siteUrl}/`,
 };
 
 export const localBusinessSchema = {
