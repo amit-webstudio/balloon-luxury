@@ -1553,8 +1553,20 @@ export function getServiceHeroMedia(
   const defaultServiceHero = defaultMedia.serviceHeroes.find(
     (item) => item.slug === serviceSlug,
   )?.image;
+  const hero = cityServiceHero ?? defaultServiceHero ?? getCityHero(citySlug);
+  const cityName =
+    citySlug && citySlug !== "ahmedabad"
+      ? cities.find((c) => c.slug === citySlug)?.name
+      : undefined;
+  const localizedHero =
+    !cityServiceHero &&
+    cityName &&
+    hero.alt &&
+    !hero.alt.toLowerCase().includes(cityName.toLowerCase())
+      ? { ...hero, alt: `${hero.alt.replace(/\.$/, "")} in ${cityName}` }
+      : hero;
 
-  return visibleMedia(citySlug, cityServiceHero ?? defaultServiceHero ?? getCityHero(citySlug));
+  return visibleMedia(citySlug, localizedHero);
 }
 
 export function getServiceGallery(
