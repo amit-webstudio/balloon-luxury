@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CitySeo from "../home/CitySeo";
-import { blogPosts } from "../../lib/blog";
+import { blogPosts, canonicalBlogSlug } from "../../lib/blog";
 import { getCityContent } from "../../lib/cityContent";
 import { getServiceMedia } from "../../lib/cityMedia";
 
@@ -76,7 +76,7 @@ export default function CityContentSection({ slug }: { slug: string }) {
               {displayedBlogs.map((post) => (
                 <Link
                   key={post.slug}
-                  href={`/blog/${post.slug}/`}
+                  href={`/blog/${canonicalBlogSlug(post.slug)}/`}
                   className="rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-medium text-neutral-200 transition hover:border-yellow-400 hover:text-yellow-300 sm:text-sm"
                 >
                   {post.title}
@@ -88,7 +88,7 @@ export default function CityContentSection({ slug }: { slug: string }) {
                   <ul className="mt-3 grid gap-2 sm:grid-cols-2">
                     {matchingBlogs.slice(displayedBlogs.length).map((post) => (
                       <li key={post.slug}>
-                        <Link href={`/blog/${post.slug}/`} className="hover:underline">{post.title}</Link>
+                        <Link href={`/blog/${canonicalBlogSlug(post.slug)}/`} className="hover:underline">{post.title}</Link>
                       </li>
                     ))}
                   </ul>
