@@ -26,7 +26,11 @@ const cardSizes: Partial<Record<string, [number, number]>> = {
   "/images/blog/ewd-blog-romantic-room-08.webp": [736, 860],
   "/images/services/ahmedabad/anniversary-balloon-decoration-ahmedabad.webp": [960, 1200],
   "/images/services/ahmedabad/baby-shower-balloon-decoration-ahmedabad.webp": [900, 1200],
+  "/images/services/ahmedabad/birthday-balloon-decoration-ahmedabad.webp": [736, 736],
   "/images/services/ahmedabad/bride-to-be-wedding-decoration-ahmedabad.webp": [736, 981],
+  "/images/services/ahmedabad/car-boot-birthday-decoration-ahmedabad.webp": [736, 981],
+  "/images/services/ahmedabad/office-corporate-event-decoration-ahmedabad.webp": [900, 1200],
+  "/images/services/ahmedabad/surprise-room-balloon-decoration-ahmedabad.webp": [416, 420],
 };
 
 export type ServiceImageKey = `/services/${string}`;

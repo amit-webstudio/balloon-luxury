@@ -535,6 +535,13 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
     },
     serviceCards: [
       {
+        slug: "birthday-decoration",
+        image: {
+          src: "/images/services/ahmedabad/birthday-balloon-decoration-ahmedabad.webp",
+          alt: "Gold and white birthday balloon decoration in Ahmedabad",
+        },
+      },
+      {
         slug: "anniversary-decoration",
         image: {
           src: "/images/services/ahmedabad/anniversary-balloon-decoration-ahmedabad.webp",
@@ -553,6 +560,27 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
         image: {
           src: "/images/services/ahmedabad/bride-to-be-wedding-decoration-ahmedabad.webp",
           alt: "Wedding and bride to be balloon decoration in Ahmedabad",
+        },
+      },
+      {
+        slug: "car-decoration",
+        image: {
+          src: "/images/services/ahmedabad/car-boot-birthday-decoration-ahmedabad.webp",
+          alt: "Car boot birthday balloon decoration in Ahmedabad",
+        },
+      },
+      {
+        slug: "room-decoration",
+        image: {
+          src: "/images/services/ahmedabad/surprise-room-balloon-decoration-ahmedabad.webp",
+          alt: "Romantic surprise room balloon decoration in Ahmedabad",
+        },
+      },
+      {
+        slug: "corporate-events",
+        image: {
+          src: "/images/services/ahmedabad/office-corporate-event-decoration-ahmedabad.webp",
+          alt: "Office corporate celebration balloon decoration in Ahmedabad",
         },
       },
     ],
@@ -591,7 +619,13 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
           alt: "25th anniversary balloon decoration in Ahmedabad",
         },
       },
-      { slug: "baby-shower-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      {
+        slug: "baby-shower-decoration",
+        image: {
+          src: "/images/services/ahmedabad/baby-shower-arch-balloon-decoration-ahmedabad.webp",
+          alt: "Baby shower balloon arch decoration in Ahmedabad",
+        },
+      },
       {
         slug: "wedding-decoration",
         image: {
@@ -687,8 +721,14 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       {
         slug: "wedding-decoration",
         images: [
-          { src: PLACEHOLDER_IMAGE, alt: "" },
-          { src: PLACEHOLDER_IMAGE, alt: "" },
+          {
+            src: "/images/services/ahmedabad/pink-bride-to-be-wedding-backdrop-ahmedabad.webp",
+            alt: "Pink bride to be wedding backdrop decoration in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/just-married-wedding-room-decoration-ahmedabad.webp",
+            alt: "Just married wedding canopy bed decoration in Ahmedabad",
+          },
           { src: PLACEHOLDER_IMAGE, alt: "" },
           { src: PLACEHOLDER_IMAGE, alt: "" },
           { src: PLACEHOLDER_IMAGE, alt: "" },
@@ -698,7 +738,10 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       {
         slug: "car-decoration",
         images: [
-          { src: PLACEHOLDER_IMAGE, alt: "" },
+          {
+            src: "/images/services/ahmedabad/25th-birthday-car-boot-decoration-ahmedabad.webp",
+            alt: "25th birthday car boot surprise decoration in Ahmedabad",
+          },
           { src: PLACEHOLDER_IMAGE, alt: "" },
           { src: PLACEHOLDER_IMAGE, alt: "" },
           { src: PLACEHOLDER_IMAGE, alt: "" },
