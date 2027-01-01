@@ -147,9 +147,6 @@ export default function Footer() {
           <Link href="/cancellation-refund-policy/" className="transition hover:text-white">
             Cancellation & Refund
           </Link>
-          <Link href="/contact-us/" className="transition hover:text-white">
-            Contact Us
-          </Link>
           <button
             type="button"
             onClick={openCookieSettings}
