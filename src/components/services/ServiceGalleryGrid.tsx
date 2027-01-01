@@ -142,7 +142,7 @@ export default function ServiceGalleryGrid({
         <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
           {visibleImages.map((image, index) => (
             <button
-              key={image.src}
+              key={`${image.src}-${index}`}
               type="button"
               onClick={() => openImage(index)}
               aria-label={`Open ${eyebrow.toLowerCase()} image ${index + 1}`}
@@ -232,7 +232,7 @@ export default function ServiceGalleryGrid({
             <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
               {images.map((image, index) => (
                 <button
-                  key={`${image.src}-full`}
+                  key={`${image.src}-${index}-full`}
                   type="button"
                   onClick={() => openImage(index)}
                   aria-label={`Open full ${eyebrow.toLowerCase()} image ${index + 1}`}

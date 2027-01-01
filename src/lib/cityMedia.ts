@@ -533,6 +533,216 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Ahmedabad",
     },
+    serviceCards: [
+      {
+        slug: "anniversary-decoration",
+        image: {
+          src: "/images/services/ahmedabad/anniversary-balloon-decoration-ahmedabad.webp",
+          alt: "Anniversary balloon decoration setup in Ahmedabad",
+        },
+      },
+      {
+        slug: "baby-shower-decoration",
+        image: {
+          src: "/images/services/ahmedabad/baby-shower-balloon-decoration-ahmedabad.webp",
+          alt: "Baby shower balloon decoration setup in Ahmedabad",
+        },
+      },
+      {
+        slug: "wedding-decoration",
+        image: {
+          src: "/images/services/ahmedabad/bride-to-be-wedding-decoration-ahmedabad.webp",
+          alt: "Wedding and bride to be balloon decoration in Ahmedabad",
+        },
+      },
+    ],
+    gallery: [
+      {
+        src: "/images/services/ahmedabad/welcome-baby-girl-balloon-decoration-ahmedabad.webp",
+        alt: "Welcome baby girl balloon decoration in Ahmedabad",
+      },
+      {
+        src: "/images/services/ahmedabad/welcome-home-baby-backdrop-decoration-ahmedabad.webp",
+        alt: "Welcome home baby backdrop decoration in Ahmedabad",
+      },
+      {
+        src: "/images/services/ahmedabad/pastel-welcome-baby-ring-decoration-ahmedabad.webp",
+        alt: "Pastel welcome baby ring balloon decoration in Ahmedabad",
+      },
+      {
+        src: "/images/services/ahmedabad/purple-welcome-baby-balloon-setup-ahmedabad.webp",
+        alt: "Purple welcome baby balloon setup in Ahmedabad",
+      },
+      {
+        src: "/images/services/ahmedabad/welcome-princess-balloon-decoration-ahmedabad.webp",
+        alt: "Welcome princess baby balloon decoration in Ahmedabad",
+      },
+      {
+        src: "/images/services/ahmedabad/welcome-baby-home-entrance-balloon-ahmedabad.webp",
+        alt: "Welcome baby home entrance balloon decoration in Ahmedabad",
+      },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      {
+        slug: "anniversary-decoration",
+        image: {
+          src: "/images/services/ahmedabad/25th-anniversary-balloon-decoration-ahmedabad.webp",
+          alt: "25th anniversary balloon decoration in Ahmedabad",
+        },
+      },
+      { slug: "baby-shower-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      {
+        slug: "wedding-decoration",
+        image: {
+          src: "/images/services/ahmedabad/bride-to-be-backdrop-decoration-ahmedabad.webp",
+          alt: "Bride to be wedding backdrop decoration in Ahmedabad",
+        },
+      },
+      {
+        slug: "car-decoration",
+        image: {
+          src: "/images/services/ahmedabad/car-welcome-baby-balloon-decoration-ahmedabad.webp",
+          alt: "Car welcome baby balloon decoration in Ahmedabad",
+        },
+      },
+      {
+        slug: "room-decoration",
+        image: {
+          src: "/images/services/ahmedabad/romantic-room-balloon-decoration-ahmedabad.webp",
+          alt: "Romantic room balloon decoration in Ahmedabad",
+        },
+      },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+    ],
+    serviceGalleries: [
+      {
+        slug: "birthday-decoration",
+        images: [
+          {
+            src: "/images/services/ahmedabad/birthday-ring-balloon-decoration-ahmedabad.webp",
+            alt: "Birthday ring balloon decoration in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/pastel-gold-birthday-balloon-ring-ahmedabad.webp",
+            alt: "Pastel gold birthday balloon ring in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/black-gold-birthday-backdrop-ahmedabad.webp",
+            alt: "Black and gold birthday backdrop decoration in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/rose-gold-birthday-balloon-arch-ahmedabad.webp",
+            alt: "Rose gold birthday balloon arch in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/milestone-birthday-balloon-setup-ahmedabad.webp",
+            alt: "Milestone birthday balloon decoration setup in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/jungle-theme-kids-birthday-decoration-ahmedabad.webp",
+            alt: "Jungle theme kids birthday decoration in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/superhero-theme-kids-birthday-decoration-ahmedabad.webp",
+            alt: "Superhero theme kids birthday decoration in Ahmedabad",
+          },
+        ],
+      },
+      {
+        slug: "anniversary-decoration",
+        images: [
+          {
+            src: "/images/services/ahmedabad/metallic-anniversary-ring-decoration-ahmedabad.webp",
+            alt: "Metallic anniversary ring balloon decoration in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/white-gold-anniversary-backdrop-ahmedabad.webp",
+            alt: "White and gold anniversary backdrop in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/silver-jubilee-anniversary-decor-ahmedabad.webp",
+            alt: "Silver jubilee 25th anniversary decoration in Ahmedabad",
+          },
+          {
+            src: "/images/services/ahmedabad/40th-anniversary-balloon-ring-ahmedabad.webp",
+            alt: "40th anniversary balloon ring decoration in Ahmedabad",
+          },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+        ],
+      },
+      {
+        slug: "baby-shower-decoration",
+        images: [
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+        ],
+      },
+      {
+        slug: "wedding-decoration",
+        images: [
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+        ],
+      },
+      {
+        slug: "car-decoration",
+        images: [
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+        ],
+      },
+      {
+        slug: "room-decoration",
+        images: [
+          {
+            src: "/images/services/ahmedabad/canopy-bed-surprise-room-decoration-ahmedabad.webp",
+            alt: "Canopy bed surprise room decoration in Ahmedabad",
+          },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+        ],
+      },
+      {
+        slug: "corporate-events",
+        images: [
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+        ],
+      },
+      {
+        slug: "custom-theme-decoration",
+        images: [
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+          { src: PLACEHOLDER_IMAGE, alt: "" },
+        ],
+      },
+    ],
   },
   chandigarh: {
     hero: {
@@ -1498,9 +1708,13 @@ export function getServiceMedia(citySlug?: string): ServiceMediaItem[] {
   const overrides = getCityConfig(citySlug)?.serviceCards;
 
   if (citySlug === "ahmedabad") {
-    return defaultMedia.serviceCards.map((service) =>
-      reusedImages.has(service.image) ? { ...service, image: PLACEHOLDER_IMAGE, alt: "" } : service,
-    );
+    return defaultMedia.serviceCards.map((service) => {
+      const override = overrides?.find((item) => item.slug === service.slug)?.image;
+      if (override) {
+        return { ...service, image: override.src, alt: override.alt };
+      }
+      return reusedImages.has(service.image) ? { ...service, image: PLACEHOLDER_IMAGE, alt: "" } : service;
+    });
   }
   if (!overrides?.length) return [...defaultMedia.serviceCards];
 
