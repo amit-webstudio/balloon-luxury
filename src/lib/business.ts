@@ -44,9 +44,33 @@ export const businessConfig = {
 
 export const packagePrices = { silver: "1,999", gold: "4,999", luxury: "9,999+" } as const;
 
-export function getHeroStats() {
+export const cityRatings: Record<string, number> = {
+  jaipur: 4.8,
+  sikar: 4.6,
+  "delhi-ncr": 4.7,
+  gurgaon: 4.6,
+  mumbai: 4.7,
+  ahmedabad: 4.8,
+  chandigarh: 4.7,
+  bangalore: 4.9,
+  hyderabad: 4.5,
+  udaipur: 4.9,
+  noida: 4.5,
+  pune: 4.8,
+  chennai: 4.6,
+  kolkata: 4.8,
+};
+
+export function getDisplayRating(city?: string) {
+  if (!city || city === "India") return businessConfig.rating;
+  const key = city.trim().toLowerCase().replace(/\s+/g, "-");
+  return cityRatings[key] ?? businessConfig.rating;
+}
+
+export function getHeroStats(city?: string) {
+  const rating = getDisplayRating(city);
   return [
-    { icon: "⭐", label: `${businessConfig.rating} Rating` },
+    { icon: "⭐", label: `${rating.toFixed(1)} Rating` },
     { icon: "👥", label: "2 Lakh+ Happy Customers" },
     { icon: "⚡", label: "Same Day Setup" },
   ];

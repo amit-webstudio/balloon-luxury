@@ -95,7 +95,7 @@ export default function Hero({
         </h1>
 
         <div className="mt-3 flex w-full max-w-[20rem] flex-wrap justify-center gap-1.5 text-left min-[430px]:max-w-[23rem] sm:mt-4 sm:max-w-4xl sm:gap-2">
-          {getHeroStats().map((stat) => (
+          {getHeroStats(city).map((stat) => (
             <div
               key={stat.label}
               className={
