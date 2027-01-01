@@ -44,12 +44,22 @@ export async function generateMetadata({
     : `${siteName} luxury balloon decoration setup`;
   const [socialImageWidth, socialImageHeight] =
     getBlogImageDimensions(socialImage);
-  const title = post.seoTitle.includes("Event Wala Dost") ? post.seoTitle : `${post.seoTitle} | Event Wala Dost`;
+  const baseTitle = post.seoTitle.trim();
+  const title =
+    baseTitle.includes("Event Wala Dost") || baseTitle.endsWith("| EWD")
+      ? baseTitle
+      : baseTitle.length <= 42
+        ? `${baseTitle} | Event Wala Dost`
+        : baseTitle.length <= 54
+          ? `${baseTitle} | EWD`
+          : baseTitle;
   const canonicalPath = `/blog/${canonicalBlogSlug(post.slug)}/`;
   const url = new URL(canonicalPath, siteUrl).toString();
 
   return {
-    title,
+    title: {
+      absolute: title,
+    },
     description: post.metaDescription,
     keywords: post.keywords,
     alternates: {
