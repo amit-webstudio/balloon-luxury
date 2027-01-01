@@ -21,9 +21,8 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function Page() {
   return (
-    <>
-      <CarDecorationPage />
+    <CarDecorationPage>
       <ServiceDirectory service="car-decoration" />
-    </>
+    </CarDecorationPage>
   );
 }

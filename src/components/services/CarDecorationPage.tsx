@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { serviceBrief } from "../../lib/serviceBriefs";
 import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
@@ -22,6 +23,7 @@ import {
 
 type CarDecorationPageProps = {
   cityName?: string;
+  children?: ReactNode;
 };
 
 const packages = [
@@ -164,7 +166,7 @@ function getFaqs(cityName?: string) {
   ];
 }
 
-export default function CarDecorationPage({ cityName }: CarDecorationPageProps) {
+export default function CarDecorationPage({ cityName, children }: CarDecorationPageProps) {
   const serviceSlug = "car-decoration";
   const citySlug = getCitySlug(cityName);
   const heroImage = getServiceHeroMedia(citySlug, serviceSlug);
@@ -525,6 +527,7 @@ export default function CarDecorationPage({ cityName }: CarDecorationPageProps) 
         </div>
       </section>
       {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
+      {children}
     </main>
   );
 }

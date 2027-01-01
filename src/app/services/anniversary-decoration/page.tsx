@@ -20,9 +20,8 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function Page() {
   return (
-    <>
-      <AnniversaryDecorationPage />
+    <AnniversaryDecorationPage>
       <ServiceDirectory service="anniversary-decoration" />
-    </>
+    </AnniversaryDecorationPage>
   );
 }

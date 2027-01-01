@@ -141,6 +141,13 @@ export default function Header() {
                 }`}
               >
                 <div className="rounded-2xl border border-black/10 bg-white p-2 shadow-xl shadow-black/10">
+                  <Link
+                    href="/services/"
+                    onClick={() => setServicesOpen(false)}
+                    className="mb-1 block rounded-xl border-b border-black/5 px-4 py-2.5 text-sm font-semibold text-gray-900 transition hover:bg-[#fff4df] hover:text-black focus:bg-[#fff4df] focus:text-black focus:outline-none"
+                  >
+                    All Services
+                  </Link>
                   {serviceLinks.map((service) => (
                     <Link
                       key={service.href}
@@ -307,6 +314,13 @@ export default function Header() {
 
               {mobileServicesOpen ? (
                 <div className="-mt-2 flex flex-col gap-1 rounded-2xl border border-black/10 bg-gray-50 p-2">
+                  <Link
+                    href="/services/"
+                    onClick={closeMobileMenu}
+                    className="rounded-xl border-b border-black/5 px-3 py-2 text-sm font-semibold text-gray-900 transition hover:bg-[#fff4df] hover:text-black"
+                  >
+                    All Services
+                  </Link>
                   {serviceLinks.map((service) => (
                     <Link
                       key={service.href}

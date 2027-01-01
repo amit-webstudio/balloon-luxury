@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { serviceBrief } from "../../lib/serviceBriefs";
 import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
@@ -22,6 +23,7 @@ import {
 
 type WeddingDecorationPageProps = {
   cityName?: string;
+  children?: ReactNode;
 };
 
 const packages = [
@@ -166,6 +168,7 @@ function getFaqs(cityName?: string) {
 
 export default function WeddingDecorationPage({
   cityName,
+  children,
 }: WeddingDecorationPageProps) {
   const serviceSlug = "wedding-decoration";
   const citySlug = getCitySlug(cityName);
@@ -528,6 +531,7 @@ export default function WeddingDecorationPage({
         </div>
       </section>
       {brief && cityName && <CityCoverage slug={citySlug} name={cityName} />}
+      {children}
     </main>
   );
 }

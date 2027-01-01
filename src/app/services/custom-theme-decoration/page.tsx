@@ -22,9 +22,8 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function Page() {
   return (
-    <>
-      <CustomThemeDecorationPage />
+    <CustomThemeDecorationPage>
       <ServiceDirectory service="custom-theme-decoration" />
-    </>
+    </CustomThemeDecorationPage>
   );
 }
