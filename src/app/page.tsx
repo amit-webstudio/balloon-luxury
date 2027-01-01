@@ -17,7 +17,7 @@ const CTA = dynamic(() => import("../components/home/CTA"));
 export const metadata: Metadata = createPageMetadata({
   title: "Event Wala Dost | Premium Balloon Decoration Services",
   description:
-    "Luxury balloon decoration services for birthdays, anniversaries, baby showers, proposals and surprise celebrations across India.",
+    "Luxury balloon decoration services for birthdays, anniversaries, baby showers, proposals and surprise celebrations across 51 cities in India from Rs 1,999.",
   keywords: [
     "balloon decoration",
     "birthday decoration",

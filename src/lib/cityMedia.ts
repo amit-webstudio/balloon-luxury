@@ -46,13 +46,13 @@ const HOME_HERO_MOBILE_IMAGE = "/images/hero/home-hero-premium-balloon-decoratio
 const configuredCityImages: Partial<Record<CitySlug, string>> = {
   jaipur: "/images/cities/jaipur-balloon-decoration.webp",
   ahmedabad: "/images/cities/ahmedabad-balloon-decoration.webp",
-  chandigarh: "/images/cities/Chandigarh-balloon-decoration.webp",
+  chandigarh: "/images/cities/chandigarh-balloon-decoration.webp",
   sikar: "/images/cities/sikar-balloon-decoration.webp",
   "delhi-ncr": "/images/cities/delhi-ncr-balloon-decoration.webp",
   gurgaon: "/images/cities/gurgaon-balloon-decoration.webp",
   mumbai: "/images/cities/mumbai-balloon-decoration.webp",
   bangalore: "/images/cities/bangalore-balloon-decoration.webp",
-  hyderabad: "/images/cities/hydrabad-balloon-decoration.webp",
+  hyderabad: "/images/cities/hyderabad-balloon-decoration.webp",
   pune: "/images/cities/pune-balloon-decoration.webp",
   chennai: "/images/cities/chennai-balloon-decoration.webp",
   kolkata: "/images/cities/kolkata-balloon-decoration.webp",
@@ -480,22 +480,86 @@ export const legacyRemoteServiceGalleries = [
   },
 ] as const satisfies readonly ServiceGalleryOverride[];
 
-const defaultServiceGalleries = defaultServiceCards.map((service) => ({
-  slug: service.slug,
-  images: [
-    {
-      src: service.image,
-      alt: service.alt,
-    },
-    ...defaultServiceCards
-      .filter((galleryService) => galleryService.slug !== service.slug && galleryService.image !== PLACEHOLDER_IMAGE)
-      .slice(0, 5)
-      .map((galleryService) => ({
-        src: galleryService.image,
-        alt: galleryService.alt,
-      })),
-  ],
-})) as readonly ServiceGalleryOverride[];
+const defaultServiceGalleries: readonly ServiceGalleryOverride[] = [
+  {
+    slug: "birthday-decoration",
+    images: [
+      { src: "/images/blog/ewd-blog-birthday-01.webp", alt: "Birthday balloon decoration with neon sign and roses" },
+      { src: "/images/blog/ewd-blog-birthday-02.webp", alt: "Colourful birthday balloon decoration setup" },
+      { src: "/images/blog/ewd-blog-birthday-03.webp", alt: "Kids birthday balloon decoration setup" },
+      { src: "/images/blog/ewd-blog-birthday-04.webp", alt: "Birthday party balloon arch decoration" },
+      { src: "/images/blog/ewd-blog-birthday-05.webp", alt: "Home birthday balloon decoration theme" },
+      { src: "/images/blog/ewd-blog-birthday-06.webp", alt: "Minimal birthday balloon backdrop setup" },
+    ],
+  },
+  {
+    slug: "anniversary-decoration",
+    images: [
+      { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Romantic anniversary balloon decoration setup" },
+      { src: "/images/blog/ewd-blog-anniversary-02.webp", alt: "Anniversary balloon backdrop decoration" },
+      { src: "/images/blog/ewd-blog-anniversary-03.webp", alt: "Couple anniversary celebration balloon setup" },
+      { src: "/images/blog/ewd-blog-anniversary-04.webp", alt: "Warm light anniversary balloon decoration" },
+      { src: "/images/blog/ewd-blog-anniversary-06.webp", alt: "Elegant anniversary ring balloon setup" },
+      { src: "/images/blog/ewd-blog-anniversary-07.webp", alt: "Home anniversary balloon surprise decor" },
+    ],
+  },
+  {
+    slug: "baby-shower-decoration",
+    images: [
+      { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Pastel baby shower balloon decoration setup" },
+      { src: "/images/blog/ewd-blog-baby-shower-02.webp", alt: "Baby shower balloon arch and backdrop" },
+      { src: "/images/blog/ewd-blog-baby-shower-03.webp", alt: "Soft theme baby shower balloon decor" },
+      { src: "/images/blog/ewd-blog-baby-shower-04.webp", alt: "Family baby shower celebration setup" },
+      { src: "/images/blog/ewd-blog-baby-shower-06.webp", alt: "Cute welcome baby balloon decoration" },
+    ],
+  },
+  {
+    slug: "wedding-decoration",
+    images: [
+      { src: "/images/blog/ewd-blog-wedding-08.webp", alt: "Wedding and engagement stage decoration setup" },
+      { src: "/images/blog/ewd-blog-wedding-01.webp", alt: "Wedding backdrop and floral stage decor" },
+      { src: "/images/blog/ewd-blog-wedding-02.webp", alt: "Engagement celebration decoration setup" },
+      { src: "/images/blog/ewd-blog-wedding-03.webp", alt: "Haldi and mehndi event decoration setup" },
+      { src: "/images/blog/ewd-blog-wedding-04.webp", alt: "Reception venue floral and light decor" },
+      { src: "/images/blog/ewd-blog-wedding-05.webp", alt: "Wedding entrance and stage decoration" },
+    ],
+  },
+  {
+    slug: "car-decoration",
+    images: [
+      { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise decoration with balloons" },
+      { src: "/images/blog/ewd-blog-car-02.webp", alt: "Romantic car boot balloon setup" },
+      { src: "/images/blog/ewd-blog-car-04.webp", alt: "Birthday surprise car decoration" },
+      { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car trunk balloon and light decoration" },
+      { src: "/images/blog/ewd-blog-car-07.webp", alt: "Outdoor car boot balloon surprise" },
+      { src: "/images/blog/ewd-blog-car-08.webp", alt: "Custom car surprise balloon setup" },
+    ],
+  },
+  {
+    slug: "room-decoration",
+    images: [
+      { src: "/images/blog/ewd-blog-romantic-room-01.webp", alt: "Romantic room and hotel balloon decoration" },
+      { src: "/images/blog/ewd-blog-romantic-room-03.webp", alt: "Surprise bedroom balloon and petal setup" },
+      { src: "/images/blog/ewd-blog-romantic-room-04.webp", alt: "Hotel room fairy light balloon decor" },
+      { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Couple room surprise balloon styling" },
+      { src: "/images/blog/ewd-blog-romantic-room-08.webp", alt: "Cozy room balloon decoration setup" },
+    ],
+  },
+  {
+    slug: "corporate-events",
+    images: [{ src: PLACEHOLDER_IMAGE, alt: "" }],
+  },
+  {
+    slug: "custom-theme-decoration",
+    images: [
+      { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom purple and gold balloon ring backdrop" },
+      { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom pink and white balloon walkway arches" },
+      { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Colourful custom entrance balloon arch" },
+      { src: "/images/blog/ewd-blog-backdrop-04.webp", alt: "Outdoor fairy light custom balloon arch" },
+      { src: "/images/blog/ewd-blog-backdrop-07.webp", alt: "Floral butterfly custom balloon arch" },
+    ],
+  },
+];
 
 export const defaultMedia = {
   hero: {
@@ -519,6 +583,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Jaipur",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-01.webp", alt: "Birthday balloon decoration in Jaipur" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Anniversary balloon decoration in Jaipur" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Baby shower balloon decoration in Jaipur" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-08.webp", alt: "Wedding and engagement decoration in Jaipur" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise balloon decoration in Jaipur" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-01.webp", alt: "Romantic room balloon decoration in Jaipur" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Jaipur" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-01.webp", alt: "Birthday balloon decoration in Jaipur" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Anniversary balloon decoration in Jaipur" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Baby shower balloon decoration in Jaipur" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-08.webp", alt: "Wedding and engagement decoration in Jaipur" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise balloon decoration in Jaipur" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-01.webp", alt: "Romantic room balloon decoration in Jaipur" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Jaipur" } },
+    ],
   },
   sikar: {
     hero: {
@@ -526,6 +610,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services available in Sikar",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-02.webp", alt: "Birthday balloon decoration in Sikar" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-02.webp", alt: "Anniversary balloon decoration in Sikar" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-02.webp", alt: "Baby shower balloon decoration in Sikar" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-01.webp", alt: "Wedding and engagement decoration in Sikar" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-02.webp", alt: "Car boot surprise balloon decoration in Sikar" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-03.webp", alt: "Romantic room balloon decoration in Sikar" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom theme balloon decoration in Sikar" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-02.webp", alt: "Birthday balloon decoration in Sikar" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-02.webp", alt: "Anniversary balloon decoration in Sikar" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-02.webp", alt: "Baby shower balloon decoration in Sikar" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-01.webp", alt: "Wedding and engagement decoration in Sikar" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-02.webp", alt: "Car boot surprise balloon decoration in Sikar" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-03.webp", alt: "Romantic room balloon decoration in Sikar" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom theme balloon decoration in Sikar" } },
+    ],
   },
   ahmedabad: {
     hero: {
@@ -812,6 +916,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Chandigarh",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-06.webp", alt: "Birthday balloon decoration in Chandigarh" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-07.webp", alt: "Anniversary balloon decoration in Chandigarh" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Baby shower balloon decoration in Chandigarh" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-05.webp", alt: "Wedding and engagement decoration in Chandigarh" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-08.webp", alt: "Car boot surprise balloon decoration in Chandigarh" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-01.webp", alt: "Romantic room balloon decoration in Chandigarh" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Chandigarh" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-06.webp", alt: "Birthday balloon decoration in Chandigarh" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-07.webp", alt: "Anniversary balloon decoration in Chandigarh" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Baby shower balloon decoration in Chandigarh" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-05.webp", alt: "Wedding and engagement decoration in Chandigarh" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-08.webp", alt: "Car boot surprise balloon decoration in Chandigarh" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-01.webp", alt: "Romantic room balloon decoration in Chandigarh" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Chandigarh" } },
+    ],
   },
   bangalore: {
     hero: {
@@ -819,6 +943,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Bangalore",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-07.webp", alt: "Birthday balloon decoration in Bangalore" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Anniversary balloon decoration in Bangalore" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-02.webp", alt: "Baby shower balloon decoration in Bangalore" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-06.webp", alt: "Wedding and engagement decoration in Bangalore" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise balloon decoration in Bangalore" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-03.webp", alt: "Romantic room balloon decoration in Bangalore" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom theme balloon decoration in Bangalore" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-07.webp", alt: "Birthday balloon decoration in Bangalore" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Anniversary balloon decoration in Bangalore" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-02.webp", alt: "Baby shower balloon decoration in Bangalore" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-06.webp", alt: "Wedding and engagement decoration in Bangalore" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise balloon decoration in Bangalore" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-03.webp", alt: "Romantic room balloon decoration in Bangalore" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom theme balloon decoration in Bangalore" } },
+    ],
   },
   chennai: {
     hero: {
@@ -826,6 +970,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Chennai",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-05.webp", alt: "Birthday balloon decoration in Chennai" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-07.webp", alt: "Anniversary balloon decoration in Chennai" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-02.webp", alt: "Baby shower balloon decoration in Chennai" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-04.webp", alt: "Wedding and engagement decoration in Chennai" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-08.webp", alt: "Car boot surprise balloon decoration in Chennai" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-03.webp", alt: "Romantic room balloon decoration in Chennai" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom theme balloon decoration in Chennai" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-05.webp", alt: "Birthday balloon decoration in Chennai" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-07.webp", alt: "Anniversary balloon decoration in Chennai" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-02.webp", alt: "Baby shower balloon decoration in Chennai" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-04.webp", alt: "Wedding and engagement decoration in Chennai" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-08.webp", alt: "Car boot surprise balloon decoration in Chennai" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-03.webp", alt: "Romantic room balloon decoration in Chennai" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom theme balloon decoration in Chennai" } },
+    ],
   },
   "delhi-ncr": {
     hero: {
@@ -833,6 +997,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Delhi NCR",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-03.webp", alt: "Birthday balloon decoration in Delhi NCR" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-03.webp", alt: "Anniversary balloon decoration in Delhi NCR" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-03.webp", alt: "Baby shower balloon decoration in Delhi NCR" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-02.webp", alt: "Wedding and engagement decoration in Delhi NCR" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-04.webp", alt: "Car boot surprise balloon decoration in Delhi NCR" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-04.webp", alt: "Romantic room balloon decoration in Delhi NCR" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Custom theme balloon decoration in Delhi NCR" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-03.webp", alt: "Birthday balloon decoration in Delhi NCR" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-03.webp", alt: "Anniversary balloon decoration in Delhi NCR" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-03.webp", alt: "Baby shower balloon decoration in Delhi NCR" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-02.webp", alt: "Wedding and engagement decoration in Delhi NCR" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-04.webp", alt: "Car boot surprise balloon decoration in Delhi NCR" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-04.webp", alt: "Romantic room balloon decoration in Delhi NCR" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Custom theme balloon decoration in Delhi NCR" } },
+    ],
   },
   gurgaon: {
     hero: {
@@ -840,6 +1024,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Gurgaon",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-04.webp", alt: "Birthday balloon decoration in Gurgaon" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-04.webp", alt: "Anniversary balloon decoration in Gurgaon" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-04.webp", alt: "Baby shower balloon decoration in Gurgaon" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-03.webp", alt: "Wedding and engagement decoration in Gurgaon" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car boot surprise balloon decoration in Gurgaon" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Gurgaon" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-04.webp", alt: "Custom theme balloon decoration in Gurgaon" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-04.webp", alt: "Birthday balloon decoration in Gurgaon" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-04.webp", alt: "Anniversary balloon decoration in Gurgaon" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-04.webp", alt: "Baby shower balloon decoration in Gurgaon" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-03.webp", alt: "Wedding and engagement decoration in Gurgaon" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car boot surprise balloon decoration in Gurgaon" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Gurgaon" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-04.webp", alt: "Custom theme balloon decoration in Gurgaon" } },
+    ],
   },
   hyderabad: {
     hero: {
@@ -847,6 +1051,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Hyderabad",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-01.webp", alt: "Birthday balloon decoration in Hyderabad" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-02.webp", alt: "Anniversary balloon decoration in Hyderabad" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-03.webp", alt: "Baby shower balloon decoration in Hyderabad" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-08.webp", alt: "Wedding and engagement decoration in Hyderabad" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-02.webp", alt: "Car boot surprise balloon decoration in Hyderabad" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-04.webp", alt: "Romantic room balloon decoration in Hyderabad" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Custom theme balloon decoration in Hyderabad" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-01.webp", alt: "Birthday balloon decoration in Hyderabad" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-02.webp", alt: "Anniversary balloon decoration in Hyderabad" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-03.webp", alt: "Baby shower balloon decoration in Hyderabad" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-08.webp", alt: "Wedding and engagement decoration in Hyderabad" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-02.webp", alt: "Car boot surprise balloon decoration in Hyderabad" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-04.webp", alt: "Romantic room balloon decoration in Hyderabad" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Custom theme balloon decoration in Hyderabad" } },
+    ],
   },
   kolkata: {
     hero: {
@@ -854,6 +1078,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Kolkata",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-06.webp", alt: "Birthday balloon decoration in Kolkata" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Anniversary balloon decoration in Kolkata" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-03.webp", alt: "Baby shower balloon decoration in Kolkata" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-05.webp", alt: "Wedding and engagement decoration in Kolkata" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise balloon decoration in Kolkata" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-04.webp", alt: "Romantic room balloon decoration in Kolkata" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Custom theme balloon decoration in Kolkata" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-06.webp", alt: "Birthday balloon decoration in Kolkata" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Anniversary balloon decoration in Kolkata" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-03.webp", alt: "Baby shower balloon decoration in Kolkata" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-05.webp", alt: "Wedding and engagement decoration in Kolkata" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise balloon decoration in Kolkata" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-04.webp", alt: "Romantic room balloon decoration in Kolkata" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Custom theme balloon decoration in Kolkata" } },
+    ],
   },
   mumbai: {
     hero: {
@@ -861,6 +1105,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Mumbai",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-05.webp", alt: "Birthday balloon decoration in Mumbai" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-06.webp", alt: "Anniversary balloon decoration in Mumbai" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-06.webp", alt: "Baby shower balloon decoration in Mumbai" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-04.webp", alt: "Wedding and engagement decoration in Mumbai" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-07.webp", alt: "Car boot surprise balloon decoration in Mumbai" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-08.webp", alt: "Romantic room balloon decoration in Mumbai" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-07.webp", alt: "Custom theme balloon decoration in Mumbai" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-05.webp", alt: "Birthday balloon decoration in Mumbai" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-06.webp", alt: "Anniversary balloon decoration in Mumbai" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-06.webp", alt: "Baby shower balloon decoration in Mumbai" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-04.webp", alt: "Wedding and engagement decoration in Mumbai" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-07.webp", alt: "Car boot surprise balloon decoration in Mumbai" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-08.webp", alt: "Romantic room balloon decoration in Mumbai" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-07.webp", alt: "Custom theme balloon decoration in Mumbai" } },
+    ],
   },
   noida: {
     hero: {
@@ -868,6 +1132,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Noida",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-03.webp", alt: "Birthday balloon decoration in Noida" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-04.webp", alt: "Anniversary balloon decoration in Noida" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-06.webp", alt: "Baby shower balloon decoration in Noida" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-02.webp", alt: "Wedding and engagement decoration in Noida" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car boot surprise balloon decoration in Noida" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-08.webp", alt: "Romantic room balloon decoration in Noida" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-07.webp", alt: "Custom theme balloon decoration in Noida" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-03.webp", alt: "Birthday balloon decoration in Noida" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-04.webp", alt: "Anniversary balloon decoration in Noida" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-06.webp", alt: "Baby shower balloon decoration in Noida" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-02.webp", alt: "Wedding and engagement decoration in Noida" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car boot surprise balloon decoration in Noida" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-08.webp", alt: "Romantic room balloon decoration in Noida" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-07.webp", alt: "Custom theme balloon decoration in Noida" } },
+    ],
   },
   pune: {
     hero: {
@@ -875,6 +1159,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Pune",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-04.webp", alt: "Birthday balloon decoration in Pune" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-06.webp", alt: "Anniversary balloon decoration in Pune" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Baby shower balloon decoration in Pune" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-03.webp", alt: "Wedding and engagement decoration in Pune" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-07.webp", alt: "Car boot surprise balloon decoration in Pune" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-01.webp", alt: "Romantic room balloon decoration in Pune" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Pune" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-04.webp", alt: "Birthday balloon decoration in Pune" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-06.webp", alt: "Anniversary balloon decoration in Pune" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Baby shower balloon decoration in Pune" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-03.webp", alt: "Wedding and engagement decoration in Pune" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-07.webp", alt: "Car boot surprise balloon decoration in Pune" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-01.webp", alt: "Romantic room balloon decoration in Pune" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Pune" } },
+    ],
   },
   udaipur: {
     hero: {
@@ -882,6 +1186,26 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       mobileSrc: HOME_HERO_MOBILE_IMAGE,
       alt: "Balloon decoration services in Udaipur",
     },
+    serviceCards: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-02.webp", alt: "Birthday balloon decoration in Udaipur" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-03.webp", alt: "Anniversary balloon decoration in Udaipur" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-04.webp", alt: "Baby shower balloon decoration in Udaipur" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-01.webp", alt: "Wedding and engagement decoration in Udaipur" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-04.webp", alt: "Car boot surprise balloon decoration in Udaipur" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Udaipur" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-04.webp", alt: "Custom theme balloon decoration in Udaipur" } },
+    ],
+    serviceHeroes: [
+      { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-02.webp", alt: "Birthday balloon decoration in Udaipur" } },
+      { slug: "anniversary-decoration", image: { src: "/images/blog/ewd-blog-anniversary-03.webp", alt: "Anniversary balloon decoration in Udaipur" } },
+      { slug: "baby-shower-decoration", image: { src: "/images/blog/ewd-blog-baby-shower-04.webp", alt: "Baby shower balloon decoration in Udaipur" } },
+      { slug: "wedding-decoration", image: { src: "/images/blog/ewd-blog-wedding-01.webp", alt: "Wedding and engagement decoration in Udaipur" } },
+      { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-04.webp", alt: "Car boot surprise balloon decoration in Udaipur" } },
+      { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Udaipur" } },
+      { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-04.webp", alt: "Custom theme balloon decoration in Udaipur" } },
+    ],
   },
   agra: {
     hero: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Balloon decoration services in Agra" },

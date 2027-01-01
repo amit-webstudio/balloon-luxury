@@ -62,7 +62,7 @@ const sections = [
 export const metadata: Metadata = createPageMetadata({
   title: "Terms and Conditions",
   description:
-    "Terms and conditions for Event Wala Dost decoration enquiries, bookings, setup planning and service coordination.",
+    "Review Event Wala Dost terms and conditions for balloon decoration enquiries, booking confirmations, setup access, timing and venue coordination.",
   path: "/terms-and-conditions",
   keywords: [
     "terms and conditions",

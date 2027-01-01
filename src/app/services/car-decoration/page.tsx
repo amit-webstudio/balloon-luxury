@@ -6,7 +6,7 @@ import { createPageMetadata } from "../../../lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Car Boot & Car Decoration | Event Wala Dost",
   description:
-    "Book creative car boot and car decoration for birthdays, anniversaries, proposals and romantic surprises with balloons, flowers, lights, photos and customised themes.",
+    "Book car boot and car surprise decoration for birthdays, anniversaries and proposals with balloons, lights, flowers and custom themes from Rs 1,999.",
   path: "/services/car-decoration",
   keywords: [
     "car boot decoration",

@@ -6,7 +6,7 @@ import { createPageMetadata } from "../../../lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Birthday Decoration | Balloon Setups",
   description:
-    "Book premium birthday decoration for kids birthdays, first birthdays, surprise birthdays and home celebrations with balloon decoration, theme backdrops and lights.",
+    "Book birthday decoration for kids, first birthdays and surprise home parties with balloon arches, custom backdrops, lights and cake tables from Rs 1,999.",
   path: "/services/birthday-decoration",
   keywords: [
     "birthday decoration",

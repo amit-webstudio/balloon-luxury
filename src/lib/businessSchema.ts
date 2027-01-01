@@ -1,5 +1,4 @@
 import { businessConfig } from "./business";
-import { getHomepageReviews } from "./reviews";
 import {
   ogImage,
   phoneNumber,
@@ -18,18 +17,13 @@ export const brandOrganizationBase = {
 
 export const brandOrganization = {
   ...brandOrganizationBase,
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: businessConfig.rating,
-    reviewCount: getHomepageReviews().length,
-    bestRating: 5,
-  },
 };
 
 export const localBusinessSchema = {
   parentOrganization: brandOrganization,
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": `${siteUrl}/#localbusiness`,
   name: siteName,
   description:
     "Luxury balloon decoration services for birthdays, anniversaries, baby showers, proposals and surprise celebrations across supported Event Wala Dost cities.",
@@ -38,6 +32,10 @@ export const localBusinessSchema = {
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  address: {
+    "@type": "PostalAddress",
+    addressCountry: "IN",
+  },
   areaServed: supportedCities.map((city) => ({
     "@type": "City",
     name: city.name,

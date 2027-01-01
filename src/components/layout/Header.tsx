@@ -105,7 +105,7 @@ export default function Header() {
               aria-label="Event Wala Dost home"
             >
               <Image
-                src="/images/logo/event-wala-dost-logo.png"
+                src="/images/logo/event-wala-dost-logo.webp"
                 alt="Event Wala Dost"
                 width={122}
                 height={70}

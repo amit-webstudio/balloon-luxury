@@ -3696,9 +3696,8 @@ export const blogPosts: BlogPost[] = [
     publishedDate: "2026-06-25",
     updatedDate: "2026-06-25",
     readingTime: "13 min read",
-    seoTitle: "Types of Balloons Used in Decoration",
-    metaDescription:
-      "Learn about different types of decoration balloons, including latex, foil, chrome, pastel, transparent, confetti, number and letter balloons.",
+    seoTitle: "Types of Balloons: Latex, Foil, Chrome & Sizing Guide",
+    metaDescription: "Explore types of balloons for decoration—latex, foil, chrome, pastel & confetti—plus durability tips to pick the right look for your party budget.",
     keywords: [
       "types of balloons for decoration",
       "decoration balloons",
@@ -15293,6 +15292,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedBlogSlugs: [
+      "types-of-balloons",
       "birthday-decoration-ideas-at-home",
       "anniversary-room-decoration-ideas",
       "first-birthday-decoration-theme-ideas",
@@ -20849,7 +20849,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Anniversary Room Decoration Ideas in Jaipur",
-    "metaDescription": "Jaipur mein anniversary room decoration ideas: heart wala decor, LED fairy lights aur foil naam setup. Packages ₹1,999 se shuru.",
+    "metaDescription": "Jaipur mein anniversary room decoration ideas: heart wala decor, LED fairy lights aur foil naam setup. Packages ₹1,999 se shuru. Call 9602060414.",
     "keywords": [
       "anniversary room decoration ideas in Jaipur",
       "anniversary surprise room decor Jaipur",
@@ -22586,7 +22586,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration for Anniversary at Home in Jaipur",
-    "metaDescription": "Jaipur mein ghar par anniversary ke liye balloon decoration: 13 design ideas, Silver ₹1,999 se Luxury ₹9,999+ packages, advance aur setup ki poori jaankari.",
+    "metaDescription": "Jaipur mein ghar par anniversary ke liye balloon decoration: 13 design ideas, Silver ₹1,999 se Luxury ₹9,999+ packages, advance aur setup details.",
     "keywords": [
       "balloon decoration for anniversary at home in Jaipur",
       "anniversary balloons at home Jaipur",
@@ -23420,7 +23420,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Birthday Room Decoration in Jaipur | Event Wala Dost",
-    "metaDescription": "Plan birthday room decoration in Jaipur with balloon setups for home, hotel or venue. Explore ideas, package costs and booking details with Event Wala Dost.",
+    "metaDescription": "Plan birthday room decoration in Jaipur with balloon setups for home, hotel or venue. Explore ideas, package costs and booking details.",
     "keywords": [
       "birthday room decoration in Jaipur",
       "birthday room balloon decoration Jaipur",
@@ -23565,7 +23565,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Jaipur Anniversary Decoration Guide | Event Wala Dost",
-    "metaDescription": "Compare anniversary backdrops for a Jaipur home, hotel room or hall. Check room access, setup time and package prices before booking.",
+    "metaDescription": "Compare anniversary backdrops for a Jaipur home, hotel room or hall. Check room access, setup time and package prices before booking. From Rs 1,999.",
     "keywords": [
       "anniversary decoration in Jaipur",
       "anniversary balloon decoration Jaipur",
@@ -23693,6 +23693,7 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "relatedBlogSlugs": [
+      "proposal-decoration-ideas",
       "anniversary-room-decoration-ideas-in-jaipur",
       "anniversary-decoration-ideas-at-home-in-jaipur",
       "balloon-decoration-for-anniversary-at-home-in-jaipur",
@@ -23858,7 +23859,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Jaipur Room Decoration Guide for Surprises | Event Wala Dost",
-    "metaDescription": "Plan a birthday or anniversary surprise in Jaipur. Compare room layouts, balloon colours and setup times for a home or hotel.",
+    "metaDescription": "Plan a birthday or anniversary surprise in Jaipur. Compare room layouts, balloon colours and setup times for a home or hotel. From Rs 1,999.",
     "keywords": [
       "room decoration in Jaipur",
       "room balloon decoration Jaipur",
@@ -24536,7 +24537,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Birthday Party Decoration in Jaipur | Event Wala Dost",
-    "metaDescription": "Jaipur mein birthday party decoration: 14 design ideas, price Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+. Ghar, terrace ya hall mein setup. Call se book karein.",
+    "metaDescription": "Jaipur mein birthday party decoration: 14 design ideas, price Silver ₹1,999, Gold ₹4,999, Luxury ₹9,999+. Ghar, terrace ya hall mein setup.",
     "keywords": [
       "birthday party decoration in Jaipur",
       "birthday balloon decoration Jaipur",
@@ -24916,7 +24917,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Home Decoration in Jaipur for Birthday & Functions",
-    "metaDescription": "Jaipur mein ghar par birthday, anniversary, baby shower ke liye balloon home decoration. 14 design ideas, Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "metaDescription": "Jaipur mein ghar par birthday, anniversary, baby shower ke liye balloon home decoration. 14 design ideas, Silver ₹1,999 se Luxury ₹9,999+.",
     "keywords": [
       "home decoration in Jaipur",
       "balloon home decoration Jaipur",
@@ -25100,7 +25101,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-18",
     "readingTime": "6 min read",
     "seoTitle": "Hotel Room Decoration for Birthday in Jaipur",
-    "metaDescription": "Jaipur mein hotel room mein birthday surprise decoration: 13 design ideas, hotel se kya poochhein, price Silver ₹1,999 se Luxury ₹9,999+. Call ya WhatsApp se book karein.",
+    "metaDescription": "Jaipur mein hotel room mein birthday surprise decoration: 13 design ideas, hotel se kya poochhein, price Silver ₹1,999 se Luxury ₹9,999+.",
     "keywords": [
       "hotel room decoration for birthday in Jaipur",
       "hotel room surprise decoration Jaipur",
@@ -26605,7 +26606,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Birthday Decoration in Jaipur from ₹1,999 | Event Wala Dost",
-    "metaDescription": "Explore 8 simple birthday balloon ideas for kids and adults in Jaipur. Home or hotel setup from ₹1,999, finished in 30–90 minutes.",
+    "metaDescription": "Explore 8 simple birthday balloon ideas for kids and adults in Jaipur. Home or hotel setup from ₹1,999, finished in 30–90 minutes. Call 9602060414.",
     "keywords": [
       "birthday decoration in Jaipur",
       "birthday balloon decoration Jaipur",
@@ -34245,6 +34246,7 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "relatedBlogSlugs": [
+      "proposal-decoration-ideas",
       "balloon-decoration-for-anniversary-at-home-in-bangalore",
       "anniversary-decoration-ideas-at-home-in-bangalore",
       "anniversary-room-decoration-ideas-in-bangalore",
@@ -34263,7 +34265,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Anniversary Room Decoration Ideas in Bangalore",
-    "metaDescription": "Use a shared memory to plan anniversary room decoration in Bangalore. See 12 colour ideas, tips for evening light and package prices.",
+    "metaDescription": "Use a shared memory to plan anniversary room decoration in Bangalore. See 12 colour ideas, tips for evening light and package prices. From Rs 1,999.",
     "keywords": [
       "anniversary room decoration ideas in bangalore",
       "anniversary room decoration Bangalore",
@@ -35023,7 +35025,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration for Anniversary at Home in Bangalore",
-    "metaDescription": "Bring wedding colours into your anniversary balloons at home in Bangalore. Explore 12 designs, ways to mark the years and setup costs.",
+    "metaDescription": "Bring wedding colours into your anniversary balloons at home in Bangalore. Explore 12 designs, ways to mark the years and setup costs. From Rs 1,999.",
     "keywords": [
       "balloon decoration for anniversary at home in bangalore",
       "anniversary decoration Bangalore",
@@ -35803,7 +35805,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in HSR Layout, Bangalore",
-    "metaDescription": "Choose balloons for a flat in HSR Layout, Bangalore. See 12 ideas for open kitchens and living rooms, plus prices and setup times.",
+    "metaDescription": "Choose balloons for a flat in HSR Layout, Bangalore. See 12 ideas for open kitchens and living rooms, plus prices and setup times. From Rs 1,999.",
     "keywords": [
       "balloon decoration in hsr layout bangalore",
       "balloon decoration in HSR Layout Bangalore",
@@ -36251,7 +36253,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration in Marathahalli, Bangalore",
-    "metaDescription": "Choose balloon decoration in Marathahalli, Bangalore, for an evening party. Find 12 designs, tips for late arrivals and package costs.",
+    "metaDescription": "Choose balloon decoration in Marathahalli, Bangalore, for an evening party. Find 12 designs, tips for late arrivals and package costs. From Rs 1,999.",
     "keywords": [
       "balloon decoration in marathahalli bangalore",
       "balloon decoration in Marathahalli Bangalore",
@@ -36363,7 +36365,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration in Whitefield, Bangalore",
-    "metaDescription": "Explore 12 balloon ideas for a Whitefield clubhouse in Bangalore. Check views from the back row, room access, costs and setup time.",
+    "metaDescription": "Explore 12 balloon ideas for a Whitefield clubhouse in Bangalore. Check views from the back row, room access, costs and setup time. From Rs 1,999.",
     "keywords": [
       "balloon decoration in whitefield bangalore",
       "balloon decoration in Whitefield Bangalore",
@@ -36475,7 +36477,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration in Yelahanka, Bangalore",
-    "metaDescription": "Try 12 balloon ideas for a covered verandah in Yelahanka, Bangalore. Plan the move indoors for lunch and see prices and setup times.",
+    "metaDescription": "Try 12 balloon ideas for a covered verandah in Yelahanka, Bangalore. Plan the move indoors for lunch and see prices and setup times. From Rs 1,999.",
     "keywords": [
       "balloon decoration in yelahanka bangalore",
       "balloon decoration in Yelahanka Bangalore",
@@ -36699,7 +36701,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Ring Decoration Ideas in Bangalore",
-    "metaDescription": "See 12 balloon ring ideas in Bangalore, from a slim halo to opposite arcs. Plan the centre for portraits and check package prices.",
+    "metaDescription": "See 12 balloon ring ideas in Bangalore, from a slim halo to opposite arcs. Plan the centre for portraits and check package prices. From Rs 1,999.",
     "keywords": [
       "balloon ring decoration ideas in bangalore",
       "balloon ring decoration ideas Bangalore",
@@ -36919,7 +36921,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Decoration at Home in Bangalore",
-    "metaDescription": "Planning a birthday at home in Bangalore? Try 12 ways to decorate around a busy dining table, with package prices and setup times.",
+    "metaDescription": "Planning a birthday at home in Bangalore? Try 12 ways to decorate around a busy dining table, with package prices and setup times. From Rs 1,999.",
     "keywords": [
       "birthday decoration at home in bangalore",
       "birthday decoration Bangalore",
@@ -37999,7 +38001,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Haldi Decoration in Bangalore",
-    "metaDescription": "Explore 12 haldi balloon designs in Bangalore that work with yellow outfits. Plan a dry photo area and compare decoration prices.",
+    "metaDescription": "Explore 12 haldi balloon designs in Bangalore that work with yellow outfits. Plan a dry photo area and compare decoration prices. From Rs 1,999.",
     "keywords": [
       "haldi decoration in bangalore",
       "haldi decoration Bangalore",
@@ -38215,7 +38217,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Hotel Room Decoration for Birthday in Bangalore",
-    "metaDescription": "Planning a hotel room birthday in Bangalore? Check guest access, try 12 balloon arrangements and review package prices and setup time.",
+    "metaDescription": "Planning a hotel room birthday in Bangalore? Check guest access, try 12 balloon arrangements and review package prices and setup time. From Rs 1,999.",
     "keywords": [
       "hotel room decoration for birthday in bangalore",
       "hotel room decoration for birthday Bangalore",
@@ -38431,7 +38433,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Mehndi Decoration in Bangalore",
-    "metaDescription": "Choose mehndi decoration in Bangalore with 12 balloon ideas for seated photos. Leave room for the artist and check package prices.",
+    "metaDescription": "Choose mehndi decoration in Bangalore with 12 balloon ideas for seated photos. Leave room for the artist and check package prices. From Rs 1,999.",
     "keywords": [
       "mehndi decoration in bangalore",
       "mehndi decoration Bangalore",
@@ -38647,7 +38649,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Proposal Decoration in Bangalore",
-    "metaDescription": "Plan a private proposal in Bangalore with 12 balloon ideas. Choose a quiet spot, leave space for two and check prices and setup time.",
+    "metaDescription": "Plan a private proposal in Bangalore with 12 balloon ideas. Choose a quiet spot, leave space for two and check prices and setup time. From Rs 1,999.",
     "keywords": [
       "proposal decoration in bangalore",
       "proposal decoration Bangalore",
@@ -38737,6 +38739,7 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "relatedBlogSlugs": [
+      "proposal-decoration-ideas",
       "room-decoration-for-anniversary-in-bangalore",
       "anniversary-room-decoration-ideas-in-bangalore",
       "anniversary-decoration-ideas-at-home-in-bangalore",
@@ -38863,7 +38866,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Room Decoration for Birthday Surprise in Bangalore",
-    "metaDescription": "Plan a birthday room surprise in Bangalore around the first view through the door. Browse 12 layouts, package prices and setup tips.",
+    "metaDescription": "Plan a birthday room surprise in Bangalore around the first view through the door. Browse 12 layouts, package prices and setup tips. From Rs 1,999.",
     "keywords": [
       "room decoration for birthday surprise in bangalore",
       "birthday room decoration Bangalore",
@@ -39303,7 +39306,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Welcome Baby Decoration at Home in Bangalore",
-    "metaDescription": "Plan a quiet welcome for a baby coming home in Bangalore. Explore 12 balloon designs, family photo tips, prices and setup details.",
+    "metaDescription": "Plan a quiet welcome for a baby coming home in Bangalore. Explore 12 balloon designs, family photo tips, prices and setup details. From Rs 1,999.",
     "keywords": [
       "welcome baby decoration at home in bangalore",
       "welcome baby decoration Bangalore",
@@ -39519,7 +39522,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "1st Birthday Balloon Decoration Ideas in Pune",
-    "metaDescription": "Planning a first birthday in Pune? Explore 14 balloon ideas for the birthday chair, package prices, setup time and booking details.",
+    "metaDescription": "Planning a first birthday in Pune? Explore 14 balloon ideas for the birthday chair, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "1st birthday balloon decoration ideas in pune",
       "1st birthday balloon decoration ideas Pune",
@@ -39647,7 +39650,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Anniversary Decoration Ideas at Home in Pune",
-    "metaDescription": "Planning an anniversary dinner in Pune? Explore 14 balloon ideas for the dinner table, package prices, setup time and booking details.",
+    "metaDescription": "Planning an anniversary dinner in Pune? Explore 14 balloon ideas for the dinner table, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "anniversary decoration ideas at home in pune",
       "anniversary decoration Pune",
@@ -39775,7 +39778,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Pune Milestone Anniversary Backdrops | Event Wala Dost",
-    "metaDescription": "Choose a backdrop for a milestone anniversary in Pune. Compare 14 layouts for the couple’s seats and the family photo area.",
+    "metaDescription": "Choose a backdrop for a milestone anniversary in Pune. Compare 14 layouts for the couple’s seats and the family photo area. From Rs 1,999.",
     "keywords": [
       "anniversary decoration in pune",
       "anniversary decoration Pune",
@@ -39885,6 +39888,7 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "relatedBlogSlugs": [
+      "proposal-decoration-ideas",
       "balloon-decoration-for-anniversary-at-home-in-pune",
       "anniversary-decoration-ideas-at-home-in-pune",
       "anniversary-room-decoration-ideas-in-pune",
@@ -40287,7 +40291,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Pune Baby Shower Ceremony Backdrops | Event Wala Dost",
-    "metaDescription": "Compare 14 Pune baby shower layouts built around the parents’ seats. Plan space for the ceremony, gifts and family photographs.",
+    "metaDescription": "Compare 14 Pune baby shower layouts built around the parents’ seats. Plan space for the ceremony, gifts and family photographs. From Rs 1,999.",
     "keywords": [
       "baby shower decoration in pune",
       "baby shower decoration Pune",
@@ -40543,7 +40547,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Arch Decoration Ideas in Pune",
-    "metaDescription": "Planning an arch display in Pune? Explore 14 balloon ideas for the arch opening, package prices, setup time and booking details.",
+    "metaDescription": "Planning an arch display in Pune? Explore 14 balloon ideas for the arch opening, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "balloon arch decoration ideas in pune",
       "balloon arch decoration ideas Pune",
@@ -40671,7 +40675,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration at Home in Pune",
-    "metaDescription": "Planning a home gathering in Pune? Explore 14 balloon ideas for the widest clear wall, package prices, setup time and booking details.",
+    "metaDescription": "Planning a home gathering in Pune? Explore 14 balloon ideas for the widest clear wall, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "balloon decoration at home in pune",
       "balloon decoration in Pune",
@@ -40931,7 +40935,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration Ideas for Birthday at Home in Pune",
-    "metaDescription": "Planning a home birthday party in Pune? Explore 14 balloon ideas for the dining nook, package prices, setup time and booking details.",
+    "metaDescription": "Planning a home birthday party in Pune? Explore 14 balloon ideas for the dining nook, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "balloon decoration ideas for birthday at home in pune",
       "balloon decoration in Pune",
@@ -41063,7 +41067,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration in Aundh Pune",
-    "metaDescription": "Balloon Decoration in Aundh, Pune with 14 ideas for the wall beside the shelves. Compare package prices, setup time and payment terms.",
+    "metaDescription": "Balloon Decoration in Aundh, Pune with 14 ideas for the wall beside the shelves. Compare package prices, setup time and payment terms. From Rs 1,999.",
     "keywords": [
       "balloon decoration in aundh pune",
       "balloon decoration in Aundh",
@@ -41195,7 +41199,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration in Baner Pune",
-    "metaDescription": "Balloon Decoration in Baner, Pune with 14 ideas for the wall beside the balcony. Compare package prices, setup time and payment terms.",
+    "metaDescription": "Balloon Decoration in Baner, Pune with 14 ideas for the wall beside the balcony. Compare package prices, setup time and payment terms. From Rs 1,999.",
     "keywords": [
       "balloon decoration in baner pune",
       "balloon decoration in Baner",
@@ -41723,7 +41727,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Koregaon Park Pune",
-    "metaDescription": "Balloon Decoration in Koregaon Park, Pune with 14 ideas for the lunch table. Compare package prices, setup time and payment terms.",
+    "metaDescription": "Balloon Decoration in Koregaon Park, Pune with 14 ideas for the lunch table. Compare package prices, setup time and payment terms. From Rs 1,999.",
     "keywords": [
       "balloon decoration in koregaon park pune",
       "balloon decoration in Koregaon Park",
@@ -41855,7 +41859,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration in Kothrud Pune",
-    "metaDescription": "Balloon Decoration in Kothrud, Pune with 14 ideas for the main row of seats. Compare package prices, setup time and payment terms.",
+    "metaDescription": "Balloon Decoration in Kothrud, Pune with 14 ideas for the main row of seats. Compare package prices, setup time and payment terms. From Rs 1,999.",
     "keywords": [
       "balloon decoration in kothrud pune",
       "balloon decoration in Kothrud",
@@ -42251,7 +42255,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "14 Balloon Decoration Ideas for Pune Homes | Event Wala Dost",
-    "metaDescription": "Choose a gathering spot for a Pune family party. Compare 14 balloon layouts, colour combinations, package prices and setup times.",
+    "metaDescription": "Choose a gathering spot for a Pune family party. Compare 14 balloon layouts, colour combinations, package prices and setup times. From Rs 1,999.",
     "keywords": [
       "balloon decoration in pune",
       "balloon decoration in Pune",
@@ -42383,7 +42387,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Viman Nagar Pune",
-    "metaDescription": "Balloon Decoration in Viman Nagar, Pune with 14 ideas for the brunch corner. Compare package prices, setup time and payment terms.",
+    "metaDescription": "Balloon Decoration in Viman Nagar, Pune with 14 ideas for the brunch corner. Compare package prices, setup time and payment terms. From Rs 1,999.",
     "keywords": [
       "balloon decoration in viman nagar pune",
       "balloon decoration in Viman Nagar",
@@ -42515,7 +42519,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration in Wakad Pune",
-    "metaDescription": "Balloon Decoration in Wakad, Pune with 14 ideas for the short end of the hall. Compare package prices, setup time and payment terms.",
+    "metaDescription": "Balloon Decoration in Wakad, Pune with 14 ideas for the short end of the hall. Compare package prices, setup time and payment terms. From Rs 1,999.",
     "keywords": [
       "balloon decoration in wakad pune",
       "balloon decoration in Wakad",
@@ -43039,7 +43043,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Birthday Decoration at Home in Pune",
-    "metaDescription": "Planning a birthday at home in Pune? Explore 14 balloon ideas for the family sofa, package prices, setup time and booking details.",
+    "metaDescription": "Planning a birthday at home in Pune? Explore 14 balloon ideas for the family sofa, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "birthday decoration at home in pune",
       "birthday decoration Pune",
@@ -43167,7 +43171,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Decoration Ideas for Boys in Pune",
-    "metaDescription": "Planning his birthday in Pune? Explore 14 balloon ideas for his birthday table, package prices, setup time and booking details.",
+    "metaDescription": "Planning his birthday in Pune? Explore 14 balloon ideas for his birthday table, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "birthday decoration ideas for boys in pune",
       "birthday decoration ideas for boys Pune",
@@ -43295,7 +43299,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Decoration Ideas for Girls in Pune",
-    "metaDescription": "Planning her birthday in Pune? Explore 14 balloon ideas for her favourite photo spot, package prices, setup time and booking details.",
+    "metaDescription": "Planning her birthday in Pune? Explore 14 balloon ideas for her favourite photo spot, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "birthday decoration ideas for girls in pune",
       "birthday decoration ideas for girls Pune",
@@ -43551,7 +43555,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Pune Birthday Cake Table Ideas | Event Wala Dost",
-    "metaDescription": "Explore 14 ways to decorate a birthday cake stand in Pune. Compare balloon colours, backdrop sizes, prices and setup times.",
+    "metaDescription": "Explore 14 ways to decorate a birthday cake stand in Pune. Compare balloon colours, backdrop sizes, prices and setup times. From Rs 1,999.",
     "keywords": [
       "birthday decoration in pune",
       "birthday decoration Pune",
@@ -43679,7 +43683,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Party Decoration Ideas in Pune",
-    "metaDescription": "Planning a birthday party in Pune? Explore 14 balloon ideas for the cake cutting area, package prices, setup time and booking details.",
+    "metaDescription": "Planning a birthday party in Pune? Explore 14 balloon ideas for the cake cutting area, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "birthday party decoration ideas in pune",
       "birthday decoration Pune",
@@ -43935,7 +43939,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Room Decoration in Pune",
-    "metaDescription": "Planning a bedroom birthday in Pune? Explore 14 balloon ideas for the headboard wall, package prices, setup time and booking details.",
+    "metaDescription": "Planning a bedroom birthday in Pune? Explore 14 balloon ideas for the headboard wall, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "birthday room decoration in pune",
       "birthday room decoration Pune",
@@ -44191,7 +44195,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Corporate Decoration in Pune",
-    "metaDescription": "Planning an office event in Pune? Explore 14 balloon ideas for the team photo area, package prices, setup time and booking details.",
+    "metaDescription": "Planning an office event in Pune? Explore 14 balloon ideas for the team photo area, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "corporate decoration in pune",
       "corporate decoration Pune",
@@ -44319,7 +44323,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Haldi Decoration in Pune",
-    "metaDescription": "Planning a haldi ceremony in Pune? Explore 14 balloon ideas for the haldi seat, package prices, setup time and booking details.",
+    "metaDescription": "Planning a haldi ceremony in Pune? Explore 14 balloon ideas for the haldi seat, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "haldi decoration in pune",
       "haldi decoration Pune",
@@ -44575,7 +44579,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Hotel Room Decoration for Birthday in Pune",
-    "metaDescription": "Planning a hotel birthday in Pune? Explore 14 balloon ideas for the hotel room desk, package prices, setup time and booking details.",
+    "metaDescription": "Planning a hotel birthday in Pune? Explore 14 balloon ideas for the hotel room desk, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "hotel room decoration for birthday in pune",
       "hotel room decoration for birthday Pune",
@@ -44831,7 +44835,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Mehndi Decoration in Pune",
-    "metaDescription": "Planning a mehndi gathering in Pune? Explore 14 balloon ideas for the mehndi chair, package prices, setup time and booking details.",
+    "metaDescription": "Planning a mehndi gathering in Pune? Explore 14 balloon ideas for the mehndi chair, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "mehndi decoration in pune",
       "mehndi decoration Pune",
@@ -45197,6 +45201,7 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "relatedBlogSlugs": [
+      "proposal-decoration-ideas",
       "room-decoration-for-anniversary-in-pune",
       "anniversary-room-decoration-ideas-in-pune",
       "anniversary-decoration-ideas-at-home-in-pune",
@@ -45471,7 +45476,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Rented Room Decoration Ideas in Pune | Event Wala Dost",
-    "metaDescription": "Explore 14 balloon setups for a rented room in Pune, including ways to use the wall beside a desk. Compare prices and setup times.",
+    "metaDescription": "Explore 14 balloon setups for a rented room in Pune, including ways to use the wall beside a desk. Compare prices and setup times. From Rs 1,999.",
     "keywords": [
       "room decoration in pune",
       "room decoration Pune",
@@ -45863,7 +45868,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Welcome Baby Decoration at Home in Pune",
-    "metaDescription": "Planning a homecoming in Pune? Explore 14 balloon ideas for the living room wall, package prices, setup time and booking details.",
+    "metaDescription": "Planning a homecoming in Pune? Explore 14 balloon ideas for the living room wall, package prices, setup time and booking details. From Rs 1,999.",
     "keywords": [
       "welcome baby decoration at home in pune",
       "welcome baby decoration Pune",
@@ -46451,7 +46456,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Chandigarh Family Anniversary Ideas | Event Wala Dost",
-    "metaDescription": "Explore 14 anniversary designs for a Chandigarh family celebration, with colour pairings, setup times and prices for each budget.",
+    "metaDescription": "Explore 14 anniversary designs for a Chandigarh family celebration, with colour pairings, setup times and prices for each budget. From Rs 1,999.",
     "keywords": [
       "anniversary decoration in chandigarh",
       "anniversary decoration Chandigarh",
@@ -46544,6 +46549,7 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "relatedBlogSlugs": [
+      "proposal-decoration-ideas",
       "balloon-decoration-for-anniversary-at-home-in-chandigarh",
       "anniversary-balloon-decoration-ideas-in-chandigarh",
       "anniversary-decoration-ideas-at-home-in-chandigarh",
@@ -46893,7 +46899,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Chandigarh Baby Shower Seating Ideas | Event Wala Dost",
-    "metaDescription": "Plan the main seat for a Chandigarh baby shower. Compare 13 balloon designs and decide where family members can join for photos.",
+    "metaDescription": "Plan the main seat for a Chandigarh baby shower. Compare 13 balloon designs and decide where family members can join for photos. From Rs 1,999.",
     "keywords": [
       "baby shower decoration in chandigarh",
       "baby shower decoration Chandigarh",
@@ -47340,7 +47346,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Balloon Decoration for Anniversary at Home in Chandigarh",
-    "metaDescription": "Balloon Decoration for Anniversary at Home in Chandigarh with Event Wala Dost. Explore two favourite colours, balloon colour combinations, prices and setup times.",
+    "metaDescription": "Balloon Decoration for Anniversary at Home in Chandigarh. Explore two favourite colours, balloon colour combinations, prices and setup times.",
     "keywords": [
       "balloon decoration for anniversary at home in chandigarh",
       "anniversary decoration Chandigarh",
@@ -47451,7 +47457,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Decoration Ideas for Birthday at Home in Chandigarh",
-    "metaDescription": "Balloon Decoration Ideas for Birthday at Home in Chandigarh with Event Wala Dost. Explore small spaces, balloon colour combinations, prices and setup times.",
+    "metaDescription": "Balloon Decoration Ideas for Birthday at Home in Chandigarh. Explore small spaces, balloon colour combinations, prices and setup times.",
     "keywords": [
       "balloon decoration ideas for birthday at home in chandigarh",
       "balloon decoration in Chandigarh",
@@ -47681,7 +47687,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Balloon Colours and Backdrop Walls in Chandigarh",
-    "metaDescription": "Compare 14 Chandigarh balloon designs and see how wall colour, daylight and the view from your seats affect the backdrop.",
+    "metaDescription": "Compare 14 Chandigarh balloon designs and see how wall colour, daylight and the view from your seats affect the backdrop. From Rs 1,999.",
     "keywords": [
       "balloon decoration in chandigarh",
       "balloon decoration in Chandigarh",
@@ -49043,7 +49049,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Birthday Decoration Ideas for Girls in Chandigarh",
-    "metaDescription": "Birthday Decoration Ideas for Girls in Chandigarh with Event Wala Dost. What if she wants every colour? Get design ideas, package prices and booking details.",
+    "metaDescription": "Birthday Decoration Ideas for Girls in Chandigarh. What if she wants every colour? Get design ideas, package prices and booking details.",
     "keywords": [
       "birthday decoration ideas for girls in chandigarh",
       "birthday decoration ideas for girls Chandigarh",
@@ -49265,7 +49271,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Chandigarh Birthday Cake and Photo Backdrops",
-    "metaDescription": "Compare 13 birthday designs in Chandigarh. Match balloon colours to the cake and leave space for group photos around the table.",
+    "metaDescription": "Compare 13 birthday designs in Chandigarh. Match balloon colours to the cake and leave space for group photos around the table. From Rs 1,999.",
     "keywords": [
       "birthday decoration in chandigarh",
       "birthday decoration Chandigarh",
@@ -50039,7 +50045,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "First Birthday Decoration in Chandigarh",
-    "metaDescription": "First Birthday Decoration in Chandigarh with Event Wala Dost. When should we take the big family picture? Get design ideas, package prices and booking details.",
+    "metaDescription": "First Birthday Decoration in Chandigarh. When should we take the big family picture? Get design ideas, package prices and booking details.",
     "keywords": [
       "first birthday decoration in chandigarh",
       "1st birthday balloon decoration ideas Chandigarh",
@@ -50370,7 +50376,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "5 min read",
     "seoTitle": "Hotel Room Decoration for Birthday in Chandigarh",
-    "metaDescription": "Hotel Room Decoration for Birthday in Chandigarh with Event Wala Dost. What should I ask the hotel first? Get design ideas, package prices and booking details.",
+    "metaDescription": "Hotel Room Decoration for Birthday in Chandigarh. What should I ask the hotel first? Get design ideas, package prices and booking details.",
     "keywords": [
       "hotel room decoration for birthday in chandigarh",
       "hotel room decoration for birthday Chandigarh",
@@ -50480,7 +50486,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Kids Birthday Decoration in Chandigarh",
-    "metaDescription": "Kids Birthday Decoration in Chandigarh with Event Wala Dost. How can the children help choose a pattern? Get design ideas, package prices and booking details.",
+    "metaDescription": "Kids Birthday Decoration in Chandigarh. How can the children help choose a pattern? Get design ideas, package prices and booking details.",
     "keywords": [
       "kids birthday decoration in chandigarh",
       "kids birthday decoration Chandigarh",
@@ -50813,7 +50819,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Proposal Decoration in Chandigarh",
-    "metaDescription": "Proposal Decoration in Chandigarh with Event Wala Dost. How can I keep the plan personal without words? Get design ideas, package prices and booking details.",
+    "metaDescription": "Proposal Decoration in Chandigarh. How can I keep the plan personal without words? Get design ideas, package prices and booking details.",
     "keywords": [
       "proposal decoration in chandigarh",
       "proposal decoration Chandigarh",
@@ -51035,7 +51041,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Room Decoration for Anniversary in Chandigarh",
-    "metaDescription": "Room Decoration for Anniversary in Chandigarh with Event Wala Dost. Which wall works opposite a mirror? Get design ideas, package prices and booking details.",
+    "metaDescription": "Room Decoration for Anniversary in Chandigarh. Which wall works opposite a mirror? Get design ideas, package prices and booking details.",
     "keywords": [
       "room decoration for anniversary in chandigarh",
       "anniversary room decoration Chandigarh",
@@ -51257,7 +51263,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-19",
     "readingTime": "6 min read",
     "seoTitle": "Chandigarh Room Decor and Focal Walls | Event Wala Dost",
-    "metaDescription": "Compare 14 ways to frame a room in Chandigarh. See when a wall beside the television works and how to choose a focal point.",
+    "metaDescription": "Compare 14 ways to frame a room in Chandigarh. See when a wall beside the television works and how to choose a focal point. From Rs 1,999.",
     "keywords": [
       "room decoration in chandigarh",
       "room decoration Chandigarh",
@@ -52144,7 +52150,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Aurangabad",
-    "metaDescription": "Considering Christmas balloons in Aurangabad? See 12 designs, from Christmas cottage to Snow globe, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering Christmas balloons in Aurangabad? See 12 designs, from Christmas cottage to Snow globe, with package prices and booking tips.",
     "keywords": [
       "christmas balloon decoration ideas in aurangabad",
       "Christmas balloon decoration Aurangabad",
@@ -52240,7 +52246,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Bangalore",
-    "metaDescription": "Explore 12 nature-inspired Christmas balloon designs in Bangalore, from garden birds to pine cones. See package prices, local areas and tips for wall space.",
+    "metaDescription": "Explore 12 nature-inspired Christmas balloon designs in Bangalore, from garden birds to pine cones. See package prices, local areas & tips for wall space.",
     "keywords": [
       "christmas balloon decoration ideas in bangalore",
       "Christmas balloon decoration Bangalore",
@@ -52663,7 +52669,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Chennai",
-    "metaDescription": "Explore 12 ideas for Christmas balloons in Chennai, including the Christmas pudding theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas balloons in Chennai, with the Christmas pudding theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas balloon decoration ideas in chennai",
       "Christmas balloon decoration Chennai",
@@ -53612,7 +53618,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Guwahati",
-    "metaDescription": "Considering Christmas balloons in Guwahati? See 12 designs, from Winter moon to Gingerbread lane, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering Christmas balloons in Guwahati? See 12 designs, from Winter moon to Gingerbread lane, with package prices and booking tips.",
     "keywords": [
       "christmas balloon decoration ideas in guwahati",
       "Christmas balloon decoration Guwahati",
@@ -53816,7 +53822,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Indore",
-    "metaDescription": "Try 12 Christmas balloon decoration ideas in Indore, from antlers to hoof marks, with tips and costs for your Nipania celebration.",
+    "metaDescription": "Try 12 Christmas balloon decoration ideas in Indore, from antlers to hoof marks, with tips and costs for your Nipania celebration. From Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in indore",
       "Christmas balloon decoration Indore",
@@ -54120,7 +54126,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Jodhpur",
-    "metaDescription": "Try 12 Christmas balloon designs in Jodhpur using sand, cocoa and red. Find practical tips and Event Wala Dost packages from Rs 1,999.",
+    "metaDescription": "Try 12 Christmas balloon designs in Jodhpur using sand, cocoa and red. Find practical tips and Event Wala Dost packages from Rs 1,999. Call 9602060414.",
     "keywords": [
       "christmas balloon decoration ideas in jodhpur",
       "Christmas balloon decoration Jodhpur",
@@ -54742,7 +54748,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Mangalore",
-    "metaDescription": "Explore 12 ideas for Christmas balloons in Mangalore, including the Candlelight theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas balloons in Mangalore, including the Candlelight theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas balloon decoration ideas in mangalore",
       "Christmas balloon decoration Mangalore",
@@ -55959,7 +55965,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Ranchi",
-    "metaDescription": "Find 12 Christmas balloon ideas for Ranchi, from toy springs to kites. See how to mix sizes in Lalpur and plan a setup from Rs 1,999.",
+    "metaDescription": "Find 12 Christmas balloon ideas for Ranchi, from toy springs to kites. See how to mix sizes in Lalpur and plan a setup from Rs 1,999. Call 9602060414.",
     "keywords": [
       "christmas balloon decoration ideas in ranchi",
       "Christmas balloon decoration Ranchi",
@@ -56063,7 +56069,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Siliguri",
-    "metaDescription": "Get ideas for Christmas balloons in Siliguri with 12 designs, including the North Pole express theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for Christmas balloons in Siliguri with 12 designs, with the North Pole express theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas balloon decoration ideas in siliguri",
       "Christmas balloon decoration Siliguri",
@@ -56255,7 +56261,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Surat",
-    "metaDescription": "Try 12 Christmas balloon decoration ideas in Surat, from woolly hats to snowflakes, with tips and costs for your Adajan celebration.",
+    "metaDescription": "Try 12 Christmas balloon decoration ideas in Surat, from woolly hats to snowflakes, with tips and costs for your Adajan celebration. From Rs 1,999.",
     "keywords": [
       "christmas balloon decoration ideas in surat",
       "Christmas balloon decoration Surat",
@@ -56756,7 +56762,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Vijayawada",
-    "metaDescription": "Explore 12 ideas for Christmas balloons in Vijayawada, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas balloons in Vijayawada, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas balloon decoration ideas in vijayawada",
       "Christmas balloon decoration Vijayawada",
@@ -56851,7 +56857,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Balloon Decoration Ideas in Visakhapatnam",
-    "metaDescription": "Get ideas for Christmas balloons in Visakhapatnam with 12 designs, including the Nutcracker theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for Christmas balloons in Visakhapatnam with 12 designs, including the Nutcracker theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas balloon decoration ideas in visakhapatnam",
       "Christmas balloon decoration Visakhapatnam",
@@ -57176,7 +57182,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Amritsar",
-    "metaDescription": "Plan Christmas decoration in Amritsar with stitched mittens, cake slices and a cranberry and cream colour scheme. Explore 12 ideas for Ranjit Avenue and see prices.",
+    "metaDescription": "Plan Christmas decoration in Amritsar with stitched mittens, cake slices & a cranberry & cream colour scheme. See 12 ideas for Ranjit Avenue & see prices.",
     "keywords": [
       "christmas decoration in amritsar",
       "Christmas decoration Amritsar",
@@ -57375,7 +57381,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Bangalore",
-    "metaDescription": "Find 12 Christmas balloon ideas for a Bangalore office or home party. Plan a Secret Santa corner, team photos and setup with Event Wala Dost package prices.",
+    "metaDescription": "Find 12 Christmas balloon ideas for a Bangalore office or home party. Plan a Secret Santa corner, team photos & setup with Event Wala Dost package prices.",
     "keywords": [
       "christmas decoration in bangalore",
       "Christmas decoration Bangalore",
@@ -57590,7 +57596,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Bhubaneswar",
-    "metaDescription": "Plan Christmas decoration in Bhubaneswar with bakery signs, street lamps and a brick red and cream colour scheme. Explore 12 ideas for Saheed Nagar and see prices.",
+    "metaDescription": "Plan Christmas decoration in Bhubaneswar with bakery signs, street lamps & a brick red & cream colour scheme. See 12 ideas for Saheed Nagar & see prices.",
     "keywords": [
       "christmas decoration in bhubaneswar",
       "Christmas decoration Bhubaneswar",
@@ -57694,7 +57700,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Chandigarh",
-    "metaDescription": "Plan Christmas decoration in Chandigarh with balloon trees, Santa photo ideas and cosy family corners. Check Event Wala Dost prices and Tricity service areas.",
+    "metaDescription": "Plan Christmas decoration in Chandigarh with balloon trees, Santa photo ideas & cosy family corners. Check Event Wala Dost prices & Tricity service areas.",
     "keywords": [
       "christmas decoration in chandigarh",
       "Christmas decoration Chandigarh",
@@ -57911,7 +57917,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Coimbatore",
-    "metaDescription": "Plan Christmas decoration in Coimbatore with seam lines, thread cones and a maroon and natural cotton colour scheme. Explore 12 ideas for RS Puram and see prices.",
+    "metaDescription": "Plan Christmas decoration in Coimbatore with seam lines, thread cones & a maroon & natural cotton colour scheme. See 12 ideas for RS Puram & see prices.",
     "keywords": [
       "christmas decoration in coimbatore",
       "Christmas decoration Coimbatore",
@@ -58015,7 +58021,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Dehradun",
-    "metaDescription": "Plan Christmas decoration in Dehradun with mountain peaks, fox tracks and a pine green and oat colour scheme. Explore 12 ideas for Rajpur Road and see prices.",
+    "metaDescription": "Plan Christmas decoration in Dehradun with mountain peaks, fox tracks & a pine green & oat colour scheme. Explore 12 ideas for Rajpur Road & see prices.",
     "keywords": [
       "christmas decoration in dehradun",
       "Christmas decoration Dehradun",
@@ -58854,7 +58860,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Hyderabad",
-    "metaDescription": "Plan Christmas decoration in Hyderabad with poster frames, star names and a velvet red and black colour scheme. Explore 12 ideas for Banjara Hills and see prices.",
+    "metaDescription": "Plan Christmas decoration in Hyderabad with poster frames, star names & a velvet red & black colour scheme. See 12 ideas for Banjara Hills & see prices.",
     "keywords": [
       "christmas decoration in hyderabad",
       "Christmas decoration Hyderabad",
@@ -59187,7 +59193,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Jamshedpur",
-    "metaDescription": "Considering Christmas decor in Jamshedpur? See 12 designs, from Reindeer trail to Christmas books, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering Christmas decor in Jamshedpur? See 12 designs, from Reindeer trail to Christmas books, with package prices and booking tips.",
     "keywords": [
       "christmas decoration in jamshedpur",
       "Christmas decoration Jamshedpur",
@@ -59500,7 +59506,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Kochi",
-    "metaDescription": "Plan Christmas decoration in Kochi with rope knots, harbour flags and a marine blue and ivory colour scheme. Explore 12 ideas for Fort Kochi and see prices.",
+    "metaDescription": "Plan Christmas decoration in Kochi with rope knots, harbour flags & a marine blue & ivory colour scheme. Explore 12 ideas for Fort Kochi & see prices.",
     "keywords": [
       "christmas decoration in kochi",
       "Christmas decoration Kochi",
@@ -59921,7 +59927,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Mangalore",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Mangalore, including the Village chapel theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Mangalore, including the Village chapel theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas decoration in mangalore",
       "Christmas decoration Mangalore",
@@ -60958,7 +60964,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Raipur",
-    "metaDescription": "Plan Christmas decoration in Raipur with marzipan fruits, sweet jars and a raspberry and mint colour scheme. Explore 12 ideas for Shankar Nagar and see prices.",
+    "metaDescription": "Plan Christmas decoration in Raipur with marzipan fruits, sweet jars & a raspberry & mint colour scheme. Explore 12 ideas for Shankar Nagar & see prices.",
     "keywords": [
       "christmas decoration in raipur",
       "Christmas decoration Raipur",
@@ -61557,7 +61563,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration in Thiruvananthapuram",
-    "metaDescription": "Explore 12 ideas for Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas decoration in thiruvananthapuram",
       "Christmas decoration Thiruvananthapuram",
@@ -62485,7 +62491,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Aurangabad",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Aurangabad, including the Bell choir theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Aurangabad, with the Bell choir theme. See Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas decoration price in aurangabad",
       "Christmas decoration cost Aurangabad",
@@ -62580,7 +62586,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Bangalore",
-    "metaDescription": "Check Christmas decoration prices in Bangalore. Compare 12 designs for narrow, wide and shared rooms, plus package rates and a simple way to measure your space.",
+    "metaDescription": "Check Christmas decoration prices in Bangalore. See 12 designs for narrow, wide & shared rooms, plus package rates & a simple way to measure your space.",
     "keywords": [
       "christmas decoration price in bangalore",
       "Christmas decoration cost Bangalore",
@@ -62690,7 +62696,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Bhopal",
-    "metaDescription": "Compare Christmas decoration prices in Bhopal from Rs 1,999 and see how to budget for pine cones, tree skirts and details in MP Nagar.",
+    "metaDescription": "Compare Christmas decoration prices in Bhopal from Rs 1,999 and see how to budget for pine cones, tree skirts and details in MP Nagar. Call 9602060414.",
     "keywords": [
       "christmas decoration price in bhopal",
       "Christmas decoration cost Bhopal",
@@ -63434,7 +63440,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Dhanbad",
-    "metaDescription": "Considering Christmas decoration costs in Dhanbad? See 12 designs, from Winter moon to Christmas choir, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering Christmas decoration costs in Dhanbad? See 12 designs, from Winter moon to Christmas choir, with package prices and booking tips.",
     "keywords": [
       "christmas decoration price in dhanbad",
       "Christmas decoration cost Dhanbad",
@@ -63753,7 +63759,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Goa",
-    "metaDescription": "Compare Christmas decoration prices in Goa from Rs 1,999. See 12 ideas for Calangute, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Goa from Rs 1,999. See 12 ideas for Calangute, what to measure and which extras to ask about. Call 9602060414.",
     "keywords": [
       "christmas decoration price in goa",
       "Christmas decoration cost Goa",
@@ -64370,7 +64376,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Jamshedpur",
-    "metaDescription": "Considering Christmas decoration costs in Jamshedpur? See 12 designs, from Toy workshop to Tree farm, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering Christmas decoration costs in Jamshedpur? See 12 designs, from Toy workshop to Tree farm, with package prices and booking tips.",
     "keywords": [
       "christmas decoration price in jamshedpur",
       "Christmas decoration cost Jamshedpur",
@@ -64675,7 +64681,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Kochi",
-    "metaDescription": "Compare Christmas decoration prices in Kochi from Rs 1,999. See 12 ideas for Vyttila, what to measure and which extras to ask about.",
+    "metaDescription": "Compare Christmas decoration prices in Kochi from Rs 1,999. See 12 ideas for Vyttila, what to measure and which extras to ask about. Call 9602060414.",
     "keywords": [
       "christmas decoration price in kochi",
       "Christmas decoration cost Kochi",
@@ -64779,7 +64785,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Kolkata",
-    "metaDescription": "Get ideas for Christmas decoration costs in Kolkata with 12 designs, including the Nutcracker theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for Christmas decoration costs in Kolkata with 12 designs, with the Nutcracker theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas decoration price in kolkata",
       "Christmas decoration cost Kolkata",
@@ -65183,7 +65189,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Meerut",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Meerut, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Meerut, with the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas decoration price in meerut",
       "Christmas decoration cost Meerut",
@@ -65587,7 +65593,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Nashik",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Nashik, including the Drum parade theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Nashik, with the Drum parade theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas decoration price in nashik",
       "Christmas decoration cost Nashik",
@@ -65896,7 +65902,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Prayagraj",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Prayagraj, including the Snowfall theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Prayagraj, with the Snowfall theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas decoration price in prayagraj",
       "Christmas decoration cost Prayagraj",
@@ -65991,7 +65997,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Pune",
-    "metaDescription": "Find Christmas decoration prices in Pune and compare 12 balloon ideas that work with your existing tree, furniture and ornaments. See timing and payment terms.",
+    "metaDescription": "Find Christmas decoration prices in Pune & compare 12 balloon ideas that work with your existing tree, furniture & ornaments. See timing & payment terms.",
     "keywords": [
       "christmas decoration price in pune",
       "Christmas decoration cost Pune",
@@ -66205,7 +66211,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Rajkot",
-    "metaDescription": "Get ideas for Christmas decoration costs in Rajkot with 12 designs, including the Carol night theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for Christmas decoration costs in Rajkot with 12 designs, with the Carol night theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas decoration price in rajkot",
       "Christmas decoration cost Rajkot",
@@ -66404,7 +66410,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Siliguri",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Siliguri, including the Snow globe theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Siliguri, with the Snow globe theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas decoration price in siliguri",
       "Christmas decoration cost Siliguri",
@@ -66499,7 +66505,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Solapur",
-    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Solapur, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for Christmas decoration costs in Solapur, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas decoration price in solapur",
       "Christmas decoration cost Solapur",
@@ -66594,7 +66600,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Surat",
-    "metaDescription": "Compare Christmas decoration prices in Surat from Rs 1,999 and see how to budget for gift tags, flat bows and details in Pal.",
+    "metaDescription": "Compare Christmas decoration prices in Surat from Rs 1,999 and see how to budget for gift tags, flat bows and details in Pal. Call 9602060414.",
     "keywords": [
       "christmas decoration price in surat",
       "Christmas decoration cost Surat",
@@ -66692,7 +66698,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Thiruvananthapuram",
-    "metaDescription": "Considering Christmas decoration costs in Thiruvananthapuram? See 12 designs, from Nutcracker to North Pole express, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering Christmas decoration costs in Thiruvananthapuram? See 12 designs, from Nutcracker to North Pole express, with package prices and booking tips.",
     "keywords": [
       "christmas decoration price in thiruvananthapuram",
       "Christmas decoration cost Thiruvananthapuram",
@@ -67001,7 +67007,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Varanasi",
-    "metaDescription": "Get ideas for Christmas decoration costs in Varanasi with 12 designs, including the Santa mail theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for Christmas decoration costs in Varanasi with 12 designs, with the Santa mail theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas decoration price in varanasi",
       "Christmas decoration cost Varanasi",
@@ -67096,7 +67102,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Vijayawada",
-    "metaDescription": "Considering Christmas decoration costs in Vijayawada? See 12 designs, from Candlelight to Christmas choir, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering Christmas decoration costs in Vijayawada? See 12 designs, from Candlelight to Christmas choir, with package prices and booking tips.",
     "keywords": [
       "christmas decoration price in vijayawada",
       "Christmas decoration cost Vijayawada",
@@ -67191,7 +67197,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Decoration Price in Visakhapatnam",
-    "metaDescription": "Considering Christmas decoration costs in Visakhapatnam? See 12 designs, from Tree farm to North Pole express, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering Christmas decoration costs in Visakhapatnam? See 12 designs, from Tree farm to North Pole express, with package prices and booking tips.",
     "keywords": [
       "christmas decoration price in visakhapatnam",
       "Christmas decoration cost Visakhapatnam",
@@ -67819,7 +67825,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Bhopal",
-    "metaDescription": "Host a Christmas party at home in Bhopal with handprint trees, paper chains and 12 ideas, plus prices and planning tips for Shahpura.",
+    "metaDescription": "Host a Christmas party at home in Bhopal with handprint trees, paper chains and 12 ideas, plus prices and planning tips for Shahpura. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in bhopal",
       "Christmas home decoration Bhopal",
@@ -68131,7 +68137,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Chennai",
-    "metaDescription": "Get ideas for a Christmas party at home in Chennai with 12 designs, including the Carol night theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for a Christmas party at home in Chennai with 12 designs, with the Carol night theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas party decoration at home in chennai",
       "Christmas home decoration Chennai",
@@ -68334,7 +68340,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Dehradun",
-    "metaDescription": "Host a Christmas party at home in Dehradun with 12 ideas for a burgundy and tan setting. Plan food, photos and gifts for Vasant Vihar.",
+    "metaDescription": "Host a Christmas party at home in Dehradun with 12 ideas for a burgundy and tan setting. Plan food, photos and gifts for Vasant Vihar. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in dehradun",
       "Christmas home decoration Dehradun",
@@ -68873,7 +68879,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Goa",
-    "metaDescription": "Host a Christmas party at home in Goa with 12 ideas for a fern green and ivory setting. Plan food, photos and gifts for Margao.",
+    "metaDescription": "Host a Christmas party at home in Goa with 12 ideas for a fern green and ivory setting. Plan food, photos and gifts for Margao. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in goa",
       "Christmas home decoration Goa",
@@ -69078,7 +69084,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Guwahati",
-    "metaDescription": "Get ideas for a Christmas party at home in Guwahati with 12 designs, including the Cookie tin theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for a Christmas party at home in Guwahati with 12 designs, with the Cookie tin theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas party decoration at home in guwahati",
       "Christmas home decoration Guwahati",
@@ -69281,7 +69287,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Indore",
-    "metaDescription": "Host a Christmas party at home in Indore with lemon wheels, spice tins and 12 ideas, plus prices and planning tips for Saket.",
+    "metaDescription": "Host a Christmas party at home in Indore with lemon wheels, spice tins and 12 ideas, plus prices and planning tips for Saket. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in indore",
       "Christmas home decoration Indore",
@@ -69489,7 +69495,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Jamshedpur",
-    "metaDescription": "Get ideas for a Christmas party at home in Jamshedpur with 12 designs, including the Winter moon theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for a Christmas party at home in Jamshedpur with 12 designs, with the Winter moon theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas party decoration at home in jamshedpur",
       "Christmas home decoration Jamshedpur",
@@ -69696,7 +69702,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Kanpur",
-    "metaDescription": "Host a Christmas party at home in Kanpur with apron pockets, oven gloves and 12 ideas, plus prices and planning tips for Kakadeo.",
+    "metaDescription": "Host a Christmas party at home in Kanpur with apron pockets, oven gloves and 12 ideas, plus prices and planning tips for Kakadeo. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in kanpur",
       "Christmas home decoration Kanpur",
@@ -69897,7 +69903,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Kolkata",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Kolkata, including the Snow post theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Kolkata, with the Snow post theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas party decoration at home in kolkata",
       "Christmas home decoration Kolkata",
@@ -69996,7 +70002,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Lucknow",
-    "metaDescription": "Host a Christmas party at home in Lucknow with book covers, page numbers and 12 ideas, plus prices and planning tips for Aliganj.",
+    "metaDescription": "Host a Christmas party at home in Lucknow with book covers, page numbers and 12 ideas, plus prices and planning tips for Aliganj. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in lucknow",
       "Christmas home decoration Lucknow",
@@ -70205,7 +70211,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Mangalore",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Mangalore, including the Stocking row theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Mangalore, with the Stocking row theme. See Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas party decoration at home in mangalore",
       "Christmas home decoration Mangalore",
@@ -70301,7 +70307,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Meerut",
-    "metaDescription": "Considering a Christmas party at home in Meerut? See 12 designs, from Drum parade to Candlelight, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering a Christmas party at home in Meerut? See 12 designs, from Drum parade to Candlelight, with package prices and booking tips.",
     "keywords": [
       "christmas party decoration at home in meerut",
       "Christmas home decoration Meerut",
@@ -70513,7 +70519,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Mysore",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Mysore, including the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Mysore, with the Sweet shop theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas party decoration at home in mysore",
       "Christmas home decoration Mysore",
@@ -70609,7 +70615,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Nagpur",
-    "metaDescription": "Host a Christmas party at home in Nagpur with plant pots, paper robins and 12 ideas, plus prices and planning tips for Pratap Nagar.",
+    "metaDescription": "Host a Christmas party at home in Nagpur with plant pots, paper robins and 12 ideas, plus prices and planning tips for Pratap Nagar. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in nagpur",
       "Christmas home decoration Nagpur",
@@ -70706,7 +70712,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Nashik",
-    "metaDescription": "Get ideas for a Christmas party at home in Nashik with 12 designs, including the Snow globe theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for a Christmas party at home in Nashik with 12 designs, including the Snow globe theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "christmas party decoration at home in nashik",
       "Christmas home decoration Nashik",
@@ -70918,7 +70924,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Patna",
-    "metaDescription": "Host a Christmas party at home in Patna with number tiles, game cards and 12 ideas, plus prices and planning tips for Bailey Road.",
+    "metaDescription": "Host a Christmas party at home in Patna with number tiles, game cards and 12 ideas, plus prices and planning tips for Bailey Road. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in patna",
       "Christmas home decoration Patna",
@@ -71111,7 +71117,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Pune",
-    "metaDescription": "Host a Christmas craft party at home in Pune with 12 balloon ideas for drawing, card making and a family art show. See costs and a simple plan for the room.",
+    "metaDescription": "Host a Christmas craft party at home in Pune with 12 balloon ideas for drawing, card making & a family art show. See costs & a simple plan for the room.",
     "keywords": [
       "christmas party decoration at home in pune",
       "Christmas home decoration Pune",
@@ -71422,7 +71428,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Ranchi",
-    "metaDescription": "Host a Christmas party at home in Ranchi with 12 ideas for a wine red and parchment setting. Plan food, photos and gifts for Doranda.",
+    "metaDescription": "Host a Christmas party at home in Ranchi with 12 ideas for a wine red and parchment setting. Plan food, photos and gifts for Doranda. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in ranchi",
       "Christmas home decoration Ranchi",
@@ -71526,7 +71532,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Siliguri",
-    "metaDescription": "Explore 12 ideas for a Christmas party at home in Siliguri, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for a Christmas party at home in Siliguri, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "christmas party decoration at home in siliguri",
       "Christmas home decoration Siliguri",
@@ -71718,7 +71724,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Surat",
-    "metaDescription": "Host a Christmas party at home in Surat with cinema tickets, film reels and 12 ideas, plus prices and planning tips for City Light.",
+    "metaDescription": "Host a Christmas party at home in Surat with cinema tickets, film reels and 12 ideas, plus prices and planning tips for City Light. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in surat",
       "Christmas home decoration Surat",
@@ -72027,7 +72033,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Vadodara",
-    "metaDescription": "Host a Christmas party at home in Vadodara with toast stars, tea cups and 12 ideas, plus prices and planning tips for Manjalpur.",
+    "metaDescription": "Host a Christmas party at home in Vadodara with toast stars, tea cups and 12 ideas, plus prices and planning tips for Manjalpur. From Rs 1,999.",
     "keywords": [
       "christmas party decoration at home in vadodara",
       "Christmas home decoration Vadodara",
@@ -72124,7 +72130,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Christmas Party Decoration at Home in Varanasi",
-    "metaDescription": "Considering a Christmas party at home in Varanasi? See 12 designs, from Polar bear to North Pole express, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering a Christmas party at home in Varanasi? See 12 designs, from Polar bear to North Pole express, with package prices and booking tips.",
     "keywords": [
       "christmas party decoration at home in varanasi",
       "Christmas home decoration Varanasi",
@@ -72635,7 +72641,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Amritsar",
-    "metaDescription": "Plan office Christmas decoration in Amritsar with 12 ideas for a White Avenue team. See how to fit delivery sacks and mail vans into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Amritsar with 12 ideas for a White Avenue team. Fit delivery sacks and mail vans with package prices.",
     "keywords": [
       "office christmas decoration in amritsar",
       "office Christmas decoration Amritsar",
@@ -72739,7 +72745,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Aurangabad",
-    "metaDescription": "Get ideas for office Christmas decor in Aurangabad with 12 designs, including the Snow post theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for office Christmas decor in Aurangabad with 12 designs, including the Snow post theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "office christmas decoration in aurangabad",
       "office Christmas decoration Aurangabad",
@@ -72946,7 +72952,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Bhopal",
-    "metaDescription": "Plan office Christmas decoration in Bhopal with 12 ideas featuring contact sheets and month labels, package rates and setup tips for teams near Hoshangabad Road.",
+    "metaDescription": "Plan office Christmas decor in Bhopal with 12 ideas with contact sheets and month labels, package rates and setup tips for teams near Hoshangabad Road.",
     "keywords": [
       "office christmas decoration in bhopal",
       "office Christmas decoration Bhopal",
@@ -73043,7 +73049,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Bhubaneswar",
-    "metaDescription": "Plan office Christmas decoration in Bhubaneswar with 12 ideas for a Jaydev Vihar team. See how to fit sticky notes and diary covers into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Bhubaneswar with 12 ideas for a Jaydev Vihar team. Fit sticky notes and diary covers with package prices.",
     "keywords": [
       "office christmas decoration in bhubaneswar",
       "office Christmas decoration Bhubaneswar",
@@ -73258,7 +73264,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Chennai",
-    "metaDescription": "Considering office Christmas decor in Chennai? See 12 designs, from Carol night to Gingerbread lane, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering office Christmas decor in Chennai? See 12 designs, from Carol night to Gingerbread lane, with package prices and booking tips.",
     "keywords": [
       "office christmas decoration in chennai",
       "office Christmas decoration Chennai",
@@ -73358,7 +73364,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Coimbatore",
-    "metaDescription": "Plan office Christmas decoration in Coimbatore with 12 ideas for a Saravanampatti team. See how to fit folder icons and screen frames into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Coimbatore with 12 ideas for a Saravanampatti team. Fit folder icons and screen frames with package prices.",
     "keywords": [
       "office christmas decoration in coimbatore",
       "office Christmas decoration Coimbatore",
@@ -73462,7 +73468,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Dehradun",
-    "metaDescription": "Plan office Christmas decoration in Dehradun with 12 ideas for a Ballupur team. See how to fit camp mugs and trail markers into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Dehradun with 12 ideas for a Ballupur team. See how to fit camp mugs & trail markers into the day, plus package prices.",
     "keywords": [
       "office christmas decoration in dehradun",
       "office Christmas decoration Dehradun",
@@ -74002,7 +74008,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Goa",
-    "metaDescription": "Plan office Christmas decoration in Goa with 12 ideas for a Mapusa team. See how to fit thank you cards and paper high fives into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Goa with 12 ideas for a Mapusa team. Fit thank you cards and paper high fives with package prices. From Rs 1,999.",
     "keywords": [
       "office christmas decoration in goa",
       "office Christmas decoration Goa",
@@ -74106,7 +74112,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Gurgaon",
-    "metaDescription": "Plan office Christmas decoration in Gurgaon with 12 ideas featuring boarding passes and luggage tags, package rates and setup tips for teams near Cyber City.",
+    "metaDescription": "Plan office Christmas decoration in Gurgaon with 12 ideas featuring boarding passes & luggage tags, package rates & setup tips for teams near Cyber City.",
     "keywords": [
       "office christmas decoration in gurgaon",
       "office Christmas decoration Gurgaon",
@@ -74302,7 +74308,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Hyderabad",
-    "metaDescription": "Plan office Christmas decoration in Hyderabad with 12 ideas for a HITEC City team. See how to fit reply arrows and headset bands into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Hyderabad with 12 ideas for a HITEC City team. Fit reply arrows and headset bands with package prices.",
     "keywords": [
       "office christmas decoration in hyderabad",
       "office Christmas decoration Hyderabad",
@@ -74618,7 +74624,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Office Christmas Decoration in Jamshedpur",
-    "metaDescription": "Get ideas for office Christmas decor in Jamshedpur with 12 designs, including the Carol night theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for office Christmas decor in Jamshedpur with 12 designs, with the Carol night theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "office christmas decoration in jamshedpur",
       "office Christmas decoration Jamshedpur",
@@ -74922,7 +74928,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Kochi",
-    "metaDescription": "Plan office Christmas decoration in Kochi with 12 ideas for a Panampilly Nagar team. See how to fit folded maps and globe outlines into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Kochi with 12 ideas for a Panampilly Nagar team. Fit folded maps and globe outlines with package prices.",
     "keywords": [
       "office christmas decoration in kochi",
       "office Christmas decoration Kochi",
@@ -75126,7 +75132,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Lucknow",
-    "metaDescription": "Plan office Christmas decoration in Lucknow with 12 ideas featuring parcel numbers and sorting trays, package rates and setup tips for teams near Vibhuti Khand.",
+    "metaDescription": "Plan office Christmas decoration in Lucknow with 12 ideas with parcel numbers and sorting trays, package rates and setup tips for teams near Vibhuti Khand.",
     "keywords": [
       "office christmas decoration in lucknow",
       "office Christmas decoration Lucknow",
@@ -75431,7 +75437,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Meerut",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Meerut, including the North Pole express theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Meerut, with the North Pole express theme. See Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "office christmas decoration in meerut",
       "office Christmas decoration Meerut",
@@ -75643,7 +75649,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Mysore",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Mysore, including the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Mysore, with the Christmas market theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "office christmas decoration in mysore",
       "office Christmas decoration Mysore",
@@ -75836,7 +75842,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Nashik",
-    "metaDescription": "Considering office Christmas decor in Nashik? See 12 designs, from Cookie tin to Christmas choir, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering office Christmas decor in Nashik? See 12 designs, from Cookie tin to Christmas choir, with package prices and booking tips.",
     "keywords": [
       "office christmas decoration in nashik",
       "office Christmas decoration Nashik",
@@ -76145,7 +76151,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Prayagraj",
-    "metaDescription": "Considering office Christmas decor in Prayagraj? See 12 designs, from Cookie tin to Village chapel, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering office Christmas decor in Prayagraj? See 12 designs, from Cookie tin to Village chapel, with package prices and booking tips.",
     "keywords": [
       "office christmas decoration in prayagraj",
       "office Christmas decoration Prayagraj",
@@ -76352,7 +76358,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Raipur",
-    "metaDescription": "Plan office Christmas decoration in Raipur with 12 ideas for a Pandri team. See how to fit confetti dots and winner cards into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Raipur with 12 ideas for a Pandri team. See how to fit confetti dots & winner cards into the day, plus package prices.",
     "keywords": [
       "office christmas decoration in raipur",
       "office Christmas decoration Raipur",
@@ -76552,7 +76558,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Ranchi",
-    "metaDescription": "Plan office Christmas decoration in Ranchi with 12 ideas for a Harmu team. See how to fit play buttons and antenna shapes into the day, plus package prices.",
+    "metaDescription": "Plan office Christmas decoration in Ranchi with 12 ideas for a Harmu team. See how to fit play buttons & antenna shapes into the day, plus package prices.",
     "keywords": [
       "office christmas decoration in ranchi",
       "office Christmas decoration Ranchi",
@@ -76656,7 +76662,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Siliguri",
-    "metaDescription": "Considering office Christmas decor in Siliguri? See 12 designs, from Carol night to Reindeer trail, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering office Christmas decor in Siliguri? See 12 designs, from Carol night to Reindeer trail, with package prices and booking tips.",
     "keywords": [
       "office christmas decoration in siliguri",
       "office Christmas decoration Siliguri",
@@ -76752,7 +76758,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "6 min read",
     "seoTitle": "Office Christmas Decoration in Solapur",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Solapur, including the Tree farm theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Solapur, including the Tree farm theme. Compare Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "office christmas decoration in solapur",
       "office Christmas decoration Solapur",
@@ -76945,7 +76951,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Office Christmas Decoration in Thiruvananthapuram",
-    "metaDescription": "Explore 12 ideas for office Christmas decor in Thiruvananthapuram, including the Robin theme. Compare Event Wala Dost packages from Rs 1,999 and check setup times.",
+    "metaDescription": "Explore 12 ideas for office Christmas decor in Thiruvananthapuram, with the Robin theme. See Event Wala Dost packages from Rs 1,999 & check setup times.",
     "keywords": [
       "office christmas decoration in thiruvananthapuram",
       "office Christmas decoration Thiruvananthapuram",
@@ -77254,7 +77260,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Office Christmas Decoration in Varanasi",
-    "metaDescription": "Considering office Christmas decor in Varanasi? See 12 designs, from Tree farm to Christmas choir, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering office Christmas decor in Varanasi? See 12 designs, from Tree farm to Christmas choir, with package prices and booking tips.",
     "keywords": [
       "office christmas decoration in varanasi",
       "office Christmas decoration Varanasi",
@@ -77350,7 +77356,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Office Christmas Decoration in Vijayawada",
-    "metaDescription": "Get ideas for office Christmas decor in Vijayawada with 12 designs, including the Bell choir theme. Find package rates, setup times and six practical answers.",
+    "metaDescription": "Get ideas for office Christmas decor in Vijayawada with 12 designs, with the Bell choir theme. Find package rates, setup times & six practical answers.",
     "keywords": [
       "office christmas decoration in vijayawada",
       "office Christmas decoration Vijayawada",
@@ -77446,7 +77452,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-20",
     "readingTime": "5 min read",
     "seoTitle": "Office Christmas Decoration in Visakhapatnam",
-    "metaDescription": "Considering office Christmas decor in Visakhapatnam? See 12 designs, from Snow post to Candlelight, with package prices and booking tips from Event Wala Dost.",
+    "metaDescription": "Considering office Christmas decor in Visakhapatnam? See 12 designs, from Snow post to Candlelight, with package prices and booking tips.",
     "keywords": [
       "office christmas decoration in visakhapatnam",
       "office Christmas decoration Visakhapatnam",
@@ -79050,7 +79056,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Balloon Decoration Ideas in Chennai",
-    "metaDescription": "New Year Balloon Decoration Ideas in Chennai for a night sky. Try ink blue and silver, compare prices and plan your countdown.",
+    "metaDescription": "New Year Balloon Decoration Ideas in Chennai for a night sky. Try ink blue and silver, compare prices and plan your countdown. From Rs 1,999.",
     "keywords": [
       "new year balloon decoration ideas in chennai",
       "new year decoration Chennai",
@@ -79618,7 +79624,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Balloon Decoration Ideas in Kolkata",
-    "metaDescription": "New Year Balloon Decoration Ideas in Kolkata for a graphic party wall. Try red and white, compare prices and plan your countdown.",
+    "metaDescription": "New Year Balloon Decoration Ideas in Kolkata for a graphic party wall. Try red and white, compare prices and plan your countdown. From Rs 1,999.",
     "keywords": [
       "new year balloon decoration ideas in kolkata",
       "new year decoration Kolkata",
@@ -79731,7 +79737,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Balloon Decoration Ideas in Mumbai",
-    "metaDescription": "New Year Balloon Decoration Ideas in Mumbai for a countdown in motion. Try black and gold, compare prices and plan your countdown.",
+    "metaDescription": "New Year Balloon Decoration Ideas in Mumbai for a countdown in motion. Try black and gold, compare prices and plan your countdown. From Rs 1,999.",
     "keywords": [
       "new year balloon decoration ideas in mumbai",
       "new year decoration Mumbai",
@@ -79844,7 +79850,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Balloon Decoration Ideas in Noida",
-    "metaDescription": "New Year Balloon Decoration Ideas in Noida for a wave of colour. Try aqua and deep blue, compare prices and plan your countdown.",
+    "metaDescription": "New Year Balloon Decoration Ideas in Noida for a wave of colour. Try aqua and deep blue, compare prices and plan your countdown. From Rs 1,999.",
     "keywords": [
       "new year balloon decoration ideas in noida",
       "new year decoration Noida",
@@ -81227,7 +81233,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Chennai",
-    "metaDescription": "Planning a retro music night? Explore new year decoration in Chennai with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning a retro music night? Explore new year decoration in Chennai with 12 looks, prices and booking tips for 2027. Book from Rs 1,999.",
     "keywords": [
       "new year decoration in chennai",
       "new year decoration Chennai",
@@ -81340,7 +81346,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Delhi NCR",
-    "metaDescription": "Planning early evening portraits? Explore new year decoration in Delhi NCR with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning early evening portraits? Explore new year decoration in Delhi NCR with 12 looks, prices and booking tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year decoration in delhi ncr",
       "new year decoration Delhi NCR",
@@ -81453,7 +81459,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Gurgaon",
-    "metaDescription": "Planning a midnight dinner? Explore new year decoration in Gurgaon with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning a midnight dinner? Explore new year decoration in Gurgaon with 12 looks, prices and booking tips for 2027. Book from Rs 1,999.",
     "keywords": [
       "new year decoration in gurgaon",
       "new year decoration Gurgaon",
@@ -81566,7 +81572,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Hyderabad",
-    "metaDescription": "Planning a terrace gathering? Explore new year decoration in Hyderabad with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning a terrace gathering? Explore new year decoration in Hyderabad with 12 looks, prices and booking tips for 2027. Book from Rs 1,999.",
     "keywords": [
       "new year decoration in hyderabad",
       "new year decoration Hyderabad",
@@ -81679,7 +81685,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Jaipur | 2027 Ideas",
-    "metaDescription": "New Year Decoration in Jaipur. Explore 12 ideas including a family tree for January, plus package prices and setup tips for 2027.",
+    "metaDescription": "New Year Decoration in Jaipur. Explore 12 ideas including a family tree for January, plus package prices and setup tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year decoration in jaipur",
       "new year decoration Jaipur",
@@ -81795,7 +81801,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Kolkata",
-    "metaDescription": "Planning a then and now display? Explore new year decoration in Kolkata with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning a then and now display? Explore new year decoration in Kolkata with 12 looks, prices and booking tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year decoration in kolkata",
       "new year decoration Kolkata",
@@ -81908,7 +81914,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "6 min read",
     "seoTitle": "New Year Decoration in Mumbai | 2027 Ideas",
-    "metaDescription": "Planning a small flat celebration? Explore new year decoration in Mumbai with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning a small flat celebration? Explore new year decoration in Mumbai with 12 looks, prices and booking tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year decoration in mumbai",
       "new year decoration Mumbai",
@@ -82021,7 +82027,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Noida | 2027 Ideas",
-    "metaDescription": "Planning a wall of wishes? Explore new year decoration in Noida with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning a wall of wishes? Explore new year decoration in Noida with 12 looks, prices and booking tips for 2027. Packages from Rs 1,999.",
     "keywords": [
       "new year decoration in noida",
       "new year decoration Noida",
@@ -82134,7 +82140,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "6 min read",
     "seoTitle": "New Year Decoration in Pune | 2027 Ideas",
-    "metaDescription": "New Year Decoration in Pune. Explore 12 ideas including a cake stand on the wall, plus package prices and setup tips for 2027.",
+    "metaDescription": "New Year Decoration in Pune. Explore 12 ideas including a cake stand on the wall, plus package prices and setup tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year decoration in pune",
       "new year decoration Pune",
@@ -82250,7 +82256,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Sikar | 2027 Ideas",
-    "metaDescription": "Planning a cousins’ reunion? Explore new year decoration in Sikar with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning a cousins’ reunion? Explore new year decoration in Sikar with 12 looks, prices and booking tips for 2027. Packages from Rs 1,999.",
     "keywords": [
       "new year decoration in sikar",
       "new year decoration Sikar",
@@ -82363,7 +82369,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration in Udaipur",
-    "metaDescription": "Planning a sunset photo session? Explore new year decoration in Udaipur with 12 looks, prices and booking tips for 2027.",
+    "metaDescription": "Planning a sunset photo session? Explore new year decoration in Udaipur with 12 looks, prices and booking tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year decoration in udaipur",
       "new year decoration Udaipur",
@@ -82824,7 +82830,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "6 min read",
     "seoTitle": "New Year Decoration Price in Chennai",
-    "metaDescription": "New Year Decoration Price in Chennai for a rental-friendly layout. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Chennai for a rental-friendly layout. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in chennai",
       "new year decoration Chennai",
@@ -82937,7 +82943,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "6 min read",
     "seoTitle": "New Year Decoration Price in Delhi NCR",
-    "metaDescription": "New Year Decoration Price in Delhi NCR for a single statement wall. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Delhi NCR for a single statement wall. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in delhi ncr",
       "new year decoration Delhi NCR",
@@ -83050,7 +83056,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Gurgaon",
-    "metaDescription": "New Year Decoration Price in Gurgaon for a neat half arch. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Gurgaon for a neat half arch. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in gurgaon",
       "new year decoration Gurgaon",
@@ -83163,7 +83169,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Hyderabad",
-    "metaDescription": "New Year Decoration Price in Hyderabad for a simple number display. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Hyderabad for a simple number display. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in hyderabad",
       "new year decoration Hyderabad",
@@ -83276,7 +83282,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Jaipur",
-    "metaDescription": "New Year Decoration Price in Jaipur. Explore 12 ideas including a single square of gold, plus package prices and setup tips for 2027.",
+    "metaDescription": "New Year Decoration Price in Jaipur. Explore 12 ideas including a single square of gold, plus package prices and setup tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year decoration price in jaipur",
       "new year decoration Jaipur",
@@ -83392,7 +83398,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Kolkata",
-    "metaDescription": "New Year Decoration Price in Kolkata for a wide family backdrop. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Kolkata for a wide family backdrop. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in kolkata",
       "new year decoration Kolkata",
@@ -83505,7 +83511,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Mumbai",
-    "metaDescription": "New Year Decoration Price in Mumbai for a compact photo corner. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Mumbai for a compact photo corner. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in mumbai",
       "new year decoration Mumbai",
@@ -83618,7 +83624,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Noida",
-    "metaDescription": "New Year Decoration Price in Noida for a shared party budget. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Noida for a shared party budget. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in noida",
       "new year decoration Noida",
@@ -83731,7 +83737,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Pune",
-    "metaDescription": "New Year Decoration Price in Pune. Explore 12 ideas including one idea from each host, plus package prices and setup tips for 2027.",
+    "metaDescription": "New Year Decoration Price in Pune. Explore 12 ideas including one idea from each host, plus package prices and setup tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year decoration price in pune",
       "new year decoration Pune",
@@ -83847,7 +83853,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Sikar",
-    "metaDescription": "New Year Decoration Price in Sikar for a flexible family setup. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Sikar for a flexible family setup. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in sikar",
       "new year decoration Sikar",
@@ -83960,7 +83966,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Decoration Price in Udaipur",
-    "metaDescription": "New Year Decoration Price in Udaipur for a framed entrance. Compare Silver, Gold and Luxury rates and plan your 2027 party.",
+    "metaDescription": "New Year Decoration Price in Udaipur for a framed entrance. Compare Silver, Gold and Luxury rates and plan your 2027 party. From Rs 1,999.",
     "keywords": [
       "new year decoration price in udaipur",
       "new year decoration Udaipur",
@@ -84422,7 +84428,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "6 min read",
     "seoTitle": "New Year Eve Decoration in Jaipur",
-    "metaDescription": "New Year Eve Decoration in Jaipur. Explore 12 ideas including ten fingers to midnight, plus package prices and setup tips for 2027.",
+    "metaDescription": "New Year Eve Decoration in Jaipur. Explore 12 ideas including ten fingers to midnight, plus package prices and setup tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year eve decoration in jaipur",
       "new year decoration Jaipur",
@@ -84539,7 +84545,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "6 min read",
     "seoTitle": "New Year Eve Decoration in Pune",
-    "metaDescription": "New Year Eve Decoration in Pune. Explore 12 ideas including two moons for two bedtimes, plus package prices and setup tips for 2027.",
+    "metaDescription": "New Year Eve Decoration in Pune. Explore 12 ideas including two moons for two bedtimes, plus package prices and setup tips for 2027. From Rs 1,999.",
     "keywords": [
       "new year eve decoration in pune",
       "new year decoration Pune",
@@ -85120,7 +85126,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Party Decoration at Home in Delhi NCR",
-    "metaDescription": "New Year Party Decoration at Home in Delhi NCR for 31 December 2026. Plan a family sofa portrait with 12 ideas, prices and setup tips.",
+    "metaDescription": "New Year Party Decoration at Home in Delhi NCR for 31 December 2026. Plan a family sofa portrait with 12 ideas, prices and setup tips. From Rs 1,999.",
     "keywords": [
       "new year party decoration at home in delhi ncr",
       "new year decoration Delhi NCR",
@@ -85233,7 +85239,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Party Decoration at Home in Gurgaon",
-    "metaDescription": "New Year Party Decoration at Home in Gurgaon for 31 December 2026. Plan a balcony supper with 12 ideas, prices and setup tips.",
+    "metaDescription": "New Year Party Decoration at Home in Gurgaon for 31 December 2026. Plan a balcony supper with 12 ideas, prices and setup tips. From Rs 1,999.",
     "keywords": [
       "new year party decoration at home in gurgaon",
       "new year decoration Gurgaon",
@@ -85346,7 +85352,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "6 min read",
     "seoTitle": "New Year Party Decoration at Home in Hyderabad",
-    "metaDescription": "New Year Party Decoration at Home in Hyderabad for 31 December 2026. Plan a relaxed buffet with 12 ideas, prices and setup tips.",
+    "metaDescription": "New Year Party Decoration at Home in Hyderabad for 31 December 2026. Plan a relaxed buffet with 12 ideas, prices and setup tips. From Rs 1,999.",
     "keywords": [
       "new year party decoration at home in hyderabad",
       "new year decoration Hyderabad",
@@ -85576,7 +85582,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Party Decoration at Home in Kolkata",
-    "metaDescription": "New Year Party Decoration at Home in Kolkata for 31 December 2026. Plan a floor cushion party with 12 ideas, prices and setup tips.",
+    "metaDescription": "New Year Party Decoration at Home in Kolkata for 31 December 2026. Plan a floor cushion party with 12 ideas, prices and setup tips. From Rs 1,999.",
     "keywords": [
       "new year party decoration at home in kolkata",
       "new year decoration Kolkata",
@@ -85689,7 +85695,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Party Decoration at Home in Mumbai",
-    "metaDescription": "New Year Party Decoration at Home in Mumbai for 31 December 2026. Plan a games night with 12 ideas, prices and setup tips.",
+    "metaDescription": "New Year Party Decoration at Home in Mumbai for 31 December 2026. Plan a games night with 12 ideas, prices and setup tips. From Rs 1,999.",
     "keywords": [
       "new year party decoration at home in mumbai",
       "new year decoration Mumbai",
@@ -85802,7 +85808,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Party Decoration at Home in Noida",
-    "metaDescription": "New Year Party Decoration at Home in Noida for 31 December 2026. Plan a children’s countdown with 12 ideas, prices and setup tips.",
+    "metaDescription": "New Year Party Decoration at Home in Noida for 31 December 2026. Plan a children’s countdown with 12 ideas, prices and setup tips. From Rs 1,999.",
     "keywords": [
       "new year party decoration at home in noida",
       "new year decoration Noida",
@@ -86032,7 +86038,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "New Year Party Decoration at Home in Sikar",
-    "metaDescription": "New Year Party Decoration at Home in Sikar for 31 December 2026. Plan a courtyard dinner with 12 ideas, prices and setup tips.",
+    "metaDescription": "New Year Party Decoration at Home in Sikar for 31 December 2026. Plan a courtyard dinner with 12 ideas, prices and setup tips. From Rs 1,999.",
     "keywords": [
       "new year party decoration at home in sikar",
       "new year decoration Sikar",
@@ -86145,7 +86151,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "6 min read",
     "seoTitle": "New Year Party Decoration at Home in Udaipur",
-    "metaDescription": "New Year Party Decoration at Home in Udaipur for 31 December 2026. Plan an overnight house party with 12 ideas, prices and setup tips.",
+    "metaDescription": "New Year Party Decoration at Home in Udaipur for 31 December 2026. Plan an overnight house party with 12 ideas, prices and setup tips. From Rs 1,999.",
     "keywords": [
       "new year party decoration at home in udaipur",
       "new year decoration Udaipur",
@@ -86609,7 +86615,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Chennai",
-    "metaDescription": "Office New Year Decoration in Chennai for a round of team toasts. Get 12 ideas, package prices and setup details for 31 December.",
+    "metaDescription": "Office New Year Decoration in Chennai for a round of team toasts. Get 12 ideas, package prices and setup details for 31 December. From Rs 1,999.",
     "keywords": [
       "office new year decoration in chennai",
       "new year decoration Chennai",
@@ -86722,7 +86728,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Delhi NCR",
-    "metaDescription": "Office New Year Decoration in Delhi NCR for an after-work team photo. Get 12 ideas, package prices and setup details for 31 December.",
+    "metaDescription": "Office New Year Decoration in Delhi NCR for an after-work team photo. Get 12 ideas, package prices and setup details for 31 December. From Rs 1,999.",
     "keywords": [
       "office new year decoration in delhi ncr",
       "new year decoration Delhi NCR",
@@ -86835,7 +86841,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Gurgaon",
-    "metaDescription": "Office New Year Decoration in Gurgaon for a hybrid team toast. Get 12 ideas, package prices and setup details for 31 December.",
+    "metaDescription": "Office New Year Decoration in Gurgaon for a hybrid team toast. Get 12 ideas, package prices and setup details for 31 December. From Rs 1,999.",
     "keywords": [
       "office new year decoration in gurgaon",
       "new year decoration Gurgaon",
@@ -86948,7 +86954,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Hyderabad",
-    "metaDescription": "Office New Year Decoration in Hyderabad for a team memory board. Get 12 ideas, package prices and setup details for 31 December.",
+    "metaDescription": "Office New Year Decoration in Hyderabad for a team memory board. Get 12 ideas, package prices and setup details for 31 December. From Rs 1,999.",
     "keywords": [
       "office new year decoration in hyderabad",
       "new year decoration Hyderabad",
@@ -87061,7 +87067,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Jaipur",
-    "metaDescription": "Office New Year Decoration in Jaipur. Explore 12 ideas including a tea break tally, plus package prices and setup tips for 2027.",
+    "metaDescription": "Office New Year Decoration in Jaipur. Explore 12 ideas including a tea break tally, plus package prices and setup tips for 2027. From Rs 1,999.",
     "keywords": [
       "office new year decoration in jaipur",
       "new year decoration Jaipur",
@@ -87178,7 +87184,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Kolkata",
-    "metaDescription": "Office New Year Decoration in Kolkata for a year in review. Get 12 ideas, package prices and setup details for 31 December.",
+    "metaDescription": "Office New Year Decoration in Kolkata for a year in review. Get 12 ideas, package prices and setup details for 31 December. From Rs 1,999.",
     "keywords": [
       "office new year decoration in kolkata",
       "new year decoration Kolkata",
@@ -87291,7 +87297,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Mumbai",
-    "metaDescription": "Office New Year Decoration in Mumbai for a pantry break party. Get 12 ideas, package prices and setup details for 31 December.",
+    "metaDescription": "Office New Year Decoration in Mumbai for a pantry break party. Get 12 ideas, package prices and setup details for 31 December. From Rs 1,999.",
     "keywords": [
       "office new year decoration in mumbai",
       "new year decoration Mumbai",
@@ -87404,7 +87410,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Noida",
-    "metaDescription": "Office New Year Decoration in Noida for a shift change celebration. Get 12 ideas, package prices and setup details for 31 December.",
+    "metaDescription": "Office New Year Decoration in Noida for a shift change celebration. Get 12 ideas, package prices and setup details for 31 December. From Rs 1,999.",
     "keywords": [
       "office new year decoration in noida",
       "new year decoration Noida",
@@ -87517,7 +87523,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Pune",
-    "metaDescription": "Office New Year Decoration in Pune. Explore 12 ideas including a frame within the screen, plus package prices and setup tips for 2027.",
+    "metaDescription": "Office New Year Decoration in Pune. Explore 12 ideas including a frame within the screen, plus package prices and setup tips for 2027. From Rs 1,999.",
     "keywords": [
       "office new year decoration in pune",
       "new year decoration Pune",
@@ -87634,7 +87640,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-12-21",
     "readingTime": "5 min read",
     "seoTitle": "Office New Year Decoration in Sikar",
-    "metaDescription": "Office New Year Decoration in Sikar for a staff appreciation break. Get 12 ideas, package prices and setup details for 31 December.",
+    "metaDescription": "Office New Year Decoration in Sikar for a staff appreciation break. Get 12 ideas, package prices and setup details for 31 December. From Rs 1,999.",
     "keywords": [
       "office new year decoration in sikar",
       "new year decoration Sikar",

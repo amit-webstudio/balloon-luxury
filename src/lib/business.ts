@@ -29,7 +29,7 @@ export const businessConfig = {
   telHref: `tel:${phoneNumber}`,
   whatsappNumber,
   whatsappBaseUrl: `https://wa.me/${whatsappNumber}`,
-  ogImage: withFallback(process.env.NEXT_PUBLIC_OG_IMAGE, "/images/hero.jpg"),
+  ogImage: withFallback(process.env.NEXT_PUBLIC_OG_IMAGE, "/images/og/default.jpg"),
   priceRange: "INR 1,999-9,999+",
   availabilityLabel: "Daily 09:00-23:00",
   openingHours: "Mo-Su 09:00-23:00",

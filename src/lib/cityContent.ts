@@ -357,7 +357,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "chandigarh",
     "name": "Chandigarh",
     "title": "Balloon Decoration in Chandigarh",
-    "description": "Plan balloon decoration in Chandigarh from Rs 1,999. Compare sunny lawns, covered terraces and indoor party corners across Chandigarh, Mohali and Panchkula.",
+    "description": "Plan balloon decoration in Chandigarh from Rs 1,999. Compare sunny lawns, covered terraces and indoor setups across Mohali and Panchkula today.",
     "h1": "Balloon Decoration in Chandigarh",
     "introduction": [
       "A winter birthday out in the afternoon sun feels great until you try clicking family photos and everyone is squinting at the camera. Before you fix the spot for the cake, stand there at the same hour your party will happen. Check where the sunlight falls and whether elders will be comfortable sitting there. That quick check makes it easy to choose between the verandah and the drawing room. For balloon decoration in Chandigarh, Event Wala Dost plans around your exact spot and picks shades that look good in that light. We serve all of Chandigarh, whether you are hosting a small tea party for friends or welcoming the whole extended family after a long gap."
@@ -471,7 +471,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "hyderabad",
     "name": "Hyderabad",
     "title": "Balloon Decoration in Hyderabad",
-    "description": "Choose balloon decoration in Hyderabad from Rs 1,999 for a home surprise or a family function. Compare layouts for seated portraits and larger group photos.",
+    "description": "Book balloon decoration in Hyderabad from Rs 1,999 for home surprises or family events. Compare layouts for seated portraits and group photos.",
     "h1": "Balloon Decoration in Hyderabad",
     "introduction": [
       "In a big family wedding photo, there is always one more person walking into the frame. First it is the couple, then both sets of parents, and soon every cousin who flew in for the weekend. By the final click, half the group has spilled past the edges of the backdrop. When planning balloon decoration in Hyderabad for a big family, start by counting everyone who will be in that largest group photo and deciding who will sit in front. That gives you a clear idea of how wide the balloon wall needs to be and how much space the photographer needs. Event Wala Dost serves all of Hyderabad, whether you are planning a quiet surprise for two or a house full of relatives."
@@ -813,7 +813,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "agra",
     "name": "Agra",
     "title": "Balloon Decoration in Agra",
-    "description": "Balloon Decoration in Agra from Rs 1,999. Plan a hotel surprise, birthday tea or wedding welcome around check-in. Ask about access before choosing your setup.",
+    "description": "Balloon Decoration in Agra from Rs 1,999. Plan a hotel surprise, birthday tea or wedding welcome around check-in timings and venue access today.",
     "areas": ["Kamla Nagar", "Tajganj", "Sikandra", "Dayal Bagh", "Sanjay Place"],
     "h1": "Balloon Decoration in Agra",
     "introduction": [
@@ -929,7 +929,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "aurangabad",
     "name": "Aurangabad",
     "title": "Balloon Decoration in Aurangabad",
-    "description": "Balloon Decoration in Aurangabad from Rs 1,999. Compare party backdrops for phone videos, family portraits and office events. Send a photo of the space to plan framing.",
+    "description": "Balloon Decoration in Aurangabad from Rs 1,999. Compare party backdrops for phone videos, family portraits and office events with easy booking.",
     "areas": ["Garkheda", "CIDCO", "Samarth Nagar", "Osmanpura", "Chikalthana"],
     "h1": "Balloon Decoration in Aurangabad",
     "introduction": [
@@ -1103,7 +1103,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "coimbatore",
     "name": "Coimbatore",
     "title": "Balloon Decoration in Coimbatore",
-    "description": "Balloon Decoration in Coimbatore from Rs 1,999. Choose a milestone photo display or a family party backdrop. Plan the layout around the person you are celebrating.",
+    "description": "Balloon Decoration in Coimbatore from Rs 1,999. Choose a milestone photo display or family party backdrop tailored to your celebration venue.",
     "areas": ["Peelamedu", "RS Puram", "Race Course", "Saibaba Colony", "Saravanampatti"],
     "h1": "Balloon Decoration in Coimbatore",
     "introduction": [
@@ -1335,7 +1335,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "ghaziabad",
     "name": "Ghaziabad",
     "title": "Balloon Decoration in Ghaziabad",
-    "description": "Balloon Decoration in Ghaziabad from Rs 1,999. Compare clubhouse and flat setups for your society. Share lift timings, hall access and the key return deadline.",
+    "description": "Balloon Decoration in Ghaziabad from Rs 1,999. Compare clubhouse and flat setups for your society with lift access and hall setup timings.",
     "areas": ["Vaishali", "Indirapuram", "Vasundhara", "Raj Nagar Extension", "Kaushambi"],
     "h1": "Balloon Decoration in Ghaziabad",
     "introduction": [
@@ -1451,7 +1451,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "guwahati",
     "name": "Guwahati",
     "title": "Balloon Decoration in Guwahati",
-    "description": "Balloon Decoration in Guwahati from Rs 1,999. Match flowers and balloons to a family textile, welcome gift or traditional celebration. Choose colours from a daylight photo.",
+    "description": "Balloon Decoration in Guwahati from Rs 1,999. Match flowers and balloons to a family textile, welcome gift or traditional home celebration.",
     "areas": ["Beltola", "Uzan Bazar", "Zoo Road", "Six Mile", "G.S. Road"],
     "h1": "Balloon Decoration in Guwahati",
     "introduction": [
@@ -1509,7 +1509,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "indore",
     "name": "Indore",
     "title": "Balloon Decoration in Indore",
-    "description": "Balloon Decoration in Indore from Rs 1,999. Arrange a birthday breakfast, quiet room surprise or family lunch. Check venue access before choosing an arrival slot.",
+    "description": "Balloon Decoration in Indore from Rs 1,999. Arrange a birthday breakfast, quiet room surprise or family lunch with easy venue access planning.",
     "areas": ["Nipania", "Vijay Nagar", "Sudama Nagar", "Saket", "Palasia"],
     "h1": "Balloon Decoration in Indore",
     "introduction": [
@@ -1567,7 +1567,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "jamshedpur",
     "name": "Jamshedpur",
     "title": "Balloon Decoration in Jamshedpur",
-    "description": "Balloon Decoration in Jamshedpur from Rs 1,999. Mark a retirement, new role or family milestone with team pictures, handwritten messages and a place for relatives.",
+    "description": "Balloon Decoration in Jamshedpur from Rs 1,999. Mark a retirement, new role or family milestone with photo walls and neat welcome messages.",
     "areas": ["Sakchi", "Bistupur", "Kadma", "Sonari", "Telco"],
     "h1": "Balloon Decoration in Jamshedpur",
     "introduction": [
@@ -1799,7 +1799,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "lucknow",
     "name": "Lucknow",
     "title": "Balloon Decoration in Lucknow",
-    "description": "Balloon Decoration in Lucknow from Rs 1,999. Turn family memories into a photo display for a birthday, anniversary or wedding. Compare layouts for homes and halls.",
+    "description": "Balloon Decoration in Lucknow from Rs 1,999. Turn family memories into a photo display for a birthday, anniversary or wedding celebration.",
     "areas": ["Indira Nagar", "Gomti Nagar", "Hazratganj", "Aliganj", "Vibhuti Khand"],
     "h1": "Balloon Decoration in Lucknow",
     "introduction": [
@@ -2089,7 +2089,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "nagpur",
     "name": "Nagpur",
     "title": "Balloon Decoration in Nagpur",
-    "description": "Balloon Decoration in Nagpur from Rs 1,999. Plan a bright birthday or a family event using a favourite colour. See how the design will look against your walls.",
+    "description": "Balloon Decoration in Nagpur from Rs 1,999. Plan a bright birthday or family event with favourite colour palettes matched cleanly to your walls.",
     "areas": ["Manish Nagar", "Dharampeth", "Wardha Road", "Pratap Nagar", "Sadar"],
     "h1": "Balloon Decoration in Nagpur",
     "introduction": [
@@ -2147,7 +2147,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "nashik",
     "name": "Nashik",
     "title": "Balloon Decoration in Nashik",
-    "description": "Balloon Decoration in Nashik from Rs 1,999. Use a favourite dinner setting to plan an anniversary, birthday or reception. Compare table and backdrop options.",
+    "description": "Balloon Decoration in Nashik from Rs 1,999. Plan an anniversary, birthday or reception around your dinner setting and clean backdrop space.",
     "areas": ["College Road", "Gangapur Road", "Panchavati", "Indira Nagar", "Satpur"],
     "h1": "Balloon Decoration in Nashik",
     "introduction": [
@@ -2263,7 +2263,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "prayagraj",
     "name": "Prayagraj",
     "title": "Balloon Decoration in Prayagraj",
-    "description": "Balloon Decoration in Prayagraj from Rs 1,999. Choose a courtyard design that works from the ground and balcony. Plan space for family meals and group pictures.",
+    "description": "Balloon Decoration in Prayagraj from Rs 1,999. Choose a courtyard design visible from ground and balcony with space for family group photos.",
     "areas": ["George Town", "Civil Lines", "Tagore Town", "Katra", "Lukerganj"],
     "h1": "Balloon Decoration in Prayagraj",
     "introduction": [
@@ -2321,7 +2321,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "raipur",
     "name": "Raipur",
     "title": "Balloon Decoration in Raipur",
-    "description": "Balloon Decoration in Raipur from Rs 1,999. Plan a first birthday, family lunch or office occasion around the time your guests can join. Compare three packages.",
+    "description": "Balloon Decoration in Raipur from Rs 1,999. Plan a first birthday, family lunch or office event around guest timings and three clear packages.",
     "areas": ["Telibandha", "Shankar Nagar", "Avanti Vihar", "Samta Colony", "Pandri"],
     "h1": "Balloon Decoration in Raipur",
     "introduction": [
@@ -2379,7 +2379,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "rajkot",
     "name": "Rajkot",
     "title": "Balloon Decoration in Rajkot",
-    "description": "Balloon Decoration in Rajkot from Rs 1,999. Design a party for games, stage activities and family photographs. Check the view from the back seats before booking.",
+    "description": "Balloon Decoration in Rajkot from Rs 1,999. Design a party for games, stage events and family photos with clear seating sightlines and setup.",
     "areas": ["Raiya Road", "Kalawad Road", "Amin Marg", "University Road", "Yagnik Road"],
     "h1": "Balloon Decoration in Rajkot",
     "introduction": [
@@ -2437,7 +2437,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "ranchi",
     "name": "Ranchi",
     "title": "Balloon Decoration in Ranchi",
-    "description": "Balloon Decoration in Ranchi from Rs 1,999. Arrange a music night or family celebration with a backdrop that leaves room for instruments, performers and guests.",
+    "description": "Balloon Decoration in Ranchi from Rs 1,999. Arrange a music night or family party with a backdrop leaving room for guests, stage and seating.",
     "areas": ["Lalpur", "Morabadi", "Kanke Road", "Doranda", "Harmu"],
     "h1": "Balloon Decoration in Ranchi",
     "introduction": [
@@ -2495,7 +2495,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "siliguri",
     "name": "Siliguri",
     "title": "Balloon Decoration in Siliguri",
-    "description": "Balloon Decoration in Siliguri from Rs 1,999. Compare designs for a tea gathering, a room surprise or a family party. Start with a colour from your own tableware.",
+    "description": "Balloon Decoration in Siliguri from Rs 1,999. Compare designs for a tea gathering, room surprise or family party in your custom colour theme.",
     "areas": ["Sevoke Road", "Pradhan Nagar", "Matigara", "Hakim Para", "Hill Cart Road"],
     "h1": "Balloon Decoration in Siliguri",
     "introduction": [
@@ -2553,7 +2553,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "solapur",
     "name": "Solapur",
     "title": "Balloon Decoration in Solapur",
-    "description": "Balloon Decoration in Solapur from Rs 1,999. Use the colours of your curtains, cushions or favourite fabric to plan a living room party with space for guests.",
+    "description": "Balloon Decoration in Solapur from Rs 1,999. Match curtains, cushions or fabrics to plan a living room party with open space for family guests.",
     "areas": ["Hotgi Road", "Jule Solapur", "Vijapur Road", "Saat Rasta", "Railway Lines"],
     "h1": "Balloon Decoration in Solapur",
     "introduction": [
@@ -2844,7 +2844,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "vijayawada",
     "name": "Vijayawada",
     "title": "Balloon Decoration in Vijayawada",
-    "description": "Balloon Decoration in Vijayawada from Rs 1,999. Arrange a naming ceremony, baby welcome or family party. Plan how to keep the name private until the reveal.",
+    "description": "Balloon Decoration in Vijayawada from Rs 1,999. Arrange a naming ceremony, baby welcome or family party with planned reveal timing and setup.",
     "areas": ["Patamata", "Benz Circle", "Poranki", "Moghalrajpuram", "Governorpet"],
     "h1": "Balloon Decoration in Vijayawada",
     "introduction": [
@@ -2902,7 +2902,7 @@ export const cityContent: Record<string, CityPageContent> = {
     "slug": "visakhapatnam",
     "name": "Visakhapatnam",
     "title": "Balloon Decoration in Visakhapatnam",
-    "description": "Balloon Decoration in Visakhapatnam from Rs 1,999. Use a favourite coastal photograph to choose colours for a home party, anniversary dinner or wedding stage.",
+    "description": "Balloon Decoration in Visakhapatnam from Rs 1,999. Pick coastal-inspired colours for a home party, anniversary dinner or wedding stage setup.",
     "areas": ["Seethammadhara", "MVP Colony", "Dwaraka Nagar", "Rushikonda", "Siripuram"],
     "h1": "Balloon Decoration in Visakhapatnam",
     "introduction": [

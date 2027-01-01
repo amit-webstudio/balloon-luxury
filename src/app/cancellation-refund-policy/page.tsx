@@ -55,7 +55,7 @@ const sections = [
 export const metadata: Metadata = createPageMetadata({
   title: "Cancellation and Refund Policy",
   description:
-    "Cancellation and refund policy for Event Wala Dost decoration bookings, rescheduling requests and service changes.",
+    "Read the Event Wala Dost cancellation and refund policy covering rescheduling requests, advance payments, custom materials and booking changes.",
   path: "/cancellation-refund-policy",
   keywords: [
     "cancellation policy",

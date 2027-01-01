@@ -21,6 +21,10 @@ export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
 }
 
+function toIsoDate(date: string) {
+  return date.includes("T") ? date : `${date}T00:00:00+05:30`;
+}
+
 export async function generateMetadata({
   params,
 }: BlogDetailPageProps): Promise<Metadata> {
@@ -29,7 +33,7 @@ export async function generateMetadata({
 
   if (!post) {
     return {
-      title: "Blog Not Found | Event Wala Dost",
+      title: { absolute: "Blog Not Found | Event Wala Dost" },
       robots: {
         index: false,
         follow: false,
@@ -39,11 +43,14 @@ export async function generateMetadata({
 
   const showImage = canShowBlogImage(post.featuredImage);
   const socialImage = showImage ? post.featuredImage : ogImage;
+  const absoluteSocialImage = new URL(socialImage, siteUrl).toString();
   const socialImageAlt = showImage
     ? post.imageAlt
     : `${siteName} luxury balloon decoration setup`;
   const [socialImageWidth, socialImageHeight] =
     getBlogImageDimensions(socialImage);
+  const publishedIso = toIsoDate(post.publishedDate);
+  const updatedIso = toIsoDate(post.updatedDate);
   const baseTitle = post.seoTitle.trim();
   const title =
     baseTitle.includes("Event Wala Dost") || baseTitle.endsWith("| EWD")
@@ -72,7 +79,7 @@ export async function generateMetadata({
       siteName,
       images: [
         {
-          url: socialImage,
+          url: absoluteSocialImage,
           width: socialImageWidth,
           height: socialImageHeight,
           alt: socialImageAlt,
@@ -80,15 +87,15 @@ export async function generateMetadata({
       ],
       locale: "en_IN",
       type: "article",
-      publishedTime: post.publishedDate,
-      modifiedTime: post.updatedDate,
+      publishedTime: publishedIso,
+      modifiedTime: updatedIso,
       authors: [post.author],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: post.metaDescription,
-      images: [socialImage],
+      images: [absoluteSocialImage],
     },
   };
 }
@@ -126,22 +133,31 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
   const tocItems = post.contentSections.filter(
     (section) => section.level === 2,
   );
+  const publishedIso = toIsoDate(post.publishedDate);
+  const updatedIso = toIsoDate(post.updatedDate);
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: post.title,
     description: post.metaDescription,
-    image: showImage ? new URL(post.featuredImage, siteUrl).toString() : undefined,
+    image: new URL(showImage ? post.featuredImage : ogImage, siteUrl).toString(),
     author: {
       "@type": "Organization",
       name: post.author,
+      url: `${siteUrl}/`,
     },
     publisher: {
       "@type": "Organization",
       name: siteName,
+      logo: {
+        "@type": "ImageObject",
+        url: new URL("/images/logo/event-wala-dost-logo.webp", siteUrl).toString(),
+        width: 360,
+        height: 207,
+      },
     },
-    datePublished: post.publishedDate,
-    dateModified: post.updatedDate,
+    datePublished: publishedIso,
+    dateModified: updatedIso,
     mainEntityOfPage: canonicalUrl,
   };
   const breadcrumbSchema = {
@@ -205,8 +221,12 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
 
             <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-gray-500">
               <span>{post.author}</span>
-              <span>Published {formatDate(post.publishedDate)}</span>
-              <span>Updated {formatDate(post.updatedDate)}</span>
+              <span>
+                Published <time dateTime={publishedIso}>{formatDate(post.publishedDate)}</time>
+              </span>
+              <span>
+                Updated <time dateTime={updatedIso}>{formatDate(post.updatedDate)}</time>
+              </span>
               <span>{post.readingTime}</span>
             </div>
           </div>

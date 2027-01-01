@@ -102,6 +102,43 @@ const shortServiceTitles: Partial<Record<string, string>> = {
     "Corporate Events in Visakhapatnam",
 };
 
+const serviceOgImages: Record<string, string> = {
+  "birthday-decoration": "/images/og/birthday-decoration.jpg",
+  "anniversary-decoration": "/images/og/anniversary-decoration.jpg",
+  "baby-shower-decoration": "/images/og/baby-shower-decoration.jpg",
+  "wedding-decoration": "/images/og/wedding-decoration.jpg",
+  "car-decoration": "/images/og/car-decoration.jpg",
+  "room-decoration": "/images/og/room-decoration.jpg",
+  "corporate-events": "/images/og/corporate-events.jpg",
+  "custom-theme-decoration": "/images/og/custom-theme-decoration.jpg",
+};
+
+export function getOgImagePath(path = "/"): string {
+  const match = path.match(/^(?:\/[^/]+)?\/services\/([^/]+)\/?$/);
+  if (match && serviceOgImages[match[1]]) {
+    return serviceOgImages[match[1]];
+  }
+  return ogImage;
+}
+
+function fitCityServiceDescription(title: string, question: string, cityName: string) {
+  const base = `${title} from Rs ${packagePrices.silver}. ${question}`;
+  const candidates = [
+    `${base} Compare Silver, Gold & Luxury packages with daily setup in ${cityName}.`,
+    `${base} Compare Silver, Gold & Luxury setups in ${cityName}.`,
+    `${base} Compare Silver, Gold & Luxury packages.`,
+    `${base} Compare three packages.`,
+  ];
+  const perfect = candidates.find((text) => text.length >= 135 && text.length <= 155);
+  if (perfect) return perfect;
+  if (candidates[0].length < 135) {
+    return `${candidates[0]} Call ${businessConfig.phoneDisplay.replace("+91 ", "")} to book.`.slice(0, 155);
+  }
+  const clipped = candidates[candidates.length - 1].slice(0, 155);
+  const lastSpace = clipped.lastIndexOf(" ");
+  return lastSpace > 120 ? `${clipped.slice(0, lastSpace).replace(/[,.;:!?-]+$/, "")}.` : clipped;
+}
+
 export function createPageMetadata({
   title: inputTitle,
   description,
@@ -112,7 +149,8 @@ export function createPageMetadata({
   const brief = route && serviceBrief(route[1], route[2]);
   if (brief) {
     inputTitle = brief.title;
-    description = `${brief.title} from Rs ${packagePrices.silver}. ${brief.question} Compare three packages.`;
+    const cityName = getSupportedCityName(route[1]) ?? route[1];
+    description = fitCityServiceDescription(brief.title, brief.question, cityName);
     keywords = [brief.title];
   }
   const normalizedKey = path === "/" ? "/" : `/${path.replace(/^\/|\/$/g, "")}`;
@@ -120,9 +158,12 @@ export function createPageMetadata({
   const title = inputTitle.includes("Event Wala Dost") ? inputTitle : `${inputTitle} | Event Wala Dost`;
   const canonicalPath = path === "/" ? "/" : `/${path.replace(/^\/|\/$/g, "")}/`;
   const url = new URL(canonicalPath, siteUrl).toString();
+  const absoluteOgImage = new URL(getOgImagePath(canonicalPath), siteUrl).toString();
 
   return {
-    title,
+    title: {
+      absolute: title,
+    },
     description,
     keywords,
     alternates: {
@@ -135,9 +176,9 @@ export function createPageMetadata({
       siteName,
       images: [
         {
-          url: ogImage,
-          width: 1672,
-          height: 941,
+          url: absoluteOgImage,
+          width: 1200,
+          height: 630,
           alt: `${siteName} luxury balloon decoration setup`,
         },
       ],
@@ -148,7 +189,7 @@ export function createPageMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [ogImage],
+      images: [absoluteOgImage],
     },
   };
 }

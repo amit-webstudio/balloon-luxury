@@ -52,7 +52,7 @@ const sections = [
 export const metadata: Metadata = createPageMetadata({
   title: "Privacy Policy",
   description:
-    "Privacy policy for Event Wala Dost covering enquiries, quotations, website use, cookies and data handling.",
+    "Read the Event Wala Dost privacy policy covering booking enquiries, quotations, contact details, cookie preferences and data handling practices.",
   path: "/privacy-policy",
   keywords: [
     "privacy policy",

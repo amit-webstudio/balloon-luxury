@@ -12,7 +12,7 @@ import { buildPageWhatsAppMessage, createWhatsAppUrl } from "../../lib/whatsapp"
 export const metadata: Metadata = createPageMetadata({
   title: "Contact Us",
   description:
-    "Contact Event Wala Dost for balloon decoration enquiries in supported cities. Share your event details to check availability.",
+    "Contact Event Wala Dost on 9602060414 or WhatsApp for balloon decoration enquiries across 51 cities. Daily 09:00-23:00 availability checks.",
   path: "/contact-us",
   keywords: [
     "contact Event Wala Dost",

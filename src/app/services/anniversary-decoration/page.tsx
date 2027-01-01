@@ -6,7 +6,7 @@ import { createPageMetadata } from "../../../lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Anniversary & Romantic Decoration | Event Wala Dost",
   description:
-    "Book anniversary and romantic decoration with balloons, flowers, candles, fairy lights and personalised themes for home, hotel rooms and surprise celebrations.",
+    "Book anniversary and romantic decoration with balloons, flowers, candles, fairy lights and custom themes for homes and hotel surprises from Rs 1,999.",
   path: "/services/anniversary-decoration",
   keywords: [
     "anniversary decoration",

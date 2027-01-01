@@ -6,7 +6,7 @@ import AreaList from "../../components/city/AreaList";
 import Hero from "../../components/home/Hero";
 import CityContentSection from "../../components/city/CityContentSection";
 import { brandOrganizationBase } from "../../lib/businessSchema";
-import { businessConfig } from "../../lib/business";
+import { businessConfig, packagePrices } from "../../lib/business";
 import { getCityContent } from "../../lib/cityContent";
 import {
   createPageMetadata,
@@ -66,6 +66,11 @@ export default async function NewCityPage({
     telephone: phoneNumber,
     openingHours: businessConfig.openingHours,
     priceRange: businessConfig.priceRange,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: content.name,
+      addressCountry: "IN",
+    },
     description: content.description,
     areaServed: [
       {
@@ -76,12 +81,44 @@ export default async function NewCityPage({
     ],
   };
 
+  const cityServiceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${siteUrl}/${content.slug}/#service`,
+    name: `Balloon Decoration in ${content.name}`,
+    serviceType: "Balloon Decoration",
+    url: `${siteUrl}/${content.slug}/`,
+    description: content.description,
+    image: new URL(ogImage, siteUrl).toString(),
+    provider: {
+      "@id": `${siteUrl}/${content.slug}/#localbusiness`,
+    },
+    areaServed: {
+      "@type": "City",
+      name: content.name,
+    },
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "INR",
+      lowPrice: packagePrices.silver.replace(/\D/g, ""),
+      highPrice: packagePrices.luxury.replace(/\D/g, ""),
+      offerCount: 3,
+      url: `${siteUrl}/${content.slug}/`,
+    },
+  };
+
   return (
     <main>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c"),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(cityServiceSchema).replace(/</g, "\\u003c"),
         }}
       />
 

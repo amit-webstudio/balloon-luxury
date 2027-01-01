@@ -5,7 +5,7 @@ import { cities, createPageMetadata } from "../../lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Choose Your City | Event Wala Dost",
   description:
-    "Select your city to view premium luxury balloon decoration services and event styling options.",
+    "Select your city across 51 Indian locations to explore balloon decoration services, packages from Rs 1,999, gallery examples and booking FAQs.",
   path: "/city",
 });
 

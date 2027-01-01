@@ -6,7 +6,7 @@ import { createPageMetadata } from "../../../lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Room & Hotel Decoration | Event Wala Dost",
   description:
-    "Book room and hotel decoration for birthdays, anniversaries, proposals and romantic surprises with balloons, flowers, rose petals, candles and fairy lights.",
+    "Book room and hotel decoration for birthdays, anniversaries, proposals and romantic surprises with balloons, rose petals and fairy lights from Rs 1,999.",
   path: "/services/room-decoration",
   keywords: [
     "room decoration",

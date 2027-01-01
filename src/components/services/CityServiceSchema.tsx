@@ -1,6 +1,6 @@
 import { businessConfig, packagePrices } from "../../lib/business";
 import { getServiceCardMedia, getServiceHeroMedia } from "../../lib/cityMedia";
-import { phoneNumber, siteName, siteUrl } from "../../lib/seo";
+import { getOgImagePath, phoneNumber, siteName, siteUrl } from "../../lib/seo";
 import { serviceBrief } from "../../lib/serviceBriefs";
 
 type CityServiceSchemaProps = {
@@ -45,9 +45,15 @@ export default function CityServiceSchema({
       "@id": `${cityUrl}#localbusiness`,
       name: siteName,
       url: cityUrl,
+      image: new URL(getOgImagePath(url.replace(siteUrl, "")), siteUrl).toString(),
       telephone: phoneNumber,
       priceRange: businessConfig.priceRange,
       openingHours: businessConfig.openingHours,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: cityName,
+        addressCountry: "IN",
+      },
     },
     areaServed: {
       "@type": "City",
@@ -56,7 +62,9 @@ export default function CityServiceSchema({
     offers: {
       "@type": "AggregateOffer",
       priceCurrency: "INR",
-      lowPrice: packagePrices.silver.replace(/,/g, ""),
+      lowPrice: packagePrices.silver.replace(/\D/g, ""),
+      highPrice: packagePrices.luxury.replace(/\D/g, ""),
+      offerCount: 3,
       url,
     },
   };

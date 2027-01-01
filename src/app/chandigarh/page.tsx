@@ -41,6 +41,11 @@ const localBusinessSchema = {
   image: new URL(ogImage, siteUrl).toString(),
   telephone: phoneNumber,
   priceRange: businessConfig.priceRange,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Chandigarh",
+    addressCountry: "IN",
+  },
   openingHours: businessConfig.openingHours,
   description: content.description,
   areaServed: Array.from(new Set(["Chandigarh", "Mohali", "Panchkula", ...chandigarhAreas])).map((area) => ({ "@type": "Place", name: area })),
