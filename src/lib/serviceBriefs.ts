@@ -69,7 +69,7 @@ const briefs: Record<string, Record<Service, Brief>> = {
     "baby-shower-decoration": [
       "For a Kothrud dohale jevan, choose a fabric shade that works with the saree. A small flower border leaves room for the traditional ceremony.",
       "Can the family bring its own swing?",
-      "Check the venue?s support and installation rules first. Send the swing width so the flowers can sit clear of its moving parts.",
+      "Check the venue’s support and installation rules first. Send the swing width so the flowers can sit clear of its moving parts.",
     ],
     "car-decoration": [
       "At a Wakad apartment, a parked hatchback can hide a birthday surprise until the lift doors open. Plan the approach before arranging the gifts.",

@@ -493,7 +493,7 @@ export const cityReviews: Partial<Record<SupportedCitySlug, CityReviewEntry[]>> 
         area: "Bani Park, Jaipur",
         rating: 4.9,
         reviewText:
-          "We selected a champagne-gold theme for our parentsâ€™ anniversary. Instead of covering the entire hall with balloons, the team focused on one elegant backdrop and a beautifully arranged memory table. It looked polished in person and even better in family photographs.",
+          "We selected a champagne-gold theme for our parents’ anniversary. Instead of covering the entire hall with balloons, the team focused on one elegant backdrop and a beautifully arranged memory table. It looked polished in person and even better in family photographs.",
         serviceName: "Anniversary Decoration",
         source: "manual-provided",
         isVerified: true,
@@ -550,7 +550,7 @@ export const cityReviews: Partial<Record<SupportedCitySlug, CityReviewEntry[]>> 
         rating: 4.8,
         reviewText:
           "Mummy ko flashy decoration pasand nahi hai, isliye lavender aur white theme rakhi thi. Balloons ke saath family photos chronological order me lagaye gaye, jo sabko meaningful laga. Unnecessary props nahi the, isi wajah se poora room graceful dikh raha tha.",
-        serviceName: "Motherâ€™s Birthday Decoration",
+        serviceName: "Mother’s Birthday Decoration",
         source: "manual-provided",
         isVerified: true,
       }),
@@ -636,7 +636,7 @@ export const cityReviews: Partial<Record<SupportedCitySlug, CityReviewEntry[]>> 
         rating: 4.9,
         reviewText:
           "Mummy ke birthday ke liye pink ke bajay unke favourite green aur white colours select kiye the. Team ne theme properly samjhi aur indoor plants ke around decoration kiya. Room fresh aur different lag raha tha, aur custom name board unhe sabse zyada pasand aaya.",
-        serviceName: "Motherâ€™s Birthday Decoration",
+        serviceName: "Mother’s Birthday Decoration",
         source: "manual-provided",
         isVerified: true,
       }),
@@ -904,7 +904,7 @@ export const cityReviews: Partial<Record<SupportedCitySlug, CityReviewEntry[]>> 
         rating: 4.9,
         reviewText:
           "Beti ke liye fairy theme book ki thi, lekin hume cartoon characters ka heavy use pasand nahi tha. Transparent balloons, butterflies aur soft lights ke saath setup banaya gaya. Decoration delicate tha aur room ka natural look bhi maintain raha.",
-        serviceName: "Daughterâ€™s Birthday Decoration",
+        serviceName: "Daughter’s Birthday Decoration",
         source: "manual-provided",
         isVerified: true,
       }),
