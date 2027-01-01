@@ -31561,7 +31561,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "birthday-decoration-in-ahmedabad",
-    "title": "Birthday Decoration in Ahmedabad",
+    "title": "Birthday Backdrop Ideas for the Cake Table in Ahmedabad",
     "excerpt": "Plan birthday decoration in Ahmedabad around your cake table. See 13 balloon ideas, prices from Rs 1,999 and tips for group pictures.",
     "category": "Ahmedabad Birthday Ideas",
     "featuredImage": "/images/blog/ewd-blog-birthday-01.webp",
