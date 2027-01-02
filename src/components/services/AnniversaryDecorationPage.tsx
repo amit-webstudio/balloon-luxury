@@ -71,20 +71,17 @@ const frozenAhmedabadRelatedServices = [
   {
     title: "Birthday Decoration",
     href: "/services/birthday-decoration",
-    image:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/birthday-decoration-card.webp",
   },
   {
     title: "Baby Shower & Welcome Baby",
     href: "/services/baby-shower-decoration",
-    image:
-      "https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/baby-shower-decoration-card.webp",
   },
   {
     title: "Custom Theme Decoration",
     href: "/services/custom-theme-decoration",
-    image:
-      "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/custom-theme-decoration-card.webp",
   },
 ];
 
@@ -468,7 +465,7 @@ export default function AnniversaryDecorationPage({
                 <div className="relative h-52 overflow-hidden">
                   <FallbackImage
                     src={service.image}
-                    alt={cityName && cityName !== "Ahmedabad" ? `${service.title} in ${cityName}` : service.title}
+                    alt={cityName ? `${service.title} in ${cityName}` : service.title}
                     fill
                     sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover transition duration-700 group-hover:scale-110"
@@ -503,6 +500,18 @@ export default function AnniversaryDecorationPage({
               Share your occasion, date, venue, budget and reference idea. Our
               team will suggest a romantic decoration package and confirm
               availability on WhatsApp.
+              {cityName === "Ahmedabad" && (
+                <>
+                  {" "}For inspiration, explore these{" "}
+                  <Link
+                    href="/blog/anniversary-room-decoration-ideas-in-ahmedabad/"
+                    className="underline underline-offset-4 hover:text-yellow-300"
+                  >
+                    anniversary room decoration ideas
+                  </Link>
+                  .
+                </>
+              )}
             </p>
           </div>
 

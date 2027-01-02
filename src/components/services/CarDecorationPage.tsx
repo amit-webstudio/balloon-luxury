@@ -72,20 +72,17 @@ const frozenAhmedabadRelatedServices = [
   {
     title: "Birthday Decoration",
     href: "/services/birthday-decoration",
-    image:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/birthday-decoration-card.webp",
   },
   {
     title: "Anniversary & Romantic Decor",
     href: "/services/anniversary-decoration",
-    image:
-      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/anniversary-decoration-card.webp",
   },
   {
     title: "Custom Theme Decoration",
     href: "/services/custom-theme-decoration",
-    image:
-      "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/custom-theme-decoration-card.webp",
   },
 ];
 
@@ -504,7 +501,7 @@ export default function CarDecorationPage({ cityName, children }: CarDecorationP
                 <div className="relative h-52 overflow-hidden">
                   <FallbackImage
                     src={service.image}
-                    alt={cityName && cityName !== "Ahmedabad" ? `${service.title} in ${cityName}` : service.title}
+                    alt={cityName ? `${service.title} in ${cityName}` : service.title}
                     fill
                     sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover transition duration-700 group-hover:scale-110"
@@ -539,6 +536,18 @@ export default function CarDecorationPage({ cityName, children }: CarDecorationP
               Share your date, parking location, car model, city, budget and
               reference idea. Our team will suggest the right car boot or car
               decoration plan and confirm availability on WhatsApp.
+              {cityName === "Ahmedabad" && (
+                <>
+                  {" "}You can also check these{" "}
+                  <Link
+                    href="/blog/car-boot-surprise-decoration-ahmedabad/"
+                    className="underline underline-offset-4 hover:text-yellow-300"
+                  >
+                    car boot surprise ideas
+                  </Link>{" "}
+                  to plan the reveal.
+                </>
+              )}
             </p>
           </div>
 

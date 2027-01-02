@@ -93,8 +93,7 @@ const frozenAhmedabadRelatedServices = [
   {
     title: "Wedding & Engagement Decor",
     href: "/services/wedding-decoration",
-    image:
-      "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/wedding-decoration-card.webp",
   },
   {
     title: "Corporate & Office Events",
@@ -105,8 +104,7 @@ const frozenAhmedabadRelatedServices = [
   {
     title: "Birthday Decoration",
     href: "/services/birthday-decoration",
-    image:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/birthday-decoration-card.webp",
   },
 ];
 
@@ -569,7 +567,11 @@ export default function CustomThemeDecorationPage({
                 <div className="relative h-52 overflow-hidden">
                   <FallbackImage
                     src={service.image}
-                    alt={cityName && cityName !== "Ahmedabad" ? `${service.title} in ${cityName}` : service.title}
+                    alt={
+                      cityName && !service.image.startsWith("http")
+                        ? `${service.title} in ${cityName}`
+                        : service.title
+                    }
                     fill
                     sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover transition duration-700 group-hover:scale-110"
@@ -604,6 +606,18 @@ export default function CustomThemeDecorationPage({
               Share your venue, date, theme reference, city, budget and event
               details. Our team will suggest a realistic design direction and
               custom quote on WhatsApp.
+              {cityName === "Ahmedabad" && (
+                <>
+                  {" "}Explore our{" "}
+                  <Link
+                    href="/blog/custom-theme-large-venue-decoration-ahmedabad/"
+                    className="underline underline-offset-4 hover:text-yellow-300"
+                  >
+                    custom theme and venue guide
+                  </Link>{" "}
+                  for planning tips.
+                </>
+              )}
             </p>
           </div>
 

@@ -72,20 +72,17 @@ const frozenAhmedabadRelatedServices = [
   {
     title: "Wedding & Engagement Decor",
     href: "/services/wedding-decoration",
-    image:
-      "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/wedding-decoration-card.webp",
   },
   {
     title: "Custom Theme Decoration",
     href: "/services/custom-theme-decoration",
-    image:
-      "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/custom-theme-decoration-card.webp",
   },
   {
     title: "Anniversary & Romantic Decor",
     href: "/services/anniversary-decoration",
-    image:
-      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/anniversary-decoration-card.webp",
   },
 ];
 
@@ -523,7 +520,7 @@ export default function CorporateEventsPage({
                 <div className="relative h-52 overflow-hidden">
                   <FallbackImage
                     src={service.image}
-                    alt={cityName && cityName !== "Ahmedabad" ? `${service.title} in ${cityName}` : service.title}
+                    alt={cityName ? `${service.title} in ${cityName}` : service.title}
                     fill
                     sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover transition duration-700 group-hover:scale-110"
@@ -559,6 +556,18 @@ export default function CorporateEventsPage({
               Share your date, venue, company branding, guest count, city and
               budget. Our team will suggest a professional setup and confirm
               availability on WhatsApp.
+              {cityName === "Ahmedabad" && (
+                <>
+                  {" "}Read our guide on{" "}
+                  <Link
+                    href="/blog/corporate-event-decoration-ahmedabad/"
+                    className="underline underline-offset-4 hover:text-yellow-300"
+                  >
+                    corporate event decoration
+                  </Link>{" "}
+                  for office party and conference layouts.
+                </>
+              )}
             </p>
           </div>
 

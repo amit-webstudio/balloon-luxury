@@ -72,20 +72,17 @@ const frozenAhmedabadRelatedServices = [
   {
     title: "Anniversary & Romantic Decor",
     href: "/services/anniversary-decoration",
-    image:
-      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/anniversary-decoration-card.webp",
   },
   {
     title: "Baby Shower & Welcome Baby",
     href: "/services/baby-shower-decoration",
-    image:
-      "https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/baby-shower-decoration-card.webp",
   },
   {
     title: "Custom Theme Decoration",
     href: "/services/custom-theme-decoration",
-    image:
-      "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=900&auto=format&fit=crop",
+    image: "/images/services/cards/custom-theme-decoration-card.webp",
   },
 ];
 
@@ -508,7 +505,7 @@ export default function WeddingDecorationPage({
                 <div className="relative h-52 overflow-hidden">
                   <FallbackImage
                     src={service.image}
-                    alt={cityName && cityName !== "Ahmedabad" ? `${service.title} in ${cityName}` : service.title}
+                    alt={cityName ? `${service.title} in ${cityName}` : service.title}
                     fill
                     sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover transition duration-700 group-hover:scale-110"
@@ -543,6 +540,18 @@ export default function WeddingDecorationPage({
               Share your function date, venue, city, budget and reference idea.
               Our team will suggest the right stage, backdrop and decor plan,
               then confirm availability on WhatsApp.
+              {cityName === "Ahmedabad" && (
+                <>
+                  {" "}Take a look at our{" "}
+                  <Link
+                    href="/blog/wedding-engagement-decoration-ideas-ahmedabad/"
+                    className="underline underline-offset-4 hover:text-yellow-300"
+                  >
+                    wedding and engagement decor ideas
+                  </Link>{" "}
+                  while planning.
+                </>
+              )}
             </p>
           </div>
 

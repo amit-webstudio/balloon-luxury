@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Link from "next/link";
 import { serviceBrief } from "../../lib/serviceBriefs";
 import CityCoverage from "../city/CityCoverage";
 import { packagePrices } from "../../lib/business";
@@ -387,6 +388,18 @@ export default function BirthdayDecorationPage({
               Share your date, budget, city and reference idea. Our team will
               suggest the right birthday package and confirm availability on
               WhatsApp.
+              {cityName === "Ahmedabad" && (
+                <>
+                  {" "}You can also browse{" "}
+                  <Link
+                    href="/blog/birthday-decoration-ideas-at-home-ahmedabad/"
+                    className="underline underline-offset-4 hover:text-yellow-300"
+                  >
+                    birthday decoration ideas at home
+                  </Link>{" "}
+                  before booking.
+                </>
+              )}
             </p>
           </div>
 
