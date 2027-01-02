@@ -3692,8 +3692,8 @@ export const blogPosts: BlogPost[] = [
     publishedDate: "2026-06-25",
     updatedDate: "2026-06-25",
     readingTime: "13 min read",
-    seoTitle: "Types of Balloons: Latex, Foil, Chrome & Sizing Guide",
-    metaDescription: "Explore types of balloons for decoration—latex, foil, chrome, pastel & confetti—plus durability tips to pick the right look for your party budget.",
+    seoTitle: "Types of Balloons: Latex, Foil, Chrome & More Guide",
+    metaDescription: "Types of balloons explained: latex, foil, chrome, bubble and more. Know which balloon suits birthday, baby shower and room decoration before booking.",
     keywords: [
       "types of balloons for decoration",
       "decoration balloons",
@@ -3911,7 +3911,7 @@ export const blogPosts: BlogPost[] = [
         level: 2,
         paragraphs: [
           "Choose balloons according to age, theme, room size, backdrop, colour palette, cake-table design, photography and budget.",
-          "For birthday planning, read Birthday Decoration Themes, Indoor Birthday Decoration Ideas and Outdoor Birthday Decoration Ideas.",
+          "For birthday planning, read Birthday Decoration Themes, Indoor Birthday Decoration Ideas and Outdoor Birthday Decoration Ideas. You can also explore our [birthday decoration](/services/birthday-decoration/) setups for home, terrace and venue celebrations.",
         ],
       },
       {
@@ -3920,7 +3920,7 @@ export const blogPosts: BlogPost[] = [
         level: 2,
         paragraphs: [
           "Baby-shower balloons often include pastel balloons, pearl balloons, transparent accents, moon and star foil shapes, personalised names, neutral themes and floral combinations.",
-          "For theme ideas, read Baby Shower Balloon Themes.",
+          "For theme ideas, read Baby Shower Balloon Themes, or browse soft pastel [baby shower decoration](/services/baby-shower-decoration/) options tailored to your venue and family space.",
         ],
       },
       {
@@ -3947,7 +3947,7 @@ export const blogPosts: BlogPost[] = [
         level: 2,
         paragraphs: [
           "Indoor selection should consider room dimensions, wall surface, ceiling fans, door clearance, venue permission, lighting and guest movement.",
-          "Compact rooms need controlled size and fewer finishes.",
+          "Compact rooms need controlled size and fewer finishes. For bedroom or hotel surprises, compare our [room decoration](/services/room-decoration/) setups before finalising balloon sizes.",
         ],
       },
       {

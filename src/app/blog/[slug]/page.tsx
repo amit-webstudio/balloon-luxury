@@ -53,7 +53,9 @@ export async function generateMetadata({
   const updatedIso = toIsoDate(post.updatedDate);
   const baseTitle = post.seoTitle.trim();
   const title =
-    baseTitle.includes("Event Wala Dost") || baseTitle.endsWith("| EWD")
+    post.slug === "types-of-balloons" ||
+    baseTitle.includes("Event Wala Dost") ||
+    baseTitle.endsWith("| EWD")
       ? baseTitle
       : baseTitle.length <= 42
         ? `${baseTitle} | Event Wala Dost`
@@ -106,6 +108,26 @@ function formatDate(date: string) {
     month: "short",
     year: "numeric",
   }).format(new Date(date));
+}
+
+function renderParagraphWithLinks(paragraph: string) {
+  const parts = paragraph.split(/(\[[^\]]+\]\(\/(?:services|blog)\/[a-z0-9/-]+\/?\))/g);
+  if (parts.length === 1) return paragraph;
+
+  return parts.map((part, index) => {
+    const match = part.match(/^\[([^\]]+)\]\((\/(?:services|blog)\/[a-z0-9/-]+\/?)\)$/);
+    if (!match) return part;
+
+    return (
+      <Link
+        key={`${match[2]}-${index}`}
+        href={match[2]}
+        className="font-semibold text-purple-700 underline underline-offset-4 transition hover:text-purple-900"
+      >
+        {match[1]}
+      </Link>
+    );
+  });
 }
 
 export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
@@ -286,7 +308,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                       </HeadingTag>
                       <div className="mt-4 space-y-4 text-base leading-8 text-gray-700">
                         {section.paragraphs.map((paragraph) => (
-                          <p key={paragraph}>{paragraph}</p>
+                          <p key={paragraph}>{renderParagraphWithLinks(paragraph)}</p>
                         ))}
                       </div>
                     </section>
