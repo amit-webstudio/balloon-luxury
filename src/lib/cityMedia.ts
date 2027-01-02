@@ -1286,7 +1286,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car boot surprise balloon decoration in Bhopal" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Bhopal" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Bhopal" } },
     ],
     serviceHeroes: [
       { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-07.webp", alt: "Birthday balloon decoration in Bhopal" } },
@@ -1296,7 +1296,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car boot surprise balloon decoration in Bhopal" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Bhopal" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Bhopal" } },
     ],
   },
   bhubaneswar: {
@@ -1401,7 +1401,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-04.webp", alt: "Car boot surprise balloon decoration in Faridabad" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Faridabad" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom theme balloon decoration in Faridabad" } },
     ],
     serviceHeroes: [
       { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-06.webp", alt: "Birthday balloon decoration in Faridabad" } },
@@ -1411,7 +1411,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-04.webp", alt: "Car boot surprise balloon decoration in Faridabad" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Faridabad" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-06.webp", alt: "Custom theme balloon decoration in Faridabad" } },
     ],
   },
   ghaziabad: {
@@ -1516,7 +1516,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-02.webp", alt: "Car boot surprise balloon decoration in Jamshedpur" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Jamshedpur" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Custom theme balloon decoration in Jamshedpur" } },
     ],
     serviceHeroes: [
       { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-02.webp", alt: "Birthday balloon decoration in Jamshedpur" } },
@@ -1526,7 +1526,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-02.webp", alt: "Car boot surprise balloon decoration in Jamshedpur" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Jamshedpur" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-03.webp", alt: "Custom theme balloon decoration in Jamshedpur" } },
     ],
   },
   jodhpur: {
@@ -1631,7 +1631,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise balloon decoration in Ludhiana" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Ludhiana" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-04.webp", alt: "Custom theme balloon decoration in Ludhiana" } },
     ],
     serviceHeroes: [
       { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-01.webp", alt: "Birthday balloon decoration in Ludhiana" } },
@@ -1641,7 +1641,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise balloon decoration in Ludhiana" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Ludhiana" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-04.webp", alt: "Custom theme balloon decoration in Ludhiana" } },
     ],
   },
   mangalore: {
@@ -1746,7 +1746,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-08.webp", alt: "Car boot surprise balloon decoration in Nashik" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Nashik" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-07.webp", alt: "Custom theme balloon decoration in Nashik" } },
     ],
     serviceHeroes: [
       { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-04.webp", alt: "Birthday balloon decoration in Nashik" } },
@@ -1756,7 +1756,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-08.webp", alt: "Car boot surprise balloon decoration in Nashik" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Nashik" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-07.webp", alt: "Custom theme balloon decoration in Nashik" } },
     ],
   },
   patna: {
@@ -1861,7 +1861,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-07.webp", alt: "Car boot surprise balloon decoration in Ranchi" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Ranchi" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-08.webp", alt: "Custom theme balloon decoration in Ranchi" } },
     ],
     serviceHeroes: [
       { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-03.webp", alt: "Birthday balloon decoration in Ranchi" } },
@@ -1871,7 +1871,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-07.webp", alt: "Car boot surprise balloon decoration in Ranchi" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Ranchi" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-08.webp", alt: "Custom theme balloon decoration in Ranchi" } },
     ],
   },
   siliguri: {
@@ -1976,7 +1976,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car boot surprise balloon decoration in Vadodara" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Vadodara" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Vadodara" } },
     ],
     serviceHeroes: [
       { slug: "birthday-decoration", image: { src: "/images/blog/ewd-blog-birthday-07.webp", alt: "Birthday balloon decoration in Vadodara" } },
@@ -1986,7 +1986,7 @@ export const cityMedia: Partial<Record<CitySlug, CityMediaConfig>> = {
       { slug: "car-decoration", image: { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car boot surprise balloon decoration in Vadodara" } },
       { slug: "room-decoration", image: { src: "/images/blog/ewd-blog-romantic-room-06.webp", alt: "Romantic room balloon decoration in Vadodara" } },
       { slug: "corporate-events", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
-      { slug: "custom-theme-decoration", image: { src: PLACEHOLDER_IMAGE, alt: "" } },
+      { slug: "custom-theme-decoration", image: { src: "/images/blog/ewd-blog-backdrop-05.webp", alt: "Custom theme balloon decoration in Vadodara" } },
     ],
   },
   varanasi: {

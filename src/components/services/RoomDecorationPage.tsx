@@ -67,7 +67,7 @@ const packages = [
   },
 ];
 
-const relatedServices = [
+const frozenAhmedabadRelatedServices = [
   {
     title: "Anniversary & Romantic Decor",
     href: "/services/anniversary-decoration",
@@ -85,6 +85,27 @@ const relatedServices = [
     href: "/services/custom-theme-decoration",
     image:
       "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=900&auto=format&fit=crop",
+  },
+];
+
+const relatedServices = [
+  {
+    title: "Anniversary & Romantic Decor",
+    href: "/services/anniversary-decoration",
+    image:
+      "/images/services/cards/anniversary-decoration-card.webp",
+  },
+  {
+    title: "Birthday Decoration",
+    href: "/services/birthday-decoration",
+    image:
+      "/images/services/cards/birthday-decoration-card.webp",
+  },
+  {
+    title: "Custom Theme Decoration",
+    href: "/services/custom-theme-decoration",
+    image:
+      "/images/services/cards/custom-theme-decoration-card.webp",
   },
 ];
 
@@ -487,7 +508,7 @@ export default function RoomDecorationPage({
           </div>
 
           <div className="grid gap-5 md:grid-cols-3">
-            {relatedServices.map((service) => (
+            {(cityName === "Ahmedabad" ? frozenAhmedabadRelatedServices : relatedServices).map((service) => (
               <Link
                 key={service.href}
                 href={getServicePath(service.href, cityName)}
