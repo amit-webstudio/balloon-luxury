@@ -208,6 +208,7 @@ export default function Gallery({ city = "" }: { city?: string }) {
                 <Image
                   src={viewMoreTileImage.src}
                   alt=""
+                  aria-hidden="true"
                   fill
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
                   loading="lazy"

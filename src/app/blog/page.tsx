@@ -42,7 +42,7 @@ function BlogCard({
         >
           <FallbackImage
             src={post.featuredImage}
-            alt={post.imageAlt}
+            alt={post.slug.includes("ahmedabad") ? post.imageAlt : post.title}
             fill
             sizes={featured ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 33vw, 100vw"}
             className="object-cover transition duration-700 group-hover:scale-110"

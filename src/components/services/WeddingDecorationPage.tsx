@@ -508,7 +508,7 @@ export default function WeddingDecorationPage({
                 <div className="relative h-52 overflow-hidden">
                   <FallbackImage
                     src={service.image}
-                    alt={service.title}
+                    alt={cityName && cityName !== "Ahmedabad" ? `${service.title} in ${cityName}` : service.title}
                     fill
                     sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover transition duration-700 group-hover:scale-110"

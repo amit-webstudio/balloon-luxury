@@ -132,6 +132,12 @@ const serviceCardImages: Record<string, string> = {
 // These shared replacements must not introduce photos on frozen pages.
 const reusedImages = new Set(Object.values(serviceCardImages));
 
+function localizeGalleryAlt(citySlug: string | undefined, image: MediaImage): MediaImage {
+  if (!citySlug || citySlug === "ahmedabad" || !image.alt.trim()) return image;
+  const cityName = cities.find((c) => c.slug === citySlug)?.name;
+  if (!cityName || image.alt.toLowerCase().includes(cityName.toLowerCase())) return image;
+  return { ...image, alt: `${image.alt.replace(/\.$/, "")} in ${cityName}` };
+}
 function visibleMedia(citySlug: string | undefined, image: MediaImage): MediaImage {
   return citySlug === "ahmedabad" && reusedImages.has(image.src)
     ? { src: PLACEHOLDER_IMAGE, alt: "" }
@@ -495,7 +501,7 @@ const defaultServiceGalleries: readonly ServiceGalleryOverride[] = [
   {
     slug: "anniversary-decoration",
     images: [
-      { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Romantic anniversary balloon decoration setup" },
+      { src: "/images/blog/ewd-blog-anniversary-01.webp", alt: "Happy Anniversary red heart foil balloon bedroom setup" },
       { src: "/images/blog/ewd-blog-anniversary-02.webp", alt: "Anniversary balloon backdrop decoration" },
       { src: "/images/blog/ewd-blog-anniversary-03.webp", alt: "Couple anniversary celebration balloon setup" },
       { src: "/images/blog/ewd-blog-anniversary-04.webp", alt: "Warm light anniversary balloon decoration" },
@@ -506,7 +512,7 @@ const defaultServiceGalleries: readonly ServiceGalleryOverride[] = [
   {
     slug: "baby-shower-decoration",
     images: [
-      { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Pastel baby shower balloon decoration setup" },
+      { src: "/images/blog/ewd-blog-baby-shower-01.webp", alt: "Baby in Bloom pastel baby shower balloon backdrop" },
       { src: "/images/blog/ewd-blog-baby-shower-02.webp", alt: "Baby shower balloon arch and backdrop" },
       { src: "/images/blog/ewd-blog-baby-shower-03.webp", alt: "Soft theme baby shower balloon decor" },
       { src: "/images/blog/ewd-blog-baby-shower-04.webp", alt: "Family baby shower celebration setup" },
@@ -527,7 +533,7 @@ const defaultServiceGalleries: readonly ServiceGalleryOverride[] = [
   {
     slug: "car-decoration",
     images: [
-      { src: "/images/blog/ewd-blog-car-01.webp", alt: "Car boot surprise decoration with balloons" },
+      { src: "/images/blog/ewd-blog-car-01.webp", alt: "Gold banner car boot birthday balloon surprise" },
       { src: "/images/blog/ewd-blog-car-02.webp", alt: "Romantic car boot balloon setup" },
       { src: "/images/blog/ewd-blog-car-04.webp", alt: "Birthday surprise car decoration" },
       { src: "/images/blog/ewd-blog-car-06.webp", alt: "Car trunk balloon and light decoration" },
@@ -2136,7 +2142,7 @@ export function getServiceCardMedia(
 export function getCityGallery(citySlug?: string): GalleryMediaItem[] {
   const gallery = getCityConfig(citySlug)?.gallery;
 
-  return (gallery?.length ? gallery : defaultMedia.gallery).map((image) => visibleMedia(citySlug, image));
+  return (gallery?.length ? gallery : defaultMedia.gallery).map((image) => localizeGalleryAlt(citySlug, visibleMedia(citySlug, image)));
 }
 
 export function getGalleryMedia(citySlug?: string): GalleryMediaItem[] {
@@ -2180,8 +2186,8 @@ export function getServiceGallery(
     (item) => item.slug === serviceSlug,
   )?.images;
 
-  if (cityServiceGallery?.length) return [...cityServiceGallery];
-  if (defaultServiceGallery?.length) return defaultServiceGallery.map((image) => visibleMedia(citySlug, image));
+  if (cityServiceGallery?.length) return citySlug === "ahmedabad" ? [...cityServiceGallery] : cityServiceGallery.map((image) => localizeGalleryAlt(citySlug, image));
+  if (defaultServiceGallery?.length) return defaultServiceGallery.map((image) => localizeGalleryAlt(citySlug, visibleMedia(citySlug, image)));
 
   return getCityGallery(citySlug);
 }
